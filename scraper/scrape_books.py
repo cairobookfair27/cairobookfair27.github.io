@@ -42,24 +42,35 @@ def log(*a):
 
 class Polite:
     def __init__(self, base):
-        self.last = 0
+        self.last = 0; self.bad = {}
         self.rp = urllib.robotparser.RobotFileParser()
         try:
-            self.rp.set_url(urljoin(base, "/robots.txt")); self.rp.read()
-        except Exception:
+            r = S.get(urljoin(base, "/robots.txt"), timeout=20)
+            if r.status_code == 200: self.rp.parse(r.text.splitlines())
+            elif r.status_code >= 500: self.rp.disallow_all = True; log(f"   robots.txt رجع {r.status_code}")
+            else: self.rp = None          # زي جوجل: لو robots.txt مش موجود يبقى مفيش قيود
+        except requests.RequestException:
             self.rp = None
 
     def get(self, url, **kw):
         if self.rp and not self.rp.can_fetch(UA, url):
-            return None
+            self._note("ممنوع في robots.txt"); return None
         wait = DELAY - (time.time() - self.last)
         if wait > 0: time.sleep(wait)
         self.last = time.time()
         try:
             r = S.get(url, timeout=25, **kw)
+            if r.status_code != 200: self._note(f"HTTP {r.status_code}")
+            if (r.encoding or "").lower() in ("iso-8859-1", "latin-1", ""): r.encoding = "utf-8"
             return r if r.status_code == 200 else None
         except requests.RequestException as e:
-            log("   خطأ:", url, e); return None
+            self._note(type(e).__name__); log("   خطأ:", url, str(e)[:160]); return None
+
+    def _note(self, why):
+        self.bad[why] = self.bad.get(why, 0) + 1
+
+    def summary(self):
+        return "، ".join(f"{k}×{v}" for k, v in self.bad.items())
 
 
 def num(x):
@@ -152,8 +163,18 @@ def parse_product(st, url, html):
     # بديل: وسوم og / product
     g = lambda p: (soup.find("meta", attrs={"property": p}) or {}).get("content")
     price = num(g("product:price:amount") or g("og:price:amount"))
-    title = g("og:title") or (soup.title.string if soup.title else "")
-    return rec(st["id"], title, url, price) if price else None
+    old = None
+    if not price:
+        ip = soup.find(attrs={"itemprop": "price"})
+        if ip: price = num(ip.get("content") or ip.get_text())
+    if not price:
+        box = soup.select_one(".summary .price, .product-info .price, .product__price, .price-box, .product-price, [class*=price]")
+        if box:
+            ins, dl = box.find("ins"), box.find("del")
+            price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
+    h1 = soup.find("h1")
+    title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
+    return rec(st["id"], title, url, price, old) if price else None
 
 
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p)/|/\d{3,}", re.I)
@@ -179,23 +200,53 @@ def sitemap_urls(st, http, mx):
     return urls[:mx]
 
 
+CARD = "li.product, div.product, .product-item, .product-card, .grid-product, .product-grid-item, .card-product, .book-item"
+
+
+def cards(st, base_url, soup):
+    """يقرا الكتب والأسعار من صفحة القايمة مباشرة (أسرع من فتح كل كتاب)."""
+    out = []
+    for c in soup.select(CARD):
+        a = next((a for a in c.find_all("a", href=True) if PRODUCT_HINT.search(urlparse(urljoin(base_url, a["href"])).path)), None)
+        if not a: continue
+        t = c.select_one("h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name")
+        title = (t.get_text(" ", strip=True) if t else "") or a.get("title") or a.get_text(" ", strip=True)
+        pb = c.select_one(".price, .product-price, .price-item, [class*=price]")
+        if not pb: continue
+        ins, dl = pb.find("ins"), pb.find("del")
+        price = num((ins or pb).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
+        if ins is None and dl is None:
+            ps = [num(x) for x in re.findall(r"\d[\d,٠-٩]*(?:[.٫]\d+)?", pb.get_text(" "))]
+            ps = [x for x in ps if x]
+            if len(ps) >= 2: price, old = min(ps), max(ps)
+        stock = False if c.select_one(".out-of-stock, .outofstock, .sold-out, .soldout") or "outofstock" in " ".join(c.get("class", [])) else None
+        x = rec(st["id"], title, urljoin(base_url, a["href"]).split("#")[0], price, old, "", "", stock)
+        if x: out.append(x)
+    return out
+
+
 def listing_urls(st, http, mx):
-    urls, pages = [], list(st.get("start", []))
+    urls, found, pages = [], {}, list(st.get("start", [])) or [urljoin(st["base"], p) for p in ("/shop/", "/products/", "/books/", "/")]
     host = urlparse(st["base"]).netloc
     seen = set()
-    while pages and len(urls) < mx and len(seen) < 300:
+    while pages and len(urls) < mx and len(found) < mx and len(seen) < 300:
+        if time.time() - getattr(http, 't0', time.time()) > BUDGET: break
         pg = pages.pop(0)
         if pg in seen: continue
         seen.add(pg)
         r = http.get(pg)
         if not r: continue
         soup = BeautifulSoup(r.text, "html.parser")
+        before = len(found)
+        for x in cards(st, pg, soup): found.setdefault(x["u"], x)
         for a in soup.find_all("a", href=True):
             u = urljoin(pg, a["href"]).split("#")[0]
             if urlparse(u).netloc != host: continue
-            if PRODUCT_HINT.search(urlparse(u).path) and u not in urls: urls.append(u)
-            elif re.search(r"[?&]page=\d+|/page/\d+", u) and u not in seen: pages.append(u)
-    return urls[:mx]
+            if re.search(r"[?&]page=\d+|/page/\d+", u):
+                if u not in seen and u not in pages: pages.append(u)
+            elif PRODUCT_HINT.search(urlparse(u).path) and u not in urls: urls.append(u)
+        if len(found) > before and len(seen) % 10 == 0: log(f"   قوايم: {len(seen)} صفحة ← {len(found)} كتاب")
+    return urls[:mx], list(found.values())[:mx]
 
 
 def by_pages(st, http, mx, urls):
@@ -219,10 +270,16 @@ def scrape(st, mx):
         res = fn(st, http, mx)
         if res:
             log(f"   تم بطريقة {name}: {len(res)} كتاب"); return res
-    urls = sitemap_urls(st, http, mx) or listing_urls(st, http, mx)
+    urls = sitemap_urls(st, http, mx)
+    if not urls or st.get("start"):
+        lu, found = listing_urls(st, http, mx)
+        if len(found) >= 5:
+            log(f"   تم من صفحات القوايم: {len(found)} كتاب"); return found
+        urls = urls or lu
     log(f"   روابط منتجات: {len(urls)}")
     res = by_pages(st, http, mx, urls)
-    log(f"   تم: {len(res)} كتاب" if res else "   لم أستطع قراءة هذا المتجر — ابعت اسمه وهنظبط له طريقة خاصة")
+    if res: log(f"   تم: {len(res)} كتاب")
+    else: log("   لم أستطع قراءة هذا المتجر" + (f" (السبب: {http.summary()})" if http.bad else ""))
     return res
 
 

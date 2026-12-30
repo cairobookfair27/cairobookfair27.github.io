@@ -12,6 +12,9 @@
   "id": "diwan",
   "name": "ديوان",
   "base": "https://diwanegypt.com",
+  "start": [
+   "https://diwanegypt.com/product-category/books/"
+  ],
   "publishers": [
    "شركة الشرق للمكتبات (ديوان)",
    "شركة ديوان الشرق لإدارة المكتبات"
@@ -20,7 +23,7 @@
  {
   "id": "aseer",
   "name": "عصير الكتب",
-  "base": "https://www.aseeralkotb.com",
+  "base": "https://aseeralkotb.org",
   "publishers": [
    "مكتبات عصير الكتب",
    "عصير الكتب للترجمة والنشر"
@@ -89,6 +92,15 @@
   "base": "https://dardawen.com",
   "publishers": [
    "دار دوّن للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "aseeralkotb",
+  "name": "مكتبات عصير الكتب",
+  "base": "https://www.aseeralkotb.com",
+  "publishers": [
+   "مكتبات عصير الكتب",
+   "عصير الكتب للترجمة والنشر"
   ]
  },
  {
