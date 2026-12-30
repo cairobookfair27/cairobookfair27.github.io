@@ -21,7 +21,7 @@
 السكربت مهذب: طلب واحد كل ثانية تقريبًا لكل موقع، ويحترم robots.txt.
 """
 import argparse, json, re, sys, time, urllib.robotparser
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, unquote
 from xml.etree import ElementTree as ET
 
 try:
@@ -59,7 +59,7 @@ def log(*a):
 
 class Polite:
     def __init__(self, base):
-        self.last = 0; self.bad = {}
+        self.last = 0; self.bad = {}; self.diag = {}
         self.rp = urllib.robotparser.RobotFileParser()
         try:
             r = S.get(urljoin(base, "/robots.txt"), timeout=20)
@@ -325,7 +325,7 @@ def json_in_scripts(st, url, soup):
 
 
 IMG = re.compile(r"\.(jpe?g|png|webp|gif|svg|pdf|mp4|zip)$|/wp-content/uploads/", re.I)
-PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p)/|/\d{3,}", re.I)
+PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p|product-page)/|/\d{3,}", re.I)   # product-page: متاجر Wix
 
 
 def sitemap_urls(st, http, mx):
@@ -337,10 +337,14 @@ def sitemap_urls(st, http, mx):
         r = http.get(sm)
         if not r: continue
         try: root = ET.fromstring(r.content)
-        except ET.ParseError: continue
+        except ET.ParseError: http.diag["sm_bad"] = http.diag.get("sm_bad", 0) + 1; continue
+        http.diag["sm"] = http.diag.get("sm", 0) + 1
         for loc in root.iter():
             if not loc.tag.endswith("loc") or not loc.text: continue
             u = loc.text.strip()
+            http.diag["locs"] = http.diag.get("locs", 0) + 1
+            ex = http.diag.setdefault("ex", [])
+            if len(ex) < 3 and not u.endswith(".xml"): ex.append(unquote(urlparse(u).path)[:60])
             if u.endswith(".xml") or "sitemap" in u.lower():
                 if re.search(r"product|book|item|sitemap(_index)?\.xml$|sitemap-\d", u, re.I): queue.append(u)
             elif PRODUCT_HINT.search(urlparse(u).path) and not IMG.search(urlparse(u).path) and "image" not in loc.tag:
@@ -461,6 +465,9 @@ def scrape(st, mx):
             log(f"   تم من صفحات القوايم: {len(found)} كتاب"); return found
         urls = urls or lu
     log(f"   روابط منتجات: {len(urls)}")
+    if not urls and http.diag:                                     # علشان نعرف ليه مالقيناش صفحات كتب
+        d = http.diag
+        log(f"   تشخيص: sitemap اتقرا {d.get('sm', 0)} (بايظ {d.get('sm_bad', 0)})، فيه {d.get('locs', 0)} رابط، أمثلة: {' | '.join(d.get('ex', []))}")
     res = by_pages(st, http, mx, urls)
     if res: log(f"   تم: {len(res)} كتاب")
     else: log("   لم أستطع قراءة هذا المتجر" + (f" (السبب: {http.summary()})" if http.bad else ""))
