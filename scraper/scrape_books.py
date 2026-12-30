@@ -294,15 +294,18 @@ def listing_urls(st, http, mx):
     return urls[:mx], list(found.values())[:mx]
 
 
+SAMPLES = {}
 def by_pages(st, http, mx, urls):
     out = []
     for i, u in enumerate(urls, 1):
+        if i == 31 and not out: log("   أول 30 صفحة مفيهاش أسعار، وقفنا"); break
         if time.time() - getattr(http, 't0', time.time()) > BUDGET:
             log("   وقت المتجر خلص، كمّلنا للي بعده"); break
         r = http.get(u)
         if r:
             x = parse_product(st, u, r.text)
             if x: out.append(x)
+            elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
     return out
 
@@ -335,6 +338,7 @@ def main():
     ap.add_argument("--max", type=int, default=2000)
     ap.add_argument("--out", default="books.json")
     ap.add_argument("--budget", type=int, default=480, help="أقصى ثواني لكل متجر")
+    ap.add_argument("--debug-dir", help="فولدر لعينات صفحات المتاجر اللي فشلت")
     ap.add_argument("--workers", type=int, default=12, help="كام متجر في نفس الوقت")
     a = ap.parse_args()
     global BUDGET; BUDGET = a.budget
@@ -373,6 +377,13 @@ def main():
     # كل متجر لوحده بطلب واحد في الثانية، بس كذا متجر في نفس الوقت
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
         for f in as_completed([ex.submit(one, st) for st in stores]): f.result()
+    if a.debug_dir:                                               # عينات من صفحات المتاجر اللي فشلت، علشان نعرف نصلّحها
+        os.makedirs(a.debug_dir, exist_ok=True)
+        for f in os.listdir(a.debug_dir): os.remove(os.path.join(a.debug_dir, f))
+        for sid, smp in SAMPLES.items():
+            if report.get(sid): continue
+            for j, (u, html) in enumerate(smp):
+                with open(os.path.join(a.debug_dir, f"{sid}-{j}.html"), "w", encoding="utf-8") as f: f.write(f"<!-- {u} -->\n" + html)
     log("\nالنتيجة:", report, "→", a.out)
 
 
