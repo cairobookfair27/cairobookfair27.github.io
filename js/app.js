@@ -12,7 +12,7 @@ function cn(n,k){const w=WD[k],f=n.toLocaleString('ar-EG');if(n===0)return 'لا
   return f+' '+(r>=3&&r<=10?w[2]:r>=11?w[3]:w[4])}
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),1800)};
 
-let BIDX=null,booksReady=false,booksP=null;
+let BIDX=null,booksReady=false,booksP=null,PUBMAP={};
 let SHOPSET=new Set();   // الدور اللي ليها متجر إلكتروني (سلة ودفع) — من scraper/stores.json
 fetch('scraper/stores.json').then(r=>r.ok?r.json():[]).then(a=>{SHOPSET=new Set(a.filter(x=>x.shop).map(x=>x.id));if(typeof renderChips==='function'&&STORES.length&&!storeSel)try{renderChips()}catch(_){}}).catch(()=>{});
 let PUBS=[],BYID={},HALLS=null,TAGS={},BOOKS=[],STORES=[],GEN=null,GROUPS=new Map();
@@ -36,7 +36,7 @@ function ensureBooks(){
   const ids=BIDX&&BIDX.counts?Object.keys(BIDX.counts):[];
   const get=BIDX?Promise.all(ids.map(id=>fetch('data/books/'+id+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]))).then(a=>[].concat(...a))
     :fetch('data/books.json').then(r=>r.json()).then(d=>d.books||[]);
-  booksP=get.then(all=>{setBooks({stores:STORES.length?undefined:(BIDX&&BIDX.stores),generated:BIDX&&BIDX.generated,rates:BIDX&&BIDX.rates,books:all},false);booksReady=true}).catch(()=>{booksReady=true;toast('الأسعار ماتحمّلتش. اتأكد من النت وجرّب تاني')});
+  booksP=Promise.all([get,fetch('data/pubmap.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([all,pm])=>{PUBMAP=pm||{};setBooks({stores:STORES.length?undefined:(BIDX&&BIDX.stores),generated:BIDX&&BIDX.generated,rates:BIDX&&BIDX.rates,books:all},false);booksReady=true}).catch(()=>{booksReady=true;toast('الأسعار ماتحمّلتش. اتأكد من النت وجرّب تاني')});
   return booksP;
 }
 function setBooks(d,persist){
@@ -488,12 +488,21 @@ function renderPub(p){
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
     else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
   }
+  // كتب الدار دي اللي بتتباع في مكتبات تانية (من اسم الناشر المكتوب جنب الكتاب في المتجر)
+  const own=new Set(ss.map(s=>s.id)), sold=BOOKS.filter(b=>!own.has(b.s)&&b.pub&&(PUBMAP[b.pub]||[]).includes(p.id));
+  if(sold.length){
+    const by=new Map();sold.forEach(b=>{if(!by.has(b.s))by.set(b.s,0);by.set(b.s,by.get(b.s)+1)});
+    const g=new Map();sold.forEach(b=>{if(!g.has(b._k))g.set(b._k,[]);g.get(b._k).push(b)});
+    h+=`<div class="sec">📚 كتب الدار دي في مكتبات أونلاين</div><p class="sm">${cn(g.size,'book')} من كتب ${esc(shortName(p.name))} متاحة في: ${[...by.entries()].sort((a,b)=>b[1]-a[1]).map(([sid,n])=>esc(storeOf(sid).name)+' ('+n.toLocaleString('ar-EG')+')').join('، ')}</p>
+    <input class="pbq" data-store="__pub" type="search" placeholder="دوّر على كتاب من ${esc(shortName(p.name))}" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="__pub"></div>`+
+    [...g.values()].sort((a,b)=>b.length-a.length||Math.min(...a.map(x=>x.pop||999))-Math.min(...b.map(x=>x.pop||999))).slice(0,8).map(groupCard).join('');
+  }
   h+='</div>';
   $('pub-card').innerHTML=h;
   document.querySelectorAll('.pbq').forEach(inp=>inp.oninput=()=>{
     const q=norm(inp.value), box=document.querySelector(`[data-store-res="${inp.dataset.store}"]`);
     if(q.length<2){box.innerHTML='';return}
-    const r=BOOKS.filter(b=>b.s===inp.dataset.store&&b._n.includes(q)).slice(0,20);
+    const r=(inp.dataset.store==='__pub'?sold:BOOKS.filter(b=>b.s===inp.dataset.store)).filter(b=>b._n.includes(q)).slice(0,20);
     box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
   });
   $('pub-share').onclick=async()=>{const u=location.origin+location.pathname.replace(/[^/]*$/,'')+'dar/'+p.id+'.html';if(navigator.share){try{await navigator.share({title:p.name,text:`${p.name} · قاعة ${p.hall} جناح ${p.stand} في معرض الكتاب 2027`,url:u});return}catch(_){}}try{await navigator.clipboard.writeText(u);toast('اتنسخ رابط صفحة الدار ✓')}catch(_){toast(u)}};

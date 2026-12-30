@@ -27,11 +27,13 @@ jobs:
         run: timeout 35m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --state scraper/state.json --max 0 --budget 840 --workers 30 --rest 6 || true
       - name: تقسيم الأسعار لملف لكل متجر (عشان الموقع يفتح أسرع)
         run: python scraper/split_books.py data/books.json
+      - name: ربط كتب المكتبات بدور النشر اللي في المعرض
+        run: python tools/build_pubmap.py || true
       - name: حفظ الأسعار الجديدة في الموقع
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add -A data/books.json data/books-index.json data/books data/highlights.json scraper/state.json 2>/dev/null || git add data/books.json data/books-index.json data/books
+          git add -A data/books.json data/books-index.json data/pubmap.json data/books data/highlights.json scraper/state.json 2>/dev/null || git add data/books.json data/books-index.json data/books
           git diff --cached --quiet && exit 0
           git commit -m "تحديث الأسعار $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
