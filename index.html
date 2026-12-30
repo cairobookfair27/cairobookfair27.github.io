@@ -941,7 +941,14 @@ function renderPrices(){
   $('pinfo').innerHTML=BOOKS.length?`📦 فيه <b>${BOOKS.length.toLocaleString('ar-EG')}</b> كتاب من ${new Set(BOOKS.map(b=>b.s)).size} متجر${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}. الأسعار بتتحدّث أوتوماتيك كل يوم.`:'📦 الأسعار بتتجمع من مواقع المتاجر ودور النشر وبتتحدّث أوتوماتيك كل يوم. لو لسه مش ظاهرة، ارجع بعد شوية.';
   if($('pq').value) searchBooks($('pq').value);
 }
-$('pgo').onclick=()=>{shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
+$('pgo').onclick=()=>{
+  if(!storeSel&&!fieldSel.size&&!priceHall){           // مفيش اختيار خالص: منعرضش حاجة ونطلب اختيار
+    shown=false;$('pstale').hidden=true;
+    $('poffers').innerHTML='<div class="empty" role="alert">⚠️ اختار حاجة الأول: <b>القاعة</b> أو <b>المجال</b> أو <b>الدار</b>، وبعدين دوس «اعرض الكتب».</div>';
+    toast('اختار القاعة أو المجال أو الدار الأول');
+    const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'nearest'});
+    return}
+  shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
 $('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);if(storeSel)fieldSel.clear();recomputeOn();$('pstq').value='';renderChips();
   if(storeSel){shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})}   // اختيار الدار بيعرض كتبها فوراً
   else if(fieldSel.size){markStale()}
