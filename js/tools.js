@@ -239,6 +239,28 @@ window.renderSimilar=function(){
 
 const _rw=renderWish;
 renderWish=function(){_rw.apply(this,arguments);try{window.renderSimilar()}catch(_){}};
+/* ---------- أسعار نزلت (من scraper/price_history.py) ---------- */
+let DROPS=null;
+function renderDrops(){
+  const pi=$('pinfo');if(!pi)return;let el=$('pdrops');
+  if(!el){el=document.createElement('div');el.id='pdrops';pi.parentNode.insertBefore(el,pi.nextSibling)}
+  const paint=()=>{
+    el.textContent='';const d=DROPS&&DROPS.drops||[];if(!d.length)return;
+    const dt=document.createElement('details');dt.className='wish';const sm=document.createElement('summary');sm.innerHTML=`<b>📉 أسعار نزلت الأسبوع ده (${nf(d.length)})</b>`;dt.append(sm);
+    d.slice(0,15).forEach(x=>{
+      if(!(x.old>0&&x.p>0))return;const r=document.createElement('div');r.className='row';
+      const g=document.createElement('div');g.className='grow';const b=document.createElement('b');b.textContent=x.t;g.append(b);
+      const s=document.createElement('span');s.className='sm';s.textContent=`${x.a?x.a+' · ':''}${storeOf(x.s).name} · من ${nf(Math.round(x.old))} إلى ${nf(Math.round(x.p))} ${x.c==='EGP'?'ج.م':x.c} (−${nf(Math.round((x.old-x.p)/x.old*100))}٪)`;g.append(s);r.append(g);
+      if(/^https:\/\//.test(x.u||'')){const a=document.createElement('button');a.className='ic';a.textContent='↗';a.setAttribute('aria-label','افتح الكتاب في المتجر');a.setAttribute('data-leave',x.u);r.append(a)}
+      dt.append(r)});
+    el.append(dt);
+  };
+  if(DROPS){paint();return}
+  fetch('data/price-drops.json').then(r=>r.ok?r.json():null).then(j=>{DROPS=j||{drops:[]};paint()}).catch(()=>{DROPS={drops:[]}});
+}
+const _rp=renderPrices;
+renderPrices=function(){_rp.apply(this,arguments);try{renderDrops()}catch(_){}};
+
 /* ---------- أزرار سريعة في الرئيسية ---------- */
 (function(){
   const r=$('resume');if(!r)return;
