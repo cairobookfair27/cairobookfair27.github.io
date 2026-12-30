@@ -498,6 +498,16 @@ def main():
         tmp = a.out + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         os.replace(tmp, a.out)
+        # ملف صغير للرئيسية: أكبر الخصومات (كتابين بالكتير من كل متجر)
+        deals, per = [], {}
+        for x in sorted((x for x in data["books"] if x.get("o") and x["p"] > 0 and x.get("st") is not False and x["o"] > x["p"] * 1.1),
+                        key=lambda x: (x["p"] / x["o"], x.get("pop") or 999)):
+            if per.get(x["s"], 0) >= 2: continue
+            per[x["s"]] = per.get(x["s"], 0) + 1; deals.append({k: x.get(k) for k in ("t", "a", "s", "p", "o", "c", "u")})
+            if len(deals) >= 24: break
+        hl = os.path.join(os.path.dirname(a.out) or ".", "highlights.json")
+        with open(hl, "w", encoding="utf-8") as f:
+            json.dump({"generated": data["generated"], "rates": RATES, "names": {s_["id"]: s_["name"] for s_ in stores}, "deals": deals}, f, ensure_ascii=False, separators=(",", ":"))
         if a.state:
             with open(a.state, "w", encoding="utf-8") as f: json.dump(STATE, f, ensure_ascii=False)
     global RATES                                                  # أسعار الصرف بالجنيه، عشان الموقع يعرض كل الأسعار بالجنيه
