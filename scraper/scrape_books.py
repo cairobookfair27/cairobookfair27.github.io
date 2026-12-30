@@ -281,9 +281,34 @@ def parse_product(st, url, html):
             nxt = lab.find_next_sibling() or lab.find_next(["td", "th", "dd", "span"])
             if nxt: price = num(nxt.get_text(" ")); box = nxt
     h1 = soup.find("h1")
+    if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
+        price, old, box = text_price(h1)
     title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     return rec(st["id"], title, url, price, old, cur=cur) if price else None
+
+
+PRICE_TXT = re.compile(r"^\s*(?:(?:EGP|LE|L\.E)\s*)?[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*(?:ج\.?\s?م\.?|جنيه(?:ا|اً)?(?: مصري)?|EGP|L\.?E)?\s*$", re.I)
+CUR_TXT = re.compile(r"ج\.?\s?م|جنيه|EGP|L\.?E", re.I)
+
+
+def text_price(h1):
+    """يدوّر بعد الـh1 على أول عنصر نصه سعر وعملة بس. لو قبله أو جنبه سعر مشطوب (del/s/strike) يبقى ده السعر القديم."""
+    STRUCK = ("del", "s", "strike")
+    old = None
+    for el in h1.find_all_next(string=True, limit=400):
+        t = el.strip(); par = el.parent
+        if not t or len(t) > 30 or par is None or par.name in ("script", "style", "option", "title"): continue
+        full = par.get_text(" ", strip=True); holder = par
+        if not CUR_TXT.search(full) and par.parent is not None:      # الرقم والعملة في عنصرين جنب بعض: <span>315</span><span>ج.م</span>
+            holder = par.parent; full = holder.get_text(" ", strip=True)
+        if len(full) > 30 or not PRICE_TXT.match(full) or not CUR_TXT.search(full): continue
+        v = num(full)
+        if not v: continue
+        if par.name in STRUCK or par.find_parent(list(STRUCK)) is not None:
+            old = old or v; continue                               # السعر القديم، نكمّل للسعر الحالي
+        return v, old, holder
+    return None, None, None
 
 
 MINOR = {"price_minor": 100, "sale_price_minor": 100, "price_cents": 100, "sale_price_cents": 100}
