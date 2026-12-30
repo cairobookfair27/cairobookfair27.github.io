@@ -746,5 +746,145 @@
   "publishers": [
    "دار الأهرامات للإصدارات القانونية"
   ]
+ },
+ {
+  "id": "darmasar",
+  "name": "دار مسار للنشر والتوزيع (الكويت)",
+  "base": "https://darmasar.com.kw",
+  "publishers": [
+   "دار مسار للنشر والتوزيع (الكويت)"
+  ],
+  "currency": "KWD"
+ },
+ {
+  "id": "dreambook",
+  "name": "دريم بوك للنشر والتوزيع (الكويت)",
+  "base": "https://dardreambookstore.com",
+  "publishers": [
+   "دريم بوك للنشر والتوزيع (الكويت)"
+  ],
+  "currency": "KWD"
+ },
+ {
+  "id": "sefsafa",
+  "name": "دار صفصافة للنشر والتوزيع",
+  "base": "https://sefsafa.almatjar.store",
+  "publishers": [
+   "دار صفصافة للنشر والتوزيع"
+  ],
+  "start": [
+   "https://sefsafa.almatjar.store/ar"
+  ]
+ },
+ {
+  "id": "almasryalloloum",
+  "name": "الدار المصرية للعلوم",
+  "base": "https://www.almasryalloloum.com",
+  "publishers": [
+   "الدار المصرية للعلوم"
+  ]
+ },
+ {
+  "id": "easyt",
+  "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
+  "base": "https://easyt.online",
+  "publishers": [
+   "المركز المصري لتبسيط العلوم - إيزي توتريالز"
+  ],
+  "start": [
+   "https://easyt.online/books"
+  ]
+ },
+ {
+  "id": "rewayatmasreya",
+  "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
+  "base": "https://rewayatmasreya.com",
+  "publishers": [
+   "الشركة العربية الحديثة للطبع والنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "altadwen",
+  "name": "دار التدوين العربي للنشر والتوزيع",
+  "base": "https://altadwenalaraby.com",
+  "publishers": [
+   "دار التدوين العربي للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "infinityknowledge",
+  "name": "المعرفة اللا محدودة للنشر والتوزيع",
+  "base": "https://www.infinityknowledgebook.com",
+  "publishers": [
+   "المعرفة اللا محدودة للنشر والتوزيع"
+  ],
+  "start": [
+   "https://www.infinityknowledgebook.com/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9"
+  ]
+ },
+ {
+  "id": "faslapub",
+  "name": "دار فاصلة للنشر والتوزيع",
+  "base": "https://faslapub.com",
+  "publishers": [
+   "دار فاصلة للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "thebookhome",
+  "name": "بيت الكتب للنشر والتوزيع",
+  "base": "https://www.thebookhome.com",
+  "publishers": [
+   "بيت الكتب للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "tashkeel",
+  "name": "تشكيل للنشر والتوزيع",
+  "base": "https://tashkeel-eg.com",
+  "publishers": [
+   "تشكيل للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "yasminpub",
+  "name": "بيت الياسمين للنشر والتوزيع",
+  "base": "https://yasmin-pub.com",
+  "publishers": [
+   "بيت الياسمين للنشر والتوزيع"
+  ],
+  "start": [
+   "https://yasmin-pub.com/%d8%a7%d9%84%d9%85%d8%aa%d8%ac%d8%b1/"
+  ]
+ },
+ {
+  "id": "elrasm",
+  "name": "دار الرسم بالكلمات",
+  "base": "https://elrasm-blkalemat.com",
+  "publishers": [
+   "دار الرسم بالكلمات"
+  ]
+ },
+ {
+  "id": "wahetalkotob",
+  "name": "واحة الكتب للنشر والتوزيع",
+  "base": "https://wahetalkotob.com",
+  "publishers": [
+   "واحة الكتب للنشر والتوزيع"
+  ],
+  "start": [
+   "https://wahetalkotob.com/book"
+  ]
+ },
+ {
+  "id": "diamondpub",
+  "name": "دايموند للنشر والتوزيع",
+  "base": "https://diamond-pub.com",
+  "publishers": [
+   "دايموند للنشر والتوزيع"
+  ],
+  "start": [
+   "https://diamond-pub.com/ar"
+  ]
  }
 ]
