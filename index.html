@@ -347,14 +347,13 @@ async function load(){
   const [p,h,b]=await Promise.all([fetch('data/publishers.json').then(r=>r.json()),fetch('data/halls.json').then(r=>r.json()),fetch('data/books.json').then(r=>r.json()).catch(()=>({books:[],stores:[]}))]);
   PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{BYID[x.id]=x;x._n=norm(x.name)});
   setBooks(b,false);
-  const saved=store.get('books',null); if(saved&&saved.books&&saved.books.length&&(!b.books||!b.books.length)) setBooks(saved,false);
+  try{localStorage.removeItem('cibf27_books')}catch(_){}
   tour=tour.filter(id=>BYID[id]);
 }
 function setBooks(d,persist){
   STORES=d.stores||STORES; BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)); GEN=d.generated||null;
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
-  if(persist){const s=JSON.stringify(d); if(s.length<4e6) store.set('books',d)}
 }
 const storeOf=id=>STORES.find(s=>s.id===id)||{id,name:id,base:''};
 const pubStores=p=>STORES.filter(s=>(s.publishers||[]).includes(p.name));
@@ -697,9 +696,7 @@ function renderPrices(){
   if(!storeOn) storeOn=new Set(STORES.map(s=>s.id));
   $('pstores').innerHTML=STORES.map(s=>`<button data-st="${s.id}" aria-pressed="${storeOn.has(s.id)}">${esc(s.name)} <span class="sm">${BOOKS.filter(b=>b.s===s.id).length||''}</span></button>`).join('');
   browseN=30; renderBrowse(); renderWish();
-  $('pinfo').innerHTML=(BOOKS.length?`📦 فيه <b>${BOOKS.length.toLocaleString('ar-EG')}</b> كتاب من ${new Set(BOOKS.map(b=>b.s)).size} متجر${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}.`:'📦 لسه مفيش أسعار متحمّلة. شغّل سكربت جمع الأسعار، وارفع ملف <b>books.json</b> اللي هيطلع منه هنا.')+
-   `<div class="btns" style="margin-top:8px"><label class="btn g" style="cursor:pointer">⬆️ ارفع books.json<input type="file" id="bfile" accept=".json,application/json" hidden></label></div><p class="sm">الملف اللي ترفعه بيفضل على جهازك بس. عشان يظهر لكل صحابك، لازم يتحط جوه الموقع نفسه.</p>`;
-  $('bfile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.books))throw 0;setBooks(d,true);storeOn=null;renderPrices();toast(`اتحمّل ${BOOKS.length} كتاب ✓`)}catch(_){toast('الملف ده مش بالشكل الصحيح')}};
+  $('pinfo').innerHTML=BOOKS.length?`📦 فيه <b>${BOOKS.length.toLocaleString('ar-EG')}</b> كتاب من ${new Set(BOOKS.map(b=>b.s)).size} متجر${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}. الأسعار بتتحدّث أوتوماتيك كل يوم.`:'📦 الأسعار بتتجمع من مواقع المتاجر ودور النشر وبتتحدّث أوتوماتيك كل يوم. لو لسه مش ظاهرة، ارجع بعد شوية.';
   if($('pq').value) searchBooks($('pq').value);
 }
 $('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;storeOn.has(id)?storeOn.delete(id):storeOn.add(id);renderPrices()});
