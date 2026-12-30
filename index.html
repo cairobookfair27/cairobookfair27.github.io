@@ -114,7 +114,8 @@ h2.t{font-size:20px;margin:6px 0 10px}
     <button class="act" data-go="list"><span class="i">🏷️</span><b>كل الدور</b><span id="cnt-pubs">—</span></button>
   </div>
   <div class="sec">اختار قاعة</div>
-  <div class="halls" id="home-halls"></div>
+  <div id="resume"></div>
+  <div class="halls" id="home-halls" aria-busy="true"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
   <div class="sec">بتدوّر على إيه؟</div>
   <div class="tagrow" id="home-tags"></div>
   <p class="note">اضغط مجال يطلع لك دور النشر اللي تناسبه وتضيفها لجولتك.</p>
@@ -358,6 +359,16 @@ html[data-theme=dark] .stores button[aria-pressed=true]{color:#0b1a1d}
 .hbtn{flex:none;min-width:44px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.22);color:#fff;font-size:20px;cursor:pointer;padding:0 6px}
 .hbtn.rec,.btn.rec{background:#d32f2f!important;color:#fff!important;animation:rec 1s infinite}
 @keyframes rec{50%{opacity:.55}}
+/* ---- تحميل الأسعار + هيكل التحميل + أهداف لمس 44px ---- */
+#bload{position:fixed;inset-inline:0;top:70px;margin:0 auto;width:max-content;max-width:90vw;z-index:250;background:var(--card);color:var(--ink);border:2px solid var(--acc);border-radius:999px;padding:8px 16px;font-weight:700;box-shadow:0 6px 24px rgba(0,0,0,.25);display:none}
+#bload.on{display:flex;align-items:center;gap:8px}
+#bload .spin{width:16px;height:16px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:bspin .8s linear infinite}
+@keyframes bspin{to{transform:rotate(360deg)}}
+.sk{min-height:118px;border-radius:16px;background:linear-gradient(100deg,var(--line) 30%,var(--acc2) 50%,var(--line) 70%);background-size:200% 100%;animation:skm 1.2s infinite}
+@keyframes skm{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.sk,#bload .spin{animation:none}}
+.ic{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+.sheet .x,#sheetx{min-width:44px;min-height:44px}
 /* ---- لوحة الاستماع بالصوت ---- */
 #vbox{position:fixed;inset-inline:0;bottom:0;z-index:300;display:none;padding:12px;pointer-events:none}
 #vbox.on{display:block}
@@ -444,6 +455,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="prices"><span class="i">💸</span>أسعار الكتب</button>
 </nav>
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
+<div id="bload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span> بحمّل الأسعار…</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div id="vbox" role="dialog" aria-label="الاستماع بالصوت"><div class="vin"><div class="vst"><span class="vdot" id="vdot">🎤</span><span id="vst" role="status" aria-live="polite">بسمعك… اتكلم</span></div><div class="vtx" id="vtx" aria-live="polite"></div><div class="vbt"><button class="btn" type="button" id="v-go">✔ خلصت كلام، ابحث</button><button class="btn g" type="button" id="v-x">✕ إلغاء</button></div></div></div>
 <dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، قائمتي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-theme">🎨 المظهر: تلقائي</button><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
@@ -459,6 +471,7 @@ const store={get(k,d){try{const v=localStorage.getItem('cibf27_'+k);return v?JSO
 const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),1800)};
 
+let BIDX=null,booksReady=false,booksP=null;
 let PUBS=[],BYID={},HALLS=null,TAGS={},BOOKS=[],STORES=[],GEN=null,GROUPS=new Map();
 let wish=store.get('wish',[]); // [{k,t,a}]
 let tour=store.get('tour',[]);         // ids
@@ -467,11 +480,21 @@ let interests=store.get('interests',[]).filter(t=>TOUR_TAGS.includes(t));
 
 /* ---------------- data ---------------- */
 async function load(){
-  const [p,h,b]=await Promise.all([fetch('data/publishers.json').then(r=>r.json()),fetch('data/halls.json').then(r=>r.json()),fetch('data/books.json').then(r=>r.json()).catch(()=>({books:[],stores:[]}))]);
+  const [p,h,b]=await Promise.all([fetch('data/publishers.json').then(r=>r.json()),fetch('data/halls.json').then(r=>r.json()),fetch('data/books-index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null)]);
   PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{BYID[x.id]=x;x._n=norm(x.name)});
-  setBooks(b,false);
+  if(b){BIDX=b;setBooks({stores:b.stores,generated:b.generated,rates:b.rates,books:[]},false)}else{BIDX=null;setBooks({books:[],stores:[]},false)}
   try{localStorage.removeItem('cibf27_books')}catch(_){}
   tour=tour.filter(id=>BYID[id]);
+}
+/* الأسعار بتتحمّل أول ما حد يفتحها بس (ملف لكل متجر)، فالصفحة الرئيسية تفتح فوري */
+function ensureBooks(){
+  if(booksReady)return Promise.resolve();
+  if(booksP)return booksP;
+  const ids=BIDX&&BIDX.counts?Object.keys(BIDX.counts):[];
+  const get=BIDX?Promise.all(ids.map(id=>fetch('data/books/'+id+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]))).then(a=>[].concat(...a))
+    :fetch('data/books.json').then(r=>r.json()).then(d=>d.books||[]);
+  booksP=get.then(all=>{setBooks({stores:STORES.length?undefined:(BIDX&&BIDX.stores),generated:BIDX&&BIDX.generated,rates:BIDX&&BIDX.rates,books:all},false);booksReady=true}).catch(()=>{booksReady=true;toast('الأسعار ماتحمّلتش. اتأكد من النت وجرّب تاني')});
+  return booksP;
 }
 function setBooks(d,persist){
   // بنعرض بس المتاجر المربوطة بدار عندها جناح فعلي في المعرض، وأي موقع تاني بيتشال
@@ -501,9 +524,16 @@ const standPubs=(h,code)=>PUBS.filter(p=>p.hall===h&&p.stand===code);
 /* ---------------- router ---------------- */
 let curView='home';
 function go(h){location.hash=h}
+const NEEDS_BOOKS=/^(prices|mybooks|pub-\d+)$/;
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1))||'home';
+  let h;try{h=decodeURIComponent(location.hash.slice(1))||'home'}catch(_){h='home'}
   let m;
+  if(NEEDS_BOOKS.test(h)&&!booksReady){
+    const bl=$('bload');bl.classList.add('on');
+    ensureBooks().then(()=>{bl.classList.remove('on');route()});
+    return;
+  }
+  if(h!=='home'&&/^(hall-[1-6](-[A-Z]\d{1,3})?|pub-\d+|tour|prices|mybooks)$/.test(h))store.set('last',h);
   closeSheet(); try{$('leave').open&&$('leave').close()}catch(_){}
   if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/))) {show('hall');openHall(+m[1],m[2]||null);return}
   if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]]) {show('pub');renderPub(BYID[m[1]]);return}
@@ -525,7 +555,18 @@ function hallBox(h){
   const n=PUBS.filter(p=>p.hall===h).length;
   return `<button class="hbox" style="background:${HC[h]}" data-go="hall-${h}"><span class="c">${n} دار</span><div class="l">قاعة</div><div class="n">${h}</div><div class="k">${HALLNOTE[h]}</div></button>`;
 }
+function renderResume(){
+  const el=$('resume');if(!el)return;el.textContent='';
+  const h=store.get('last',null);let m,label='';
+  if(typeof h!=='string')return;
+  if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/)))label='قاعة '+m[1]+(m[2]?' · جناح '+m[2]:'');
+  else if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]])label=BYID[m[1]].name;
+  else if(h==='tour')label='جولتي';else if(h==='prices')label='أسعار الكتب';else if(h==='mybooks')label='قائمتي';
+  if(!label)return;
+  const b=document.createElement('button');b.className='btn g';b.style.cssText='width:100%;margin:0 0 12px';b.textContent='↩ كمّل من حيث وقفت: '+label;b.onclick=()=>go(h);el.appendChild(b);
+}
 function renderHome(){
+  renderResume();
   $('info-halls').innerHTML=[1,2,3,4,5,6].map(h=>`<button data-go="hall-${h}" style="background:${HC[h]}">${h}</button>`).join('');
   $('cnt-pubs').textContent=PUBS.length+' دار نشر';
   const g=[1,2,3,4,5,6].map(hallBox).join(''); $('home-halls').innerHTML=g; $('halls-grid').innerHTML=g;
@@ -1002,6 +1043,7 @@ $('leave-x').onclick=()=>$('leave').close(); $('leave-go').addEventListener('cli
 
 /* ---------------- global search ---------------- */
 const gq=$('gq'),gd=$('gdrop');
+gq.addEventListener('focus',()=>{ensureBooks()},{once:true});
 gq.addEventListener('input',()=>{
   const q=gq.value.trim(); if(!q){gd.classList.remove('on');return}
   let h='';
