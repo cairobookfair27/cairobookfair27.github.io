@@ -304,14 +304,17 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .book h4{margin:0;font-size:19px;line-height:1.45;font-weight:800}
 .book .au{font-size:13px;color:var(--mute);margin-top:2px}
 .bact{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
-.act{flex:1 1 150px;min-height:44px;border:1.5px solid var(--acc);background:var(--card);color:var(--acc);border-radius:12px;font:inherit;font-size:14px;font-weight:700;padding:6px 10px;cursor:pointer;line-height:1.35}
+.act{flex:1 1 130px;min-height:44px;border:1.5px solid var(--acc);background:var(--card);color:var(--acc);border-radius:12px;font:inherit;font-size:13.5px;font-weight:700;padding:6px 6px;cursor:pointer;line-height:1.35}
 .act.on{background:#ffe1e8;border-color:#e0457b;color:#a3173f}
 .hc .act{background:#000;color:#ffd400;border-color:#ffd400}.hc .act.on{background:#ffd400;color:#000}
 .offer .st.wide{flex:1 0 100%}
+.offer .pr{margin-inline-start:auto}
+.offer .go{flex:none;min-height:32px;padding:3px 9px;font-size:12px;font-weight:600;line-height:1.3;border-radius:10px;white-space:nowrap}.offer .go .gi{font-size:10px}
+.offer .st{overflow-wrap:anywhere}
 .offer .ot{display:block;font-size:16.5px;font-weight:800;line-height:1.4}
 .oact{flex:1 0 100%}.oact .act{width:100%}
 .offer{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0}
-.offer .st{flex:1;min-width:0;font-weight:600;font-size:13.5px}
+.offer .st{flex:1 0 100%;min-width:0;font-weight:600;font-size:13.5px}
 .offer .pr{font-weight:800;font-size:16px;white-space:nowrap}
 .offer .old{text-decoration:line-through;color:var(--mute);font-size:12.5px;white-space:nowrap}
 .cheap{background:#2f8a4a;color:#fff;border-radius:8px;padding:0 7px;font-size:11.5px;font-weight:700}
@@ -816,7 +819,7 @@ function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '
 const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}">🌐 تصفّح على الموقع الرسمي</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' '+(CURL[c||'EGP']||c);
