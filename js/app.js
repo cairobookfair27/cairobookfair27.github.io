@@ -24,7 +24,7 @@ let interests=store.get('interests',[]).filter(t=>TOUR_TAGS.includes(t));
 /* ---------------- data ---------------- */
 async function load(){
   const [p,h,b]=await Promise.all([fetch('data/publishers.json').then(r=>r.json()),fetch('data/halls.json').then(r=>r.json()),fetch('data/books-index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null)]);
-  PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{BYID[x.id]=x;x._n=norm(x.name)});
+  PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{BYID[x.id]=x;x._n=norm(x.name+' '+(x.alt||''))});   // alt = الصيغة الصحيحة لو اسم الهيئة فيه خطأ إملائي، عشان البحث يلاقي الاتنين
   if(b){BIDX=b;setBooks({stores:b.stores,generated:b.generated,rates:b.rates,books:[]},false)}else{BIDX=null;setBooks({books:[],stores:[]},false)}
   try{localStorage.removeItem('cibf27_books')}catch(_){}
   tour=tour.filter(id=>BYID[id]);
