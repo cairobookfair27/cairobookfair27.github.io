@@ -98,7 +98,7 @@ def num(x):
     return float(m.group(0).replace(",", "")) if m else None
 
 
-CUR = [("EGP", r"ج\.?\s?م|جنيه|EGP|L\.?E\b|E£"), ("SAR", r"ر\.?\s?س|ريال سعودي|SAR"), ("AED", r"د\.?\s?إ|درهم|AED"),
+CUR = [("EGP", r"ج\.?\s?م|جني[هة]|EGP|L\.?E\b|E£"), ("SAR", r"ر\.?\s?س|ريال سعودي|SAR"), ("AED", r"د\.?\s?إ|درهم|AED"),
        ("KWD", r"د\.?\s?ك|دينار كويتي|KWD"), ("QAR", r"ر\.?\s?ق|ريال قطري|QAR"), ("JOD", r"دينار أردني|JOD|JD\b"),
        ("GBP", r"£|GBP"), ("EUR", r"€|EUR"), ("INR", r"₹|INR|Rs\.?"), ("USD", r"\$|USD|دولار")]
 
@@ -288,8 +288,8 @@ def parse_product(st, url, html):
     return rec(st["id"], title, url, price, old, cur=cur) if price else None
 
 
-PRICE_TXT = re.compile(r"^\s*(?:(?:EGP|LE|L\.E)\s*)?[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*(?:ج\.?\s?م\.?|جنيه(?:ا|اً)?(?: مصري)?|EGP|L\.?E)?\s*$", re.I)
-CUR_TXT = re.compile(r"ج\.?\s?م|جنيه|EGP|L\.?E", re.I)
+PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,8}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
+CUR_TXT = re.compile("|".join(rx for _, rx in CUR) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر
 
 
 def text_price(h1):
@@ -424,9 +424,9 @@ def listing_urls(st, http, mx):
         for a in soup.find_all("a", href=True):
             u = urljoin(pg, a["href"]).split("#")[0]
             if urlparse(u).netloc != host: continue
-            if re.search(r"[?&]page=\d+|/page/\d+", u):
+            if re.search(r"[?&]page=\d+|/page/\d+", u) or (st.get("follow_rx") and re.search(st["follow_rx"], u)):
                 if u not in seen and u not in pages: pages.append(u)
-            elif PRODUCT_HINT.search(urlparse(u).path) and u not in urls: urls.append(u)
+            elif (re.search(st["link_rx"], urlparse(u).path) if st.get("link_rx") else PRODUCT_HINT.search(urlparse(u).path)) and u not in urls and u not in first_pages: urls.append(u)
         if len(found) > before and len(seen) % 10 == 0: log(f"   قوايم: {len(seen)} صفحة ← {len(found)} كتاب")
     sst["pending"] = pages[:300]                                 # الصفحات اللي لسه ماوصلنالهاش
     if not pages: sst["full"] = time.time()
