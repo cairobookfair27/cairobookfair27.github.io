@@ -507,7 +507,7 @@ def main():
         log("أسعار الصرف:", RATES)
     except Exception as e:
         log("مقدرتش أجيب أسعار الصرف:", e)
-        from concurrent.futures import ThreadPoolExecutor, as_completed
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     lock = threading.Lock()
     def one(st):
         sst = STATE.get(st["id"], {})
