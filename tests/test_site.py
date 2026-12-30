@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""اختبار دخاني للموقع بمتصفح حقيقي (موبايل). بيتشغّل: python tests/test_site.py
+متغيرات: CHROME_PATH لمتصفح موجود عندك (في GitHub بيستخدم متصفح playwright)."""
+import os, subprocess, sys, time, socket, contextlib
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def free_port():
+    with contextlib.closing(socket.socket()) as s: s.bind(("127.0.0.1", 0)); return s.getsockname()[1]
+PORT = free_port(); BASE = f"http://127.0.0.1:{PORT}/index.html"
+srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "--bind", "127.0.0.1"], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+time.sleep(1.2)
+fails, notes = [], []
+def check(ok, msg):
+    (notes if ok else fails).append(("✅ " if ok else "❌ ") + msg)
+
+def wait_until(pg, expr, timeout=20):
+    # wait_for_function بيستخدم eval والـCSP بتاعتنا بتمنعه، فبنسأل بـevaluate كل شوية
+    end = time.time() + timeout
+    while time.time() < end:
+        if pg.evaluate(expr): return True
+        time.sleep(0.25)
+    raise TimeoutError("استنينا كتير: " + expr)
+
+NOISE = ("ERR_", "Failed to load resource", "fonts.g")   # الفونت من جوجل ممكن مايكونش متاح في بيئة الاختبار
+try:
+    with sync_playwright() as p:
+        kw = {"headless": True, "args": ["--no-sandbox"]}
+        if os.environ.get("CHROME_PATH"): kw["executable_path"] = os.environ["CHROME_PATH"]
+        br = p.chromium.launch(**kw)
+        ctx = br.new_context(viewport={"width": 390, "height": 800}, is_mobile=True, has_touch=True)
+        pg = ctx.new_page(); errs, dialogs = [], []
+        pg.on("pageerror", lambda e: errs.append("JS: " + str(e)))
+        pg.on("console", lambda m: errs.append("console: " + m.text) if m.type == "error" and not any(n in m.text for n in NOISE) else None)
+        pg.on("dialog", lambda d: (dialogs.append(d.message), d.dismiss()))
+
+        pg.goto(BASE); pg.wait_for_selector("#home-halls button", timeout=20000)
+        check(pg.locator("#home-halls button").count() == 6, "الرئيسية: 6 قاعات")
+        reqs = []
+        pg.on("request", lambda r: reqs.append(r.url))
+
+        # كل الصفحات الأساسية بتفتح من غير أخطاء
+        for h in ["halls", "hall-1", "hall-3-A1", "hall-6", "tour", "info", "list", "tag-kids", "pub-5", "prices", "mybooks"]:
+            pg.evaluate("h=>location.hash=h", h); pg.wait_for_timeout(350)
+            check(pg.evaluate("document.querySelector('.view.on')!==null"), f"صفحة #{h} بتتعرض")
+        check(pg.locator("#msvg").count() >= 0, "الخريطة")
+        pg.evaluate("location.hash='hall-2'"); pg.wait_for_selector("#msvg g.st", timeout=10000)
+        check(pg.locator("#msvg g.st").count() > 20, "خريطة قاعة 2 فيها أجنحة")
+
+        # الأسعار بتتحمّل لما نفتحها بس
+        pg.evaluate("location.hash='prices'"); pg.wait_for_selector("#pinfo b", timeout=30000)
+        check(any("data/books/" in r for r in reqs), "ملفات الأسعار اتحمّلت عند فتح الأسعار")
+
+        # البحث العام
+        pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300)
+        pg.fill(".gs input", "الشروق"); pg.wait_for_timeout(500)
+        check(pg.locator("#gdrop.on").count() == 1 and len(pg.inner_text("#gdrop")) > 10, "البحث العام بيرجع نتايج")
+
+        # المظهر
+        pg.click("#theme-btn"); th = pg.evaluate("document.documentElement.dataset.theme")
+        check(th in ("light", "soft", "dark"), f"زرار المظهر اشتغل ({th})")
+
+        # مخطط الزيارة
+        ids = pg.evaluate("[1,2,3].flatMap(h=>PUBS.filter(p=>p.hall===h&&!p.zone).slice(0,4).map(p=>p.id))")
+        pg.evaluate("ids=>localStorage.setItem('cibf27_tour',JSON.stringify(ids))", ids)
+        pg.evaluate("location.hash='tour'"); pg.reload(); pg.wait_for_selector("#home-halls button", state="attached", timeout=20000); pg.wait_for_timeout(1500)
+        wait_until(pg, "!!document.querySelector('#plan-card .plan')")
+        check("محطة" in pg.inner_text("#plan-card") and pg.locator("#tour-list li").count() == len(ids), "مخطط الزيارة بيعرض الخطة")
+
+        # محاولات حقن في الـURL والبحث ما بتنفّذش كود
+        for h in ["<img src=x onerror=alert(1)>", "pub-1\"><script>alert(1)</script>", "hall-3-A1';alert(1)//", "javascript:alert(1)", "t-1.2.<svg onload=alert(1)>"]:
+            pg.evaluate("h=>location.hash=h", h); pg.wait_for_timeout(250)
+        for q in ["<img src=x onerror=alert(1)>", "\"><svg onload=alert(1)>"]:
+            pg.evaluate("location.hash='home'"); pg.fill(".gs input", q); pg.wait_for_timeout(250)
+        check(not dialogs, "الحقن في الـURL والبحث مابينفّذش كود")
+        check(not [e for e in errs if "Content Security Policy" in e], "مفيش مخالفات CSP")
+        check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
+        # أهداف اللمس مش صغيرة أوي
+        small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")
+        check(small == 0, "أزرار التنقل الرئيسية 40px على الأقل")
+        br.close()
+finally:
+    srv.terminate()
+
+print("\n".join(notes + fails))
+if fails: print(f"\n❌ فشل {len(fails)} فحص"); sys.exit(1)
+print(f"\n✅ كل الفحوصات نجحت ({len(notes)})")

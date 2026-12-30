@@ -125,4 +125,6 @@ function printPlan(){
   box.innerHTML=h+'</ol><p class="pd">الدليل غير رسمي: cairobookfair27.github.io</p>';
   setTimeout(()=>window.print(),50);
 }
+// لو البيانات وصلت وصفحة الجولة اتعرضت قبل ما الملف ده يخلّص تحميل، نعيد رسمها عشان الخطة تظهر
+try{if(typeof HALLS!=='undefined'&&HALLS&&curView==='tour')renderTour()}catch(_){}
 })();

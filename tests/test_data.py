@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""فحص سلامة البيانات (من غير متصفح). بيتشغّل: python tests/test_data.py"""
+import json, os, re, sys
+from urllib.parse import urlparse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = lambda *p: os.path.join(ROOT, "data", *p)
+load = lambda *p: json.load(open(D(*p), encoding="utf-8"))
+fails = []
+def check(ok, msg):
+    if not ok: fails.append(msg)
+
+pubs, halls, idx = load("publishers.json"), load("halls.json"), load("books-index.json")
+stores = json.load(open(os.path.join(ROOT, "scraper", "stores.json"), encoding="utf-8"))
+
+# الدور: ids فريدة، قاعة 1..6، الجناح موجود على الخريطة (ماعدا المناطق)، لينكات https
+ids = [p["id"] for p in pubs]
+check(len(ids) == len(set(ids)), "في دور بنفس الـid")
+for p in pubs:
+    check(1 <= p.get("hall", 0) <= 6, f"قاعة غلط: {p.get('id')}")
+    check(bool(p.get("name", "").strip()), f"اسم فاضي: {p.get('id')}")
+    check(not re.search(r"[<>]", p.get("name", "")), f"رموز HTML في اسم الدار {p.get('id')}")
+    if not p.get("zone"):
+        check(p.get("stand") in halls["stands"].get(str(p.get("hall")), {}), f"جناح مالوش خريطة: {p.get('id')} {p.get('hall')}/{p.get('stand')}")
+    for k, u in (p.get("links") or {}).items():
+        check(str(u).startswith("https://") or str(u).startswith("http://"), f"لينك مش http(s): {p['id']} {k}")
+        check(not str(u).lower().startswith("javascript:"), f"لينك javascript: {p['id']}")
+
+# الخرايط: كل قاعة ليها أجنحة وحدود عرض
+for h in "123456":
+    check(len(halls["stands"].get(h, {})) > 10, f"قاعة {h} أجنحتها قليلة")
+    check(h in halls["vb"], f"قاعة {h} من غير viewBox")
+
+# المتاجر: ملف لكل متجر في الفهرس، والرابط على نفس الدومين
+fair = {p["name"] for p in pubs if not p.get("zone")}
+by_id = {s["id"]: s for s in stores}
+for s in idx["stores"]:
+    check(any(n in fair for n in s.get("publishers", [])), f"متجر مش مربوط بدار في المعرض: {s['id']}")
+    check(str(s.get("base", "")).startswith("https://"), f"متجر base مش https: {s['id']}")
+for sid, n in idx["counts"].items():
+    f = D("books", sid + ".json")
+    check(os.path.exists(f), f"ملف المتجر ناقص: {sid}")
+    if os.path.exists(f):
+        bk = json.load(open(f, encoding="utf-8"))
+        check(len(bk) == n, f"عدد كتب {sid} مش مطابق للفهرس")
+        base = urlparse(by_id.get(sid, {}).get("base", "")).hostname or ""
+        base = base[4:] if base.startswith("www.") else base
+        bad = 0
+        for b in bk:
+            h = (urlparse(b.get("u", "")).hostname or "").lower()
+            if base and not (h == base or h.endswith("." + base) or base.endswith("." + h)): bad += 1
+            if not (0 < float(b.get("p", 0)) <= 200000) or not b.get("t"): bad += 1
+        check(bad == 0, f"{sid}: {bad} كتاب برابط غريب أو سعر مش منطقي")
+check(sum(idx["counts"].values()) > 1000, "عدد الكتب قليل جدًا")
+
+if fails:
+    print("❌ فشل", len(fails), "فحص:"); [print(" -", f) for f in fails[:40]]; sys.exit(1)
+print(f"✅ البيانات سليمة: {len(pubs)} دار، {len(idx['counts'])} متجر، {sum(idx['counts'].values())} كتاب")

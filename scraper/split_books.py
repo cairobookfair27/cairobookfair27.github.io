@@ -7,7 +7,9 @@ import json, os, re, sys
 SRC = sys.argv[1] if len(sys.argv) > 1 else "data/books.json"
 OUT = os.path.dirname(SRC) or "."
 d = json.load(open(SRC, encoding="utf-8"))
-books = d.get("books", [])
+books_all = d.get("books", [])
+# الموقع أصلًا بيتجاهل أي كتاب من غير سعر صالح، فمفيش داعي نحمّله للزوار
+books = [b for b in books_all if isinstance(b.get("p"), (int, float)) and 0 < b["p"] <= 200000 and b.get("t")]
 by = {}
 for b in books:
     s = str(b.get("s", ""))
@@ -26,4 +28,4 @@ idx = {k: v for k, v in d.items() if k != "books"}
 idx["counts"] = {s: len(l) for s, l in by.items()}
 with open(os.path.join(OUT, "books-index.json"), "w", encoding="utf-8") as f:
     json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
-print(f"split: {len(books)} books -> {len(by)} stores")
+print(f"split: {len(books)} books ({len(books_all) - len(books)} من غير سعر اتشالوا) -> {len(by)} stores")
