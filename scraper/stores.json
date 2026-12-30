@@ -340,9 +340,12 @@
  {
   "id": "new",
   "name": "مكتبة البحر الأحمر",
-  "base": "https://new.redseabookstores.com",
+  "base": "https://redseabookstores.com",
   "publishers": [
    "مكتبة البحر الأحمر"
+  ],
+  "start": [
+   "https://redseabookstores.com/ar/"
   ]
  },
  {
