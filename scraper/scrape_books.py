@@ -39,7 +39,7 @@ class _S:
     """جلسة لكل خيط، عشان المتاجر تشتغل في نفس الوقت من غير ما تتلخبط."""
     def get(self, *a, **k):
         if not hasattr(_tl, "s"):
-            _tl.s = requests.Session(); _tl.s.headers.update({"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+            _tl.s = requests.Session(); _tl.s.headers.update({"User-Agent": UA, "Accept-Language": "ar,en;q=0.8", "Accept-Encoding": "gzip, deflate"})   # من غير br: requests مش بتفكّه
         return _tl.s.get(*a, **k)
 S = _S()
 
@@ -361,7 +361,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stores", default="stores.json")
     ap.add_argument("--only", help="معرّف متجر واحد مثل diwan")
-    ap.add_argument("--max", type=int, default=2000)
+    ap.add_argument("--max", type=int, default=0, help="أقصى عدد كتب لكل متجر (0 = بدون حد)")
     ap.add_argument("--out", default="books.json")
     ap.add_argument("--budget", type=int, default=480, help="أقصى ثواني لكل متجر")
     ap.add_argument("--debug-dir", help="فولدر لعينات صفحات المتاجر اللي فشلت")
@@ -397,7 +397,7 @@ def main():
     lock = threading.Lock()
     def one(st):
         _tl.buf = []
-        try: res = scrape(st, a.max)
+        try: res = scrape(st, a.max or 10**9)
         except Exception as e:
             log("   خطأ غير متوقع:", e); res = []
         lines, _tl.buf = _tl.buf, None

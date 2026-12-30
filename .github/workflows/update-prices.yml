@@ -15,7 +15,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - name: جمع الأسعار من مواقع المتاجر ودور النشر
-        run: timeout 30m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --max 1500 --budget 240 --workers 25 --debug-dir scraper/debug || true
+        run: timeout 340m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --max 0 --budget 10800 --workers 25 --debug-dir scraper/debug || true
       - name: حفظ الأسعار الجديدة في الموقع
         run: |
           git config user.name "price-bot"
