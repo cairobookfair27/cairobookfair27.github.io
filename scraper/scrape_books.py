@@ -294,7 +294,7 @@ def parse_product(st, url, html):
 
 
 FROM_TEXT = set()   # روابط الكتب اللي سعرها جه من النص المكتوب (مش من بيانات منظمة)
-PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,8}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
+PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,16}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
 CUR_TXT = re.compile("|".join(rx for _, rx in CUR) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر
 
 
@@ -302,13 +302,13 @@ def text_price(h1):
     """يدوّر بعد الـh1 على أول عنصر نصه سعر وعملة بس. لو قبله أو جنبه سعر مشطوب (del/s/strike) يبقى ده السعر القديم."""
     STRUCK = ("del", "s", "strike")
     old = None
-    for el in h1.find_all_next(string=True, limit=80):
+    for el in h1.find_all_next(string=True, limit=150):
         t = el.strip(); par = el.parent
         if not t or len(t) > 30 or par is None or par.name in ("script", "style", "option", "title"): continue
         full = par.get_text(" ", strip=True); holder = par
         if not CUR_TXT.search(full) and par.parent is not None:      # الرقم والعملة في عنصرين جنب بعض: <span>315</span><span>ج.م</span>
             holder = par.parent; full = holder.get_text(" ", strip=True)
-        if len(full) > 30 or not PRICE_TXT.match(full) or not CUR_TXT.search(full): continue
+        if len(full) > 36 or not PRICE_TXT.match(full) or not CUR_TXT.search(full): continue
         v = num(full)
         if not v: continue
         if par.name in STRUCK or par.find_parent(list(STRUCK)) is not None:
