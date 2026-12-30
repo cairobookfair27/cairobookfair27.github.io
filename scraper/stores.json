@@ -63,7 +63,7 @@
  {
   "id": "kotopia",
   "name": "دار كتوبيا لطباعة ونشر وتوزيع الكتب",
-  "base": "https://www.kotopia.org",
+  "base": "https://m.kotopia.store",
   "publishers": [
    "دار كتوبيا لطباعة ونشر وتوزيع الكتب"
   ]
@@ -123,9 +123,12 @@
  {
   "id": "daralsalam",
   "name": "دار السلام للطباعة والنشر والتوزيع والترجمة",
-  "base": "https://www.daralsalam.com",
+  "base": "https://daralsalam.com",
   "publishers": [
    "دار السلام للطباعة والنشر والتوزيع والترجمة"
+  ],
+  "start": [
+   "https://daralsalam.com/ar"
   ]
  },
  {
@@ -572,5 +575,86 @@
    "دار الكنزي للنشر والتوزيع"
   ],
   "shop": true
+ },
+ {
+  "id": "deerbooks",
+  "name": "ديير للطباعة والنشر والتوزيع",
+  "base": "https://deer-books.com",
+  "publishers": [
+   "ديير للطباعة والنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "adabbook",
+  "name": "مركز الأدب العربي للنشر والتوزيع",
+  "base": "https://adab-book.com",
+  "publishers": [
+   "مركز الأدب العربي للنشر والتوزيع"
+  ],
+  "start": [
+   "https://adab-book.com/ar-eg/"
+  ]
+ },
+ {
+  "id": "alamalkotob",
+  "name": "عالم الكتب",
+  "base": "https://www.alamalkotob.com",
+  "publishers": [
+   "عالم الكتب"
+  ]
+ },
+ {
+  "id": "afaq",
+  "name": "آفاق للنشر والتوزيع",
+  "base": "https://afaqpublishinghouse.com",
+  "publishers": [
+   "آفاق للنشر والتوزيع"
+  ],
+  "start": [
+   "https://afaqpublishinghouse.com/ar/"
+  ]
+ },
+ {
+  "id": "darak",
+  "name": "دارك للنشر والتوزيع",
+  "base": "https://darak-egy.com",
+  "publishers": [
+   "دارك للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "baytelhekma",
+  "name": "مجموعة بيت الحكمة للصناعات الثقافية",
+  "base": "https://baytelhekma.com",
+  "publishers": [
+   "مجموعة بيت الحكمة للصناعات الثقافية"
+  ]
+ },
+ {
+  "id": "alrabie",
+  "name": "منشورات الربيع",
+  "base": "https://alrabiepublication.cloud",
+  "publishers": [
+   "منشورات الربيع"
+  ],
+  "start": [
+   "https://alrabiepublication.cloud/books"
+  ]
+ },
+ {
+  "id": "darelrawy",
+  "name": "دار الراوي للنشر والتوزيع",
+  "base": "https://dar-elrawy.com",
+  "publishers": [
+   "دار الراوي للنشر والتوزيع"
+  ]
+ },
+ {
+  "id": "daralwalid",
+  "name": "دار الوليد للنشر والتوزيع",
+  "base": "https://daralwalid.com",
+  "publishers": [
+   "دار الوليد للنشر والتوزيع"
+  ]
  }
 ]
