@@ -112,7 +112,8 @@
   "name": "دار نهضة مصر للنشر",
   "base": "https://www.nahdetmisr.com",
   "publishers": [
-   "دار نهضة مصر للنشر"
+   "دار نهضة مصر للنشر",
+   "شركة نهضة مصر للصحافة والإعلام"
   ]
  },
  {
@@ -364,6 +365,14 @@
   ]
  },
  {
+  "id": "austinmacauley",
+  "name": "أوستن ماكولي للنشر (الإمارات)",
+  "base": "https://austinmacauley.ae",
+  "publishers": [
+   "أوستن ماكولي للنشر (الإمارات)"
+  ]
+ },
+ {
   "id": "daralkaf",
   "name": "الكاف للنشر والترجمة",
   "base": "https://www.daralkaf.com",
@@ -460,6 +469,14 @@
   ]
  },
  {
+  "id": "daralhilal",
+  "name": "مؤسسة دار الهلال",
+  "base": "https://www.daralhilal.com.eg",
+  "publishers": [
+   "مؤسسة دار الهلال"
+  ]
+ },
+ {
   "id": "alminhaj",
   "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
   "base": "https://alminhaj.com",
@@ -473,6 +490,14 @@
   "base": "https://iiph.com",
   "publishers": [
    "الدار العالمية للكتاب الإسلامي (السعودية)"
+  ]
+ },
+ {
+  "id": "darannor",
+  "name": "دار النور المبين للدراسات والنشر (الأردن)",
+  "base": "https://www.darannor.com",
+  "publishers": [
+   "دار النور المبين للدراسات والنشر (الأردن)"
   ]
  },
  {
@@ -497,6 +522,14 @@
   "base": "https://al-furqan.com",
   "publishers": [
    "مؤسسة الفرقان للتراث الإسلامي"
+  ]
+ },
+ {
+  "id": "binothaimeen",
+  "name": "مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية)",
+  "base": "https://binothaimeen.net",
+  "publishers": [
+   "مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية)"
   ]
  },
  {

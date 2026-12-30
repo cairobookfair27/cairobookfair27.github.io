@@ -1,4 +1,4 @@
-# مواقع دور النشر (80 دار)
+# مواقع دور النشر (85 دار)
 
 | القاعة | الجناح | دار النشر | الموقع | فيسبوك |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@
 | 2 | E51 | مكتبة الأنجلو المصرية | https://www.anglo-egyptian.com |  |
 | 2 | F2 | منشورات تكوين للنشر والتوزيع (الكويت) | https://takweenkw.com |  |
 | 2 | F5 | دار ببلومانيا للنشر والتوزيع | https://bibliomaniapublishing.com | https://www.facebook.com/bibliomania.eg |
+| 2 | F29 | أوستن ماكولي للنشر (الإمارات) | https://austinmacauley.ae | https://www.facebook.com/AMPublishersUAE |
 | 2 | F36 | شركة الشرق للمكتبات (ديوان) | https://diwanegypt.com |  |
 | 2 | F37 | الكاف للنشر والترجمة | https://www.daralkaf.com/home | https://www.facebook.com/p/%D8%A7%D9%84%D9%83%D8%A7%D9%81-%D9%84%D9%84%D9%86%D8%B4%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A9-Alkaf-publishing-translation-100071935032597 |
 | 2 | F45 | الهيئة المصرية العامة للكتاب (الكتاب الأجنبي) | https://www.gebo.gov.eg |  |
@@ -69,12 +70,16 @@
 | 3 | L48 | كلية القانون الكويتية العالمية (الكويت) | https://kilaw.edu.kw |  |
 | 4 | M35 | مجلس حكماء المسلمين - أبوظبي | https://muslim-elders.com |  |
 | 4 | N4 | مؤسسة دار المعارف | https://daralmaref.com |  |
+| 4 | N8 | مؤسسة دار الهلال | https://www.daralhilal.com.eg | https://www.facebook.com/darelhilal1892 |
 | 4 | N36 | دار المنهاج للنشر والتوزيع - جدة (السعودية) | https://alminhaj.com |  |
 | 4 | N37 | الدار العالمية للكتاب الإسلامي (السعودية) | https://iiph.com |  |
+| 4 | N41 | دار النور المبين للدراسات والنشر (الأردن) | https://www.darannor.com | https://www.facebook.com/darannorpage |
 | 4 | N43 | دار الإفتاء المصرية | https://www.dar-alifta.org | https://www.facebook.com/EgyptDarAlIfta |
-| 4 | N44 | جمعية سفراء الهداية | https://www.sufaraalhedaya.com/ar |  |
-| 4 | N46 | مؤسسة الفرقان للتراث الإسلامي | https://al-furqan.com |  |
-| 5 | Q12 | NAGWA LIMITED (UNITED KINGDOM) | https://nagwa.com/en/about |  |
+| 4 | N44 | جمعية سفراء الهداية | https://www.sufaraalhedaya.com/ar | https://www.facebook.com/sufaraalhedayaa |
+| 4 | N46 | مؤسسة الفرقان للتراث الإسلامي | https://al-furqan.com | https://www.facebook.com/FurqanHeritage |
+| 4 | P16 | مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية) | https://binothaimeen.net | https://www.facebook.com/IbnotHaimeenPage |
+| 4 | P26 | شركة نهضة مصر للصحافة والإعلام | https://www.nahdetmisr.com | https://www.facebook.com/NMPEG |
+| 5 | Q12 | NAGWA LIMITED (UNITED KINGDOM) | https://nagwa.com/en/about | https://www.facebook.com/NagwaEGY |
 | 5 | Q39 | دار الشروق للنشر | https://www.shorouk.com |  |
 | 5 | Q66 | دار نهضة مصر للنشر | https://www.nahdetmisr.com |  |
 | 5 | R50 | الهيئة المصرية العامة للكتاب | https://www.gebo.gov.eg |  |
