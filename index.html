@@ -318,6 +318,13 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .datainfo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13.5px;margin-top:14px}
 .qlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 
+#installdlg{max-height:88vh;overflow-y:auto;border:0;border-radius:18px;padding:16px;max-width:min(440px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+[hidden]{display:none!important}
+#installdlg::backdrop{background:rgba(0,0,0,.45)}
+.itabs{display:flex;gap:8px;flex-wrap:wrap}
+.isteps{margin:10px 0;padding-inline-start:0;list-style:none;counter-reset:st}
+.isteps li{counter-increment:st;position:relative;padding:10px 46px 10px 10px;margin:8px 0;background:var(--acc2);border-radius:12px;line-height:1.7}
+.isteps li::before{content:counter(st);position:absolute;inset-inline-start:auto;right:10px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
 /* ---- إمكانية الوصول ---- */
 .skip{position:absolute;inset-inline-start:8px;top:-60px;background:#000;color:#fff;padding:10px 14px;border-radius:10px;z-index:100}.skip:focus{top:8px}
 @media (max-width:560px){.top .wrap{flex-wrap:wrap;row-gap:6px}.top .brand{flex:1;min-width:0}.gs{order:3;flex:1 1 100%}}
@@ -381,6 +388,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="mybooks"><span class="i">📒</span>كتبي <span id="nav-wc"></span></button>
   <button data-go="prices"><span class="i">💸</span>أسعار الكتب</button>
 </nav>
+<dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، كتبي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
@@ -1015,13 +1023,40 @@ apply();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
-<script>(function(){var b=document.getElementById('installbar'),ev=null;
-var sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(sa||!b)return;
-var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
-addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;b.hidden=false;});
-if(ios){b.hidden=false;document.getElementById('installsub').textContent='من Safari: زرار المشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية»';}
-b.addEventListener('click',function(){if(ev){ev.prompt();ev.userChoice.then(function(){ev=null;b.hidden=true;});}
-else if(ios){alert('افتح الموقع من Safari، اضغط زرار المشاركة ⬆️ تحت، وبعدها «إضافة إلى الشاشة الرئيسية».');}});
-addEventListener('appinstalled',function(){b.hidden=true;});})();</script>
+<script>(function(){
+var b=document.getElementById('installbar'),dlg=document.getElementById('installdlg');if(!b||!dlg)return;
+var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(standalone)return;                                   // متثبّت فعلاً
+var ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+var samsung=/SamsungBrowser/i.test(ua),ev=null,tab=ios?'ios':'android';
+var STEPS={
+ ios:['افتح الموقع في <b><bdi dir="ltr">Safari</bdi></b> (مش من جوه واتساب أو فيسبوك). لو فتحته من رابط، دوس على <b>⋯</b> أو أيقونة البوصلة واختار «فتح في <bdi dir="ltr">Safari</bdi>».',
+      'دوس على زرار <b>المشاركة ⬆️</b> (المربع اللي فيه سهم لفوق) في الشريط اللي تحت، أو من قايمة <b>⋯</b>.',
+      'اسحب القايمة لتحت وادوس <b>«إضافة إلى الشاشة الرئيسية»</b> <bdi dir="ltr">(Add to Home Screen)</bdi>.',
+      'دوس <b>«إضافة»</b> فوق على اليمين. هتلاقي أيقونة «معرض الكتاب» على شاشتك، ويفتح زي أي تطبيق.'],
+ android:['افتح الموقع في <b><bdi dir="ltr">Chrome</bdi></b>.',
+      'دوس على <b>النقط التلاتة ⋮</b> فوق على الشمال أو اليمين.',
+      'اختار <b>«تثبيت التطبيق»</b> <bdi dir="ltr">(Install app)</bdi> أو <b>«إضافة إلى الشاشة الرئيسية»</b>.',
+      'دوس <b>«تثبيت»</b> أو «إضافة». الأيقونة هتظهر على شاشتك، ويفتح زي أي تطبيق.'],
+ samsung:['افتح الموقع في <b><bdi dir="ltr">Samsung Internet</bdi></b>.','دوس على <b>☰</b> (القايمة) تحت على اليمين.','اختار <b>«إضافة صفحة إلى»</b> وبعدها <b>«الشاشة الرئيسية»</b>.','دوس <b>«إضافة»</b>. الأيقونة هتظهر على شاشتك.']
+};
+function render(){
+  var key=tab==='android'&&samsung?'samsung':tab;
+  document.getElementById('inst-ios').setAttribute('aria-pressed',tab==='ios');
+  document.getElementById('inst-and').setAttribute('aria-pressed',tab==='android');
+  document.getElementById('inst-steps').innerHTML=STEPS[key].map(function(t){return '<li>'+t+'</li>'}).join('');
+  var nb=document.getElementById('inst-native');nb.hidden=!(ev&&tab==='android');
+}
+b.hidden=false;
+document.getElementById('installsub').textContent='دوس هنا وهنوريك الخطوات واحدة واحدة';
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;render()});
+b.addEventListener('click',function(){render();try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}});
+document.getElementById('inst-ios').onclick=function(){tab='ios';render()};
+document.getElementById('inst-and').onclick=function(){tab='android';render()};
+document.getElementById('inst-x').onclick=function(){dlg.close()};
+document.getElementById('inst-native').onclick=function(){if(!ev)return;ev.prompt();ev.userChoice.then(function(){ev=null;dlg.close();b.hidden=true})};
+addEventListener('appinstalled',function(){b.hidden=true;try{dlg.close()}catch(_){}});
+render();
+})();</script>
 </body>
 </html>
