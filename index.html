@@ -737,12 +737,14 @@ function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027
 function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o)}</span>`:''}<span class="pr">${fmt(b.p)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-label="ضيف لكتبي">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
+  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-label="ضيف لكتبي">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
 }
-const fmt=n=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
-const best=g=>{const a=g.filter(x=>x.st!==false);return (a.length?a:g).reduce((m,x)=>x.p<m.p?x:m)};
+const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
+const fmt=(n,c)=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' '+(CURL[c||'EGP']||c);
+const egp=b=>!b.c||b.c==='EGP';
+const best=g=>{let a=g.filter(x=>x.st!==false);a=a.length?a:g;const e=a.filter(egp);a=e.length?e:a;return a.reduce((m,x)=>x.p<m.p?x:m)};
 const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
-function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p)} في ${storeOf(b.s).name}\n${b.u}`)}
+function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} في ${storeOf(b.s).name}\n${b.u}`)}
 function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
   return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div><button class="heart${on?' on':''}" data-wish="${esc(k)}" aria-label="قايمتي">${on?'❤️':'🤍'}</button><button class="heart" data-leave="${esc(waLink(g))}" aria-label="ابعت على واتساب">💬</button></div>${g.map(b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">')).join('')}</div>`;
@@ -767,7 +769,7 @@ function renderWish(){
     const g=GROUPS.get(w.k);
     if(!g){miss++;rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">مش لاقيه في الأسعار دلوقتي</div></div><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;continue}
     const b=best(g), fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
-    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(shortName(p.name))}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
+    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(shortName(p.name))}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p,b.c)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
   }
   el.innerHTML=`<div class="wish"><span class="tot">${wish.length} كتاب في قايمتي</span>${miss?`<p class="sm">${miss} كتاب مالهوش سعر متاح دلوقتي.</p>`:''}${rows}
   <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
@@ -787,10 +789,10 @@ function renderBrowse(){
   let gs=[];
   for(const g0 of GROUPS.values()){
     const g=g0.filter(b=>storeOn.has(b.s)&&(!stock||b.st!==false)); if(!g.length)continue;
-    const b=best(g); if(max&&b.p>max)continue; const d=Math.max(...g.map(disc)); if(onlyOff&&!d)continue;
-    gs.push({g,p:b.p,d,t:g[0].t});
+    const b=best(g); if(max&&(!egp(b)||b.p>max))continue; const d=Math.max(...g.map(disc)); if(onlyOff&&!d)continue;
+    gs.push({g,p:b.p,d,t:g[0].t,e:egp(b)});
   }
-  gs.sort(sort==='low'?(a,b)=>a.p-b.p:sort==='high'?(a,b)=>b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
+  gs.sort(sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
   $('poffers').innerHTML=!BOOKS.length?'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>':
     `<p class="sm">${gs.length.toLocaleString('ar-EG')} كتاب</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
   const m=$('pmore'); if(m) m.onclick=()=>{browseN+=30;renderBrowse()};

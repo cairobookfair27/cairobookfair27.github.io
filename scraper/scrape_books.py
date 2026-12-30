@@ -30,6 +30,7 @@ try:
 except ImportError:
     sys.exit("ثبّت المكتبات الأول:  pip install requests beautifulsoup4")
 
+STORE_CUR = {}   # عملة المتجر لو معروفة (من stores.json أو من المتجر نفسه)
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
 DELAY = 1.0
 import threading
@@ -91,24 +92,42 @@ def num(x):
     return float(m.group(0).replace(",", "")) if m else None
 
 
-def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img=""):
+CUR = [("EGP", r"ج\.?\s?م|جنيه|EGP|L\.?E\b|E£"), ("SAR", r"ر\.?\s?س|ريال سعودي|SAR"), ("AED", r"د\.?\s?إ|درهم|AED"),
+       ("KWD", r"د\.?\s?ك|دينار كويتي|KWD"), ("QAR", r"ر\.?\s?ق|ريال قطري|QAR"), ("JOD", r"دينار أردني|JOD|JD\b"),
+       ("GBP", r"£|GBP"), ("EUR", r"€|EUR"), ("INR", r"₹|INR|Rs\.?"), ("USD", r"\$|USD|دولار")]
+
+
+def cur_of(text):
+    t = str(text or "")
+    for code, rx in CUR:
+        if re.search(rx, t): return code
+    return None
+
+
+def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img="", cur=None):
     if not title or price is None or not url: return None
     price = float(price)
     old = float(old) if old and float(old) > price else None
     return {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),
             "s": store, "p": round(price, 2), "o": round(old, 2) if old else None,
-            "st": stock, "u": url}
+            "st": stock, "u": url, "c": cur or STORE_CUR.get(store)}
 
 
 # ---------- 1) Shopify ----------
 def shopify(st, http, mx):
     out, seen = [], set()
+    first = True
     for page in range(1, 200):
         r = http.get(urljoin(st["base"], f"/products.json?limit=250&page={page}"))
         if not r: break
         try: items = r.json().get("products", [])
         except ValueError: break
         if not items: break
+        if first:
+            first = False
+            m = http.get(urljoin(st["base"], "/meta.json"))
+            try: STORE_CUR.setdefault(st["id"], (m.json() or {}).get("currency")) if m else None
+            except ValueError: pass
         new = 0
         for p in items:
             v = (p.get("variants") or [{}])[0]
@@ -137,7 +156,7 @@ def woo(st, http, mx):
             f = lambda v: (int(v) / (10 ** minor)) if v not in (None, "") else None
             name = BeautifulSoup(p.get("name", ""), "html.parser").get_text()
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
-                    "", "", p.get("is_in_stock"))
+                    "", "", p.get("is_in_stock"), cur=pr.get("currency_code"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
         if not new: break
         log(f"   WooCommerce صفحة {page}: {len(out)}")
@@ -169,14 +188,14 @@ def parse_product(st, url, html):
                     if isinstance(br, dict): br = br.get("name", "")
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
-                    return rec(st["id"], d.get("name"), url, price, None, au, br, stock)
+                    return rec(st["id"], d.get("name"), url, price, None, au, br, stock, cur=off.get("priceCurrency"))
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
     x = json_in_scripts(st, url, soup)
     if x: return x
     # بديل: وسوم og / product
     g = lambda p: (soup.find("meta", attrs={"property": p}) or {}).get("content")
     price = num(g("product:price:amount") or g("og:price:amount"))
-    old = None
+    old = box = None
     if not price:
         ip = soup.find(attrs={"itemprop": "price"})
         if ip: price = num(ip.get("content") or ip.get_text())
@@ -187,11 +206,13 @@ def parse_product(st, url, html):
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
     h1 = soup.find("h1")
     title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
-    return rec(st["id"], title, url, price, old) if price else None
+    cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
+    return rec(st["id"], title, url, price, old, cur=cur) if price else None
 
 
-PRICE_KEYS = ("price", "sale_price", "final_price", "selling_price", "price_after_discount", "discount_price", "special_price")
-OLD_KEYS = ("regular_price", "old_price", "original_price", "price_before_discount", "compare_at_price", "list_price")
+MINOR = {"price_minor": 100, "sale_price_minor": 100, "price_cents": 100, "sale_price_cents": 100}
+PRICE_KEYS = ("sale_price_minor", "price_minor", "sale_price_cents", "price_cents", "price", "sale_price", "final_price", "selling_price", "price_after_discount", "discount_price", "special_price")
+OLD_KEYS = ("compare_price_minor", "regular_price", "old_price", "original_price", "price_before_discount", "compare_at_price", "list_price")
 NAME_KEYS = ("name", "title", "name_ar", "title_ar", "book_name")
 
 
@@ -211,15 +232,20 @@ def json_in_scripts(st, url, soup):
             if isinstance(d, list): stack.extend(d[:500]); continue
             if not isinstance(d, dict): continue
             name = next((d[k] for k in NAME_KEYS if isinstance(d.get(k), str) and d[k].strip()), None)
-            price = next((num(d[k]) for k in PRICE_KEYS if d.get(k) not in (None, "", 0) and num(d.get(k))), None)
+            pk = next((k for k in PRICE_KEYS if d.get(k) not in (None, "", 0) and not isinstance(d.get(k), (dict, list)) and num(d.get(k))), None)
+            price = num(d[pk]) / MINOR.get(pk, 1) if pk else None
             if name and price:
-                old = next((num(d[k]) for k in OLD_KEYS if d.get(k) not in (None, "")), None)
+                old = next((num(d[k]) / MINOR.get(k, 1) for k in OLD_KEYS if d.get(k) not in (None, "") and not isinstance(d.get(k), (dict, list))), None)
+                if pk.startswith("sale_") and not old:
+                    base = pk[5:]; old = num(d.get(base)) / MINOR.get(base, 1) if num(d.get(base)) else None
                 score = 2 if slug and slug in json.dumps(d, ensure_ascii=False)[:5000] else 1
-                if not best or score > best[0]: best = (score, name, price, old)
+                au = d.get("author"); au = au.get("name", "") if isinstance(au, dict) else au if isinstance(au, str) else ""
+                cur = d.get("currency") if isinstance(d.get("currency"), str) else None
+                if not best or score > best[0]: best = (score, name, price, old, au, cur, d.get("is_available"))
                 if score == 2: break
             stack.extend(v for v in d.values() if isinstance(v, (dict, list)))
         if best and best[0] == 2: break
-    return rec(st["id"], best[1], url, best[2], best[3]) if best else None
+    return rec(st["id"], best[1], url, best[2], best[3], best[4], "", best[6], cur=best[5]) if best else None
 
 
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p)/|/\d{3,}", re.I)
@@ -265,7 +291,7 @@ def cards(st, base_url, soup):
             ps = [x for x in ps if x]
             if len(ps) >= 2: price, old = min(ps), max(ps)
         stock = False if c.select_one(".out-of-stock, .outofstock, .sold-out, .soldout") or "outofstock" in " ".join(c.get("class", [])) else None
-        x = rec(st["id"], title, urljoin(base_url, a["href"]).split("#")[0], price, old, "", "", stock)
+        x = rec(st["id"], title, urljoin(base_url, a["href"]).split("#")[0], price, old, "", "", stock, cur=cur_of(pb.get_text(" ")))
         if x: out.append(x)
     return out
 
@@ -343,6 +369,8 @@ def main():
     a = ap.parse_args()
     global BUDGET; BUDGET = a.budget
     stores = json.load(open(a.stores, encoding="utf-8"))
+    for s_ in stores:
+        if s_.get("currency"): STORE_CUR[s_["id"]] = s_["currency"]
     if a.only: stores = [s for s in stores if s["id"] == a.only]
     skipped = [s["id"] for s in stores if not s.get("publishers")]
     if skipped: log("تم تجاهل متاجر مش مربوطة بدار في المعرض (publishers فاضية):", skipped)

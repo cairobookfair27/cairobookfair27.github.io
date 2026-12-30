@@ -148,7 +148,8 @@
   "base": "https://xn--pgbi0eijic.com",
   "publishers": [
    "شركة يتخيلون المحدودة للنشر (السعودية)"
-  ]
+  ],
+  "currency": "SAR"
  },
  {
   "id": "ibiidipublishing",
@@ -172,7 +173,8 @@
   "base": "https://qindeel.ae",
   "publishers": [
    "قنديل للطباعة والنشر (الإمارات)"
-  ]
+  ],
+  "currency": "AED"
  },
  {
   "id": "shorok",
@@ -180,7 +182,8 @@
   "base": "https://shorok.com",
   "publishers": [
    "دار الشروق للنشر والتوزيع (الأردن)"
-  ]
+  ],
+  "currency": "JOD"
  },
  {
   "id": "darkhotot",
@@ -188,7 +191,8 @@
   "base": "https://darkhotot.com",
   "publishers": [
    "دار خطوط وظلال للنشر والتوزيع (الأردن)"
-  ]
+  ],
+  "currency": "JOD"
  },
  {
   "id": "darathar",
@@ -196,7 +200,8 @@
   "base": "https://darathar.net",
   "publishers": [
    "دار أثر للنشر والتوزيع (السعودية)"
-  ]
+  ],
+  "currency": "SAR"
  },
  {
   "id": "kalimatgroup",
@@ -204,7 +209,8 @@
   "base": "https://kalimatgroup.ae",
   "publishers": [
    "مجموعة كلمات (الإمارات)"
-  ]
+  ],
+  "currency": "AED"
  },
  {
   "id": "daralkhan",
@@ -212,7 +218,8 @@
   "base": "https://daralkhan.com",
   "publishers": [
    "دار الخان للنشر والتوزيع (الكويت)"
-  ]
+  ],
+  "currency": "KWD"
  },
  {
   "id": "almutawassit",
@@ -220,15 +227,8 @@
   "base": "https://almutawassit.it",
   "publishers": [
    "منشورات المتوسط (ميلانو)"
-  ]
- },
- {
-  "id": "easyt",
-  "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
-  "base": "https://easyt.online",
-  "publishers": [
-   "المركز المصري لتبسيط العلوم - إيزي توتريالز"
-  ]
+  ],
+  "currency": "EUR"
  },
  {
   "id": "darlayan",
@@ -252,15 +252,8 @@
   "base": "https://daralmada.com",
   "publishers": [
    "مؤسسة المدى للإعلام والثقافة والفنون (العراق)"
-  ]
- },
- {
-  "id": "ceosseg",
-  "name": "دار الثقافة - الهيئة القبطية الإنجيلية",
-  "base": "https://ceoss-eg.org",
-  "publishers": [
-   "دار الثقافة - الهيئة القبطية الإنجيلية"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "jarir",
@@ -268,7 +261,8 @@
   "base": "https://www.jarir.com",
   "publishers": [
    "مكتبة جرير (السعودية)"
-  ]
+  ],
+  "currency": "SAR"
  },
  {
   "id": "darmolhimon",
@@ -348,7 +342,8 @@
   "base": "https://takweenkw.com",
   "publishers": [
    "منشورات تكوين للنشر والتوزيع (الكويت)"
-  ]
+  ],
+  "currency": "KWD"
  },
  {
   "id": "bibliomaniapublishin",
@@ -364,7 +359,8 @@
   "base": "https://austinmacauley.ae",
   "publishers": [
    "أوستن ماكولي للنشر (الإمارات)"
-  ]
+  ],
+  "currency": "AED"
  },
  {
   "id": "daralkaf",
@@ -380,7 +376,8 @@
   "base": "https://hbkupress.com",
   "publishers": [
    "دار جامعة حمد بن خليفة للنشر (قطر)"
-  ]
+  ],
+  "currency": "QAR"
  },
  {
   "id": "daralsaqi",
@@ -388,7 +385,8 @@
   "base": "https://www.daralsaqi.com",
   "publishers": [
    "دار الساقي (بيروت)"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "caus",
@@ -396,7 +394,8 @@
   "base": "https://caus.org.lb",
   "publishers": [
    "مركز دراسات الوحدة العربية (بيروت)"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "aspbooks",
@@ -404,15 +403,8 @@
   "base": "https://www.aspbooks.com",
   "publishers": [
    "الدار العربية للعلوم ناشرون (بيروت)"
-  ]
- },
- {
-  "id": "dohainstitute",
-  "name": "المركز العربي للأبحاث ودراسة السياسات (بيروت)",
-  "base": "https://www.dohainstitute.org",
-  "publishers": [
-   "المركز العربي للأبحاث ودراسة السياسات (بيروت)"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "daralrafidain",
@@ -420,7 +412,8 @@
   "base": "https://www.daralrafidain.com",
   "publishers": [
    "دار الرافدين للطباعة والنشر والتوزيع (بيروت)"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "daraladab",
@@ -428,7 +421,8 @@
   "base": "https://daraladab.net",
   "publishers": [
    "دار الآداب للطباعة والنشر والتوزيع (بيروت)"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "darrawafed",
@@ -436,7 +430,8 @@
   "base": "https://www.dar-rawafed.com",
   "publishers": [
    "دار الروافد الثقافية (بيروت)"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "elrayyesbooks",
@@ -444,23 +439,8 @@
   "base": "https://www.elrayyesbooks.com",
   "publishers": [
    "شركة رياض الريس للكتب والنشر (بيروت)"
-  ]
- },
- {
-  "id": "mominoun",
-  "name": "مؤمنون بلا حدود للنشر والتوزيع (بيروت)",
-  "base": "https://www.mominoun.com",
-  "publishers": [
-   "مؤمنون بلا حدود للنشر والتوزيع (بيروت)"
-  ]
- },
- {
-  "id": "muslimelders",
-  "name": "مجلس حكماء المسلمين - أبوظبي",
-  "base": "https://muslim-elders.com",
-  "publishers": [
-   "مجلس حكماء المسلمين - أبوظبي"
-  ]
+  ],
+  "currency": "USD"
  },
  {
   "id": "daralhilal",
@@ -476,7 +456,8 @@
   "base": "https://alminhaj.com",
   "publishers": [
    "دار المنهاج للنشر والتوزيع - جدة (السعودية)"
-  ]
+  ],
+  "currency": "SAR"
  },
  {
   "id": "iiph",
@@ -484,7 +465,8 @@
   "base": "https://iiph.com",
   "publishers": [
    "الدار العالمية للكتاب الإسلامي (السعودية)"
-  ]
+  ],
+  "currency": "SAR"
  },
  {
   "id": "darannor",
@@ -492,15 +474,8 @@
   "base": "https://www.darannor.com",
   "publishers": [
    "دار النور المبين للدراسات والنشر (الأردن)"
-  ]
- },
- {
-  "id": "daralifta",
-  "name": "دار الإفتاء المصرية",
-  "base": "https://www.dar-alifta.org",
-  "publishers": [
-   "دار الإفتاء المصرية"
-  ]
+  ],
+  "currency": "JOD"
  },
  {
   "id": "sufaraalhedaya",
@@ -516,22 +491,6 @@
   "base": "https://al-furqan.com",
   "publishers": [
    "مؤسسة الفرقان للتراث الإسلامي"
-  ]
- },
- {
-  "id": "binothaimeen",
-  "name": "مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية)",
-  "base": "https://binothaimeen.net",
-  "publishers": [
-   "مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية)"
-  ]
- },
- {
-  "id": "nagwa",
-  "name": "NAGWA LIMITED (UNITED KINGDOM)",
-  "base": "https://nagwa.com",
-  "publishers": [
-   "NAGWA LIMITED (UNITED KINGDOM)"
   ]
  },
  {
