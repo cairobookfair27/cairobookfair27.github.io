@@ -2,7 +2,7 @@ name: تحديث الأسعار
 
 on:
   schedule:
-    - cron: "0 3 * * *"     # كل يوم 5 الصبح بتوقيت القاهرة
+    - cron: "0 */3 * * *"   # مؤقتًا كل 3 ساعات لحد ما نظبط كل المتاجر، وبعدها يرجع مرة كل يوم
   workflow_dispatch:         # زرار تشغيل يدوي من تبويب Actions
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - name: جمع الأسعار من مواقع المتاجر ودور النشر
-        run: timeout 50m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --max 1500 --budget 300 --workers 15 || true
+        run: timeout 30m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --max 1500 --budget 240 --workers 25 || true
       - name: حفظ الأسعار الجديدة في الموقع
         run: |
           git config user.name "price-bot"
