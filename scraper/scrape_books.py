@@ -170,6 +170,9 @@ def parse_product(st, url, html):
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
                     return rec(st["id"], d.get("name"), url, price, None, au, br, stock)
+    # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
+    x = json_in_scripts(st, url, soup)
+    if x: return x
     # بديل: وسوم og / product
     g = lambda p: (soup.find("meta", attrs={"property": p}) or {}).get("content")
     price = num(g("product:price:amount") or g("og:price:amount"))
@@ -185,6 +188,38 @@ def parse_product(st, url, html):
     h1 = soup.find("h1")
     title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     return rec(st["id"], title, url, price, old) if price else None
+
+
+PRICE_KEYS = ("price", "sale_price", "final_price", "selling_price", "price_after_discount", "discount_price", "special_price")
+OLD_KEYS = ("regular_price", "old_price", "original_price", "price_before_discount", "compare_at_price", "list_price")
+NAME_KEYS = ("name", "title", "name_ar", "title_ar", "book_name")
+
+
+def json_in_scripts(st, url, soup):
+    """يدوّر على أول عنصر فيه اسم وسعر في أي JSON جوه الصفحة."""
+    slug = urlparse(url).path.rstrip("/").split("/")[-1]
+    best = None
+    for tag in soup.find_all("script"):
+        txt = (tag.string or "").strip()
+        if not txt or len(txt) > 3_000_000: continue
+        if tag.get("id") != "__NEXT_DATA__" and not txt.startswith(("{", "[")): continue
+        try: data = json.loads(txt)
+        except Exception: continue
+        stack = [data]
+        while stack:
+            d = stack.pop()
+            if isinstance(d, list): stack.extend(d[:500]); continue
+            if not isinstance(d, dict): continue
+            name = next((d[k] for k in NAME_KEYS if isinstance(d.get(k), str) and d[k].strip()), None)
+            price = next((num(d[k]) for k in PRICE_KEYS if d.get(k) not in (None, "", 0) and num(d.get(k))), None)
+            if name and price:
+                old = next((num(d[k]) for k in OLD_KEYS if d.get(k) not in (None, "")), None)
+                score = 2 if slug and slug in json.dumps(d, ensure_ascii=False)[:5000] else 1
+                if not best or score > best[0]: best = (score, name, price, old)
+                if score == 2: break
+            stack.extend(v for v in d.values() if isinstance(v, (dict, list)))
+        if best and best[0] == 2: break
+    return rec(st["id"], best[1], url, best[2], best[3]) if best else None
 
 
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p)/|/\d{3,}", re.I)
