@@ -52,7 +52,7 @@ a{color:var(--acc)}
 .drop.on{display:block}
 .drop .grp{font-size:12px;color:var(--mute);padding:8px 12px 2px;font-weight:700}
 .drop button{all:unset;display:block;width:100%;box-sizing:border-box;padding:8px 12px;cursor:pointer;border-top:1px solid var(--line)}
-.drop button:hover,.drop button:focus{background:var(--acc2)}
+.drop button:hover,.drop button:focus,.drop button.kb{background:var(--acc2)}
 .drop .sub{font-size:12px;color:var(--mute)}
 </style>
 <a href="#" class="skip" id="skip">تخطّى للمحتوى</a>
@@ -485,12 +485,10 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
 
 <script src="js/app.js"></script>
+<script src="js/search.js"></script>
 <script src="js/a11y.js"></script>
 <script src="js/sw-register.js"></script>
 <script src="js/install.js"></script>
-<script>
-// رابط نموذج الآراء (Google Form). الزرار في الرئيسية بيظهر بس لما الرابط يتحط هنا.
-(function(){var FEEDBACK_URL='';var b=document.getElementById('feedback');if(!b)return;if(/^https:\/\/(forms\.gle|docs\.google\.com\/forms)\//.test(FEEDBACK_URL)){b.href=FEEDBACK_URL}else{b.addEventListener('click',function(e){e.preventDefault()})}})();
-</script>
+<script src="js/feedback.js"></script>
 </body>
 </html>
