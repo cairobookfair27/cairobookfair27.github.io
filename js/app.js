@@ -163,6 +163,7 @@ function renderHome(){
   renderResume(); renderCountdown();
   $('info-halls').innerHTML=[1,2,3,4,5,6].map(h=>`<button data-go="hall-${h}" style="background:${HC[h]}">${h}</button>`).join('');
   $('cnt-pubs').textContent=PUBS.length+' دار نشر';
+  $('cnt-pubs2').textContent=PUBS.length+' دار نشر في القاعات الست · تصفّحها وفلترها بالمجال';
   const g=[1,2,3,4,5,6].map(hallBox).join(''); $('home-halls').innerHTML=g; $('halls-grid').innerHTML=g;
   $('home-tags').innerHTML=Object.entries(TAGS).map(([k,v])=>`<button class="tag" data-go="tag-${k}">${TAGI[k]} ${v}</button>`).join('');
 }
