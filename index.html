@@ -65,6 +65,8 @@ a{color:var(--acc)}
 <style>
 .view{display:none;padding-top:14px}
 .view.on{display:block}
+.preset{position:fixed;z-index:29;left:14px;bottom:calc(78px + env(safe-area-inset-bottom));border:0;border-radius:99px;padding:10px 16px;font:inherit;font-weight:800;font-size:14px;background:#e8590c;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+.preset:active{transform:scale(.96)}
 h2.t{font-size:20px;margin:6px 0 10px}
 .lead{color:var(--mute);margin:-4px 0 14px;font-size:14px}
 .hero{background:linear-gradient(135deg,var(--accb),#0a5866);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
@@ -451,6 +453,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div id="poffers"></div>
   <div id="pwish"></div>
   <div class="datainfo" id="pinfo"></div>
+  <button class="preset" id="preset" type="button" aria-label="امسح كل حاجة وابدأ من الأول">🔄 ابدأ من جديد</button>
 </section>
 </main>
 

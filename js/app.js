@@ -659,6 +659,13 @@ function searchBooks(q){
 }
 $('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').value)});
 ['psort','pmax','poffer'].forEach(id=>$(id).addEventListener(id==='pmax'?'input':'change',markStale));
+$('preset').onclick=()=>{                          // زرار «ابدأ من جديد»: يمسح البحث وكل الفلاتر ويرجّع الصفحة زي أول مرة
+  $('pq').value='';$('pres').innerHTML='';$('pstq').value='';
+  $('pmax').value='';$('poffer').checked=false;$('psort').value='pop';
+  fieldSel.clear();priceHall=0;store.set('priceHall',0);hallAuto=null;setStoreSel(null);
+  shown=false;$('pstale').hidden=true;$('poffers').innerHTML='';browseN=30;
+  renderChips();window.scrollTo({top:0,behavior:'smooth'});toast('اتمسح كل حاجة ✓ ابدأ من الأول');
+};
 
 /* safe link */
 /* بنفتح بس مواقع المتاجر ودور النشر المسجّلة عندنا + بحث جوجل وفيسبوك وواتساب، وأي رابط تاني بيتتجاهل */
