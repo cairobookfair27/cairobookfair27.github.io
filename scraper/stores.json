@@ -79,7 +79,7 @@
  {
   "id": "almasriah",
   "name": "الدار المصرية اللبنانية",
-  "base": "https://www.almasriah.com",
+  "base": "https://almasriahbookstores.com",
   "publishers": [
    "الدار المصرية اللبنانية"
   ],
@@ -113,7 +113,7 @@
  {
   "id": "nahdetmisr",
   "name": "دار نهضة مصر للنشر",
-  "base": "https://www.nahdetmisr.com",
+  "base": "https://nahdetmisrbookstore.com",
   "publishers": [
    "دار نهضة مصر للنشر",
    "شركة نهضة مصر للصحافة والإعلام"
@@ -530,6 +530,15 @@
   "base": "https://al-balsam.com",
   "publishers": [
    "شركة دار البلسم للنشر والتوزيع"
+  ],
+  "shop": true
+ },
+ {
+  "id": "tabsier",
+  "name": "مركز تبصير للنشر والتوزيع",
+  "base": "https://tabsier.center",
+  "publishers": [
+   "مركز تبصير للنشر والتوزيع"
   ],
   "shop": true
  }
