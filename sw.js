@@ -1,6 +1,6 @@
 // يخلي الموقع يشتغل من غير نت جوه المعرض: أول فتحة بتحفظ الخرايط والدور على الموبايل
-const C = 'cibf27-v6';
-const CORE = ['./', 'index.html', 'data/halls.json', 'data/publishers.json', 'data/books-index.json', 'icon-192.png', 'manifest.json'];
+const C = 'cibf27-v7';
+const CORE = ['./', 'index.html', 'js/app.js', 'js/a11y.js', 'js/install.js', 'js/sw-register.js', 'data/halls.json', 'data/publishers.json', 'data/books-index.json', 'icon-192.png', 'manifest.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

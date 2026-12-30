@@ -1,0 +1,720 @@
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HC=['','#0d7a8c','#7a4fb0','#c27a12','#2f8a4a','#d6457a','#3b64c4'];
+const HALLNOTE={1:'دور مصرية كبرى وأكاديمي',2:'دور مصرية وعربية وكتب أجنبية',3:'ناشرين عرب (لبنان، سوريا، الخليج…) وجناح ضيف الشرف',4:'الأزهر ودور التراث والكتب الدينية',5:'كتب الأطفال والنشء',6:'دور نشر مصرية جديدة'};
+const TAGI={lit:'📖',kids:'🧸',rel:'🕌',acad:'🎓',foreign:'🌍',trans:'🔁',arab:'🏙️',gov:'🏛️'};
+const store={get(k,d){try{const v=localStorage.getItem('cibf27_'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('cibf27_'+k,JSON.stringify(v))}catch(_){}}};
+const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
+// عدد + معدود بالقواعد الصحيحة: 1 مفرد، 2 مثنى، 3–10 جمع، 11–99 تمييز منصوب، 100+ مفرد مجرور
+const WD={book:['كتاب واحد','كتابان','كتب','كتاباً','كتاب'],dar:['دار واحدة','داران','دور','داراً','دار'],stop:['محطة واحدة','محطتان','محطات','محطةً','محطة'],site:['موقع واحد','موقعان','مواقع','موقعاً','موقع'],opt:['خيار آخر','خياران آخران','خيارات أخرى','خياراً آخر','خيار آخر']};
+function cn(n,k){const w=WD[k],f=n.toLocaleString('ar-EG');if(n===0)return 'لا '+(k==='book'?'كتب':k==='dar'?'دور':k==='stop'?'محطات':k==='site'?'مواقع':'خيارات أخرى');
+  if(n===1)return w[0];if(n===2)return w[1];const r=n%100;
+  return f+' '+(r>=3&&r<=10?w[2]:r>=11?w[3]:w[4])}
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),1800)};
+
+let BIDX=null,booksReady=false,booksP=null;
+let SHOPSET=new Set();   // الدور اللي ليها متجر إلكتروني (سلة ودفع) — من scraper/stores.json
+fetch('scraper/stores.json').then(r=>r.ok?r.json():[]).then(a=>{SHOPSET=new Set(a.filter(x=>x.shop).map(x=>x.id));if(typeof renderChips==='function'&&STORES.length&&!storeSel)try{renderChips()}catch(_){}}).catch(()=>{});
+let PUBS=[],BYID={},HALLS=null,TAGS={},BOOKS=[],STORES=[],GEN=null,GROUPS=new Map();
+let wish=store.get('wish',[]); // [{k,t,a}]
+let tour=store.get('tour',[]);         // ids
+const TOUR_TAGS=['lit','kids','rel','trans','arab','gov'];   // المجالات اللي بتظهر في «جولتي»
+let interests=store.get('interests',[]).filter(t=>TOUR_TAGS.includes(t));
+
+/* ---------------- data ---------------- */
+async function load(){
+  const [p,h,b]=await Promise.all([fetch('data/publishers.json').then(r=>r.json()),fetch('data/halls.json').then(r=>r.json()),fetch('data/books-index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null)]);
+  PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{BYID[x.id]=x;x._n=norm(x.name)});
+  if(b){BIDX=b;setBooks({stores:b.stores,generated:b.generated,rates:b.rates,books:[]},false)}else{BIDX=null;setBooks({books:[],stores:[]},false)}
+  try{localStorage.removeItem('cibf27_books')}catch(_){}
+  tour=tour.filter(id=>BYID[id]);
+}
+/* الأسعار بتتحمّل أول ما حد يفتحها بس (ملف لكل متجر)، فالصفحة الرئيسية تفتح فوري */
+function ensureBooks(){
+  if(booksReady)return Promise.resolve();
+  if(booksP)return booksP;
+  const ids=BIDX&&BIDX.counts?Object.keys(BIDX.counts):[];
+  const get=BIDX?Promise.all(ids.map(id=>fetch('data/books/'+id+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]))).then(a=>[].concat(...a))
+    :fetch('data/books.json').then(r=>r.json()).then(d=>d.books||[]);
+  booksP=get.then(all=>{setBooks({stores:STORES.length?undefined:(BIDX&&BIDX.stores),generated:BIDX&&BIDX.generated,rates:BIDX&&BIDX.rates,books:all},false);booksReady=true}).catch(()=>{booksReady=true;toast('الأسعار ماتحمّلتش. اتأكد من النت وجرّب تاني')});
+  return booksP;
+}
+function setBooks(d,persist){
+  // بنعرض بس المتاجر المربوطة بدار عندها جناح فعلي في المعرض، وأي موقع تاني بيتشال
+  const fairNames=new Set(PUBS.filter(x=>!x.zone).map(x=>x.name));
+  STORES=(d.stores||STORES).filter(st=>(st.publishers||[]).some(n=>fairNames.has(n)));
+  const okStore=new Set(STORES.map(st=>st.id));
+  const MIXED=new Set(['diwan']);   // متاجر بتبيع قرطاسية وألعاب مع الكتب
+  const NONBOOK=/\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b/i;
+  const SAYSBOOK=/\b(books?|novel|stories|story|cookbook|handbook)\b/i;
+  const notBook=x=>MIXED.has(x.s)&&NONBOOK.test(x.t)&&!SAYSBOOK.test(x.t);
+  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&x.p>0&&/^https:\/\//.test(x.u)&&okStore.has(x.s)&&x.st!==false&&!notBook(x));   // الكتب الغير متوفرة مبتظهرش خالص
+  GEN=d.generated||null;
+  // كل الأسعار بالجنيه: أي سعر بعملة تانية بيتحوّل بسعر الصرف (من آخر تحديث، أو تقريبي لو مش موجود)
+  const R=Object.assign({},FX0,d.rates||{});
+  BOOKS=BOOKS.filter(x=>{const c=(x.c||'EGP').toUpperCase();if(c==='EGP'){x.c='EGP';return true}const r=R[c];if(!r)return false;
+    x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true});
+  BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
+  GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
+  STORES.forEach(st=>{const n=new Set(st.publishers||[]);STORE_TAGS[st.id]=new Set(PUBS.filter(p=>!p.zone&&n.has(p.name)).flatMap(p=>p.tags||[]))});
+}
+const storeOf=id=>STORES.find(s=>s.id===id)||{id,name:id,base:''};
+const storeStands=id=>{const n=new Set(storeOf(id).publishers||[]);return PUBS.filter(p=>!p.zone&&n.has(p.name))};
+const pubStores=p=>STORES.filter(s=>(s.publishers||[]).includes(p.name));
+const ar=p=>p.area?p.area+' م²':(p.zone?'جهة رسمية':'');
+const standPubs=(h,code)=>PUBS.filter(p=>p.hall===h&&p.stand===code);
+
+/* ---------------- router ---------------- */
+let curView='home';
+function go(h){location.hash=h}
+const NEEDS_BOOKS=/^(prices|mybooks|pub-\d+)$/;
+function route(){
+  let h;try{h=decodeURIComponent(location.hash.slice(1))||'home'}catch(_){h='home'}
+  let m;
+  if(NEEDS_BOOKS.test(h)&&!booksReady){
+    const bl=$('bload');bl.classList.add('on');
+    ensureBooks().then(()=>{bl.classList.remove('on');route()});
+    return;
+  }
+  if(h!=='home'&&/^(hall-[1-6](-[A-Z]\d{1,3})?|pub-\d+|tour|prices|mybooks)$/.test(h))store.set('last',h);
+  closeSheet(); try{$('leave').open&&$('leave').close()}catch(_){}
+  if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/))) {show('hall');openHall(+m[1],m[2]||null);return}
+  if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]]) {show('pub');renderPub(BYID[m[1]]);return}
+  if((m=h.match(/^tag-([a-z]+)$/))) {show('list');renderList(m[1]);return}
+  if((m=h.match(/^t-([\d.]+)$/))){importTour(m[1]);return}
+  if(h==='events'){show('events');renderEvents();return}
+  if(['home','halls','tour','prices','list','info','mybooks'].includes(h)){show(h); if(h==='mybooks')renderWish(); if(h==='tour')renderTour(); if(h==='prices')renderPrices(); if(h==='list')renderList(''); return}
+  show('home');
+}
+function show(v){
+  curView=v; document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+  document.querySelectorAll('.nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===v||(v==='hall'&&b.dataset.go==='halls')));
+  scrollTo(0,0);
+  try{a11yShown(v)}catch(_){}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){go(b.dataset.go)}});
+$('brand').onclick=()=>go('home');
+
+/* ---------------- extras: countdown, deals, share tour, events, author ---------------- */
+const FAIR_START=new Date('2027-01-20T10:00:00+02:00'), FAIR_END=new Date('2027-02-02T22:00:00+02:00');
+function renderCountdown(){
+  const el=$('cdown'); if(!el) return; const now=new Date();
+  let t;
+  if(now<FAIR_START){const d=Math.ceil((FAIR_START-now)/864e5);t=`⏳ باقي <b>${d.toLocaleString('ar-EG')}</b> ${d===1?'يوم':d<=10?'أيام':'يوم'} على افتتاح المعرض`}
+  else if(now<=FAIR_END){const d=Math.floor((now-FAIR_START)/864e5)+1,left=Math.ceil((FAIR_END-now)/864e5);t=`🎉 المعرض شغال دلوقتي · اليوم ${d.toLocaleString('ar-EG')} من ١٤ · باقي ${left.toLocaleString('ar-EG')} يوم`}
+  else t='📚 المعرض خلص. نشوفك في الدورة الجاية!';
+  el.innerHTML=`${t} <button class="ic" data-go="info">🚌 إزاي أروح</button>`;
+}
+let HIGH=null;
+function renderDeals(){
+  const el=$('home-deals'); if(!el) return;
+  const draw=()=>{ if(!HIGH||!(HIGH.deals||[]).length){el.innerHTML='';return}
+    const R=Object.assign({},FX0,HIGH.rates||{}),eg=b=>{const c=(b.c||'EGP').toUpperCase();return c==='EGP'?[b.p,b.o,'']:R[c]?[Math.round(b.p*R[c]),b.o?Math.round(b.o*R[c]):null,'≈ ']:null};
+    const it=HIGH.deals.map(b=>({b,e:eg(b)})).filter(x=>x.e).slice(0,6);
+    if(!it.length){el.innerHTML='';return}
+    el.innerHTML=`<div class="deals"><div class="dh"><b>🔥 عروض النهارده</b><button class="ic" data-go="prices">كل الكتب ←</button></div><div class="dl">${it.map(({b,e})=>`<button class="deal" data-leave="${esc(b.u)}" data-utm><span class="dd">-${Math.round((1-b.p/b.o)*100)}%</span><span class="dt">${esc(b.t)}</span><span class="dp"><s>${e[1].toLocaleString('ar-EG')}</s> ${e[2]}${e[0].toLocaleString('ar-EG')} ج.م</span><span class="sm">${esc((STORES.find(s=>s.id===b.s)||{}).name||HIGH.names?.[b.s]||'')}</span></button>`).join('')}</div><p class="sm">الأسعار من المواقع الرسمية للدور وقت آخر تحديث.</p></div>`;
+  };
+  if(HIGH) return draw();
+  fetch('data/highlights.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{HIGH=d;draw()}).catch(()=>{});
+}
+// مشاركة الجولة كرابط: #t-51.52.60
+function tourLink(){return location.origin+location.pathname+'#t-'+tourOrdered().map(t=>t.p.id).join('.')}
+function importTour(str){
+  const ids=[...new Set(str.split('.').map(Number).filter(id=>BYID[id]))];
+  history.replaceState(null,'','#tour');
+  if(!ids.length){go('tour');return}
+  const same=ids.length===tour.length&&ids.every(id=>tour.includes(id));
+  if(!same&&(!tour.length||confirm(`صاحبك بعتلك جولة فيها ${ids.length} دار. تحب تحطها مكان جولتك (${tour.length} دار)؟\n\nلو دوست «إلغاء» هتتضاف على جولتك.`))) tour=ids;
+  else if(!same) ids.forEach(id=>{if(!tour.includes(id))tour.push(id)});
+  saveTour(); show('tour'); renderTour(); toast('الجولة اتحمّلت ✓');
+}
+document.addEventListener('click',async e=>{
+  if(!e.target.closest('#tour-link')) return;
+  if(!tour.length){toast('ضيف دور لجولتك الأول');return}
+  const u=tourLink();
+  if(navigator.share){try{await navigator.share({title:'جولتي في معرض الكتاب',text:'دي جولتي في معرض القاهرة للكتاب 2027 🧭',url:u});return}catch(_){}}
+  try{await navigator.clipboard.writeText(u);toast('اتنسخ الرابط ✓ ابعته لصحابك')}catch(_){prompt('انسخ الرابط ده:',u)}
+});
+// كتب كاتب معين
+document.addEventListener('click',e=>{const b=e.target.closest('[data-author]');if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.author;
+  const run=()=>{$('pq').value=a;searchBooks(a);const r=$('pres');if(r&&r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'start'})};
+  if(curView!=='prices'){go('prices');setTimeout(run,350)}else run()});
+// الفعاليات
+let EVENTS=null,evDay=null,myEv=store.get('myev',[]);
+function renderEvents(){
+  const el=$('ev-list');
+  if(!EVENTS){el.innerHTML='<div class="empty">بيحمّل…</div>';fetch('data/events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{EVENTS=d;renderEvents()}).catch(()=>{EVENTS={events:[]};renderEvents()});return}
+  const evs=EVENTS.events||[];
+  if(!evs.length){$('ev-days').innerHTML='';el.innerHTML=`<div class="empty">📅 برنامج ندوات وفعاليات دورة 2027 لسه ما اتنشرش.<br>الهيئة بتعلنه قبل الافتتاح بأيام، وأول ما يتنشر هيظهر هنا بالمواعيد والأماكن.</div>`;return}
+  const days=[...new Set(evs.map(x=>x.day))].sort(); if(!evDay||(evDay!=='mine'&&!days.includes(evDay))) evDay=days.find(d=>d>=new Date().toISOString().slice(0,10))||days[0];
+  const fd=d=>new Date(d+'T12:00:00').toLocaleDateString('ar-EG',{weekday:'short',day:'numeric',month:'short'});
+  $('ev-days').innerHTML=days.map(d=>`<button data-evd="${d}" aria-pressed="${evDay===d}">${fd(d)}</button>`).join('')+`<button data-evd="mine" aria-pressed="${evDay==='mine'}">⭐ فعالياتي (${myEv.length})</button>`;
+  const list=evs.filter(x=>evDay==='mine'?myEv.includes(x.id):x.day===evDay).sort((a,b)=>(a.day+a.time).localeCompare(b.day+b.time));
+  el.innerHTML=list.length?list.map(x=>`<div class="row"><div class="grow"><b>${esc(x.title)}</b><span class="sm">${evDay==='mine'?fd(x.day)+' · ':''}${esc(x.time||'')}${x.place?' · '+esc(x.place):''}${x.people?'<br>'+esc(x.people):''}</span></div><button class="ic${myEv.includes(x.id)?' on':''}" data-ev="${esc(x.id)}">${myEv.includes(x.id)?'⭐ محفوظة':'☆ احفظ'}</button></div>`).join(''):'<div class="empty">مفيش فعاليات هنا.</div>';
+  if(EVENTS.source) el.innerHTML+=`<p class="note">المصدر: ${esc(EVENTS.source)}</p>`;
+}
+document.addEventListener('click',e=>{const d=e.target.closest('[data-evd]');if(d){evDay=d.dataset.evd;renderEvents();return}
+  const b=e.target.closest('[data-ev]');if(!b)return;const id=b.dataset.ev;myEv=myEv.includes(id)?myEv.filter(x=>x!==id):[...myEv,id];store.set('myev',myEv);renderEvents()});
+
+/* ---------------- home & halls ---------------- */
+function hallBox(h){
+  const n=PUBS.filter(p=>p.hall===h).length;
+  return `<button class="hbox" style="background:${HC[h]}" data-go="hall-${h}"><span class="c">${cn(n,'dar')}</span><div class="l">قاعة</div><div class="n">${h}</div><div class="k">${HALLNOTE[h]}</div></button>`;
+}
+function renderResume(){
+  const el=$('resume');if(!el)return;el.textContent='';
+  const h=store.get('last',null);let m,label='';
+  if(typeof h!=='string')return;
+  if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/)))label='قاعة '+m[1]+(m[2]?' · جناح '+m[2]:'');
+  else if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]])label=BYID[m[1]].name;
+  else if(h==='tour')label='جولتي';else if(h==='prices')label='أسعار الكتب';else if(h==='mybooks')label='قائمتي';
+  if(!label)return;
+  const b=document.createElement('button');b.className='btn g';b.style.cssText='width:100%;margin:0 0 12px';b.textContent='↩ كمّل من حيث وقفت: '+label;b.onclick=()=>go(h);el.appendChild(b);
+}
+function renderHome(){
+  renderResume(); renderCountdown(); renderDeals();
+  $('info-halls').innerHTML=[1,2,3,4,5,6].map(h=>`<button data-go="hall-${h}" style="background:${HC[h]}">${h}</button>`).join('');
+  $('cnt-pubs').textContent=PUBS.length+' دار نشر';
+  const g=[1,2,3,4,5,6].map(hallBox).join(''); $('home-halls').innerHTML=g; $('halls-grid').innerHTML=g;
+  $('home-tags').innerHTML=Object.entries(TAGS).map(([k,v])=>`<button class="tag" data-go="tag-${k}">${TAGI[k]} ${v}</button>`).join('');
+}
+
+/* ---------------- map ---------------- */
+let H=1,selCode=null,letter=null;
+const st={s:1,x:0,y:0};
+const mb=$('mb'),stage=$('stage');
+function bw(){return mb.clientWidth} function bh(){return mb.clientHeight}
+function VB(h){h=h??H;const v=HALLS.vb[h],p=((HALLS.doors||{})[h]||[]).length?26:6;return[v[0]-p,v[1]-p,v[2]+2*p,v[3]+2*p]}
+function imgW(){return VB()[2]} function imgH(){return VB()[3]}
+let ZC='';
+function apply(){
+  const W=bw(),Hh=bh(),sw=W*st.s,sh=W*imgH()/imgW()*st.s;
+  st.x=sw<=W?0:Math.min(0,Math.max(st.x,W-sw)); st.y=sh<=Hh?(Hh-sh)/2:Math.min(0,Math.max(st.y,Hh-sh));
+  stage.style.width=W+'px'; stage.style.transform=`translate(${st.x}px,${st.y}px) scale(${st.s})`;
+  const eff=st.s*W/imgW(), z=eff>=2.2?'z3':eff>=1.15?'z2':'z1';
+  if(z!==ZC){const sv=$('msvg');sv.classList.remove('z1','z2','z3');sv.classList.add(z);ZC=z}
+}
+function zoomAt(f,cx,cy){const n=Math.min(8,Math.max(1,st.s*f)),k=n/st.s;st.x=cx-(cx-st.x)*k;st.y=cy-(cy-st.y)*k;st.s=n;apply()}
+function fit(full){const W=bw();if(!full&&W<600){st.s=2.3;st.x=W-W*2.3;st.y=0}else{st.s=1;st.x=0;st.y=0}apply()}
+function bbox(polys){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;polys.forEach(p=>p.forEach(([x,y])=>{x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x);y1=Math.max(y1,y)}));return[x0,y0,x1,y1]}
+function focus(polys,zoom){
+  const [x0,y0,x1,y1]=bbox(polys),W=bw(),Hh=bh(),k=W/imgW(),[vx,vy]=VB();
+  st.s=zoom||Math.min(5,Math.max(2.6,W*0.4/((x1-x0)*k)));
+  st.x=W/2-(((x0+x1)/2-vx)*k)*st.s; st.y=Hh/2-(((y0+y1)/2-vy)*k)*st.s; apply();
+}
+function centroid(polys){const [x0,y0,x1,y1]=bbox(polys);return[(x0+x1)/2,(y0+y1)/2]}
+const lum=hex=>{const n=parseInt(hex.slice(1),16);return(0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255};
+const shortName=n=>n.replace(/\s*\((?:[^()]*)\)\s*$/,'').replace(/\s+(?:لل|ل)(?:طباعة|طبع|نشر|توزيع|ترجمة)(?:\s*(?:و\s*)?(?:ال)?(?:طباعة|طبع|نشر|توزيع|ترجمة|التسويق))*\s*$/,'').replace(/\s*-\s*$/,'').trim()||n;
+function wrap(t,cpl,maxL){const w=t.split(' '),L=[];let c='';for(const x of w){if((c+' '+x).trim().length<=cpl)c=(c+' '+x).trim();else{if(c)L.push(c);c=x}}if(c)L.push(c);if(L.length>maxL){L.length=maxL;L[maxL-1]=L[maxL-1].slice(0,Math.max(1,cpl-1))+'…'}return L.map(l=>l.length>cpl?l.slice(0,cpl-1)+'…':l)}
+function standSVG(h,code,cls,withText){
+  const polys=HALLS.stands[h][code],fill=(HALLS.colors[h]||{})[code]||'#d2d3d5',ps=standPubs(h,code);
+  let g=`<g class="st ${cls}" data-code="${code}">`+polys.map(p=>`<polygon points="${p.map(q=>q.join(',')).join(' ')}" fill="${fill}"/>`).join('');
+  if(withText){
+    // label inside the largest piece
+    const big=polys.map(p=>bbox([p])).sort((a,b)=>(b[2]-b[0])*(b[3]-b[1])-(a[2]-a[0])*(a[3]-a[1]))[0];
+    let [x0,y0,x1,y1]=big,w=x1-x0,hh=y1-y0,cx=(x0+x1)/2,cy=(y0+y1)/2,rot=hh>w*1.6;
+    if(rot)[w,hh]=[hh,w];
+    const ink=lum(fill)>0.55?'#1b2327':'#fff';
+    const fs=Math.max(3,Math.min(hh*0.4,w/(code.length*0.62),8));
+    const nm=ps.length?ps[0].name+(ps.length>1?` +${ps.length-1}`:''):'';   // الاسم كامل زي ما هو مكتوب في جداول الهيئة، بدون اختصار
+    // بنصغّر الخط لحد ما الاسم كله يتحط في الجناح، ولو مفيش مكان بنقطعه في آخر حاجة
+    let nf=Math.max(2.2,Math.min(fs*0.62,4.2)),cpl,maxL,lines=[];
+    if(nm){
+      for(let f=nf;f>=1.5;f-=0.2){
+        const c=Math.max(4,Math.floor(w*0.92/(f*0.52))),m=Math.max(0,Math.floor((hh-fs*1.25)/(f*1.18)));
+        nf=f;cpl=c;maxL=m;
+        if(m&&nm.split(' ').every(x=>x.length<=c)){const all=wrap(nm,c,99);if(all.length<=m){lines=all;break}}
+      }
+      if(!lines.length&&maxL)lines=wrap(nm,cpl,maxL);
+    }
+    const tot=fs+lines.length*nf*1.18, top=-tot/2;
+    let t=`<text class="cd" y="${(top+fs*0.8).toFixed(1)}" font-size="${fs.toFixed(1)}" fill="${ink}">${code}</text>`;
+    lines.forEach((l,i)=>t+=`<text class="nm" y="${(top+fs*1.05+nf*(i+0.95)*1.18).toFixed(1)}" font-size="${nf.toFixed(1)}" fill="${ink}">${esc(l)}</text>`);
+    g+=`<g transform="translate(${cx} ${cy})${rot?' rotate(-90)':''}">${t}</g>`;
+  }
+  return g+'</g>';
+}
+const DOORK={door:'باب',entrance:'مدخل',loading:'باب تحميل'};
+function doorsSVG(h){
+  return ((HALLS.doors||{})[h]||[]).map(d=>{
+    const v=d.side==='left'||d.side==='right',w=v?6:18,hh=v?18:6,lx=d.side==='left'?d.x-6:d.side==='right'?d.x+6:d.x,ly=d.side==='top'?d.y-7:d.side==='bottom'?d.y+8:d.y;
+    return `<g class="door ${d.kind}"><rect x="${d.x-w/2}" y="${d.y-hh/2}" width="${w}" height="${hh}" rx="2"/><text x="${lx}" y="${ly}" ${v?`transform="rotate(${d.side==='left'?-90:90} ${lx} ${ly})"`:''}>🚪 ${DOORK[d.kind]||'باب'}</text></g>`}).join('');
+}
+function hallSVG(h,opt){
+  const [vx,vy,vw,vh]=HALLS.vb[h];
+  let s=`<rect class="floor" x="${vx}" y="${vy}" width="${vw}" height="${vh}" rx="10"/>`+doorsSVG(h);
+  for(const [[x,y,w,hh],c] of (HALLS.extra[h]||[])) s+=`<rect class="xtra" x="${x}" y="${y}" width="${w}" height="${hh}" fill="${c}"/>`;
+  for(const code in HALLS.stands[h]) s+=standSVG(h,code,opt.cls(code),opt.text);
+  return s;
+}
+function drawMap(){
+  const svg=$('msvg'),[vx,vy,vw,vh]=VB(); svg.setAttribute('viewBox',`${vx} ${vy} ${vw} ${vh}`);
+  const tourCodes=new Map(tourOrdered().filter(t=>t.p.hall===H).map(t=>[t.p.stand,t.i]));
+  let s=hallSVG(H,{text:true,cls:code=>(standPubs(H,code).length?'has':'')+(letter&&code[0]!==letter?' dim':'')+(tourCodes.has(code)?' tour':'')+(code===selCode?' sel':'')});
+  const here=tourOrdered().filter(t=>t.p.hall===H);
+  if(here.length){
+    const pts=[entryPoint(H,here[0].p)].concat(here.map(t=>standCenter(H,t.p.stand)).filter(Boolean));
+    const cur=TOUR_ON?tourOrdered()[stopIdx]:null,ci=cur&&cur.p.hall===H?here.findIndex(t=>t.i===cur.i):-1;
+    s+=`<polyline class="route" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+    if(ci>=0){const a=pts[ci],b=pts[ci+1];s+=`<line class="leg" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" marker-end="url(#arw)"/><circle class="here" cx="${a[0]}" cy="${a[1]}" r="4"/>`}
+  }
+  for(const [code,i] of tourCodes){const S=HALLS.stands[H][code];if(!S)continue;const [x0,y0]=bbox(S),cur=TOUR_ON&&tourOrdered()[stopIdx];s+=`<g class="pin${cur&&cur.i===i?' now':''}"><circle cx="${x0+3}" cy="${y0+3}" r="5.5"/><text x="${x0+3}" y="${y0+3}">${i}</text></g>`}
+  s='<defs><marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker></defs>'+s;
+  svg.innerHTML=s; ZC='';
+}
+function openHall(h,code){
+  const changed=h!==H||!$('msvg').innerHTML; H=h; selCode=code; if(changed) letter=null;
+  $('hbar').innerHTML=[1,2,3,4,5,6].map(i=>`<button data-go="hall-${i}" aria-current="${i===h}" style="${i===h?'background:'+HC[i]:''}">قاعة ${i}</button>`).join('');
+  const letters=[...new Set(Object.keys(HALLS.stands[h]).map(c=>c[0]))].sort();
+  $('legend').innerHTML=`<button data-l="" aria-pressed="${!letter}">الكل</button>`+letters.map(l=>`<button data-l="${l}" aria-pressed="${letter===l}">${l}</button>`).join('');
+  hideTip(); drawMap();
+  requestAnimationFrame(()=>{ if(code&&HALLS.stands[h][code]){focus(HALLS.stands[h][code],TOUR_ON?2.2:undefined); if(!TOUR_ON) openStand(code)} else if(changed) fit(); else apply(); });
+  renderTourNav();
+  const list=PUBS.filter(p=>p.hall===h&&(!letter||p.stand[0]===letter)).sort(standSort);
+  $('hall-list-t').textContent=`دور النشر في القاعة ${h} (${list.length})`;
+  $('hall-list').innerHTML=list.map(pbox).join('');
+}
+$('legend').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;letter=b.dataset.l||null;openHall(H,null);history.replaceState(null,'','#hall-'+H)});
+function standSort(a,b){return a.hall-b.hall||a.stand.charCodeAt(0)-b.stand.charCodeAt(0)||(+a.stand.slice(1))-(+b.stand.slice(1))||a.id-b.id}
+function pbox(p){return `<button class="pbox${tour.includes(p.id)?' in':''}" data-pub="${p.id}"><span class="s">${p.stand}${p.hall!==H||curView!=='hall'?' · ق'+p.hall:''}</span><span class="nm">${esc(p.name)}</span>${p.country?`<span class="cy">${esc(p.country)}</span>`:''}</button>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pub]');if(b&&!e.target.closest('[data-add]'))go('pub-'+b.dataset.pub)});
+
+/* hover tooltip */
+const tip=$('tip');let hovG=null;
+function hideTip(){tip.classList.remove('on');if(hovG){hovG.classList.remove('hov');hovG=null}}
+function showTip(g,cx,cy){
+  const code=g.dataset.code,ps=standPubs(H,code);
+  if(hovG!==g){if(hovG)hovG.classList.remove('hov');hovG=g;g.classList.add('hov');
+    tip.style.borderTopColor=(HALLS.colors[H]||{})[code]||'var(--acc)';
+    tip.innerHTML=`<span class="c">${code}</span> · قاعة ${H}<br>`+(ps.length?ps.map(p=>`<b>${esc(p.name)}</b><br><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${p.note?' · ⚠️ '+esc(p.note):''}${tour.includes(p.id)?' · ✓ في جولتك':''}${p.links?' · 🌐':''}</span>`).join('<br>'):'<span class="sm">مفيش دار مسجلة</span>')+(ps.length?'<br><span class="sm">اضغط للتفاصيل</span>':'');}
+  const r=mb.getBoundingClientRect();let x=cx-r.left+14,y=cy-r.top+14;
+  tip.classList.add('on');const tw=tip.offsetWidth,th=tip.offsetHeight;
+  if(x+tw>r.width-6)x=cx-r.left-tw-14; if(y+th>r.height-6)y=cy-r.top-th-14;
+  tip.style.left=Math.max(6,x)+'px';tip.style.top=Math.max(6,y)+'px';
+}
+mb.addEventListener('pointermove',e=>{
+  if(e.pointerType!=='mouse'||e.buttons){return}
+  const g=e.target.closest&&e.target.closest('.st'); if(g) showTip(g,e.clientX,e.clientY); else hideTip();
+});
+mb.addEventListener('pointerleave',hideTip);
+mb.addEventListener('pointerdown',()=>{if(tip.classList.contains('on'))tip.classList.remove('on')},true);
+
+/* pan / pinch / tap */
+const ptr=new Map();let lastD=0,down=null,moved=false;
+mb.addEventListener('pointerdown',e=>{if(e.target.closest('.ctrl'))return;mb.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);lastD=0;if(ptr.size===1){down=[e.clientX,e.clientY];moved=false}else moved=true});
+mb.addEventListener('pointermove',e=>{
+  if(!ptr.has(e.pointerId))return; const p=ptr.get(e.pointerId),n=[e.clientX,e.clientY];
+  if(ptr.size===1){ if(down&&Math.hypot(n[0]-down[0],n[1]-down[1])>6) moved=true; st.x+=n[0]-p[0];st.y+=n[1]-p[1];ptr.set(e.pointerId,n);apply(); }
+  else if(ptr.size===2){ptr.set(e.pointerId,n);const [a,b]=[...ptr.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(lastD){const r=mb.getBoundingClientRect();zoomAt(d/lastD,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top)}lastD=d}
+});
+const up=e=>{
+  if(!ptr.has(e.pointerId))return; ptr.delete(e.pointerId); lastD=0;
+  if(ptr.size===0&&!moved&&down){ mb.releasePointerCapture?.(e.pointerId); const el=document.elementFromPoint(e.clientX,e.clientY); const pg=el&&el.closest&&el.closest('[data-code]'); if(pg) tapStand(pg.dataset.code); }
+  if(ptr.size===0) down=null;
+};
+mb.addEventListener('pointerup',up); mb.addEventListener('pointercancel',e=>{ptr.delete(e.pointerId);down=null});
+mb.addEventListener('wheel',e=>{e.preventDefault();const r=mb.getBoundingClientRect();zoomAt(e.deltaY<0?1.18:1/1.18,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+$('zi').onclick=()=>zoomAt(1.5,bw()/2,bh()/2); $('zo').onclick=()=>zoomAt(1/1.5,bw()/2,bh()/2); $('zr').onclick=()=>fit(true);
+addEventListener('resize',()=>{if(curView==='hall')apply()});
+function tapStand(code){selCode=code;drawMap();history.replaceState(null,'',`#hall-${H}-${code}`);openStand(code)}
+
+/* ---------------- sheet ---------------- */
+function openStand(code){
+  const ps=standPubs(H,code);
+  let h=`<h3>جناح <bdi dir="ltr">${code}</bdi> · قاعة ${H}</h3>`;
+  if(!ps.length) h+=`<p class="sm">مفيش دار نشر مسجلة على الجناح ده في البيانات اللي عندنا.</p>`;
+  else h+=ps.map(p=>`<div class="row"><div class="grow"><b>${esc(p.name)}</b><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${pubStores(p).length?' · 🛒 ليها متجر أونلاين':''}${p.note?'<br>⚠️ '+esc(p.note):''}</span></div><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">تفاصيل</button></div><div class="btns" style="margin:-4px 0 8px">${linkBtns(p,true)}</div>`).join('');
+  h+=nearbyHTML(H,code);
+  $('sheetc').innerHTML=h; $('sheet').classList.add('on'); $('scrim').classList.add('on');
+}
+// الدور اللي جنب الجناح ده (الأقرب على الخريطة)، واللي في مجالاتك بتتعلّم ⭐
+function nearbyHTML(h,code){
+  const c=standCenter(h,code); if(!c) return '';
+  const k=(typeof mPerPx==='function'?mPerPx(h):0.5),out=[];
+  for(const sc in HALLS.stands[h]){ if(sc===code) continue; const d=standCenter(h,sc); if(!d) continue;
+    standPubs(h,sc).filter(p=>!p.zone).forEach(p=>out.push({p,m:Math.hypot(d[0]-c[0],d[1]-c[1])*k})) }
+  out.sort((a,b)=>a.m-b.m); const near=out.slice(0,6);
+  if(!near.length) return '';
+  return `<div class="sec" style="margin-top:12px">📍 دور جنبك</div>`+near.map(({p,m})=>{const fav=interests.some(t=>(p.tags||[]).includes(t));
+    return `<div class="row"><div class="grow"><b>${fav?'⭐ ':''}${esc(p.name)}</b><span class="sm">جناح <bdi dir="ltr">${p.stand}</bdi> · حوالي ${Math.max(5,Math.round(m/5)*5)} متر</span></div><button class="ic" data-go="hall-${h}-${p.stand}">📍</button><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓':'+ جولتي'}</button></div>`}).join('')+(interests.length?'<p class="sm">⭐ = في مجالاتك</p>':'');
+}
+function closeSheet(){$('sheet').classList.remove('on');$('scrim').classList.remove('on')}
+$('scrim').onclick=closeSheet; $('sheetx').onclick=closeSheet;
+
+/* ---------------- tour ---------------- */
+function saveTour(){store.set('tour',tour);$('nav-tc').textContent=tour.length?`(${tour.length})`:''}
+function toggleTour(id){id=+id;const i=tour.indexOf(id);if(i>=0){tour.splice(i,1);toast('اتشالت من جولتك')}else{tour.push(id);toast('اتضافت لجولتك ✓')}saveTour()}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-add]'); if(!b)return; e.stopPropagation(); toggleTour(b.dataset.add);
+  const on=tour.includes(+b.dataset.add); b.classList.toggle('on',on); if(b.classList.contains('ic')) b.textContent=on?'✓ في جولتي':'+ جولتي';
+  if(curView==='hall') drawMap(); if(curView==='tour') renderTour(); if(curView==='pub') renderPub(BYID[b.dataset.add]);
+});
+// ترتيب الجولة: القاعات بالترتيب، وجوه كل قاعة نبدأ من المدخل (تحت الخريطة) ونروح للأقرب فالأقرب
+function standCenter(h,code){const S=HALLS.stands[h][code];return S?centroid(S):null}
+function tourOrdered(){
+  const ps=tour.map(id=>BYID[id]).filter(Boolean),out=[];
+  for(const h of [...new Set(ps.map(p=>p.hall))].sort((a,b)=>a-b)){
+    let left=ps.filter(p=>p.hall===h),[vx,vy,vw,vh]=HALLS.vb[h],cur=[vx+vw/2,vy+vh];
+    while(left.length){
+      let bi=0,bd=1e18;
+      left.forEach((p,i)=>{const c=standCenter(h,p.stand)||cur,d=(c[0]-cur[0])**2+(c[1]-cur[1])**2;if(d<bd){bd=d;bi=i}});
+      const p=left.splice(bi,1)[0]; out.push(p); cur=standCenter(h,p.stand)||cur;
+    }
+  }
+  return out.map((p,i)=>({p,i:i+1}));
+}
+let tourHall=+(store.get('tourHall',0))||0;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-th]');if(!b)return;tourHall=+b.dataset.th;store.set('tourHall',tourHall);renderTour()});
+function suggestions(){
+  if(!interests.length) return [];
+  return interests.map(t=>({t,list:PUBS.filter(p=>p.tags.includes(t)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id)}));
+}
+// الخطوة اللي بتنوّر هي اللي إنت دوست عليها أو واقف عندها في الصفحة، مش حسب اللي مختاره
+let curStep='st0',stepLock=0;
+function setStep(id){curStep=id;document.querySelectorAll('.steps [data-jump]').forEach(b=>b.classList.toggle('on',b.id===id))}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(!b)return;setStep(b.id);stepLock=Date.now();const el=$(b.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
+addEventListener('scroll',()=>{if(curView!=='tour'||Date.now()-stepLock<900)return;let best=null;
+  document.querySelectorAll('.steps [data-jump]').forEach(b=>{const el=$(b.dataset.jump);if(el&&el.getBoundingClientRect().top<innerHeight*0.45)best=b.id});setStep(best||'st0')},{passive:true});
+let showAll={};
+function renderTour(){
+  $('tour-halls').innerHTML=[0,1,2,3,4,5,6].map(h=>`<button data-th="${h}" aria-pressed="${tourHall===h}">${h?'قاعة '+h:'كل القاعات'}</button>`).join('');
+  $('tour-tags').innerHTML=TOUR_TAGS.filter(k=>TAGS[k]).map(k=>[k,TAGS[k]]).map(([k,v])=>`<button data-int="${k}" aria-pressed="${interests.includes(k)}"><span class="e">${TAGI[k]}</span>${v}</button>`).join('');
+  const sg=suggestions();
+  setStep(curStep);
+  const card=p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`;
+  const topAll=PUBS.filter(p=>!p.zone&&!/^منطقة|Kids Area/i.test(p.name)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id).slice(0,6);
+  $('sugg').innerHTML=sg.length?sg.map(({t,list})=>{
+    const n=showAll[t]?list.length:6;
+    return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(من ${cn(list.length,'dar')}، الأكبر مساحة أولاً${tourHall?' في قاعة '+tourHall:''})</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
+  }).join(''):`<h4>⭐ أكبر 6 دور مساحة ${tourHall?'في قاعة '+tourHall:'في المعرض كله'}</h4><div class="boxes" style="margin-top:4px">${topAll.map(card).join('')}</div><p class="note">اختار مجال أو أكتر من فوق علشان تشوف أكبر الدور فيه.</p>`;
+  const ord=tourOrdered(); $('tour-count').textContent=ord.length;
+  if(!ord.length) $('tour-list').innerHTML='<div class="empty">جولتك لسه فاضية. ضيف دور من الاقتراحات أو من الخريطة.</div>';
+  else{
+    let html='',lastH=0;
+    for(const {p,i} of ord){
+      if(p.hall!==lastH){if(lastH)html+='</ol>';html+=`<div class="hallhdr"><i style="background:${HC[p.hall]}"></i>قاعة ${p.hall}</div><ol class="tl">`;lastH=p.hall}
+      html+=`<li><span class="num">${i}</span><div class="grow"><b>${esc(p.name)}</b><div class="hl">جناح ${p.stand}${p.area?" · "+p.area+" م²":""}</div></div><button class="ic" data-go="hall-${p.hall}-${p.stand}">📍</button><button class="ic" data-add="${p.id}" aria-label="شيل">✕</button></li>`;
+    }
+    $('tour-list').innerHTML=html+'</ol>';
+  }
+}
+$('tour-tags').addEventListener('click',e=>{const b=e.target.closest('[data-int]');if(!b)return;const k=b.dataset.int;interests=interests.includes(k)?interests.filter(x=>x!==k):[...interests,k];store.set('interests',interests);renderTour()});
+$('sugg').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){showAll[b.dataset.more]=!showAll[b.dataset.more];renderTour()}});
+$('tour-clear').onclick=()=>{if(!tour.length)return;tour=[];saveTour();renderTour()};
+$('tour-go').onclick=()=>{const o=tourOrdered();if(!o.length){toast('ضيف دور الأول');return}stopIdx=0;goStop(0)};
+$('tour-share').onclick=async()=>{
+  const o=tourOrdered(); if(!o.length){toast('الجولة فاضية');return}
+  let t='🧭 جولتي في معرض القاهرة للكتاب 2027\n',lh=0;
+  o.forEach(({p,i})=>{if(p.hall!==lh){t+=`\n— قاعة ${p.hall} —\n`;lh=p.hall}t+=`${i}. ${p.name} (جناح ${p.stand})\n`});
+  try{await navigator.clipboard.writeText(t);toast('اتنسخت ✓ ابعتها لصحابك')}catch(_){$('tour-msg').textContent=t}
+};
+let stopIdx=+(store.get('stop',0))||0, TOUR_ON=false;
+// مقياس تقريبي للمتر من مساحات الأجنحة الرسمية مقابل مساحتها على الخريطة
+const _scale={};
+function mPerPx(h){
+  if(_scale[h]) return _scale[h];
+  const r=[];
+  for(const code in HALLS.stands[h]){const ps=standPubs(h,code),m2=ps.reduce((a,p)=>a+(p.area||0),0);if(!m2||ps.some(p=>p.zone))continue;
+    const px=HALLS.stands[h][code].reduce((a,P)=>a+Math.abs(P.reduce((t,[x,y],i)=>{const [X,Y]=P[(i+1)%P.length];return t+x*Y-X*y},0))/2,0);if(px>20)r.push(m2/px)}
+  r.sort((a,b)=>a-b); return _scale[h]=Math.sqrt(r.length?r[r.length>>1]:0.5);
+}
+const SIDE={left:'الشمال',right:'اليمين',top:'فوق',bottom:'تحت'};
+function doorsOf(h,kinds){return ((HALLS.doors||{})[h]||[]).filter(d=>!kinds||kinds.includes(d.kind))}
+function nearestDoor(h,pt){const ds=doorsOf(h,['entrance','door']);let b=null,bd=1e18;for(const d of ds){const k=(d.x-pt[0])**2+(d.y-pt[1])**2;if(k<bd){bd=k;b=d}}return b}
+function entryPoint(h,p){const c=standCenter(h,p.stand),d=c&&nearestDoor(h,c);if(d)return[d.x,d.y];const [vx,vy,vw,vh]=HALLS.vb[h];return[vx+vw/2,vy+vh]}
+function doorTxt(d){return d?`${DOORK[d.kind]==='مدخل'?'المدخل':'الباب'} اللي ${d.side==='top'||d.side==='bottom'?'':'على '}${SIDE[d.side]} في الخريطة`:'أقرب باب'}
+function legTxt(h,a,b){
+  const k=mPerPx(h),dx=(b[0]-a[0])*k,dy=(b[1]-a[1])*k,parts=[];
+  const ax=Math.abs(dx),ay=Math.abs(dy);
+  if(Math.hypot(dx,dy)<6) return 'الجناح جنبك تقريبًا، بص حواليك.';
+  const H1=ax>=4?`${dx>0?'يمين':'شمال'} حوالي ${Math.max(5,Math.round(ax/5)*5)} متر`:'',V1=ay>=4?`${dy>0?'لتحت':'لفوق'} حوالي ${Math.max(5,Math.round(ay/5)*5)} متر`:'';
+  const first=ay>ax?[V1,H1]:[H1,V1];
+  return 'امشي '+first.filter(Boolean).join('، وبعدين ')+' (الاتجاهات حسب الخريطة).';
+}
+function stepDirections(o,i){
+  const t=o[i],p=t.p,c=standCenter(p.hall,p.stand),prev=o[i-1],out=[];
+  if(!prev){const d=c&&nearestDoor(p.hall,c);out.push(`ادخل <b>قاعة ${p.hall}</b> من ${doorTxt(d)}.`);if(d&&c)out.push(legTxt(p.hall,[d.x,d.y],c));}
+  else if(prev.p.hall!==p.hall){const pc=standCenter(prev.p.hall,prev.p.stand),ed=pc&&nearestDoor(prev.p.hall,pc),d=c&&nearestDoor(p.hall,c);
+    out.push(`اخرج من <b>قاعة ${prev.p.hall}</b> من ${doorTxt(ed)}، وروح على <b>قاعة ${p.hall}</b> (اتبع اليافطات بين القاعات).`);
+    out.push(`ادخل من ${doorTxt(d)}.`); if(d&&c)out.push(legTxt(p.hall,[d.x,d.y],c));}
+  else{const pc=standCenter(prev.p.hall,prev.p.stand);out.push(`من جناح <b>${prev.p.stand}</b>: `+(pc&&c?legTxt(p.hall,pc,c):''));}
+  out.push(`هتلاقي <b>${esc(p.name)}</b> في جناح <b dir="ltr">${p.stand}</b>.`);
+  return out.join(' ');
+}
+function goStop(i){
+  const o=tourOrdered(); if(!o.length)return; stopIdx=Math.max(0,Math.min(o.length-1,i)); store.set('stop',stopIdx); TOUR_ON=true;
+  const t=o[stopIdx];
+  if(curView!=='hall'||H!==t.p.hall){go(`hall-${t.p.hall}-${t.p.stand}`);return}
+  history.replaceState(null,'',`#hall-${t.p.hall}-${t.p.stand}`);
+  selCode=t.p.stand; drawMap(); focus(HALLS.stands[H][t.p.stand],2.2); renderTourNav();
+}
+function renderTourNav(){
+  const o=tourOrdered(),el=$('tournav'); if(!o.length){el.classList.remove('on');return}
+  if(stopIdx>=o.length)stopIdx=o.length-1;
+  const here=o.filter(t=>t.p.hall===H);
+  if(!TOUR_ON){
+    el.innerHTML=`<div class="tn-top"><span>🧭 جولتك فيها ${cn(o.length,'stop')}${here.length?`، منها ${here.length.toLocaleString('ar-EG')} في القاعة دي`:''}</span><button class="tn-go" id="tn-start">${stopIdx?'كمّل الجولة':'ابدأ الجولة'} ◀</button></div>`;
+    $('tn-start').onclick=()=>goStop(stopIdx);
+  }else{
+    const t=o[stopIdx];
+    el.innerHTML=`<div class="tn-top"><span class="tn-n">محطة ${stopIdx+1} من ${o.length}</span><span class="tn-pub">${esc(t.p.name)} · <b dir="ltr">${t.p.stand}</b>${t.p.hall!==H?` · قاعة ${t.p.hall}`:''}</span><button class="tn-x" id="tn-x" aria-label="قفل الجولة">✕</button></div>
+      <div class="tn-dir">🗺️ ${stepDirections(o,stopIdx)}</div>
+      <div class="tn-btns"><button id="tn-prev" ${stopIdx?'':'disabled'}>▶ المحطة السابقة</button><button id="tn-next" class="tn-go" ${stopIdx<o.length-1?'':'disabled'}>المحطة التالية ◀</button></div>
+      <div class="tn-dots">${o.map((x,i)=>`<button data-stop="${i}" class="${i===stopIdx?'on':i<stopIdx?'done':''}" title="${esc(x.p.name)}">${i+1}</button>`).join('')}</div>`;
+    $('tn-prev').onclick=()=>goStop(stopIdx-1); $('tn-next').onclick=()=>goStop(stopIdx+1);
+    $('tn-x').onclick=()=>{TOUR_ON=false;drawMap();renderTourNav()};
+    el.querySelectorAll('[data-stop]').forEach(b=>b.onclick=()=>goStop(+b.dataset.stop));
+  }
+  el.classList.add('on');
+}
+
+/* ---------------- publisher links ---------------- */
+function linkBtns(p,small){
+  const L=p.links||{},q=encodeURIComponent(p.name.replace(/\s*\((?:[^()]*)\)\s*$/,'')),cls=small?'ic':'btn g';
+  let h='';
+  h+=L.web?`<button class="${cls}" data-leave="${esc(L.web)}">🌐 الموقع</button>`:`<button class="${cls}" data-leave="https://www.google.com/search?q=${q}+%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" title="بحث">🔎 الموقع</button>`;
+  h+=L.fb?`<button class="${cls}" data-leave="${esc(L.fb)}">📘 فيسبوك</button>`:`<button class="${cls}" data-leave="https://www.facebook.com/search/pages/?q=${q}" title="بحث">🔎 فيسبوك</button>`;
+  return h;
+}
+
+/* ---------------- publisher page ---------------- */
+function renderPub(p){
+  H=p.hall; const S=HALLS.stands[p.hall][p.stand]; const ss=pubStores(p); const inT=tour.includes(p.id);
+  const mates=standPubs(p.hall,p.stand).filter(x=>x.id!==p.id);
+  let h=`<h2>${esc(p.name)}</h2><div class="badges"><span class="bd big">قاعة ${p.hall}</span><span class="bd big" dir="ltr">${p.stand}</span>${p.area?`<span class="bd">${p.area} م²</span>`:""}${p.note?`<span class="bd">⚠️ ${esc(p.note)}</span>`:""}${p.country?`<span class="bd">${esc(p.country)}</span>`:''}${p.tags.map(t=>`<span class="bd">${TAGI[t]} ${TAGS[t]}</span>`).join('')}</div>
+  <div class="btns"><button class="btn ok" data-add="${p.id}">${inT?'✓ في جولتي':'+ أضف لجولتي'}</button><button class="btn" data-go="hall-${p.hall}-${p.stand}">📍 وريني على الخريطة</button><button class="btn g" id="pub-share">🔗 نسخ الرابط</button></div>
+  <div class="sec" style="margin-top:14px">على الإنترنت</div><div class="btns">${linkBtns(p,false)}</div>${p.links?'':'<p class="sm">مفيش رابط متأكد منه للدار دي لسه. الزراير بتفتح بحث جاهز باسمها.</p>'}
+  <div class="mini" data-go="hall-${p.hall}-${p.stand}"><div class="stage" id="mstage"><svg viewBox="${VB(p.hall).join(' ')}">${hallSVG(p.hall,{text:true,cls:c=>c===p.stand?'sel':'mute'})}</svg></div></div>
+  ${mates.length?`<p class="sm">معاها على نفس الجناح: ${mates.map(m=>`<a href="#pub-${m.id}">${esc(m.name)}</a>`).join('، ')}</p>`:''}
+  <div class="shop">`;
+  if(!ss.length&&p.links&&p.links.web) h+=`<div class="none">🌐 الدار ليها موقع، بس أسعار كتبها لسه مش متحمّلة في الدليل. تقدر تضيف موقعها لسكربت الأسعار (stores.json).</div>`;
+  else if(!ss.length) h+=`<div class="none">🏷️ <b>جناح المعرض فقط</b>: مفيش متجر أونلاين متسجل للدار دي في الدليل. ممكن تلاقي كتبها في متاجر تانية من صفحة <a href="#prices">الأسعار</a>.</div>`;
+  else for(const s of ss){
+    const bs=BOOKS.filter(b=>b.s===s.id), offers=bs.filter(b=>b.o&&b.o>b.p).sort((a,b)=>(b.o-b.p)/b.o-(a.o-a.p)/a.o);
+    h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
+    if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
+    if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
+    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
+  }
+  h+='</div>';
+  $('pub-card').innerHTML=h;
+  document.querySelectorAll('.pbq').forEach(inp=>inp.oninput=()=>{
+    const q=norm(inp.value), box=document.querySelector(`[data-store-res="${inp.dataset.store}"]`);
+    if(q.length<2){box.innerHTML='';return}
+    const r=BOOKS.filter(b=>b.s===inp.dataset.store&&b._n.includes(q)).slice(0,20);
+    box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
+  });
+  $('pub-share').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);toast('اتنسخ الرابط ✓')}catch(_){toast(location.href)}};
+  requestAnimationFrame(()=>{const box=$('mstage').parentElement,W=box.clientWidth,Hh=box.clientHeight,[x0,y0,x1,y1]=bbox(S),[vx,vy,vw]=VB(p.hall),k=W/vw,sc=Math.min(5,Math.max(2.4,W*0.35/((x1-x0)*k)));$('mstage').style.width=W+'px';$('mstage').style.transform=`translate(${W/2-(((x0+x1)/2-vx)*k)*sc}px,${Hh/2-(((y0+y1)/2-vy)*k)*sc}px) scale(${sc})`});
+}
+
+/* ---------------- list by tag ---------------- */
+function renderList(t){
+  $('list-tags').innerHTML=`<button class="tag" data-go="list" aria-pressed="${!t}">الكل</button>`+Object.entries(TAGS).map(([k,v])=>`<button class="tag" data-go="tag-${k}" aria-pressed="${t===k}">${TAGI[k]} ${v}</button>`).join('');
+  const l=PUBS.filter(p=>!t||p.tags.includes(t)).sort(standSort);
+  $('list-boxes').innerHTML=l.map(pbox).join('');
+  $('list-note').textContent=`${cn(l.length,'dar')}. التصنيف تقريبي، معمول من اسم الدار والقاعة.`;
+}
+
+/* ---------------- prices ---------------- */
+let hallAuto=null;   // لما اختيار الدار يحط القاعة أوتوماتيك: {prev,val} عشان نرجّعها لو اتلغت الدار
+let storeOn=null, storeSel=null, fieldSel=new Set(), shown=false, priceHall=+(store.get('priceHall',0))||0;
+const STORE_TAGS={};
+// أشهر الدور المصرية بالترتيب. بنعرض أول 10 منهم عندهم كتب محمّلة فعلاً، والباقي في قايمة «دور تانية».
+const TOPPUB=['shorouk','nahdetmisr','almasriah','diwan','aseer','dardawen','elainpublishinghouse','alkarmabooks','battana','kotobkhan','kayanpublishing','riwaq','angloegyptian','alarabipublishing','noonpublishing','albalsam','eabcbooks'];
+function recomputeOn(){
+  let ids=storeSel?[storeSel]:STORES.map(s=>s.id);
+  if(fieldSel.size) ids=ids.filter(id=>[...fieldSel].some(t=>(STORE_TAGS[id]||new Set()).has(t)));
+  if(priceHall&&!storeSel) ids=ids.filter(id=>storeStands(id).some(p=>p.hall===priceHall));
+  storeOn=new Set(ids);
+}
+function setStoreSel(id){storeSel=id||null;recomputeOn()}
+function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
+function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 جناح الدار في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
+const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
+function offerRow(b,showTitle,heart){
+  const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
+}
+const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
+const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
+const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
+const egp=b=>true;   // كله بقى بالجنيه
+const best=g=>{let a=g.filter(x=>x.st!==false);a=a.length?a:g;const e=a.filter(egp);a=e.length?e:a;return a.reduce((m,x)=>x.p<m.p?x:m)};
+const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
+function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} على موقع ${storeOf(b.s).name} (السعر ممكن يتغيّر)\n${b.u}`)}
+function groupCard(g){
+  g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
+  g=[min,...g.filter(x=>x!==min)];                       // الأرخص الأول، والباقي ورا سهم
+  const row=b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">');
+  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt');
+  const more=rest.length?`<button class="moreb" type="button" aria-expanded="false" data-more data-lbl="${lbl}"><span class="ar">▾</span> <span class="ml">${lbl}</span></button><div class="restoffers" hidden>${rest.map(row).join('')}</div>`:'';
+  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<button class="au aulink" data-author="${esc(g[0].a)}" title="كل كتب ${esc(g[0].a)}">✍️ ${esc(g[0].a)}</button>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(min)}${more}</div>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;
+  const r=b.nextElementSibling,open=r.hidden;r.hidden=!open;b.setAttribute('aria-expanded',open);
+  b.querySelector('.ar').textContent=open?'▴':'▾';b.querySelector('.ml').textContent=open?'إخفاء الخيارات':b.dataset.lbl});
+// الدار في المعرض اللي بتبيع الكتاب ده (من المتجر أو اسم الناشر)
+function fairPubs(g){
+  const out=new Map();
+  for(const b of g){
+    for(const n of (storeOf(b.s).publishers||[])) PUBS.filter(p=>p.name===n).forEach(p=>out.set(p.id,p));
+    if(b.pub){const k=norm(b.pub);PUBS.filter(p=>!p.zone&&(p._n.includes(k)||k.includes(norm(shortName(p.name))))).slice(0,2).forEach(p=>out.set(p.id,p))}
+  }
+  return [...out.values()].slice(0,3);
+}
+function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textContent=wish.length?`(${wish.length})`:''}
+function renderWish(){
+  const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
+  const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 قائمتي (${wish.length})</b> · افتح القايمة</a></div>`:'';
+  const el=$('mb-list'); if(!el) return;
+  if(!wish.length){el.innerHTML='<div class="empty">القايمة فاضية. افتح صفحة أي دار نشر، دوّر على الكتاب، وادوس «أضف إلى قائمتي» يتضاف هنا.</div>';return}
+  let miss=0,rows='';const pubIds=new Set();
+  for(const w of wish){
+    const g=GROUPS.get(w.k);
+    if(!g){miss++;rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">مش لاقيه في الأسعار دلوقتي</div></div><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;continue}
+    const b=best(g), fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
+    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(p.name)}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p,b.c)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
+  }
+  el.innerHTML=`<div class="wish"><span class="tot">${cn(wish.length,'book')} في قايمتي</span>${miss?`<p class="sm">${cn(miss,'book')} بدون سعر متاح دلوقتي.</p>`:''}${rows}
+  <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
+  const wt=$('wish2tour'); if(wt) wt.onclick=()=>{pubIds.forEach(id=>{if(!tour.includes(id))tour.push(id)});saveTour();toast('اتضافت لجولتك ✓')};
+  $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
+  $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>p.name+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
+}
+function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من قائمتي: ':'أضف إلى قائمتي: ')+(g?g[0].t:''))}})}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-wish]'),u=e.target.closest('[data-unwish]');
+  if(b){const k=b.dataset.wish,i=wish.findIndex(w=>w.k===k);if(i>=0){wish.splice(i,1);toast('اتشال من قايمتك')}else{const g=GROUPS.get(k);wish.push({k,t:g?g[0].t:k,a:g?g[0].a:''});toast('اتضاف لقايمتك ❤️')}saveWish();refreshHearts();renderWish()}
+  if(u){wish=wish.filter(w=>w.k!==u.dataset.unwish);saveWish();refreshHearts();renderWish()}
+});
+let browseN=30;
+function renderBrowse(){
+  const sort=$('psort').value,max=+$('pmax').value||0,onlyOff=$('poffer').checked;
+  let gs=[];
+  for(const g0 of GROUPS.values()){
+    const g=g0.filter(b=>storeOn.has(b.s)); if(!g.length)continue;
+    const b=best(g); if(max&&(!egp(b)||b.p>max))continue; const d=Math.max(...g.map(disc)); if((onlyOff||sort==='disc')&&!d)continue;   // أكبر خصم: الكتب اللي عليها خصم فعلاً بس
+    gs.push({g,p:b.p,d,t:g[0].t,e:egp(b)});
+  }
+  const rk=(g,k)=>Math.min(...g.map(b=>b[k]||1e9));
+  gs.sort(sort==='pop'?(a,b)=>rk(a.g,'pop')-rk(b.g,'pop')||b.g.length-a.g.length||b.d-a.d:sort==='new'?(a,b)=>rk(a.g,'new')-rk(b.g,'new')||b.g.length-a.g.length:sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
+  $('poffers').innerHTML=!BOOKS.length?'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>':!gs.length&&sort!=='disc'?`<div class="empty">${storeSel&&fieldSel.size?'لا توجد معلومات متوفرة لدينا عن وجود هذا المجال ('+[...fieldSel].map(t=>esc(TAGS[t])).join(' أو ')+') في هذه الدار.':'مفيش كتب بالاختيارات دي. جرّب تشيل مجال أو تغيّر الاختيار.'}</div>`:
+    (sort==='disc'&&!gs.length?'<div class="empty">مفيش كتب عليها خصم في اختيارك ده على المواقع الرسمية.</div>':'')+`<p class="sm">${cn(gs.length,'book')}${sort==='disc'?' بخصم':''}</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
+  const m=$('pmore'); if(m) m.onclick=()=>{browseN+=30;renderBrowse()};
+}
+
+function renderChips(){
+  if(!storeOn) setStoreSel(null);
+  const cnt={};BOOKS.forEach(b=>cnt[b.s]=(cnt[b.s]||0)+1);
+  const nm=s=>shortName(s.name).length<3?s.name:shortName(s.name);
+  const q=norm($('pstq').value), ks=q.split(' ').filter(Boolean);
+  let h='';
+  if(storeSel){const s=STORES.find(x=>x.id===storeSel)||{name:storeSel};h+=`<button data-st="" aria-pressed="true">✓ الدار: ${esc(nm(s))} ✕ <span class="sm">إلغاء</span></button>`}
+  if(ks.length){
+    const m=STORES.filter(s=>cnt[s.id]&&s.id!==storeSel&&ks.every(k=>norm(s.name).includes(k)||norm(nm(s)).includes(k))).slice(0,8);
+    h+=m.length?m.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):'<span class="sm">مفيش دار بالاسم ده فيها كتب متحمّلة.</span>';
+  }
+  // مفيش اقتراحات دور: عشان مايبقاش فيه انحياز لدار عن دار، الدار بتتختار بالبحث بالاسم بس
+  $('pstores').innerHTML=h;
+  const all=STORES.filter(s=>cnt[s.id]&&(!priceHall||s.id===storeSel||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||s.id===storeSel||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((x,y)=>cnt[y.id]-cnt[x.id]||x.name.localeCompare(y.name,'ar'));   // كل الدور، من الأكتر كتباً أونلاين للأقل
+  $('pstsel').innerHTML=`<option value="">📋 كل الدور (${all.length.toLocaleString('ar-EG')})${priceHall?' في قاعة '+priceHall:''}: من الأكتر كتباً أونلاين للأقل</option>`+all.map(s=>`<option value="${esc(s.id)}"${s.id===storeSel?' selected':''}>${esc(nm(s))} (${cnt[s.id].toLocaleString('ar-EG')})</option>`).join('');
+  $('phalls').innerHTML=[0,1,2,3,4,5,6].map(x=>`<button data-ph="${x}" aria-pressed="${priceHall===x}">${x?'قاعة '+x:'كل القاعات'}</button>`).join('');
+  const fc={};Object.keys(TAGS).forEach(t=>fc[t]=STORES.filter(st=>!storeSel||st.id===storeSel).reduce((n,st)=>n+((STORE_TAGS[st.id]||new Set()).has(t)?(cnt[st.id]||0):0),0));
+  $('pfields').innerHTML=Object.entries(TAGS).filter(([t])=>fc[t]>0||fieldSel.has(t)).map(([t,v])=>`<button class="tag" data-fld="${t}" aria-pressed="${fieldSel.has(t)}">${TAGI[t]} ${esc(v)} <span class="sm">${fc[t].toLocaleString('ar-EG')}</span></button>`).join('');
+  const n=BOOKS.filter(b=>storeOn.has(b.s)).length, who=storeSel?'الدار: '+nm(STORES.find(s=>s.id===storeSel)||{name:storeSel}):(priceHall?'كل الدور في قاعة '+priceHall:'كل الدور');
+  $('psum').textContent=`${who}${storeSel&&priceHall?' · قاعة '+priceHall:''}${fieldSel.size?' · المجالات: '+[...fieldSel].map(t=>TAGS[t]).join('، '):''} ← عدد الكتب الجاهزة للعرض: ${n.toLocaleString('ar-EG')}`;
+}
+function markStale(){ if(shown) $('pstale').hidden=false }
+function renderPrices(){
+  shown=false; $('pstale').hidden=true;
+  renderChips();
+  $('poffers').innerHTML=BOOKS.length?'':'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>';
+  renderWish();
+  $('pinfo').innerHTML=BOOKS.length?`📦 فيه <b>${cn(BOOKS.length,'book')}</b> من ${cn(new Set(BOOKS.map(b=>b.s)).size,'site')}${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}. الأسعار والتوفر حسب آخر تحديث، وممكن يتغيّروا على المواقع الرسمية في أي وقت.`:'📦 الأسعار بتتجمع من مواقع دور النشر والمتاجر الرسمية. لو لسه مش ظاهرة، ارجع بعد شوية.';
+  if($('pq').value) searchBooks($('pq').value);
+}
+$('pgo').onclick=()=>{
+  if(!storeSel&&!fieldSel.size&&!priceHall){           // مفيش اختيار خالص: منعرضش حاجة ونطلب اختيار
+    shown=false;$('pstale').hidden=true;
+    $('poffers').innerHTML='<div class="empty" role="alert">⚠️ اختار حاجة الأول: <b>القاعة</b> أو <b>المجال</b> أو <b>الدار</b>، وبعدين دوس «اعرض الكتب».</div>';
+    toast('اختار القاعة أو المجال أو الدار الأول');
+    const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'nearest'});
+    return}
+  shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
+function pickStore(id){setStoreSel(id&&storeSel!==id?id:null);
+  if(storeSel){                                   // القاعة بتتحط أوتوماتيك من جناح الدار (لو في قاعة واحدة)، والمجالات المختارة بتفضل
+    const hs=[...new Set(storeStands(storeSel).map(p=>p.hall))];
+    if(hs.length===1){if(!hallAuto)hallAuto={prev:priceHall};hallAuto.val=hs[0];priceHall=hs[0]}
+    else if(hallAuto){priceHall=hallAuto.prev;hallAuto=null}
+  }else if(hallAuto){if(priceHall===hallAuto.val)priceHall=hallAuto.prev;hallAuto=null}
+  recomputeOn();$('pstq').value='';renderChips();
+  if(storeSel){shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})}   // اختيار الدار بيعرض كتبها فوراً
+  else{shown=false;$('pstale').hidden=true;$('poffers').innerHTML=''}}
+$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(b)pickStore(b.dataset.st)});
+$('pstsel').addEventListener('change',e=>{const id=e.target.value;if(id)pickStore(id);else if(storeSel)pickStore(null)});
+$('pstq').addEventListener('input',()=>renderChips());
+$('phalls').addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(!b)return;priceHall=+b.dataset.ph;store.set('priceHall',priceHall);hallAuto=null;if(storeSel){setStoreSel(null);$('poffers').innerHTML='';shown=false}else recomputeOn();renderChips();markStale()});
+$('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;
+  fieldSel.has(t)?fieldSel.delete(t):fieldSel.add(t);recomputeOn();renderChips();
+  if(storeSel){shown=true;$('pstale').hidden=true;browseN=30;renderBrowse()}else markStale()});   // مع الدار: النتايج بتتحدّث فوراً
+function searchBooks(q){
+  const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
+  if(!ks.length){out.innerHTML='';return}
+  const hits=BOOKS.filter(b=>storeOn.has(b.s)&&ks.every(k=>b._n.includes(k)));
+  const groups=new Map(); hits.forEach(b=>{if(!groups.has(b._k))groups.set(b._k,[]);groups.get(b._k).push(b)});
+  const gs=[...groups.values()].sort((a,b)=>b.length-a.length||Math.min(...a.map(x=>x.p))-Math.min(...b.map(x=>x.p))).slice(0,30);
+  const links=STORES.filter(s=>storeOn.has(s.id)&&s.base).map(s=>{let host='';try{host=new URL(s.base).host}catch(_){}return `<button class="ic" data-leave="https://www.google.com/search?q=${encodeURIComponent(q+' site:'+host)}">🔎 ${esc(s.name)}</button>`}).join('');
+  out.innerHTML=(gs.length?gs.map(groupCard).join(''):`<div class="empty">${BOOKS.length?'مفيش نتيجة في الأسعار المتحمّلة.':'لسه مفيش أسعار متحمّلة.'} تقدر تدوّر على الكتاب ده في مواقع المتاجر:</div>`)+
+    `<div class="qlinks">${links}</div>`;
+}
+$('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').value)});
+['psort','pmax','poffer'].forEach(id=>$(id).addEventListener(id==='pmax'?'input':'change',markStale));
+
+/* safe link */
+/* بنفتح بس مواقع المتاجر ودور النشر المسجّلة عندنا + بحث جوجل وفيسبوك وواتساب، وأي رابط تاني بيتتجاهل */
+const FIXED_HOSTS=['google.com','facebook.com','wa.me','instagram.com','x.com','twitter.com','youtube.com','tiktok.com','linkedin.com'];
+let _okh=null;
+function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(_){return ''}}
+function hostOK(u){
+  if(!_okh){
+    _okh=new Set(FIXED_HOSTS);
+    STORES.forEach(s=>{const h=hostOf(s.base);if(h)_okh.add(h)});
+    PUBS.forEach(p=>Object.values(p.links||{}).forEach(l=>{const h=hostOf(l);if(h)_okh.add(h)}));
+  }
+  const h=hostOf(u);if(!h)return false;
+  for(const o of _okh){if(h===o||h.endsWith('.'+o))return true}
+  return false;
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-leave]'); if(!b)return; e.preventDefault();
+  const u=b.dataset.leave; if(!/^https?:\/\//.test(u))return; const plain=/^http:/.test(u);
+  if(!hostOK(u)){toast('الرابط ده مش من المواقع المعتمدة في الدليل');return} let host='';try{host=new URL(u).host}catch(_){return}
+  $('leave-c').innerHTML=`<b>هتخرج من الدليل</b><p class="sm" style="margin:6px 0 0">هيفتح موقع:</p><p dir="ltr" style="margin:2px 0;font-weight:800">${esc(host)}</p><p class="sm">الأسعار في الدليل حسب آخر تحديث من الموقع الرسمي، وللمقارنة والتصفح بس. ممكن تختلف على الموقع نفسه وفي المعرض.</p>${plain?'<p class="sm" role="alert">⚠️ الموقع ده مش مشفّر (http)، ماتكتبش عليه بيانات حساسة.</p>':''}`;
+  $('leave-go').href=b.hasAttribute('data-utm')?utm(u):u;
+  try{$('leave').showModal()}catch(_){window.location.href=$('leave-go').href}
+});
+$('leave-x').onclick=()=>$('leave').close(); $('leave-go').addEventListener('click',()=>setTimeout(()=>$('leave').close(),50));
+
+/* ---------------- global search ---------------- */
+const gq=$('gq'),gd=$('gdrop');
+gq.addEventListener('focus',()=>{ensureBooks()},{once:true});
+gq.addEventListener('input',()=>{
+  const q=gq.value.trim(); if(!q){gd.classList.remove('on');return}
+  let h='';
+  const m=q.toUpperCase().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).match(/^([A-Z])\s*-?\s*(\d{1,3})$/);
+  if(m){const code=m[1]+(+m[2]);for(let hh=1;hh<=6;hh++)if(HALLS.stands[hh][code]){const ps=standPubs(hh,code);h+=`<div class="grp">جناح</div><button data-go="hall-${hh}-${code}"><b dir="ltr">${code}</b> · قاعة ${hh}<div class="sub">${ps.map(p=>esc(p.name)).join('، ')||'بدون دار مسجلة'}</div></button>`}}
+  const ks=norm(q).split(' ').filter(Boolean);
+  const ps=PUBS.filter(p=>ks.every(k=>p._n.includes(k))).slice(0,8);
+  if(ps.length) h+=`<div class="grp">دور نشر</div>`+ps.map(p=>`<button data-go="pub-${p.id}"><b>${esc(p.name)}</b><div class="sub">قاعة ${p.hall} · جناح ${p.stand}</div></button>`).join('');
+  const bs=BOOKS.length?[...new Set(BOOKS.filter(b=>ks.every(k=>b._n.includes(k))).map(b=>b.t))].slice(0,5):[];
+  if(bs.length) h+=`<div class="grp">كتب</div>`+bs.map(t=>`<button data-book="${esc(t)}"><b>${esc(t)}</b><div class="sub">قارن الأسعار</div></button>`).join('');
+  h+=`<div class="grp">أسعار</div><button data-book="${esc(q)}">💸 دوّر على «${esc(q)}» في المتاجر</button>`;
+  gd.innerHTML=h; gd.classList.add('on');
+});
+gd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;gd.classList.remove('on');gq.blur();if(b.dataset.book){$('pq').value=b.dataset.book;if(curView==='prices')searchBooks(b.dataset.book);else go('prices')}});
+gq.addEventListener('keydown',e=>{if(e.key==='Enter'){const f=gd.querySelector('button');if(f)f.click()}if(e.key==='Escape')gd.classList.remove('on')});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.gs'))gd.classList.remove('on')});
+
+/* ---------------- start ---------------- */
+load().then(()=>{renderHome();saveTour();saveWish();addEventListener('hashchange',route);route()}).catch(err=>{document.body.insertAdjacentHTML('afterbegin',`<p style="padding:20px">حصل خطأ في تحميل البيانات.</p>`);console.error(err)});
