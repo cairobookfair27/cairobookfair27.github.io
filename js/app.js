@@ -275,7 +275,7 @@ function showTip(g,cx,cy){
   const code=g.dataset.code,ps=standPubs(H,code);
   if(hovG!==g){if(hovG)hovG.classList.remove('hov');hovG=g;g.classList.add('hov');
     tip.style.borderTopColor=(HALLS.colors[H]||{})[code]||'var(--acc)';
-    tip.innerHTML=`<span class="c">${code}</span> · قاعة ${H}<br>`+(ps.length?ps.map(p=>`<b>${esc(p.name)}</b><br><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${p.note?' · ⚠️ '+esc(p.note):''}${tour.includes(p.id)?' · ✓ في جولتك':''}${p.links?' · 🌐':''}</span>`).join('<br>'):'<span class="sm">مفيش دار مسجلة</span>')+(ps.length?'<br><span class="sm">اضغط للتفاصيل</span>':'');}
+    tip.innerHTML=`<span class="c">${esc(code)}</span> · قاعة ${H}<br>`+(ps.length?ps.map(p=>`<b>${esc(p.name)}</b><br><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${p.note?' · ⚠️ '+esc(p.note):''}${tour.includes(p.id)?' · ✓ في جولتك':''}${p.links?' · 🌐':''}</span>`).join('<br>'):'<span class="sm">مفيش دار مسجلة</span>')+(ps.length?'<br><span class="sm">اضغط للتفاصيل</span>':'');}
   const r=mb.getBoundingClientRect();let x=cx-r.left+14,y=cy-r.top+14;
   tip.classList.add('on');const tw=tip.offsetWidth,th=tip.offsetHeight;
   if(x+tw>r.width-6)x=cx-r.left-tw-14; if(y+th>r.height-6)y=cy-r.top-th-14;
@@ -309,8 +309,9 @@ function tapStand(code){selCode=code;drawMap();history.replaceState(null,'',`#ha
 
 /* ---------------- sheet ---------------- */
 function openStand(code){
+  code=/^[A-Z]\d{1,3}$/.test(String(code))?String(code):'';   // رمز الجناح حرف وأرقام بس
   const ps=standPubs(H,code);
-  let h=`<h3>جناح <bdi dir="ltr">${code}</bdi> · قاعة ${H}</h3>`;
+  let h=`<h3>جناح <bdi dir="ltr">${esc(code)}</bdi> · قاعة ${H}</h3>`;
   if(!ps.length) h+=`<p class="sm">مفيش دار نشر مسجلة على الجناح ده في البيانات اللي عندنا.</p>`;
   else h+=ps.map(p=>`<div class="row"><div class="grow"><b>${esc(p.name)}</b><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${pubStores(p).length?' · 🛒 ليها متجر أونلاين':''}${p.note?'<br>⚠️ '+esc(p.note):''}</span></div><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">تفاصيل</button></div><div class="btns" style="margin:-4px 0 8px">${linkBtns(p,true)}</div>`).join('');
   h+=nearbyHTML(H,code);
@@ -702,7 +703,7 @@ gq.addEventListener('input',()=>{
   const q=gq.value.trim(); if(!q){gd.classList.remove('on');return}
   let h='';
   const m=q.toUpperCase().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).match(/^([A-Z])\s*-?\s*(\d{1,3})$/);
-  if(m){const code=m[1]+(+m[2]);for(let hh=1;hh<=6;hh++)if(HALLS.stands[hh][code]){const ps=standPubs(hh,code);h+=`<div class="grp">جناح</div><button data-go="hall-${hh}-${code}"><b dir="ltr">${code}</b> · قاعة ${hh}<div class="sub">${ps.map(p=>esc(p.name)).join('، ')||'بدون دار مسجلة'}</div></button>`}}
+  if(m){const code=m[1]+(+m[2]);for(let hh=1;hh<=6;hh++)if(HALLS.stands[hh][code]){const ps=standPubs(hh,code);h+=`<div class="grp">جناح</div><button data-go="hall-${hh}-${esc(code)}"><b dir="ltr">${esc(code)}</b> · قاعة ${hh}<div class="sub">${ps.map(p=>esc(p.name)).join('، ')||'بدون دار مسجلة'}</div></button>`}}
   const ks=norm(q).split(' ').filter(Boolean);
   const ps=PUBS.filter(p=>ks.every(k=>p._n.includes(k))).slice(0,8);
   if(ps.length) h+=`<div class="grp">دور نشر</div>`+ps.map(p=>`<button data-go="pub-${p.id}"><b>${esc(p.name)}</b><div class="sub">قاعة ${p.hall} · جناح ${p.stand}</div></button>`).join('');
