@@ -981,10 +981,9 @@ function renderChips(){
     const m=STORES.filter(s=>cnt[s.id]&&s.id!==storeSel&&ks.every(k=>norm(s.name).includes(k)||norm(nm(s)).includes(k))).slice(0,8);
     h+=m.length?m.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):'<span class="sm">مفيش دار بالاسم ده فيها كتب متحمّلة.</span>';
   }
-  if(!ks.length&&!storeSel){                                  // اقتراحات: أكبر 6 دور مساحة (في القاعة المختارة) ليها كتب على الموقع
-    const area=s=>Math.max(0,...storeStands(s.id).filter(p=>!priceHall||p.hall===priceHall).map(p=>p.area||0));
-    const top=STORES.filter(s=>cnt[s.id]&&area(s)>0&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>area(b)-area(a)).slice(0,6);
-    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ أكبر ${top.length} دور مساحة${priceHall?' في قاعة '+priceHall:' في المعرض'} ليها كتب هنا:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
+  if(!ks.length&&!storeSel){                                  // اقتراحات: أكتر 6 دور عندها كتب متاحة أونلاين (في القاعة/المجال المختار لو فيه)
+    const top=STORES.filter(s=>cnt[s.id]&&(!priceHall||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>cnt[b.id]-cnt[a.id]).slice(0,6);
+    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ أكتر ${top.length} دور عندها كتب متاحة أونلاين${priceHall?' في قاعة '+priceHall:''}:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id].toLocaleString('ar-EG')}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
   }
   $('pstores').innerHTML=h;
   $('phalls').innerHTML=[0,1,2,3,4,5,6].map(x=>`<button data-ph="${x}" aria-pressed="${priceHall===x}">${x?'قاعة '+x:'كل القاعات'}</button>`).join('');
