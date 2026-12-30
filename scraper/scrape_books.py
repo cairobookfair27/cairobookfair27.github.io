@@ -345,6 +345,7 @@ def sitemap_urls(st, http, mx):
                 if re.search(r"product|book|item|sitemap(_index)?\.xml$|sitemap-\d", u, re.I): queue.append(u)
             elif PRODUCT_HINT.search(urlparse(u).path) and not IMG.search(urlparse(u).path) and "image" not in loc.tag:
                 urls.append(u)                                     # من غير الصور والملفات
+    if st.get("product_rx"): urls = [u for u in urls if re.search(st["product_rx"], u)]   # صفحات الكتب بس (من غير صفحات المؤلفين والأقسام)
     salla = [u for u in urls if re.search(r"/p\d{4,}(?:$|[/?])", u)]
     if salla: urls = salla                                              # متاجر سلة: صفحات المنتجات شكلها /اسم-الكتاب/p12345
     return urls[:mx]
@@ -504,7 +505,9 @@ def main():
     def save():
         uniq = {}
         for st in stores:                                          # الكتب القديمة + الجديدة، والجديد بيحدّث سعر القديم
+            prx = re.compile(st["product_rx"]) if st.get("product_rx") else None
             for x in prev.get(st["id"], []):
+                if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
                 x.setdefault("d", today)
                 if x["d"] >= cutoff: uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
