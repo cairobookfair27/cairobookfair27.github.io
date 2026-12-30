@@ -168,7 +168,7 @@
  {
   "id": "ibiidipublishing",
   "name": "منشورات إبييدي",
-  "base": "https://ibiidipublishing.com",
+  "base": "https://ibiidico.com",
   "publishers": [
    "منشورات إبييدي"
   ]
@@ -551,12 +551,10 @@
  {
   "id": "ebdaa",
   "name": "مؤسسة إبداع للترجمة والنشر",
-  "base": "https://ebdaa.gulfstore.ae",
+  "base": "https://ibda3eg.com",
   "publishers": [
    "مؤسسة إبداع للترجمة والنشر"
-  ],
-  "currency": "AED",
-  "shop": true
+  ]
  },
  {
   "id": "seraj",
@@ -740,5 +738,13 @@
    "المكتبة الأكاديمية"
   ],
   "shop": true
+ },
+ {
+  "id": "darelahram",
+  "name": "دار الأهرامات للإصدارات القانونية",
+  "base": "https://www.darelahram.com",
+  "publishers": [
+   "دار الأهرامات للإصدارات القانونية"
+  ]
  }
 ]
