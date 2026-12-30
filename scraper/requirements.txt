@@ -1,6 +1,6 @@
 # إصدارات مثبّتة عشان أي تحديث خبيث لمكتبة مايدخلش السحب لوحده. Dependabot هيقترح التحديثات.
 requests==2.34.2
-beautifulsoup4==4.12.3
+beautifulsoup4==4.15.0
 soupsieve==2.6
 urllib3==2.8.1
 idna==3.22
