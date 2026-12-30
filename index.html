@@ -301,10 +301,17 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .stores button[aria-pressed=true] .sm{color:inherit}
 @media (prefers-color-scheme:dark){.stores button[aria-pressed=true]{color:#0b1a1d}}
 .book{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px}
-.book h4{margin:0;font-size:16px;line-height:1.4}
-.book .au{font-size:13px;color:var(--mute)}
-.offer{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0}
-.offer .st{flex:1;min-width:0;font-weight:700}
+.book h4{margin:0;font-size:19px;line-height:1.45;font-weight:800}
+.book .au{font-size:13px;color:var(--mute);margin-top:2px}
+.bact{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.act{flex:1 1 150px;min-height:44px;border:1.5px solid var(--acc);background:var(--card);color:var(--acc);border-radius:12px;font:inherit;font-size:14px;font-weight:700;padding:6px 10px;cursor:pointer;line-height:1.35}
+.act.on{background:#ffe1e8;border-color:#e0457b;color:#a3173f}
+.hc .act{background:#000;color:#ffd400;border-color:#ffd400}.hc .act.on{background:#ffd400;color:#000}
+.offer .st.wide{flex:1 0 100%}
+.offer .ot{display:block;font-size:16.5px;font-weight:800;line-height:1.4}
+.oact{flex:1 0 100%}.oact .act{width:100%}
+.offer{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0}
+.offer .st{flex:1;min-width:0;font-weight:600;font-size:13.5px}
 .offer .pr{font-weight:800;font-size:16px;white-space:nowrap}
 .offer .old{text-decoration:line-through;color:var(--mute);font-size:12.5px;white-space:nowrap}
 .cheap{background:#2f8a4a;color:#fff;border-radius:8px;padding:0 7px;font-size:11.5px;font-weight:700}
@@ -786,9 +793,10 @@ const TOPPUB=['shorouk','nahdetmisr','almasriah','diwan','aseer','dardawen','ela
 function setStoreSel(id){storeSel=id||null;storeOn=new Set(storeSel?[storeSel]:STORES.map(s=>s.id))}
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
 function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
+const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من كتبي: ':'أضف إلى كتبي: '}${esc(title)}">${on?'❤️ في كتبي · إزالة':'🤍 أضف إلى كتبي'}</button>`;
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-pressed="${wish.some(w=>w.k===b._k)}" aria-label="${wish.some(w=>w.k===b._k)?'شيل من كتبي: ':'ضيف إلى كتبي: '}${esc(b.t)}">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' '+(CURL[c||'EGP']||c);
@@ -798,7 +806,7 @@ const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} في ${storeOf(b.s).name}\n${b.u}`)}
 function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
-  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div><button class="heart${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من كتبي: ':'ضيف إلى كتبي: '}${esc(g[0].t)}">${on?'❤️':'🤍'}</button><button class="heart" data-leave="${esc(waLink(g))}" aria-label="ابعت على واتساب">💬</button></div>${g.map(b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">')).join('')}</div>`;
+  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${g.map(b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">')).join('')}</div>`;
 }
 // الدار في المعرض اللي بتبيع الكتاب ده (من المتجر أو اسم الناشر)
 function fairPubs(g){
@@ -828,7 +836,7 @@ function renderWish(){
   $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
   $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>shortName(p.name)+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
 }
-function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️':'🤍';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من كتبي: ':'ضيف إلى كتبي: ')+(g?g[0].t:''))}})}
+function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في كتبي · إزالة':'🤍 أضف إلى كتبي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من كتبي: ':'أضف إلى كتبي: ')+(g?g[0].t:''))}})}
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-wish]'),u=e.target.closest('[data-unwish]');
   if(b){const k=b.dataset.wish,i=wish.findIndex(w=>w.k===k);if(i>=0){wish.splice(i,1);toast('اتشال من قايمتك')}else{const g=GROUPS.get(k);wish.push({k,t:g?g[0].t:k,a:g?g[0].a:''});toast('اتضاف لقايمتك ❤️')}saveWish();refreshHearts();renderWish()}
