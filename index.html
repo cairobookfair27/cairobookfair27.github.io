@@ -396,6 +396,8 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🧭 المجالات</div>
   <div class="stores" id="pfields"></div>
   <p class="sm" style="margin:2px 0 8px">المجال بيتحدد حسب نشاط الدار صاحبة المتجر، مش كل كتاب لوحده.</p>
+  <div class="sec" style="margin:10px 0 6px;font-size:14px">🏛️ القاعة</div>
+  <div class="stores" id="phalls"></div>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏪 الدار</div>
   <input id="pstq" type="search" class="stq" placeholder="اكتب اسم الدار أو المكتبة" autocomplete="off" aria-label="ابحث باسم الدار" style="width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)">
   <div class="stores" id="pstores" style="margin-top:8px"></div>
@@ -830,13 +832,14 @@ function renderList(t){
 }
 
 /* ---------------- prices ---------------- */
-let storeOn=null, storeSel=null, fieldSel=new Set(), shown=false;
+let storeOn=null, storeSel=null, fieldSel=new Set(), shown=false, priceHall=+(store.get('priceHall',0))||0;
 const STORE_TAGS={};
 // أشهر الدور المصرية بالترتيب. بنعرض أول 10 منهم عندهم كتب محمّلة فعلاً، والباقي في قايمة «دور تانية».
 const TOPPUB=['shorouk','nahdetmisr','almasriah','diwan','aseer','dardawen','elainpublishinghouse','alkarmabooks','battana','kotobkhan','kayanpublishing','riwaq','angloegyptian','alarabipublishing','noonpublishing','albalsam','eabcbooks'];
 function recomputeOn(){
   let ids=storeSel?[storeSel]:STORES.map(s=>s.id);
   if(fieldSel.size) ids=ids.filter(id=>[...fieldSel].some(t=>(STORE_TAGS[id]||new Set()).has(t)));
+  if(priceHall&&!storeSel) ids=ids.filter(id=>storeStands(id).some(p=>p.hall===priceHall));
   storeOn=new Set(ids);
 }
 function setStoreSel(id){storeSel=id||null;recomputeOn()}
@@ -917,10 +920,16 @@ function renderChips(){
     const m=STORES.filter(s=>cnt[s.id]&&s.id!==storeSel&&ks.every(k=>norm(s.name).includes(k)||norm(nm(s)).includes(k))).slice(0,8);
     h+=m.length?m.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):'<span class="sm">مفيش دار بالاسم ده فيها كتب متحمّلة.</span>';
   }
+  if(!ks.length&&!storeSel){                                  // اقتراحات: أكبر 6 دور مساحة (في القاعة المختارة) ليها كتب على الموقع
+    const area=s=>Math.max(0,...storeStands(s.id).filter(p=>!priceHall||p.hall===priceHall).map(p=>p.area||0));
+    const top=STORES.filter(s=>cnt[s.id]&&area(s)>0&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>area(b)-area(a)).slice(0,6);
+    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ أكبر ${top.length} دور مساحة${priceHall?' في قاعة '+priceHall:' في المعرض'} ليها كتب هنا:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
+  }
   $('pstores').innerHTML=h;
+  $('phalls').innerHTML=[0,1,2,3,4,5,6].map(x=>`<button data-ph="${x}" aria-pressed="${priceHall===x}">${x?'قاعة '+x:'كل القاعات'}</button>`).join('');
   const fc={};Object.keys(TAGS).forEach(t=>fc[t]=STORES.reduce((n,st)=>n+((STORE_TAGS[st.id]||new Set()).has(t)?(cnt[st.id]||0):0),0));
   $('pfields').innerHTML=Object.entries(TAGS).filter(([t])=>fc[t]>0).map(([t,v])=>`<button class="tag" data-fld="${t}" aria-pressed="${fieldSel.has(t)}">${TAGI[t]} ${esc(v)} <span class="sm">${fc[t].toLocaleString('ar-EG')}</span></button>`).join('');
-  const n=BOOKS.filter(b=>storeOn.has(b.s)).length, who=storeSel?'الدار: '+nm(STORES.find(s=>s.id===storeSel)||{name:storeSel}):'كل الدور';
+  const n=BOOKS.filter(b=>storeOn.has(b.s)).length, who=storeSel?'الدار: '+nm(STORES.find(s=>s.id===storeSel)||{name:storeSel}):(priceHall?'كل الدور في قاعة '+priceHall:'كل الدور');
   $('psum').textContent=`${who}${fieldSel.size?' · المجالات: '+[...fieldSel].map(t=>TAGS[t]).join('، '):''} ← ${n.toLocaleString('ar-EG')} كتاب جاهز للعرض`;
 }
 function markStale(){ if(shown) $('pstale').hidden=false }
@@ -935,6 +944,7 @@ function renderPrices(){
 $('pgo').onclick=()=>{shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
 $('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);$('pstq').value='';renderChips();markStale()});
 $('pstq').addEventListener('input',()=>renderChips());
+$('phalls').addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(!b)return;priceHall=+b.dataset.ph;store.set('priceHall',priceHall);setStoreSel(null);renderChips();markStale()});
 $('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;fieldSel.has(t)?fieldSel.delete(t):fieldSel.add(t);recomputeOn();renderChips();markStale()});
 function searchBooks(q){
   const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
