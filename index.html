@@ -919,13 +919,13 @@ function renderBrowse(){
   let gs=[];
   for(const g0 of GROUPS.values()){
     const g=g0.filter(b=>storeOn.has(b.s)); if(!g.length)continue;
-    const b=best(g); if(max&&(!egp(b)||b.p>max))continue; const d=Math.max(...g.map(disc)); if(onlyOff&&!d)continue;
+    const b=best(g); if(max&&(!egp(b)||b.p>max))continue; const d=Math.max(...g.map(disc)); if((onlyOff||sort==='disc')&&!d)continue;   // أكبر خصم: الكتب اللي عليها خصم فعلاً بس
     gs.push({g,p:b.p,d,t:g[0].t,e:egp(b)});
   }
   const rk=(g,k)=>Math.min(...g.map(b=>b[k]||1e9));
   gs.sort(sort==='pop'?(a,b)=>rk(a.g,'pop')-rk(b.g,'pop')||b.g.length-a.g.length||b.d-a.d:sort==='new'?(a,b)=>rk(a.g,'new')-rk(b.g,'new')||b.g.length-a.g.length:sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
   $('poffers').innerHTML=!BOOKS.length?'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>':
-    `<p class="sm">${gs.length.toLocaleString('ar-EG')} كتاب</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
+    (sort==='disc'&&!gs.length?'<div class="empty">مفيش كتب عليها خصم في اختيارك ده على المواقع الرسمية.</div>':'')+`<p class="sm">${gs.length.toLocaleString('ar-EG')} كتاب${sort==='disc'?' عليها خصم':''}</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
   const m=$('pmore'); if(m) m.onclick=()=>{browseN+=30;renderBrowse()};
 }
 
