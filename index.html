@@ -6,10 +6,10 @@
 <title>دليلك لمعرض القاهرة للكتاب 2027</title>
 <meta name="claude:search" content="دليل عربي تفاعلي لزوار معرض القاهرة الدولي للكتاب 2027: خرائط القاعات الست بأجنحة تضغط عليها لتعرف دار النشر، وبحث بالاسم أو رقم الجناح. فيه مخطط جولة يقترح دور نشر حسب المجالات المفضلة ومرتبة حسب القاعات، وصفحة مقارنة أسعار الكتب بين المتاجر الإلكترونية بعروضها وروابط الشراء. تصميم بسيط للموبايل بكروت ومربعات.">
 <meta name="description" content="خرائط القاعات الست، أماكن 944 دار نشر، جولتك في المعرض، ومقارنة أسعار الكتب أونلاين.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://omarusama33.github.io/cibf2027-guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://cairobookfair27.github.io/">
 <meta property="og:title" content="دليلك لمعرض القاهرة الدولي للكتاب 2027">
 <meta property="og:description" content="خرائط القاعات، أماكن دور النشر، جولتك، ومقارنة أسعار الكتب. افتحه من الموبايل وانت في المعرض.">
-<meta property="og:image" content="https://omarusama33.github.io/cibf2027-guide/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://cairobookfair27.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_EG"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d7a8c"><link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -93,6 +93,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
     <p>اعرف مكان أي دار نشر، خطّط جولتك، وقارن أسعار الكتب أونلاين.</p>
     <div class="chips"><span class="chip">20 يناير – 2 فبراير 2027</span><span class="chip">مركز مصر للمعارض الدولية · التجمع الخامس</span><span class="chip">ضيف الشرف: قطر</span></div>
   </div>
+  <button class="infobar" id="installbar" hidden><span style="font-size:22px">📲</span><span style="flex:1"><b>نزّل التطبيق على موبايلك</b><br><span class="sm" id="installsub">أيقونة على الشاشة، ويفتح من غير نت جوه المعرض</span></span><span>←</span></button>
   <button class="infobar" data-go="info"><span style="font-size:22px">ℹ️</span><span style="flex:1"><b>معلومات الزيارة</b><br><span class="sm">المواعيد، المكان، التذاكر، ونصايح للزيارة</span></span><span>←</span></button>
   <div class="acts">
     <button class="act" data-go="halls"><span class="i">🗺️</span><b>القاعات</b><span>خرائط تضغط عليها</span></button>
@@ -749,5 +750,13 @@ load().then(()=>{renderHome();saveTour();addEventListener('hashchange',route);ro
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+<script>(function(){var b=document.getElementById('installbar'),ev=null;
+var sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(sa||!b)return;
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;b.hidden=false;});
+if(ios){b.hidden=false;document.getElementById('installsub').textContent='من Safari: زرار المشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية»';}
+b.addEventListener('click',function(){if(ev){ev.prompt();ev.userChoice.then(function(){ev=null;b.hidden=true;});}
+else if(ios){alert('افتح الموقع من Safari، اضغط زرار المشاركة ⬆️ تحت، وبعدها «إضافة إلى الشاشة الرئيسية».');}});
+addEventListener('appinstalled',function(){b.hidden=true;});})();</script>
 </body>
 </html>
