@@ -128,11 +128,11 @@ def shopify(st, http, mx):
         page += 1
         if time.time() - http.t0 > BUDGET: sst["page"] = page; log("   وقت المتجر خلص، هنكمّل من هنا المرة الجاية"); break
         r = http.get(urljoin(st["base"], f"/products.json?limit=250&page={page}"))
-        if not r: sst["page"] = 1; break
+        if not r: sst["page"] = 1; sst["full"] = time.time(); break
         try: items = r.json().get("products", [])
         except ValueError: break
         if not items:
-            sst["page"] = 1                                       # خلّصنا المتجر كله، المرة الجاية نبدأ من الأول
+            sst["page"] = 1; sst["full"] = time.time()                                       # خلّصنا المتجر كله، المرة الجاية نبدأ من الأول
             if start > 1 and not out: start = 1; page = 0; continue
             break
         if first:
@@ -146,7 +146,7 @@ def shopify(st, http, mx):
             x = rec(st["id"], p.get("title"), urljoin(st["base"], "/products/" + p.get("handle", "")),
                     num(v.get("price")), num(v.get("compare_at_price")), "", p.get("vendor", ""), v.get("available"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
-        if not new: sst["page"] = 1; break
+        if not new: sst["page"] = 1; sst["full"] = time.time(); break
         log(f"   Shopify صفحة {page}: {len(out)}")
         if len(out) >= mx: sst["page"] = page + 1; break
     return out
@@ -191,13 +191,13 @@ def woo(st, http, mx):
         if time.time() - http.t0 > BUDGET: sst["page"] = page; log("   وقت المتجر خلص، هنكمّل من هنا المرة الجاية"); break
         r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?per_page=100&page={page}"))
         if not r:
-            sst["page"] = 1
+            sst["page"] = 1; sst["full"] = time.time()
             if start > 1 and not out: start = 1; page = 0; continue
             break
         try: items = r.json()
         except ValueError: break
         if not isinstance(items, list) or not items:
-            sst["page"] = 1
+            sst["page"] = 1; sst["full"] = time.time()
             if start > 1 and not out: start = 1; page = 0; continue
             break
         new = 0
@@ -215,7 +215,7 @@ def woo(st, http, mx):
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
                     "", "", p.get("is_in_stock"), cur=pr.get("currency_code"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x)
-        if not new: sst["page"] = 1; break
+        if not new: sst["page"] = 1; sst["full"] = time.time(); break
         log(f"   WooCommerce صفحة {page}: {len(out)} كتاب" + (f" (اتخطّى {skipped} منتج مش كتاب)" if skipped else ""))
         if len(out) >= mx: sst["page"] = page + 1; break
     return out
@@ -377,6 +377,7 @@ def listing_urls(st, http, mx):
             elif PRODUCT_HINT.search(urlparse(u).path) and u not in urls: urls.append(u)
         if len(found) > before and len(seen) % 10 == 0: log(f"   قوايم: {len(seen)} صفحة ← {len(found)} كتاب")
     sst["pending"] = pages[:300]                                 # الصفحات اللي لسه ماوصلنالهاش
+    if not pages: sst["full"] = time.time()
     return urls[:mx], list(found.values())[:mx]
 
 
@@ -415,7 +416,9 @@ def by_pages(st, http, mx, urls):
             elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
     else: done = len(urls)
-    if urls: sst["idx"] = (k + done) % len(urls)
+    if urls:
+        if k + done >= len(urls): sst["full"] = time.time()      # لفّينا المتجر كله
+        sst["idx"] = (k + done) % len(urls)
     return out
 
 
@@ -451,6 +454,7 @@ def main():
     ap.add_argument("--debug-dir", help="فولدر لعينات صفحات المتاجر اللي فشلت")
     ap.add_argument("--state", help="ملف بيحفظ مكان ما وقفنا في كل متجر")
     ap.add_argument("--keep-days", type=int, default=14, help="نشيل الكتاب لو ماشفناهوش من المدة دي")
+    ap.add_argument("--rest", type=float, default=0, help="ساعات راحة للمتجر بعد ما نخلّصه كله قبل ما نرجعله")
     ap.add_argument("--workers", type=int, default=12, help="كام متجر في نفس الوقت")
     a = ap.parse_args()
     global BUDGET; BUDGET = a.budget
@@ -506,6 +510,12 @@ def main():
         from concurrent.futures import ThreadPoolExecutor, as_completed
     lock = threading.Lock()
     def one(st):
+        sst = STATE.get(st["id"], {})
+        if a.rest and sst.get("full") and time.time() - sst["full"] < a.rest * 3600 and prev.get(st["id"]):
+            with lock:                                             # المتجر ده خلّصناه من قريب، نريّحه شوية
+                print(f"\n== {st['name']}: خلّصناه من {round((time.time() - sst['full']) / 3600, 1)} ساعة، هنرجعله بعد {a.rest} ساعات", file=sys.stderr, flush=True)
+                report[st["id"]] = len(prev.get(st["id"], []))
+            return
         _tl.buf = []
         try: res = scrape(st, a.max or 10**9)
         except Exception as e:
