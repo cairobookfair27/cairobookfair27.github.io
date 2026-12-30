@@ -30,15 +30,6 @@
   ]
  },
  {
-  "id": "riwaq",
-  "name": "رواق الكتب",
-  "base": "https://eg.riwaqalkutub.com",
-  "start": [
-   "https://eg.riwaqalkutub.com/books"
-  ],
-  "publishers": []
- },
- {
   "id": "elainpublishinghouse",
   "name": "دار العين للنشر والتوزيع",
   "base": "https://elainpublishinghouse.com",

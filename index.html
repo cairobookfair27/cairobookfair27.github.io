@@ -375,11 +375,16 @@ async function load(){
   tour=tour.filter(id=>BYID[id]);
 }
 function setBooks(d,persist){
-  STORES=d.stores||STORES; BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)); GEN=d.generated||null;
+  // بنعرض بس المتاجر المربوطة بدار عندها جناح فعلي في المعرض، وأي موقع تاني بيتشال
+  const fairNames=new Set(PUBS.filter(x=>!x.zone).map(x=>x.name));
+  STORES=(d.stores||STORES).filter(st=>(st.publishers||[]).some(n=>fairNames.has(n)));
+  const okStore=new Set(STORES.map(st=>st.id));
+  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)); GEN=d.generated||null;
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
 }
 const storeOf=id=>STORES.find(s=>s.id===id)||{id,name:id,base:''};
+const storeStands=id=>{const n=new Set(storeOf(id).publishers||[]);return PUBS.filter(p=>!p.zone&&n.has(p.name))};
 const pubStores=p=>STORES.filter(s=>(s.publishers||[]).includes(p.name));
 const ar=p=>p.area?p.area+' م²':(p.zone?'جهة رسمية':'');
 const standPubs=(h,code)=>PUBS.filter(p=>p.hall===h&&p.stand===code);
@@ -729,9 +734,10 @@ let storeOn=null, storeSel=null;
 const TOPPUB=['shorouk','nahdetmisr','almasriah','diwan','aseer','dardawen','elainpublishinghouse','alkarmabooks','battana','kotobkhan','kayanpublishing','riwaq','angloegyptian','alarabipublishing','noonpublishing','albalsam','eabcbooks'];
 function setStoreSel(id){storeSel=id||null;storeOn=new Set(storeSel?[storeSel]:STORES.map(s=>s.id))}
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
+function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+'</div>':esc(s.name)}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o)}</span>`:''}<span class="pr">${fmt(b.p)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-label="ضيف لكتبي">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
+  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o)}</span>`:''}<span class="pr">${fmt(b.p)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-label="ضيف لكتبي">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
 }
 const fmt=n=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
 const best=g=>{const a=g.filter(x=>x.st!==false);return (a.length?a:g).reduce((m,x)=>x.p<m.p?x:m)};

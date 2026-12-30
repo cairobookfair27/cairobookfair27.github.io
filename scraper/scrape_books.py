@@ -344,6 +344,9 @@ def main():
     global BUDGET; BUDGET = a.budget
     stores = json.load(open(a.stores, encoding="utf-8"))
     if a.only: stores = [s for s in stores if s["id"] == a.only]
+    skipped = [s["id"] for s in stores if not s.get("publishers")]
+    if skipped: log("تم تجاهل متاجر مش مربوطة بدار في المعرض (publishers فاضية):", skipped)
+    stores = [s for s in stores if s.get("publishers")]   # بنجمع بس من متاجر الدور اللي ليها جناح في المعرض
     import os
     prev = {}
     if os.path.exists(a.out):
