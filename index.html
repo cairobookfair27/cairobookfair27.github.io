@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>دليلك لمعرض القاهرة للكتاب 2027</title>
-<meta name="claude:search" content="دليل عربي تفاعلي لزوار معرض القاهرة الدولي للكتاب 2027: خرائط القاعات الست بأجنحة تضغط عليها لتعرف دار النشر، وبحث بالاسم أو رقم الجناح. فيه مخطط جولة يقترح دور نشر حسب المجالات المفضلة ومرتبة حسب القاعات، وصفحة مقارنة أسعار الكتب بين المتاجر الإلكترونية بعروضها وروابط الشراء. تصميم بسيط للموبايل بكروت ومربعات.">
+<meta name="claude:search" content="دليل عربي تفاعلي لزوار معرض القاهرة الدولي للكتاب 2027: خرائط القاعات الست بأجنحة تضغط عليها لتعرف دار النشر، وبحث بالاسم أو رقم الجناح. فيه مخطط جولة يقترح دور نشر حسب المجالات المفضلة ومرتبة حسب القاعات، وصفحة مقارنة أسعار الكتب بين المتاجر الإلكترونية بعروضها وروابط مواقعها الرسمية. تصميم بسيط للموبايل بكروت ومربعات.">
 <meta name="description" content="خرائط القاعات الست، أماكن 944 دار نشر، جولتك في المعرض، ومقارنة أسعار الكتب أونلاين.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://cairobookfair27.github.io/">
 <meta property="og:title" content="دليلك لمعرض القاهرة الدولي للكتاب 2027">
@@ -816,7 +816,7 @@ function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '
 const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}">🌐 تصفّح على الموقع الرسمي</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' '+(CURL[c||'EGP']||c);
@@ -918,7 +918,7 @@ $('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').val
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-leave]'); if(!b)return; e.preventDefault();
   const u=b.dataset.leave; if(!/^https:\/\//.test(u))return; let host='';try{host=new URL(u).host}catch(_){return}
-  $('leave-c').innerHTML=`<b>هتخرج من الدليل</b><p class="sm" style="margin:6px 0 0">هيفتح موقع:</p><p dir="ltr" style="margin:2px 0;font-weight:800">${esc(host)}</p><p class="sm">راجع السعر على الموقع قبل الدفع.</p>`;
+  $('leave-c').innerHTML=`<b>هتخرج من الدليل</b><p class="sm" style="margin:6px 0 0">هيفتح موقع:</p><p dir="ltr" style="margin:2px 0;font-weight:800">${esc(host)}</p><p class="sm">الأسعار في الدليل للمقارنة والتصفح بس، ممكن تختلف على الموقع الرسمي.</p>`;
   $('leave-go').href=b.hasAttribute('data-utm')?utm(u):u;
   try{$('leave').showModal()}catch(_){window.location.href=$('leave-go').href}
 });
