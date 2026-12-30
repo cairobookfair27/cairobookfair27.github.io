@@ -11,14 +11,22 @@
 <meta property="og:description" content="خرائط القاعات، أماكن دور النشر، جولتك، ومقارنة أسعار الكتب. افتحه من الموبايل وانت في المعرض.">
 <meta property="og:image" content="https://cairobookfair27.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_EG"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0d7a8c"><link rel="manifest" href="manifest.json">
+<script>try{var _t=JSON.parse(localStorage.getItem("cibf27_theme"));if(_t&&_t!=="auto")document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script><meta name="theme-color" content="#0d7a8c"><link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="معرض الكتاب">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f2ea;--card:#fff;--ink:#1f2a2e;--mute:#6b777c;--line:#e4dfd3;--acc:#0d7a8c;--acc2:#e3f2f4;--hot:#e2552d;--ok:#2f8a4a;--h1:#0d7a8c;--h2:#7a4fb0;--h3:#c27a12;--h4:#2f8a4a;--h5:#d6457a;--h6:#3b64c4}
-@media (prefers-color-scheme:dark){:root{--bg:#11181b;--card:#1a2327;--ink:#e9eff1;--mute:#97a6ac;--line:#2b383d;--acc:#45c1d6;--acc2:#163238;--hot:#ff7a55;--ok:#5cc47a}}
+:root{--bg:#f5f2ea;--card:#fff;--ink:#1f2a2e;--mute:#6b777c;--line:#e4dfd3;--acc:#0d7a8c;--accb:#0d7a8c;--acc2:#e3f2f4;--hot:#e2552d;--ok:#2f8a4a;--h1:#0d7a8c;--h2:#7a4fb0;--h3:#c27a12;--h4:#2f8a4a;--h5:#d6457a;--h6:#3b64c4}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#1d2528;--card:#283237;--ink:#e3e9eb;--mute:#a2b0b5;--line:#3a484e;--acc:#5bc6da;--accb:#116b7a;--acc2:#1f3a40;--hot:#ff8a68;--ok:#69cc86;color-scheme:dark}}
+/* مظاهر: فاتح، مريح للعين (بدون أبيض ناصع)، غامق هادي (بدون أسود تقيل) */
+html[data-theme=light]{color-scheme:light}
+html[data-theme=soft]{--bg:#e7e2d4;--card:#f2eee3;--ink:#2a3134;--mute:#5a676c;--line:#cdc6b3;--acc:#0b6a7a;--accb:#0b6a7a;--acc2:#dbe8e4;--hot:#c0451d;--ok:#2a7a42;color-scheme:light}
+html[data-theme=dark]{--bg:#1d2528;--card:#283237;--ink:#e3e9eb;--mute:#a2b0b5;--line:#3a484e;--acc:#5bc6da;--accb:#116b7a;--acc2:#1f3a40;--hot:#ff8a68;--ok:#69cc86;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .gs input{background:var(--card);color:var(--ink)}}
+html[data-theme=soft] .gs input,html[data-theme=dark] .gs input{background:var(--card);color:var(--ink)}
+html[data-theme=soft] body{font-weight:500}
+html[data-theme=dark] body{font-weight:500;letter-spacing:.01em}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 input,select,textarea{font-size:16px}   /* أقل من 16 بيخلّي iOS يعمل زوم أوتوماتيك لما تضغط على الخانة */
@@ -33,7 +41,7 @@ a{color:var(--acc)}
 <body>
 
 <style>
-.top{position:sticky;top:0;z-index:20;background:var(--acc);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.top{position:sticky;top:0;z-index:20;background:var(--accb);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
 .top .wrap{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
 .brand{font-weight:800;font-size:17px;white-space:nowrap;cursor:pointer}
 .brand small{display:block;font-weight:600;font-size:11px;opacity:.85;line-height:1.1}
@@ -51,7 +59,7 @@ a{color:var(--acc)}
 <header class="top"><div class="wrap">
   <div class="brand" id="brand">📚 دليلك للمعرض<small>القاهرة 2027 · الدورة 58</small></div>
   <div class="gs"><input id="gq" type="search" autocomplete="off" placeholder="دار نشر، رقم جناح (B12) أو كتاب…" aria-label="بحث"><div class="drop" id="gdrop"></div></div>
-  <button class="hbtn" id="mic-top" aria-label="تحكم بصوتك: قول أمر أو ابحث بالصوت">🎤</button><button class="hbtn" id="a11y-open" aria-label="الوصول والمساعدة: قراءة بالصوت، حجم الخط، تباين عالي">♿</button>
+  <button class="hbtn" id="mic-top" aria-label="تحكم بصوتك: قول أمر أو ابحث بالصوت">🎤</button><button class="hbtn" id="theme-btn" aria-label="المظهر: تلقائي. دوس لتغيير المظهر">🌗</button><button class="hbtn" id="a11y-open" aria-label="الوصول والمساعدة: قراءة بالصوت، حجم الخط، تباين عالي">♿</button>
 </div></header>
 
 <style>
@@ -59,7 +67,7 @@ a{color:var(--acc)}
 .view.on{display:block}
 h2.t{font-size:20px;margin:6px 0 10px}
 .lead{color:var(--mute);margin:-4px 0 14px;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--acc),#0a5866);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
+.hero{background:linear-gradient(135deg,var(--accb),#0a5866);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
 .hero h1{margin:0;font-size:22px;line-height:1.35}
 .hero p{margin:4px 0 0;opacity:.9;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
@@ -87,7 +95,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .infobar{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:14px;cursor:pointer;width:100%;font:inherit;color:inherit;text-align:right}
 .tagrow{display:flex;flex-wrap:wrap;gap:8px}
 .tag{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:8px 12px;cursor:pointer;font-size:14px}
-.tag[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.tag[aria-pressed=true]{background:var(--accb);border-color:var(--acc);color:#fff}
 .note{font-size:12.5px;color:var(--mute);margin-top:8px}
 </style>
 <main class="wrap">
@@ -223,9 +231,9 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .pcard h2{margin:0 0 6px;font-size:21px;line-height:1.35}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
 .bd{background:var(--acc2);color:var(--acc);border-radius:99px;padding:2px 11px;font-size:13px;font-weight:700}
-.bd.big{font-size:15px;background:var(--acc);color:#fff}
+.bd.big{font-size:15px;background:var(--accb);color:#fff}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
-.btn{border:0;border-radius:12px;padding:10px 14px;background:var(--acc);color:#fff;cursor:pointer;font-weight:700;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn{border:0;border-radius:12px;padding:10px 14px;background:var(--accb);color:#fff;cursor:pointer;font-weight:700;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .btn.g{background:var(--acc2);color:var(--acc)}
 .btn.ok{background:#2f8a4a}
 .mini{height:240px;border-radius:14px;overflow:hidden;position:relative;margin:12px 0;border:1px solid var(--line);background:#fff;cursor:pointer}
@@ -260,12 +268,12 @@ h2.t{font-size:20px;margin:6px 0 10px}
 #tour-halls,#tour-tags,#sugg,#tour-mine{scroll-margin-top:80px}
 #tour-halls{display:flex!important;flex-wrap:wrap;gap:6px;grid-template-columns:none}
 #tour-halls button{flex:1 0 22%;min-height:0!important;padding:8px 6px!important;font-size:13.5px;border-radius:10px}
-.steps button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.steps button.on{background:var(--accb);color:#fff;border-color:var(--acc)}
 .itag{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media (min-width:700px){.itag{grid-template-columns:repeat(4,1fr)}}
 .itag button{border:1.5px solid var(--line);background:var(--card);border-radius:16px;padding:14px 8px;cursor:pointer;font-weight:700}
 .itag button .e{font-size:26px;display:block}
-.itag button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.itag button[aria-pressed=true]{background:var(--accb);color:#fff;border-color:var(--acc)}
 .sugg h4{margin:14px 0 6px;font-size:15px}
 .tl{list-style:none;padding:0;margin:0;counter-reset:s}
 .tl li{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 10px;margin-bottom:6px}
@@ -298,9 +306,10 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .psearch input{flex:1;min-width:0;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
 .stores{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .stores button{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:3px 12px;cursor:pointer;font-size:13px}
-.stores button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.stores button[aria-pressed=true]{background:var(--accb);color:#fff;border-color:var(--acc)}
 .stores button[aria-pressed=true] .sm{color:inherit}
-@media (prefers-color-scheme:dark){.stores button[aria-pressed=true]{color:#0b1a1d}}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .stores button[aria-pressed=true]{color:#0b1a1d}}
+html[data-theme=dark] .stores button[aria-pressed=true]{color:#0b1a1d}
 .book{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px}
 .book h4{margin:0;font-size:19px;line-height:1.45;font-weight:800}
 .book .au{font-size:13px;color:var(--mute);margin-top:2px}
@@ -339,7 +348,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .itabs{display:flex;gap:8px;flex-wrap:wrap}
 .isteps{margin:10px 0;padding-inline-start:0;list-style:none;counter-reset:st}
 .isteps li{counter-increment:st;position:relative;padding:10px 46px 10px 10px;margin:8px 0;background:var(--acc2);border-radius:12px;line-height:1.7}
-.isteps li::before{content:counter(st);position:absolute;inset-inline-start:auto;right:10px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.isteps li::before{content:counter(st);position:absolute;inset-inline-start:auto;right:10px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--accb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
 /* ---- إمكانية الوصول ---- */
 .skip{position:absolute;inset-inline-start:8px;top:-60px;background:#000;color:#fff;padding:10px 14px;border-radius:10px;z-index:100}.skip:focus{top:8px}
 @media (max-width:560px){.top .wrap{flex-wrap:wrap;row-gap:6px}.top .brand{flex:1;min-width:0}.gs{order:3;flex:1 1 100%}}
@@ -351,7 +360,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 #vbox.on{display:block}
 #vbox .vin{pointer-events:auto;max-width:560px;margin:0 auto;background:var(--card);color:var(--ink);border:2px solid var(--acc);border-radius:20px;padding:16px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
 #vbox .vst{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
-#vbox .vdot{flex:none;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+#vbox .vdot{flex:none;width:44px;height:44px;border-radius:50%;background:var(--accb);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
 #vbox.hear .vdot{background:#d32f2f;animation:vpulse 1.1s infinite}
 #vbox.work .vdot{background:var(--ok)}
 @keyframes vpulse{0%{box-shadow:0 0 0 0 rgba(211,47,47,.55)}100%{box-shadow:0 0 0 18px rgba(211,47,47,0)}}
@@ -372,7 +381,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 #a11y::backdrop{background:rgba(0,0,0,.45)}
 .a11y-list{display:grid;gap:8px}.a11y-list .btn{width:100%;text-align:start}
 .a11y-row{display:flex;align-items:center;gap:8px}.a11y-row span{flex:1;text-align:center;font-weight:700}.a11y-row .btn{width:64px;text-align:center}
-html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd400;--acc2:#262626;--hot:#ff9d7a;--ok:#7dff9a}
+html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd400;--accb:#ffd400;--acc2:#262626;--hot:#ff9d7a;--ok:#7dff9a}
 .hc .top{background:#000;color:#ffd400;border-bottom:3px solid #ffd400}
 .hc .hbtn{background:#ffd400;color:#000}
 .hc a{color:#7fdcff;text-decoration:underline}
@@ -433,7 +442,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div id="vbox" role="dialog" aria-label="الاستماع بالصوت"><div class="vin"><div class="vst"><span class="vdot" id="vdot">🎤</span><span id="vst" role="status" aria-live="polite">بسمعك… اتكلم</span></div><div class="vtx" id="vtx" aria-live="polite"></div><div class="vbt"><button class="btn" type="button" id="v-go">✔ خلصت كلام، ابحث</button><button class="btn g" type="button" id="v-x">✕ إلغاء</button></div></div></div>
-<dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، قائمتي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
+<dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، قائمتي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-theme">🎨 المظهر: تلقائي</button><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
 
 <script>
@@ -1005,8 +1014,9 @@ load().then(()=>{renderHome();saveTour();saveWish();addEventListener('hashchange
 <script>
 /* ---------------- إمكانية الوصول: صوت، لمس، تباين، حجم خط ---------------- */
 (function(){
-const A=Object.assign({touch:false,hc:false,fs:1,vib:false},store.get('a11y',{}));
-const keep=()=>store.set('a11y',A);
+const A=Object.assign({touch:false,hc:false,fs:1,vib:false,theme:'auto'},store.get('a11y',{}));
+A.theme=store.get('theme',A.theme)||'auto';
+const keep=()=>{store.set('a11y',A);store.set('theme',A.theme)};
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition, SS=window.speechSynthesis;
 const SIZES=[1,1.15,1.3];
 let voice=null,warned=false;
@@ -1049,6 +1059,19 @@ function speak(text,queue){
   if(!voice&&!warned){warned=true;toast('لو الصوت مش عربي، نزّل صوت عربي من إعدادات الجهاز')}
 }
 function readPage(){const v=document.querySelector('.view.on');if(!v)return;if(!A.touch)toast('بقرأ الصفحة…');speak(v.innerText.slice(0,2500))}
+
+/* المظهر: تلقائي / فاتح / مريح للعين / غامق */
+const THEMES=[['auto','تلقائي (زي الجهاز)','🌗','#0d7a8c'],['light','فاتح','☀️','#0d7a8c'],['soft','مريح للعين','🌤️','#0b6a7a'],['dark','غامق هادي','🌙','#1d2528']];
+function applyTheme(announce){
+  const t=THEMES.find(x=>x[0]===A.theme)||THEMES[0];
+  if(t[0]==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',t[0]);
+  const tb=$('theme-btn');tb.textContent=t[2];tb.setAttribute('aria-label','المظهر: '+t[1]+'. دوس لتغيير المظهر');tb.title='المظهر: '+t[1];
+  $('a-theme').textContent='🎨 المظهر: '+t[1];
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',t[3]);
+  if(announce)say('المظهر: '+t[1]);
+}
+function nextTheme(){const i=THEMES.findIndex(x=>x[0]===A.theme);A.theme=THEMES[(i+1)%THEMES.length][0];keep();applyTheme(true)}
+$('theme-btn').onclick=nextTheme;$('a-theme').onclick=nextTheme;
 
 /* حجم الخط + التباين */
 function apply(){
@@ -1185,6 +1208,7 @@ function command(raw){
     if(!ps.length){say('ملقيتش دار بالاسم ده');return}
     if(ps.length===1){go('pub-'+ps[0].id);say(ps[0].name+'، قاعة '+ps[0].hall+'، جناح '+ps[0].stand);return}
     gq.value=m[1];gq.dispatchEvent(new Event('input'));say('لقيت '+ps.length+' دور. أول ثلاثة: '+ps.slice(0,3).map(p=>p.name+' قاعة '+p.hall+' جناح '+p.stand).join('، '));return}
+  if(/(مظهر|ثيم|دارك مود|الوضع)/.test(t)){nextTheme();return}
   if(/رئيسي/.test(t)){go('home');return}
   if(/(قاعات|خريط)/.test(t)){go('halls');return}
   if(/جول/.test(t)){go('tour');return}
@@ -1195,6 +1219,7 @@ function command(raw){
 function voiceCommand(){listen(t=>{toast('«'+t+'»');command(t)})}
 $('mic-top').onclick=voiceCommand;
 $('mic-pq').onclick=()=>listen(t=>{const q=t.replace(/[.،؟?]+$/,'');$('pq').value=q;searchBooks(q);setTimeout(()=>speak(clean(($('pres').innerText||'').slice(0,320))),400)});
+applyTheme(false);
 apply();
 })();
 </script>
