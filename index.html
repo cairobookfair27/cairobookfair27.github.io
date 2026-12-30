@@ -967,7 +967,7 @@ function renderWish(){
     const g=GROUPS.get(w.k);
     if(!g){miss++;rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">مش لاقيه في الأسعار دلوقتي</div></div><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;continue}
     const b=best(g), fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
-    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(shortName(p.name))}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p,b.c)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
+    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(p.name)}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p,b.c)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
   }
   el.innerHTML=`<div class="wish"><span class="tot">${cn(wish.length,'book')} في قايمتي</span>${miss?`<p class="sm">${cn(miss,'book')} بدون سعر متاح دلوقتي.</p>`:''}${rows}
   <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
