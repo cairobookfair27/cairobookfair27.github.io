@@ -363,8 +363,8 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
 </style>
 <main class="wrap">
 <section class="view" id="v-mybooks">
-  <h2 class="t">📒 كتبي</h2>
-  <p class="note">قايمة ملاحظات للكتب اللي عايز تدوّر عليها في المعرض. مفيش شراء ولا دفع من هنا. القايمة محفوظة على جهازك بس. ضيف كتاب بالقلب 🤍 من صفحة أي دار نشر أو من صفحة الأسعار.</p>
+  <h2 class="t">📒 قائمتي</h2>
+  <p class="note">قايمة ملاحظات للكتب اللي عايز تدوّر عليها في المعرض. مفيش شراء ولا دفع من هنا. القايمة محفوظة على جهازك بس. ضيف كتاب بزرار «أضف إلى قائمتي» من صفحة أي دار نشر أو من صفحة أسعار الكتب.</p>
   <div id="mb-list"></div>
 </section>
 <section class="view" id="v-prices">
@@ -396,12 +396,12 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="home"><span class="i">🏠</span>الرئيسية</button>
   <button data-go="halls"><span class="i">🗺️</span>القاعات</button>
   <button data-go="tour"><span class="i">🧭</span>جولتي <span id="nav-tc"></span></button>
-  <button data-go="mybooks"><span class="i">📒</span>كتبي <span id="nav-wc"></span></button>
+  <button data-go="mybooks"><span class="i">📒</span>قائمتي <span id="nav-wc"></span></button>
   <button data-go="prices"><span class="i">💸</span>أسعار الكتب</button>
 </nav>
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، كتبي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
+<dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، قائمتي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
 
 <script>
@@ -767,7 +767,7 @@ function renderPub(p){
   else for(const s of ss){
     const bs=BOOKS.filter(b=>b.s===s.id), offers=bs.filter(b=>b.o&&b.o>b.p).sort((a,b)=>(b.o-b.p)/b.o-(a.o-a.p)/a.o);
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
-    if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لكتبي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
+    if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
     else h+=`<p class="sm">${bs.length} كتاب متاح · ${offers.length} عليهم خصم</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش عروض دلوقتي.</p>');
   }
@@ -798,7 +798,7 @@ const TOPPUB=['shorouk','nahdetmisr','almasriah','diwan','aseer','dardawen','ela
 function setStoreSel(id){storeSel=id||null;storeOn=new Set(storeSel?[storeSel]:STORES.map(s=>s.id))}
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
 function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
-const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من كتبي: ':'أضف إلى كتبي: '}${esc(title)}">${on?'❤️ في كتبي · إزالة':'🤍 أضف إلى كتبي'}</button>`;
+const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
   return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
@@ -825,9 +825,9 @@ function fairPubs(g){
 function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textContent=wish.length?`(${wish.length})`:''}
 function renderWish(){
   const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
-  const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 كتبي (${wish.length})</b> · افتح القايمة</a></div>`:'';
+  const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 قائمتي (${wish.length})</b> · افتح القايمة</a></div>`:'';
   const el=$('mb-list'); if(!el) return;
-  if(!wish.length){el.innerHTML='<div class="empty">القايمة فاضية. افتح صفحة أي دار نشر، دوّر على الكتاب، وادوس 🤍 يتضاف هنا.</div>';return}
+  if(!wish.length){el.innerHTML='<div class="empty">القايمة فاضية. افتح صفحة أي دار نشر، دوّر على الكتاب، وادوس «أضف إلى قائمتي» يتضاف هنا.</div>';return}
   let miss=0,rows='';const pubIds=new Set();
   for(const w of wish){
     const g=GROUPS.get(w.k);
@@ -841,7 +841,7 @@ function renderWish(){
   $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
   $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>shortName(p.name)+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
 }
-function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في كتبي · إزالة':'🤍 أضف إلى كتبي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من كتبي: ':'أضف إلى كتبي: ')+(g?g[0].t:''))}})}
+function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من قائمتي: ':'أضف إلى قائمتي: ')+(g?g[0].t:''))}})}
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-wish]'),u=e.target.closest('[data-unwish]');
   if(b){const k=b.dataset.wish,i=wish.findIndex(w=>w.k===k);if(i>=0){wish.splice(i,1);toast('اتشال من قايمتك')}else{const g=GROUPS.get(k);wish.push({k,t:g?g[0].t:k,a:g?g[0].a:''});toast('اتضاف لقايمتك ❤️')}saveWish();refreshHearts();renderWish()}
@@ -1017,7 +1017,7 @@ function command(raw){
   const t=norm(raw);let m;
   if(/(^| )(وقف|اسكت|كفايه|ستوب)( |$)/.test(t)){SS&&SS.cancel();return}
   if(/(^| )(اقرا|اقرالي|اقرا لي|اسمعني)/.test(t)){readPage();return}
-  if(/(ساعدني|مساعده|الاوامر|اوامر)/.test(t)){say('تقدر تقول: الرئيسية، القاعات، قاعة ثلاثة، جولتي، كتبي، أسعار الكتب، ابحث عن اسم كتاب، دار الشروق، أو اقرأ الصفحة');return}
+  if(/(ساعدني|مساعده|الاوامر|اوامر)/.test(t)){say('تقدر تقول: الرئيسية، القاعات، قاعة ثلاثة، جولتي، قائمتي، أسعار الكتب، ابحث عن اسم كتاب، دار الشروق، أو اقرأ الصفحة');return}
   if((m=t.match(/قاعه\s*(\d|[^\s]+)/))){const n=/^\d$/.test(m[1])?+m[1]:NUMS[m[1]];if(n>=1&&n<=6){go('hall-'+n);say('قاعة '+n);return}}
   if((m=raw.match(/(?:ابحث عن|دور على|دورلي على|دور لي على|عايز|عاوز|كتاب)\s+(.+)/))){searchBooksVoice(m[1]);return}
   if((m=t.match(/(?:^| )دار\s+(.+)/))){
