@@ -20,7 +20,8 @@
    "شركة ديوان الشرق لإدارة المكتبات"
   ],
   "books_cat": "books",
-  "mixed": true
+  "mixed": true,
+  "shop": true
  },
  {
   "id": "aseer",
@@ -29,7 +30,8 @@
   "publishers": [
    "مكتبات عصير الكتب",
    "عصير الكتب للترجمة والنشر"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "elainpublishinghouse",
@@ -45,7 +47,8 @@
   "base": "https://battana.org",
   "publishers": [
    "بتانة للطباعة والنشر"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "madaratrp",
@@ -77,7 +80,8 @@
   "base": "https://www.almasriah.com",
   "publishers": [
    "الدار المصرية اللبنانية"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "dardawen",
@@ -85,7 +89,8 @@
   "base": "https://dardawen.com",
   "publishers": [
    "دار دوّن للنشر والتوزيع"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "alkarmabooks",
@@ -110,7 +115,8 @@
   "publishers": [
    "دار نهضة مصر للنشر",
    "شركة نهضة مصر للصحافة والإعلام"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "daralsalam",
@@ -126,7 +132,8 @@
   "base": "https://www.mahrousaeg.com",
   "publishers": [
    "المحروسة للنشر والمعلومات الصحفية والبحوث"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "sonocairo",
@@ -167,7 +174,8 @@
   "base": "https://alarabipublishing.com.eg",
   "publishers": [
    "دار العربي للنشر والتوزيع"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "qindeel",
@@ -176,7 +184,8 @@
   "publishers": [
    "قنديل للطباعة والنشر (الإمارات)"
   ],
-  "currency": "AED"
+  "currency": "AED",
+  "shop": true
  },
  {
   "id": "shorok",
@@ -246,7 +255,8 @@
   "base": "https://eabcbooks.com",
   "publishers": [
    "المركز المصري الأمريكي للكتاب"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "daralmada",
@@ -288,7 +298,8 @@
   "base": "https://www.noonpublishing.com",
   "publishers": [
    "ن للنشر والتوزيع"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "elmasrypublishing",
@@ -296,7 +307,8 @@
   "base": "https://elmasrypublishing.com",
   "publishers": [
    "دار المصري للنشر والتوزيع"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "aucpress",
@@ -320,7 +332,8 @@
   "base": "https://www.nilepublishing.net",
   "publishers": [
    "شركة النيل للنشر"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "new",
@@ -370,7 +383,8 @@
   "base": "https://www.daralkaf.com",
   "publishers": [
    "الكاف للنشر والترجمة"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "hbkupress",
@@ -379,7 +393,8 @@
   "publishers": [
    "دار جامعة حمد بن خليفة للنشر (قطر)"
   ],
-  "currency": "QAR"
+  "currency": "QAR",
+  "shop": true
  },
  {
   "id": "daralsaqi",
@@ -397,7 +412,8 @@
   "publishers": [
    "مركز دراسات الوحدة العربية (بيروت)"
   ],
-  "currency": "USD"
+  "currency": "USD",
+  "shop": true
  },
  {
   "id": "aspbooks",
@@ -433,7 +449,8 @@
   "publishers": [
    "دار الروافد الثقافية (بيروت)"
   ],
-  "currency": "USD"
+  "currency": "USD",
+  "shop": true
  },
  {
   "id": "elrayyesbooks",
@@ -468,7 +485,8 @@
   "publishers": [
    "الدار العالمية للكتاب الإسلامي (السعودية)"
   ],
-  "currency": "SAR"
+  "currency": "SAR",
+  "shop": true
  },
  {
   "id": "darannor",
@@ -501,7 +519,8 @@
   "base": "https://www.goodword.net",
   "publishers": [
    "Goodword Books"
-  ]
+  ],
+  "shop": true
  },
  {
   "id": "albalsam",
@@ -509,6 +528,7 @@
   "base": "https://al-balsam.com",
   "publishers": [
    "شركة دار البلسم للنشر والتوزيع"
-  ]
+  ],
+  "shop": true
  }
 ]

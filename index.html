@@ -472,6 +472,8 @@ const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),1800)};
 
 let BIDX=null,booksReady=false,booksP=null;
+let SHOPSET=new Set();   // الدور اللي ليها متجر إلكتروني (سلة ودفع) — من scraper/stores.json
+fetch('scraper/stores.json').then(r=>r.ok?r.json():[]).then(a=>{SHOPSET=new Set(a.filter(x=>x.shop).map(x=>x.id));if(typeof renderChips==='function'&&STORES.length&&!storeSel)try{renderChips()}catch(_){}}).catch(()=>{});
 let PUBS=[],BYID={},HALLS=null,TAGS={},BOOKS=[],STORES=[],GEN=null,GROUPS=new Map();
 let wish=store.get('wish',[]); // [{k,t,a}]
 let tour=store.get('tour',[]);         // ids
@@ -981,9 +983,9 @@ function renderChips(){
     const m=STORES.filter(s=>cnt[s.id]&&s.id!==storeSel&&ks.every(k=>norm(s.name).includes(k)||norm(nm(s)).includes(k))).slice(0,8);
     h+=m.length?m.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):'<span class="sm">مفيش دار بالاسم ده فيها كتب متحمّلة.</span>';
   }
-  if(!ks.length&&!storeSel){                                  // اقتراحات: أكتر 6 دور عندها كتب متاحة أونلاين (في القاعة/المجال المختار لو فيه)
-    const top=STORES.filter(s=>cnt[s.id]&&(!priceHall||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>cnt[b.id]-cnt[a.id]).slice(0,6);
-    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ أكتر ${top.length} دور عندها كتب متاحة أونلاين${priceHall?' في قاعة '+priceHall:''}:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id].toLocaleString('ar-EG')}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
+  if(!ks.length&&!storeSel){                                  // اقتراحات: أكتر 6 دور ليها متجر إلكتروني (سلة ودفع) من حيث عدد الكتب (في القاعة/المجال المختار لو فيه)
+    const top=STORES.filter(s=>cnt[s.id]&&(s.shop||SHOPSET.has(s.id))&&(!priceHall||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>cnt[b.id]-cnt[a.id]).slice(0,6);
+    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ أكتر ${top.length} دور عندها كتب على متجرها الإلكتروني${priceHall?' في قاعة '+priceHall:''}:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id].toLocaleString('ar-EG')}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
   }
   $('pstores').innerHTML=h;
   $('phalls').innerHTML=[0,1,2,3,4,5,6].map(x=>`<button data-ph="${x}" aria-pressed="${priceHall===x}">${x?'قاعة '+x:'كل القاعات'}</button>`).join('');

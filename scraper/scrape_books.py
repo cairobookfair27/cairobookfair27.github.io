@@ -493,7 +493,7 @@ def main():
                         if rk: x[key] = rk
                         else: x.pop(key, None)
         data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "rates": RATES,
-                "stores": [{k: s[k] for k in ("id", "name", "base", "publishers")} for s in stores],
+                "stores": [{k: s[k] for k in ("id", "name", "base", "publishers", "shop") if k in s} for s in stores],
                 "books": list(uniq.values())}
         tmp = a.out + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
