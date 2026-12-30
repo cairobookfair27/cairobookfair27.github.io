@@ -32,11 +32,21 @@ except ImportError:
 
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
 DELAY = 1.0
-S = requests.Session()
-S.headers.update({"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+import threading
+_tl = threading.local()
+class _S:
+    """جلسة لكل خيط، عشان المتاجر تشتغل في نفس الوقت من غير ما تتلخبط."""
+    def get(self, *a, **k):
+        if not hasattr(_tl, "s"):
+            _tl.s = requests.Session(); _tl.s.headers.update({"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+        return _tl.s.get(*a, **k)
+S = _S()
 
 
+_LOCK = threading.Lock() if 'threading' in globals() else None
 def log(*a):
+    buf = getattr(_tl, "buf", None) if '_tl' in globals() else None
+    if buf is not None: buf.append(" ".join(str(x) for x in a)); return
     print(*a, file=sys.stderr, flush=True)
 
 
@@ -290,6 +300,7 @@ def main():
     ap.add_argument("--max", type=int, default=2000)
     ap.add_argument("--out", default="books.json")
     ap.add_argument("--budget", type=int, default=480, help="أقصى ثواني لكل متجر")
+    ap.add_argument("--workers", type=int, default=12, help="كام متجر في نفس الوقت")
     a = ap.parse_args()
     global BUDGET; BUDGET = a.budget
     stores = json.load(open(a.stores, encoding="utf-8"))
@@ -312,12 +323,21 @@ def main():
         tmp = a.out + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         os.replace(tmp, a.out)
-    for st in stores:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    lock = threading.Lock()
+    def one(st):
+        _tl.buf = []
         try: res = scrape(st, a.max)
         except Exception as e:
             log("   خطأ غير متوقع:", e); res = []
-        report[st["id"]] = len(res); got[st["id"]] = res
-        save()                                                     # نحفظ بعد كل متجر
+        lines, _tl.buf = _tl.buf, None
+        with lock:                                                 # نطبع سجل المتجر كله مرة واحدة ونحفظ
+            print("\n".join(lines), file=sys.stderr, flush=True)
+            report[st["id"]] = len(res); got[st["id"]] = res
+            save()
+    # كل متجر لوحده بطلب واحد في الثانية، بس كذا متجر في نفس الوقت
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
+        for f in as_completed([ex.submit(one, st) for st in stores]): f.result()
     log("\nالنتيجة:", report, "→", a.out)
 
 
