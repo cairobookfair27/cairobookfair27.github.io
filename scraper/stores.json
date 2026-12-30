@@ -541,5 +541,15 @@
    "مركز تبصير للنشر والتوزيع"
   ],
   "shop": true
+ },
+ {
+  "id": "ebdaa",
+  "name": "مؤسسة إبداع للترجمة والنشر",
+  "base": "https://ebdaa.gulfstore.ae",
+  "publishers": [
+   "مؤسسة إبداع للترجمة والنشر"
+  ],
+  "currency": "AED",
+  "shop": true
  }
 ]
