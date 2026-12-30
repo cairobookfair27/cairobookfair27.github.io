@@ -847,7 +847,8 @@
   ],
   "follow_rx": "/Home/selectedCategory/\\d+",
   "currency": "USD",
-  "force_currency": true
+  "force_currency": true,
+  "reset": "2026-12-31"
  },
  {
   "id": "tashkeel",
