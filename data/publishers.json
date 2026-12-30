@@ -747,7 +747,7 @@
 {"id": 746, "name": "دار إتقان للنشر والتوزيع (تركيا)", "hall": 5, "stand": "R61", "area": 9, "country": "تركيا", "tags": ["arab", "kids"], "links": {"fb": "https://www.facebook.com/itkankitabevi"}},
 {"id": 747, "name": "مؤسسة حورس الدولية", "hall": 5, "stand": "R62", "area": 27, "country": "", "tags": ["kids"]},
 {"id": 748, "name": "مؤسسة دار المعارف", "hall": 5, "stand": "R63", "area": 18, "country": "", "tags": ["gov", "kids"], "links": {"web": "https://daralmaref.com"}},
-{"id": 749, "name": "منطقة الأطفال Kids Area", "hall": 5, "stand": "R64", "area": 377, "country": "", "tags": []},
+{"id": 749, "name": "Kids Area", "hall": 5, "stand": "R64", "area": 377, "country": "", "tags": []},
 {"id": 750, "name": "عوالم البيان للنشر والتوزيع", "hall": 5, "stand": "R65", "area": 9, "country": "", "tags": ["kids"]},
 {"id": 751, "name": "تطوير لكتب الأطفال", "hall": 5, "stand": "R66", "area": 18, "country": "", "tags": ["kids"]},
 {"id": 752, "name": "نيلكو إنترناشيونال للتجارة Nilco.int", "hall": 5, "stand": "R68", "area": 18, "country": "", "tags": ["foreign", "kids"]},
