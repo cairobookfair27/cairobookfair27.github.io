@@ -1,0 +1,431 @@
+{
+ "generated": "2026-12-30T21:09:48Z",
+ "checked": 85,
+ "results": {
+  "4": {
+   "url": "https://elainpublishinghouse.com",
+   "status": 200,
+   "fails": 0
+  },
+  "8": {
+   "url": "https://battana.org",
+   "status": null,
+   "fails": 1
+  },
+  "17": {
+   "url": "https://ksupress.ksu.edu.sa",
+   "status": 200,
+   "fails": 0
+  },
+  "20": {
+   "url": "https://madarat-rp.com",
+   "status": 200,
+   "fails": 0
+  },
+  "26": {
+   "url": "https://www.kotopia.org",
+   "status": 200,
+   "fails": 0
+  },
+  "38": {
+   "url": "https://kotobkhan.com",
+   "status": 200,
+   "fails": 0
+  },
+  "47": {
+   "url": "https://www.gebo.gov.eg",
+   "status": null,
+   "fails": 1
+  },
+  "48": {
+   "url": "https://www.darelkotob.gov.eg",
+   "status": null,
+   "fails": 1
+  },
+  "51": {
+   "url": "https://www.shorouk.com",
+   "status": 200,
+   "fails": 0
+  },
+  "52": {
+   "url": "https://www.almasriah.com",
+   "status": 200,
+   "fails": 0
+  },
+  "53": {
+   "url": "https://dardawen.com",
+   "status": 200,
+   "fails": 0
+  },
+  "59": {
+   "url": "https://www.aseeralkotb.com",
+   "status": 200,
+   "fails": 0
+  },
+  "60": {
+   "url": "https://alkarmabooks.com",
+   "status": 200,
+   "fails": 0
+  },
+  "61": {
+   "url": "https://kayanpublishing.com",
+   "status": null,
+   "fails": 1
+  },
+  "62": {
+   "url": "https://www.nahdetmisr.com",
+   "status": 200,
+   "fails": 0
+  },
+  "65": {
+   "url": "https://www.daralsalam.com",
+   "status": 200,
+   "fails": 0
+  },
+  "67": {
+   "url": "https://www.mahrousaeg.com",
+   "status": 200,
+   "fails": 0
+  },
+  "68": {
+   "url": "https://diwanegypt.com",
+   "status": 200,
+   "fails": 0
+  },
+  "77": {
+   "url": "https://sonocairo.com",
+   "status": 200,
+   "fails": 0
+  },
+  "106": {
+   "url": "https://arab-pa.org",
+   "status": 200,
+   "fails": 0
+  },
+  "110": {
+   "url": "https://xn--pgbi0eijic.com",
+   "status": null,
+   "fails": 1
+  },
+  "111": {
+   "url": "https://ibiidipublishing.com",
+   "status": 200,
+   "fails": 0
+  },
+  "121": {
+   "url": "https://alarabipublishing.com.eg",
+   "status": 200,
+   "fails": 0
+  },
+  "130": {
+   "url": "https://qindeel.ae",
+   "status": 200,
+   "fails": 0
+  },
+  "139": {
+   "url": "https://www.alecso.org",
+   "status": 200,
+   "fails": 0
+  },
+  "171": {
+   "url": "https://shorok.com",
+   "status": 200,
+   "fails": 0
+  },
+  "173": {
+   "url": "https://darkhotot.com",
+   "status": null,
+   "fails": 1
+  },
+  "181": {
+   "url": "https://darathar.net",
+   "status": 200,
+   "fails": 0
+  },
+  "187": {
+   "url": "https://kalimatgroup.ae",
+   "status": 200,
+   "fails": 0
+  },
+  "195": {
+   "url": "https://daralkhan.com",
+   "status": 403,
+   "fails": 0
+  },
+  "205": {
+   "url": "https://almutawassit.it/home",
+   "status": 200,
+   "fails": 0
+  },
+  "214": {
+   "url": "https://easyt.online",
+   "status": 200,
+   "fails": 0
+  },
+  "217": {
+   "url": "https://www.dar-layan.com",
+   "status": null,
+   "fails": 1
+  },
+  "235": {
+   "url": "https://eabcbooks.com",
+   "status": 200,
+   "fails": 0
+  },
+  "241": {
+   "url": "https://www.bibalex.org",
+   "status": 200,
+   "fails": 0
+  },
+  "243": {
+   "url": "https://daralmada.com",
+   "status": 503,
+   "fails": 1
+  },
+  "246": {
+   "url": "https://www.shorouk.com",
+   "status": 200,
+   "fails": 0
+  },
+  "250": {
+   "url": "https://ceoss-eg.org",
+   "status": 200,
+   "fails": 0
+  },
+  "256": {
+   "url": "https://www.aseeralkotb.com",
+   "status": 200,
+   "fails": 0
+  },
+  "257": {
+   "url": "https://www.jarir.com",
+   "status": 200,
+   "fails": 0
+  },
+  "260": {
+   "url": "https://darmolhimon.com",
+   "status": 200,
+   "fails": 0
+  },
+  "263": {
+   "url": "https://ketapstore.com",
+   "status": 200,
+   "fails": 0
+  },
+  "270": {
+   "url": "https://www.noonpublishing.com/homepage",
+   "status": 404,
+   "fails": 1
+  },
+  "273": {
+   "url": "https://elmasrypublishing.com",
+   "status": 200,
+   "fails": 0
+  },
+  "279": {
+   "url": "https://aucpress.com",
+   "status": 200,
+   "fails": 0
+  },
+  "281": {
+   "url": "https://www.adambookshop.com",
+   "status": 200,
+   "fails": 0
+  },
+  "282": {
+   "url": "https://www.nilepublishing.net/ar",
+   "status": 200,
+   "fails": 0
+  },
+  "288": {
+   "url": "https://new.redseabookstores.com",
+   "status": null,
+   "fails": 1
+  },
+  "290": {
+   "url": "https://www.anglo-egyptian.com",
+   "status": 200,
+   "fails": 0
+  },
+  "295": {
+   "url": "https://takweenkw.com",
+   "status": 200,
+   "fails": 0
+  },
+  "298": {
+   "url": "https://bibliomaniapublishing.com",
+   "status": 403,
+   "fails": 0
+  },
+  "322": {
+   "url": "https://austinmacauley.ae",
+   "status": 200,
+   "fails": 0
+  },
+  "329": {
+   "url": "https://diwanegypt.com",
+   "status": 200,
+   "fails": 0
+  },
+  "330": {
+   "url": "https://www.daralkaf.com/home",
+   "status": 200,
+   "fails": 0
+  },
+  "338": {
+   "url": "https://www.gebo.gov.eg",
+   "status": null,
+   "fails": 1
+  },
+  "384": {
+   "url": "https://hbkupress.com",
+   "status": 200,
+   "fails": 0
+  },
+  "387": {
+   "url": "https://www.daralsaqi.com",
+   "status": 200,
+   "fails": 0
+  },
+  "401": {
+   "url": "https://caus.org.lb",
+   "status": 200,
+   "fails": 0
+  },
+  "402": {
+   "url": "https://www.aspbooks.com",
+   "status": 200,
+   "fails": 0
+  },
+  "415": {
+   "url": "https://www.dohainstitute.org",
+   "status": 200,
+   "fails": 0
+  },
+  "431": {
+   "url": "https://www.mominoun.com",
+   "status": 200,
+   "fails": 0
+  },
+  "437": {
+   "url": "https://kilaw.edu.kw",
+   "status": 200,
+   "fails": 0
+  },
+  "452": {
+   "url": "https://www.daralrafidain.com",
+   "status": 200,
+   "fails": 0
+  },
+  "454": {
+   "url": "https://daraladab.net",
+   "status": 200,
+   "fails": 0
+  },
+  "474": {
+   "url": "https://www.dar-rawafed.com",
+   "status": 200,
+   "fails": 0
+  },
+  "482": {
+   "url": "https://www.elrayyesbooks.com",
+   "status": 200,
+   "fails": 0
+  },
+  "532": {
+   "url": "https://muslim-elders.com",
+   "status": 200,
+   "fails": 0
+  },
+  "535": {
+   "url": "https://www.dar-alifta.org",
+   "status": 200,
+   "fails": 0
+  },
+  "536": {
+   "url": "https://www.sufaraalhedaya.com/ar",
+   "status": 404,
+   "fails": 1
+  },
+  "538": {
+   "url": "https://al-furqan.com",
+   "status": 200,
+   "fails": 0
+  },
+  "550": {
+   "url": "https://daralmaref.com",
+   "status": 403,
+   "fails": 0
+  },
+  "554": {
+   "url": "https://www.daralhilal.com.eg",
+   "status": null,
+   "fails": 1
+  },
+  "585": {
+   "url": "https://alminhaj.com",
+   "status": 200,
+   "fails": 0
+  },
+  "587": {
+   "url": "https://iiph.com",
+   "status": 200,
+   "fails": 0
+  },
+  "591": {
+   "url": "https://www.darannor.com",
+   "status": null,
+   "fails": 1
+  },
+  "608": {
+   "url": "https://binothaimeen.net",
+   "status": 200,
+   "fails": 0
+  },
+  "619": {
+   "url": "https://www.nahdetmisr.com",
+   "status": 200,
+   "fails": 0
+  },
+  "679": {
+   "url": "https://www.nahdetmisr.com",
+   "status": 200,
+   "fails": 0
+  },
+  "698": {
+   "url": "https://nagwa.com/en/about",
+   "status": 200,
+   "fails": 0
+  },
+  "726": {
+   "url": "https://www.shorouk.com",
+   "status": 200,
+   "fails": 0
+  },
+  "736": {
+   "url": "https://www.gebo.gov.eg",
+   "status": null,
+   "fails": 1
+  },
+  "739": {
+   "url": "https://www.goodword.net",
+   "status": 200,
+   "fails": 0
+  },
+  "743": {
+   "url": "https://www.nahdetmisr.com",
+   "status": 200,
+   "fails": 0
+  },
+  "748": {
+   "url": "https://daralmaref.com",
+   "status": 403,
+   "fails": 0
+  },
+  "753": {
+   "url": "https://al-balsam.com",
+   "status": 200,
+   "fails": 0
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
- "books_generated": "2026-12-30T20:33:18+0000",
- "total": 42913,
+ "books_generated": "2026-12-30T21:06:09+0000",
+ "total": 43068,
  "priceless": 1163,
  "stores": {
   "adambookshop": {
@@ -26,6 +26,12 @@
    "last_seen": "2026-12-30",
    "name": "مؤسسة الفرقان للتراث الإسلامي",
    "peak": 251
+  },
+  "alkanzy": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار الكنزي للنشر والتوزيع",
+   "peak": 0
   },
   "alkarmabooks": {
    "count": 1668,
@@ -333,6 +339,12 @@
    "name": "قنديل للطباعة والنشر (الإمارات)",
    "peak": 349
   },
+  "seraj": {
+   "count": 0,
+   "last_seen": "",
+   "name": "السراج للنشر والتوزيع",
+   "peak": 0
+  },
   "shorok": {
    "count": 12,
    "last_seen": "2026-12-30",
@@ -340,10 +352,10 @@
    "peak": 12
   },
   "shorouk": {
-   "count": 464,
+   "count": 619,
    "last_seen": "2026-12-30",
    "name": "مكتبات الشروق",
-   "peak": 464
+   "peak": 619
   },
   "sonocairo": {
    "count": 0,
@@ -376,6 +388,8 @@
    "peak": 0
   }
  },
- "problems": [],
- "generated": "2026-12-30T21:08:07Z"
+ "problems": [
+  "اختبار سلامة البيانات فشل:\n```\n❌ فشل 8 فحص:\n - kayanpublishing: 1 كتاب برابط غريب أو سعر مش منطقي\n - alarabipublishing: 1125 كتاب برابط غريب أو سعر مش منطقي\n - qindeel: 17 كتاب برابط غريب أو سعر مش منطقي\n - eabcbooks: 3 كتاب برابط غريب أو سعر مش منطقي\n - elmasrypublishing: 1 كتاب برابط غريب أو سعر مش منطقي\n - darrawafed: 9 كتاب برابط غريب أو سعر مش منطقي\n - sufaraalhedaya: 5 كتاب برابط غريب أو سعر مش منطقي\n - goodword: 2 كتاب برابط غريب أو سعر مش منطقي\n```"
+ ],
+ "generated": "2026-12-30T21:09:48Z"
 }
