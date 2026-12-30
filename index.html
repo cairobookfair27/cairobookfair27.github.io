@@ -257,7 +257,9 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .steps{display:flex;gap:6px;margin-bottom:12px}
 .steps button{flex:1;text-align:center;font:inherit;font-size:12.5px;padding:8px 6px;border-radius:10px;background:var(--card);border:1px solid var(--line);color:var(--mute);cursor:pointer}
 .steps button:hover{border-color:var(--acc);color:var(--acc)}
-#tour-tags,#sugg,#tour-mine{scroll-margin-top:80px}
+#tour-halls,#tour-tags,#sugg,#tour-mine{scroll-margin-top:80px}
+#tour-halls{display:flex!important;flex-wrap:wrap;gap:6px;grid-template-columns:none}
+#tour-halls button{flex:1 0 22%;min-height:0!important;padding:8px 6px!important;font-size:13.5px;border-radius:10px}
 .steps button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 .itag{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media (min-width:700px){.itag{grid-template-columns:repeat(4,1fr)}}
@@ -277,7 +279,9 @@ h2.t{font-size:20px;margin:6px 0 10px}
 <main class="wrap">
 <section class="view" id="v-tour">
   <h2 class="t">🧭 جولتي في المعرض</h2>
-  <div class="steps"><button id="st1" data-jump="tour-tags">١ · اختار مجالاتك</button><button id="st2" data-jump="sugg">٢ · اختار الدور</button><button id="st3" data-jump="tour-mine">٣ · امشي بالترتيب</button></div>
+  <div class="steps"><button id="st0" data-jump="tour-halls">١ · اختار القاعة</button><button id="st1" data-jump="tour-tags">٢ · اختار مجالاتك</button><button id="st2" data-jump="sugg">٣ · اختار الدور</button><button id="st3" data-jump="tour-mine">٤ · امشي بالترتيب</button></div>
+  <div class="sec" style="margin-top:4px">القاعة اللي إنت فيها أو عايز تروحها</div><div class="itag" id="tour-halls"></div>
+  <div class="sec">مجالاتك</div>
   <div class="itag" id="tour-tags"></div>
   <div class="sugg" id="sugg"></div>
   <div class="sec" id="tour-mine" style="display:flex;align-items:center;gap:8px">جولتي <span class="bd" id="tour-count">0</span><span style="flex:1"></span><button class="ic" id="tour-clear">مسح الكل</button></div>
@@ -629,22 +633,22 @@ function tourOrdered(){
   }
   return out.map((p,i)=>({p,i:i+1}));
 }
-let FEAT={};
-fetch('data/featured.json').then(r=>r.json()).then(d=>{FEAT=d.top||{};if(curView==='tour')renderTour()}).catch(()=>{});
+let tourHall=+(store.get('tourHall',0))||0;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-th]');if(!b)return;tourHall=+b.dataset.th;store.set('tourHall',tourHall);renderTour()});
 function suggestions(){
   if(!interests.length) return [];
-  return interests.map(t=>{const top=(FEAT[t]||[]).map(id=>BYID[id]).filter(Boolean),ids=new Set(top.map(p=>p.id));
-    return {t,list:top.concat(PUBS.filter(p=>p.tags.includes(t)&&!ids.has(p.id)).sort((a,b)=>b.area-a.area||a.id-b.id))}});
+  return interests.map(t=>({t,list:PUBS.filter(p=>p.tags.includes(t)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id)}));
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(!b)return;const el=$(b.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 let showAll={};
 function renderTour(){
+  $('tour-halls').innerHTML=[0,1,2,3,4,5,6].map(h=>`<button data-th="${h}" aria-pressed="${tourHall===h}">${h?'قاعة '+h:'كل القاعات'}</button>`).join('');
   $('tour-tags').innerHTML=Object.entries(TAGS).map(([k,v])=>`<button data-int="${k}" aria-pressed="${interests.includes(k)}"><span class="e">${TAGI[k]}</span>${v}</button>`).join('');
   const sg=suggestions();
-  $('st1').classList.toggle('on',!interests.length); $('st2').classList.toggle('on',!!interests.length&&!tour.length); $('st3').classList.toggle('on',!!tour.length);
+  $('st0').classList.toggle('on',!!tourHall); $('st1').classList.toggle('on',!interests.length); $('st2').classList.toggle('on',!!interests.length&&!tour.length); $('st3').classList.toggle('on',!!tour.length);
   $('sugg').innerHTML=sg.length?sg.map(({t,list})=>{
     const n=showAll[t]?list.length:6;
-    return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(أشهر 6 من ${list.length} دار)</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
+    return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(أكبر 6 مساحة من ${list.length} دار${tourHall?' في قاعة '+tourHall:''})</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
   }).join(''):'<p class="note">اضغط على مجال أو أكتر من فوق علشان يطلع لك اقتراحات.</p>';
   const ord=tourOrdered(); $('tour-count').textContent=ord.length;
   if(!ord.length) $('tour-list').innerHTML='<div class="empty">جولتك لسه فاضية. ضيف دور من الاقتراحات أو من الخريطة.</div>';
