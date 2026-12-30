@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write     # عشان آخر خطوة تشغّل التشغيلة اللي بعدها
 
 concurrency:
   group: update-prices
@@ -34,3 +35,19 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "تحديث الأسعار $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+
+  # GitHub ساعات مابيشغّلش الجدول (schedule) في معاده، فكل تشغيلة بتشغّل اللي بعدها بعد حوالي ساعة من بدايتها.
+  # لإيقاف السحب خالص: Actions ← «تحديث الأسعار» ← ⋯ ← Disable workflow
+  next:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: استنى لحد ما يعدّي حوالي ساعة من بداية التشغيلة
+        run: sleep 1500
+      - name: شغّل التشغيلة اللي بعدها
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-prices.yml -R ${{ github.repository }} --ref main
+
