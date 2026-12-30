@@ -1,0 +1,251 @@
+/* أدوات يوم المعرض: «أنا واقف عند جناح…»، مقارنة سعر الجناح بالأونلاين، مشاركة المكان كصورة، ركنة العربية،
+   تصدير فعالياتي للتقويم، وكتب مشابهة لقايمتك. بيتحمّل بعد app.js وبيستخدم دوالّه. كل النصوص بتعدّي على esc() */
+(function(){
+const nf=n=>Number(n).toLocaleString('ar-EG');
+const AR_D='٠١٢٣٤٥٦٧٨٩';
+const normCode=s=>String(s||'').toUpperCase().replace(/[٠-٩]/g,d=>AR_D.indexOf(d)).replace(/[\s\-_.]/g,'');
+function dlg(id,title){
+  let d=$(id);
+  if(!d){
+    d=document.createElement('dialog');d.id=id;d.className='tdlg';d.setAttribute('aria-labelledby',id+'-t');
+    const h=document.createElement('h3');h.id=id+'-t';h.style.margin='0 0 8px';h.textContent=title;
+    const b=document.createElement('div');b.className='tb';
+    const x=document.createElement('button');x.className='btn g';x.style.cssText='width:100%;margin-top:10px';x.textContent='إغلاق';x.onclick=()=>d.close();
+    d.append(h,b,x);document.body.appendChild(d);
+    d.addEventListener('click',e=>{if(e.target.closest('[data-go]'))d.close()});   // التنقل بيقفل النافذة
+  }
+  return d;
+}
+const open=d=>{try{d.showModal()}catch(_){}};
+const tb=d=>d.querySelector('.tb');
+function field(label,input){const l=document.createElement('label');l.className='tfield';const s=document.createElement('span');s.textContent=label;l.append(s,input);return l}
+function inp(type,ph,extra){const i=document.createElement('input');i.type=type;i.placeholder=ph||'';i.autocomplete='off';Object.assign(i,extra||{});return i}
+function btn(txt,cls,fn){const b=document.createElement('button');b.type='button';b.className='btn '+(cls||'');b.textContent=txt;if(fn)b.onclick=fn;return b}
+
+/* ---------- ١) أنا واقف عند جناح ---------- */
+function findStand(code){for(const h of [1,2,3,4,5,6]){if(HALLS.stands[h]&&HALLS.stands[h][code])return h}return 0}
+function nextStop(h,code){
+  const here=standCenter(h,code),o=tourOrdered().filter(p=>!(p.hall===h&&p.stand===code)).map(p=>({p}));
+  if(!o.length||!here)return null;
+  const same=o.filter(t=>t.p.hall===h);
+  if(same.length){
+    let best=null,bd=1e18;same.forEach(t=>{const c=standCenter(h,t.p.stand);if(!c)return;const d=Math.abs(c[0]-here[0])+Math.abs(c[1]-here[1]);if(d<bd){bd=d;best=t}});
+    if(best)return {t:best,txt:legTxt(h,here,standCenter(h,best.p.stand))};
+  }
+  const t=o[0],d=nearestDoor(h,here);
+  return {t,txt:`المحطة الجاية في <b>قاعة ${t.p.hall}</b>. اخرج من ${doorTxt(d)} واتبع اليافطات.`};
+}
+function renderHere(code,h,out){
+  out.textContent='';
+  const ps=standPubs(h,code),box=document.createElement('div');
+  const hd=document.createElement('div');hd.className='sec';hd.textContent=`📍 جناح ${code} · قاعة ${h}`;
+  const nm=document.createElement('p');nm.className='sm';nm.textContent=ps.length?ps.map(p=>p.name).join('، '):'مفيش دار مسجلة على الجناح ده';
+  box.append(hd,nm);
+  const ns=nextStop(h,code);
+  if(ns){const n=document.createElement('div');n.className='tn-dir';n.innerHTML=`🧭 المحطة الجاية في جولتك: <b>${esc(ns.t.p.name)}</b> (قاعة ${ns.t.p.hall} · جناح <bdi dir="ltr">${esc(ns.t.p.stand)}</bdi>)<br>${ns.txt}`;box.append(n);
+    const g=btn('📍 وريني المحطة الجاية','',()=>go(`hall-${ns.t.p.hall}-${ns.t.p.stand}`));g.setAttribute('data-go','');g.dataset.go=`hall-${ns.t.p.hall}-${ns.t.p.stand}`;g.onclick=null;box.append(g)}
+  else if(tour.length===0){const p=document.createElement('p');p.className='sm';p.textContent='ضيف دور لجولتك وهقولك المحطة الجاية من مكانك.';box.append(p)}
+  const wrap=document.createElement('div');wrap.innerHTML=nearbyHTML(h,code);box.append(wrap);
+  // كتب قايمتك عند الدور اللي حواليك
+  const ww=document.createElement('div');box.append(ww);
+  if(wish.length)ensureBooks().then(()=>{
+    const c=standCenter(h,code),k=mPerPx(h),res=[];
+    for(const w of wish){const g=GROUPS.get(w.k);if(!g)continue;
+      fairPubs(g).filter(p=>p.hall===h).forEach(p=>{const d=standCenter(h,p.stand);if(d&&c)res.push({w,p,m:Math.hypot(d[0]-c[0],d[1]-c[1])*k})})}
+    res.sort((a,b)=>a.m-b.m);
+    if(!res.length)return;
+    const s=document.createElement('div');s.className='sec';s.style.marginTop='12px';s.textContent='📒 من قايمتك وقريب منك';ww.append(s);
+    res.slice(0,5).forEach(({w,p,m})=>{const r=document.createElement('div');r.className='row';
+      r.innerHTML=`<div class="grow"><b>${esc(w.t)}</b><span class="sm">${esc(shortName(p.name))} · جناح <bdi dir="ltr">${esc(p.stand)}</bdi> · حوالي ${nf(Math.max(5,Math.round(m/5)*5))} متر</span></div><button class="ic" data-go="hall-${h}-${esc(p.stand)}">📍</button>`;ww.append(r)});
+  });
+  const sh=btn('📤 شارك مكاني (صورة + رابط)','g',()=>shareSpot(h,code));sh.style.marginTop='10px';box.append(sh);
+  out.append(box);
+}
+function openHere(){
+  const d=dlg('d-here','📍 أنا واقف عند جناح…'),b=tb(d);b.textContent='';
+  const i=inp('text','اكتب رقم الجناح اللي واقف عنده، مثال: B12',{value:store.get('here','')||''});i.setAttribute('dir','ltr');i.setAttribute('autocapitalize','characters');i.setAttribute('aria-label','رقم الجناح');
+  const out=document.createElement('div'),err=document.createElement('p');err.className='sm';err.setAttribute('role','alert');
+  const go1=()=>{const code=normCode(i.value),h=/^[A-Z]\d{1,3}$/.test(code)?findStand(code):0;
+    if(!h){err.textContent='مفيش جناح بالرقم ده. الرقم بيبقى حرف ورقم زي A12 أو B105.';out.textContent='';return}
+    err.textContent='';store.set('here',code);renderHere(code,h,out)};
+  i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go1()}});
+  b.append(field('رقم الجناح',i),btn('وريني اللي حواليا','ok',go1),err,out);
+  open(d);if(i.value)go1();
+}
+
+/* ---------- ٢) مقارنة سعر الجناح بالأونلاين ---------- */
+function openPriceCheck(){
+  const d=dlg('d-pc','💸 قارن سعر الجناح بالأونلاين'),b=tb(d);b.textContent='';
+  const t=inp('search','اسم الكتاب (أو جزء منه)'),p=inp('number','السعر على الجناح بالجنيه',{inputMode:'decimal',min:'0'});
+  t.setAttribute('aria-label','اسم الكتاب');p.setAttribute('aria-label','السعر اللي على الجناح');
+  const out=document.createElement('div'),msg=document.createElement('p');msg.className='sm';msg.setAttribute('role','status');
+  let pick=null;
+  const verdict=g=>{
+    const price=parseFloat(String(p.value).replace(',','.'));
+    if(!(price>0)){return '<p class="sm">اكتب السعر اللي على الجناح عشان أقارنه.</p>'}
+    const bst=best(g),o=bst.p,diff=(price-o)/o*100,sName=esc(storeOf(bst.s).name);
+    let cls,txt;
+    if(diff<=-5){cls='🟢';txt=`سعر الجناح <b>أرخص</b> من أرخص سعر أونلاين (${nf(Math.round(o))} ج.م في ${sName}) بحوالي ${nf(Math.round(-diff))}٪`}
+    else if(diff<5){cls='🟡';txt=`سعر الجناح <b>تقريبًا زي</b> الأونلاين (${nf(Math.round(o))} ج.م في ${sName})`}
+    else{cls='🔴';txt=`سعر الجناح <b>أغلى</b> بحوالي ${nf(Math.round(diff))}٪ (${nf(Math.round(price-o))} ج.م) من أرخص سعر أونلاين: ${nf(Math.round(o))} ج.م في ${sName}`}
+    return `<div class="pwarn" style="border-color:var(--acc)">${cls} ${txt}.<br><span class="sm">الأونلاين غالبًا فيه مصاريف شحن، والأسعار بتتحدّث كل ساعة تقريبًا، فاتأكد قبل ما تقرر.</span></div>`;
+  };
+  const show=g=>{pick=g;out.innerHTML=`<h4 style="margin:8px 0 2px">${esc(g[0].t)}</h4>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}${verdict(g)}`+
+    [...g].filter(x=>x.st!==false).sort((a,b)=>a.p-b.p).slice(0,3).map(x=>offerRow(x,false)).join('')};
+  const run=()=>{
+    out.textContent='';pick=null;const q=norm(t.value);
+    if(q.length<2){msg.textContent='اكتب اسم الكتاب الأول.';return}
+    msg.textContent='بدوّر…';
+    ensureBooks().then(()=>{
+      const ks=q.split(' ').filter(Boolean),seen=new Map();
+      BOOKS.forEach(x=>{if(ks.every(k=>x._n.includes(k))&&!seen.has(x._k))seen.set(x._k,GROUPS.get(x._k))});
+      const gs=[...seen.values()].slice(0,6);
+      if(!gs.length){msg.textContent='ملقيتش الكتاب ده في الأسعار. جرّب كلمة تانية من اسمه.';return}
+      msg.textContent=gs.length>1?'لقيت أكتر من كتاب، اختار الصح:':'';
+      if(gs.length===1){show(gs[0]);return}
+      gs.forEach(g=>{const c=btn(`${g[0].t}${g[0].a?' · '+g[0].a:''}`,'g',()=>{msg.textContent='';show(g)});c.style.cssText='display:block;width:100%;margin:4px 0;text-align:start';out.append(c)});
+    });
+  };
+  p.addEventListener('input',()=>{if(pick)show(pick)});
+  t.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();run()}});
+  b.append(field('الكتاب',t),field('سعره على الجناح (ج.م)',p),btn('قارن','ok',run),msg,out);
+  open(d);
+}
+
+/* ---------- ٣) مشاركة المكان كصورة ---------- */
+function spotCanvas(h,code){
+  const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const css=getComputedStyle(document.documentElement),col=n=>css.getPropertyValue(n).trim()||'#000';
+  x.fillStyle='#ffffff';x.fillRect(0,0,W,H);
+  const hc=HC[h]||'#0d7a8c';x.fillStyle=hc;x.fillRect(0,0,W,230);
+  x.direction='rtl';x.textAlign='center';x.fillStyle='#fff';
+  x.font='800 76px Cairo,Tahoma,sans-serif';x.fillText('قابلني هنا 📍',W/2,105);
+  x.font='700 46px Cairo,Tahoma,sans-serif';x.fillText(`جناح ${code} · قاعة ${h}`,W/2,180);
+  const [vx,vy,vw,vh]=HALLS.vb[h],pad=50,aw=W-2*pad,ah=800,s=Math.min(aw/vw,ah/vh),ox=pad+(aw-vw*s)/2-vx*s,oy=290+(ah-vh*s)/2-vy*s;
+  const P=pt=>[ox+pt[0]*s,oy+pt[1]*s];
+  x.fillStyle='#f4f1e8';x.fillRect(pad,280,aw,ah+20);
+  x.lineWidth=1.5;
+  for(const k in HALLS.stands[h]){
+    const sel=k===code;x.fillStyle=sel?'#e2552d':'#d9d5c8';x.strokeStyle=sel?'#7a1f08':'#a8a393';x.lineWidth=sel?4:1.2;
+    HALLS.stands[h][k].forEach(poly=>{x.beginPath();poly.forEach((pt,i)=>{const [a,b]=P(pt);i?x.lineTo(a,b):x.moveTo(a,b)});x.closePath();x.fill();x.stroke()});
+  }
+  ((HALLS.doors||{})[h]||[]).forEach(dr=>{const [a,b]=P([dr.x,dr.y]);x.fillStyle='#2f8a4a';x.beginPath();x.arc(a,b,9,0,7);x.fill()});
+  const ct=standCenter(h,code);
+  if(ct){const [a,b]=P(ct);x.strokeStyle='#e2552d';x.lineWidth=7;x.beginPath();x.arc(a,b,46,0,7);x.stroke();x.lineWidth=3;x.beginPath();x.arc(a,b,70,0,7);x.stroke()}
+  const ps=standPubs(h,code).map(p=>p.name);
+  x.fillStyle='#1f2a2e';x.font='800 50px Cairo,Tahoma,sans-serif';
+  const line=(ps.join('، ')||'جناح '+code);let ln=line;while(x.measureText(ln).width>W-100&&ln.length>8)ln=ln.slice(0,-2);if(ln!==line)ln+='…';
+  x.fillText(ln,W/2,1180);
+  x.fillStyle='#5d6a6f';x.font='600 34px Cairo,Tahoma,sans-serif';x.fillText('دليل معرض القاهرة الدولي للكتاب 2027 · cairobookfair27.github.io',W/2,1270);
+  return c;
+}
+async function shareSpot(h,code){
+  const url=location.origin+location.pathname+`#hall-${h}-${code}`,text=`قابلني عند جناح ${code} في قاعة ${h} 📍`;
+  let c;try{c=spotCanvas(h,code)}catch(_){toast('مقدرتش أعمل الصورة');return}
+  const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+  if(blob){
+    const file=new File([blob],`جناح-${code}.png`,{type:'image/png'});
+    try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:text+'\n'+url});return}}catch(e){if(e&&e.name==='AbortError')return}
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`جناح-${code}.png`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  }
+  try{await navigator.clipboard.writeText(text+'\n'+url);toast('اتحفظت الصورة واتنسخ الرابط ✓')}catch(_){toast('اتحفظت الصورة ✓')}
+}
+// زرار «شارك المكان» في ورقة تفاصيل الجناح
+const sheetObs=new MutationObserver(()=>{
+  const sc=$('sheetc');if(!sc||sc.querySelector('#spot-share')||!sc.firstElementChild||typeof selCode==='undefined'||!selCode)return;
+  const m=sc.querySelector('h3 bdi');const code=m&&normCode(m.textContent);if(!code||!/^[A-Z]\d{1,3}$/.test(code))return;
+  const h=findStand(code);if(!h)return;
+  const b=btn('📤 شارك المكان','g',()=>shareSpot(h,code));b.id='spot-share';b.style.margin='8px 0';sc.appendChild(b);
+});
+sheetObs.observe($('sheetc'),{childList:true});
+
+/* ---------- ٤) ركنة العربية ---------- */
+function openParking(){
+  const d=dlg('d-park','🚗 ركنتي'),b=tb(d);let cur=store.get('park',null);
+  const paint=()=>{
+    b.textContent='';
+    const note=inp('text','مثال: بوابة 3، جنب عمود 14',{value:cur&&cur.note||''});note.setAttribute('aria-label','ملاحظة عن مكان الركنة');
+    const info=document.createElement('p');info.className='sm';info.textContent='المعلومات دي بتتحفظ على موبايلك بس، ومابتتبعتش لأي حد.';
+    const save=()=>{cur=Object.assign({},cur||{},{note:note.value.slice(0,120),at:Date.now()});store.set('park',cur)};
+    const gps=btn('📍 سجّل موقعي الحالي','g',()=>{
+      if(!navigator.geolocation){toast('الجهاز مش بيدعم تحديد الموقع');return}
+      gps.textContent='بحدد موقعك…';
+      navigator.geolocation.getCurrentPosition(pos=>{cur=Object.assign({},cur||{},{lat:+pos.coords.latitude.toFixed(6),lng:+pos.coords.longitude.toFixed(6),note:note.value.slice(0,120),at:Date.now()});store.set('park',cur);paint();toast('اتسجّل مكان الركنة ✓')},
+        ()=>{gps.textContent='📍 سجّل موقعي الحالي';toast('مقدرتش أحدد موقعك. اسمح للموقع بالوصول للموقع من إعدادات المتصفح')},{enableHighAccuracy:true,timeout:15000});
+    });
+    const ph=document.createElement('input');ph.type='file';ph.accept='image/*';ph.setAttribute('capture','environment');ph.hidden=true;
+    ph.onchange=()=>{const f=ph.files&&ph.files[0];if(!f)return;const im=new Image();im.onload=()=>{
+      const k=Math.min(1,720/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+      try{cur=Object.assign({},cur||{},{photo:c.toDataURL('image/jpeg',.6),note:note.value.slice(0,120),at:Date.now()});store.set('park',cur);paint()}catch(_){toast('الصورة كبيرة، جرّب تاني')}URL.revokeObjectURL(im.src)};im.src=URL.createObjectURL(f)};
+    const pb=btn('📷 صوّر المكان','g',()=>ph.click());
+    note.addEventListener('change',()=>{if(note.value||cur){save();toast('اتحفظت الملاحظة ✓')}});
+    b.append(field('ملاحظة',note),info,gps,pb,ph);
+    gps.style.margin=pb.style.margin='6px 6px 0 0';
+    if(cur&&(cur.lat!=null||cur.photo||cur.note)){
+      const s=document.createElement('div');s.className='tn-dir';s.style.marginTop='10px';
+      s.append(document.createTextNode('🅿️ '+(cur.note||'ركنتك')+(cur.at?' · '+new Date(cur.at).toLocaleString('ar-EG',{weekday:'short',hour:'numeric',minute:'2-digit'}):'')));
+      if(cur.photo&&/^data:image\/jpeg;base64,/.test(cur.photo)){const im=document.createElement('img');im.src=cur.photo;im.alt='صورة مكان الركنة';im.style.cssText='display:block;max-width:100%;border-radius:10px;margin-top:8px';s.append(im)}
+      b.append(s);
+      if(cur.lat!=null){const m=btn('🗺️ وصّلني للعربية على الخريطة','ok');m.setAttribute('data-leave',`https://www.google.com/maps/dir/?api=1&destination=${cur.lat},${cur.lng}&travelmode=walking`);m.style.marginTop='8px';b.append(m)}
+      const del=btn('مسح','g',()=>{if(confirm('تمسح معلومات الركنة؟')){cur=null;store.set('park',null);paint()}});del.style.marginTop='8px';b.append(del);
+    }
+  };
+  paint();open(d);
+}
+
+/* ---------- ٥) تصدير فعالياتي للتقويم (.ics) ---------- */
+function icsEsc(s){return String(s||'').replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/[,;]/g,m=>'\\'+m)}
+function exportEvents(){
+  const evs=(EVENTS&&EVENTS.events||[]).filter(x=>myEv.includes(x.id));
+  if(!evs.length){toast('احفظ فعالية الأول بـ«☆ احفظ»');return}
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//cibf27//ar','CALSCALE:GREGORIAN'];
+  evs.forEach(x=>{
+    const day=String(x.day||'').replace(/-/g,''),tm=String(x.time||'').match(/(\d{1,2}):(\d{2})(?:\s*[-–—]\s*(\d{1,2}):(\d{2}))?/);
+    if(!/^\d{8}$/.test(day))return;
+    const p2=n=>String(n).padStart(2,'0');
+    L.push('BEGIN:VEVENT',`UID:${icsEsc(x.id)}@cairobookfair27.github.io`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z`);
+    if(tm){L.push(`DTSTART:${day}T${p2(tm[1])}${tm[2]}00`);const eh=tm[3]!=null?tm[3]:String(+tm[1]+1),em=tm[3]!=null?tm[4]:tm[2];L.push(`DTEND:${day}T${p2(eh)}${em}00`)}
+    else{L.push(`DTSTART;VALUE=DATE:${day}`)}
+    L.push(`SUMMARY:${icsEsc(x.title)}`);if(x.place)L.push(`LOCATION:${icsEsc(x.place)}`);if(x.people)L.push(`DESCRIPTION:${icsEsc(x.people)}`);
+    L.push('BEGIN:VALARM','TRIGGER:-PT15M','ACTION:DISPLAY','DESCRIPTION:فعالية في معرض الكتاب','END:VALARM','END:VEVENT');
+  });
+  L.push('END:VCALENDAR');
+  const blob=new Blob([L.join('\r\n')],{type:'text/calendar'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='فعالياتي-معرض-الكتاب.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+(function(){
+  const l=$('ev-list');if(!l)return;
+  const b=btn('📅 ضيف فعالياتي للتقويم','g',exportEvents);b.id='ev-ics';b.style.margin='8px 0';b.hidden=true;l.parentNode.insertBefore(b,l);
+  const upd=()=>{b.hidden=!(typeof myEv!=='undefined'&&myEv.length&&EVENTS&&(EVENTS.events||[]).length)};
+  new MutationObserver(upd).observe(l,{childList:true});
+})();
+
+/* ---------- ٦) كتب مشابهة لقايمتك (نفس المؤلف) ---------- */
+window.renderSimilar=function(){
+  let el=$('mb-sim');const list=$('mb-list');if(!list)return;
+  if(!el){el=document.createElement('div');el.id='mb-sim';list.parentNode.insertBefore(el,list.nextSibling)}
+  el.textContent='';if(!wish.length||!booksReady)return;
+  const have=new Set(wish.map(w=>w.k)),auth=new Set();
+  wish.forEach(w=>{const g=GROUPS.get(w.k);if(g&&g[0].a)auth.add(norm(g[0].a))});
+  if(!auth.size)return;
+  const out=[];
+  for(const [k,g] of GROUPS){if(have.has(k)||!g[0].a||!auth.has(norm(g[0].a)))continue;if(g.some(x=>x.st!==false))out.push(g);if(out.length>=40)break}
+  if(!out.length)return;
+  out.sort((a,b)=>best(a).p-best(b).p);
+  const h=document.createElement('div');h.className='sec';h.style.marginTop='14px';h.textContent='✨ ممكن يعجبك (نفس مؤلفي قايمتك)';el.append(h);
+  out.slice(0,6).forEach(g=>{const r=document.createElement('div');r.className='row';
+    r.innerHTML=`<div class="grow"><b>${esc(g[0].t)}</b><span class="sm">${esc(g[0].a)} · من ${nf(Math.round(best(g).p))} ج.م</span></div>${wishBtn(g[0]._k,g[0].t,false)}`;el.append(r)});
+};
+
+const _rw=renderWish;
+renderWish=function(){_rw.apply(this,arguments);try{window.renderSimilar()}catch(_){}};
+/* ---------- أزرار سريعة في الرئيسية ---------- */
+(function(){
+  const r=$('resume');if(!r)return;
+  const q=document.createElement('div');q.id='quick';q.className='qa';
+  [['📍','أنا واقف عند جناح',openHere],['💸','قارن سعر الجناح',openPriceCheck],['🚗','ركنتي',openParking]].forEach(([i,t,f])=>{
+    const b=document.createElement('button');b.type='button';b.className='qbtn';const a=document.createElement('span');a.className='qi';a.textContent=i;const s=document.createElement('span');s.textContent=t;b.append(a,s);b.onclick=f;q.append(b)});
+  r.parentNode.insertBefore(q,r);
+})();
+window.openHere=openHere;window.openPriceCheck=openPriceCheck;window.shareSpot=shareSpot;
+})();
