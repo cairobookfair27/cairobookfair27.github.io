@@ -107,6 +107,7 @@ def cur_of(text):
 
 def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img="", cur=None):
     if not title or price is None or not url: return None
+    if stock is False: return None          # مبنسحبش غير الكتب المتوفرة في المخزون
     price = float(price)
     old = float(old) if old and float(old) > price else None
     return {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),

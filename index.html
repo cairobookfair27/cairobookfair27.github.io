@@ -374,7 +374,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div id="pres"></div>
   <div id="pwish"></div>
   <div class="sec">📚 تصفّح الكتب</div>
-  <div class="filt" id="pfilt"><select id="psort" aria-label="ترتيب"><option value="disc">أكبر خصم</option><option value="low">الأرخص</option><option value="high">الأغلى</option><option value="az">أبجدي</option></select><label>لحد <input id="pmax" type="number" min="0" step="10" placeholder="أي سعر" inputmode="numeric"> ج.م</label><label><input id="pstock" type="checkbox" checked> المتوفر بس</label><label><input id="poffer" type="checkbox"> عليه خصم بس</label></div>
+  <div class="filt" id="pfilt"><select id="psort" aria-label="ترتيب"><option value="disc">أكبر خصم</option><option value="low">الأرخص</option><option value="high">الأغلى</option><option value="az">أبجدي</option></select><label>لحد <input id="pmax" type="number" min="0" step="10" placeholder="أي سعر" inputmode="numeric"> ج.م</label><label><input id="poffer" type="checkbox"> عليه خصم بس</label></div>
   <div id="poffers"></div>
   <div class="datainfo" id="pinfo"></div>
 </section>
@@ -432,7 +432,7 @@ function setBooks(d,persist){
   const fairNames=new Set(PUBS.filter(x=>!x.zone).map(x=>x.name));
   STORES=(d.stores||STORES).filter(st=>(st.publishers||[]).some(n=>fairNames.has(n)));
   const okStore=new Set(STORES.map(st=>st.id));
-  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)); GEN=d.generated||null;
+  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)&&x.st!==false);   // الكتب الغير متوفرة مبتظهرش خالص GEN=d.generated||null;
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
 }
@@ -849,10 +849,10 @@ document.addEventListener('click',e=>{
 });
 let browseN=30;
 function renderBrowse(){
-  const sort=$('psort').value,max=+$('pmax').value||0,stock=$('pstock').checked,onlyOff=$('poffer').checked;
+  const sort=$('psort').value,max=+$('pmax').value||0,onlyOff=$('poffer').checked;
   let gs=[];
   for(const g0 of GROUPS.values()){
-    const g=g0.filter(b=>storeOn.has(b.s)&&(!stock||b.st!==false)); if(!g.length)continue;
+    const g=g0.filter(b=>storeOn.has(b.s)); if(!g.length)continue;
     const b=best(g); if(max&&(!egp(b)||b.p>max))continue; const d=Math.max(...g.map(disc)); if(onlyOff&&!d)continue;
     gs.push({g,p:b.p,d,t:g[0].t,e:egp(b)});
   }
@@ -884,7 +884,7 @@ function searchBooks(q){
     `<div class="qlinks">${links}</div>`;
 }
 $('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').value)});
-['psort','pmax','pstock','poffer'].forEach(id=>$(id).addEventListener(id==='pmax'?'input':'change',()=>{browseN=30;renderBrowse()}));
+['psort','pmax','poffer'].forEach(id=>$(id).addEventListener(id==='pmax'?'input':'change',()=>{browseN=30;renderBrowse()}));
 
 /* safe link */
 document.addEventListener('click',e=>{
