@@ -392,7 +392,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off" aria-label="اسم الكتاب أو المؤلف"><button class="btn g" type="button" id="mic-pq" aria-label="ابحث بالصوت">🎤</button><button class="btn" type="submit">بحث</button></form>
   <div id="pres"></div>
   <div class="sec">📚 تصفّح الكتب</div>
-  <p class="sm" style="margin:0 0 6px">اختار المجال أو الدار اللي يهمّك، وبعدين دوس «اعرض الكتب» وهتظهر لك الكتب الموجودة على الموقع الرسمي للدار أو المكتبة بأسعارها.</p>
+  <p class="sm" style="margin:0 0 6px">اختار الدار وهتظهر كتبها فوراً. أو اختار المجال (أو أكتر) ودوس «اعرض الكتب»، وهتظهر لك الكتب الموجودة على الموقع الرسمي للدار أو المكتبة بأسعارها.</p>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🧭 المجالات</div>
   <div class="stores" id="pfields"></div>
   <p class="sm" style="margin:2px 0 8px">المجال بيتحدد حسب نشاط الدار صاحبة المتجر، مش كل كتاب لوحده.</p>
@@ -942,10 +942,14 @@ function renderPrices(){
   if($('pq').value) searchBooks($('pq').value);
 }
 $('pgo').onclick=()=>{shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
-$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);$('pstq').value='';renderChips();markStale()});
+$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);if(storeSel)fieldSel.clear();recomputeOn();$('pstq').value='';renderChips();
+  if(storeSel){shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})}   // اختيار الدار بيعرض كتبها فوراً
+  else if(fieldSel.size){markStale()}
+  else{shown=false;$('pstale').hidden=true;$('poffers').innerHTML=''}});
 $('pstq').addEventListener('input',()=>renderChips());
 $('phalls').addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(!b)return;priceHall=+b.dataset.ph;store.set('priceHall',priceHall);setStoreSel(null);renderChips();markStale()});
-$('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;fieldSel.has(t)?fieldSel.delete(t):fieldSel.add(t);recomputeOn();renderChips();markStale()});
+$('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;if(storeSel){setStoreSel(null);$('poffers').innerHTML='';shown=false}
+  fieldSel.has(t)?fieldSel.delete(t):fieldSel.add(t);recomputeOn();renderChips();markStale()});
 function searchBooks(q){
   const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
   if(!ks.length){out.innerHTML='';return}
