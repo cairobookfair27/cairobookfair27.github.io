@@ -346,6 +346,22 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .hbtn{flex:none;min-width:44px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.22);color:#fff;font-size:20px;cursor:pointer;padding:0 6px}
 .hbtn.rec,.btn.rec{background:#d32f2f!important;color:#fff!important;animation:rec 1s infinite}
 @keyframes rec{50%{opacity:.55}}
+/* ---- لوحة الاستماع بالصوت ---- */
+#vbox{position:fixed;inset-inline:0;bottom:0;z-index:300;display:none;padding:12px;pointer-events:none}
+#vbox.on{display:block}
+#vbox .vin{pointer-events:auto;max-width:560px;margin:0 auto;background:var(--card);color:var(--ink);border:2px solid var(--acc);border-radius:20px;padding:16px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+#vbox .vst{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
+#vbox .vdot{flex:none;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+#vbox.hear .vdot{background:#d32f2f;animation:vpulse 1.1s infinite}
+#vbox.work .vdot{background:var(--ok)}
+@keyframes vpulse{0%{box-shadow:0 0 0 0 rgba(211,47,47,.55)}100%{box-shadow:0 0 0 18px rgba(211,47,47,0)}}
+#vbox .vtx{min-height:56px;margin:12px 0;padding:10px 12px;border-radius:12px;background:var(--acc2);font-size:20px;line-height:1.7;word-break:break-word}
+#vbox .vtx:empty::before{content:'الكلام اللي بتقوله هيظهر هنا…';color:var(--mute);font-size:16px}
+#vbox .vtx mark{background:#ffe066;color:#000;border-radius:6px;padding:0 4px}
+#vbox .vtx .vi{opacity:.75}
+#vbox .vbt{display:flex;gap:8px}
+#vbox .vbt .btn{flex:1;min-height:48px;font-size:17px}
+@media (prefers-reduced-motion:reduce){#vbox.hear .vdot{animation:none}}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .top :focus-visible{outline-color:#fff}
 [tabindex="-1"]:focus{outline:none}
@@ -414,6 +430,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 </nav>
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="vbox" role="dialog" aria-label="الاستماع بالصوت"><div class="vin"><div class="vst"><span class="vdot" id="vdot">🎤</span><span id="vst" role="status" aria-live="polite">بسمعك… اتكلم</span></div><div class="vtx" id="vtx" aria-live="polite"></div><div class="vbt"><button class="btn" type="button" id="v-go">✔ خلصت كلام، ابحث</button><button class="btn g" type="button" id="v-x">✕ إلغاء</button></div></div></div>
 <dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، قائمتي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
 
@@ -1046,15 +1063,66 @@ document.addEventListener('click',e=>{
 const mics=[$('mic-top'),$('mic-pq')];
 if(!SR) mics.forEach(m=>m.title='التعرف على الصوت مش متاح في المتصفح ده (جرّب Chrome)');
 function rec(on){mics.forEach(m=>m.classList.toggle('rec',on))}
+/* لوحة الاستماع: بتقول «بسمعك»، وبتظهر الكلام وهو بيتقال، وبتبدأ البحث لما تسكت أو تدوس «خلصت» */
+const vb=$('vbox'),vtx=$('vtx'),vst=$('vst'),vgo=$('v-go'),vx=$('v-x');
+let cur=null;
+function vshow(mode,msg){vb.classList.add('on');vb.classList.remove('hear','work');if(mode)vb.classList.add(mode);vst.textContent=msg}
+function vhide(){vb.classList.remove('on','hear','work');vtx.textContent=''}
+function vtext(fin,itm){
+  vtx.textContent='';
+  if(fin){const m=document.createElement('mark');m.textContent=fin;vtx.appendChild(m)}
+  if(itm){const s=document.createElement('span');s.className='vi';s.textContent=(fin?' ':'')+itm;vtx.appendChild(s)}
+}
+vx.onclick=()=>{if(cur)cur.cancel();else vhide()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&vb.classList.contains('on'))vx.onclick()});
 function listen(cb){
   if(!SR){toast('المتصفح ده مش بيدعم التعرف على الصوت. جرّب Chrome');return}
+  if(cur)cur.cancel();
+  let fin='',itm='',done=false,started=false,heard=false,r=null,tSil=0,tMax=0,tStart=0,tEnd=0;
+  const clear=()=>{clearTimeout(tSil);clearTimeout(tMax);clearTimeout(tStart);clearTimeout(tEnd);rec(false);cur=null};
+  function retryUI(msg){
+    vshow('',msg);vtx.textContent='';vgo.textContent='🎤 جرّب تاني';vgo.onclick=()=>listen(cb);
+  }
+  function fail(msg){if(done)return;done=true;clear();retryUI(msg);speak(msg)}
+  function finish(){
+    if(done)return;done=true;
+    const txt=(fin+' '+itm).trim().replace(/\s+/g,' ');clear();
+    if(!txt){const m='ماسمعتش حاجة، جرّب تاني';retryUI(m);speak(m);return}
+    vtext(txt,'');vshow('work','بدوّر على: «'+txt+'»');haptic(25);
+    try{cb(txt)}finally{setTimeout(vhide,1200)}
+  }
+  function stop(){
+    if(done)return;
+    vst.textContent='ثانية… بجهّز كلامك';clearTimeout(tSil);clearTimeout(tMax);
+    try{r.stop()}catch(_){finish();return}
+    tEnd=setTimeout(finish,1500);   // لو المتصفح ماقفلش لوحده
+  }
+  const armSil=()=>{clearTimeout(tSil);tSil=setTimeout(stop,1700)};   // سكتّ؟ يبدأ البحث
+  function begin(){
+    if(done||started)return;started=true;
+    try{r.start()}catch(_){fail('التعرف على الصوت مش شغال دلوقتي')}
+  }
+  r=new SR();r.lang='ar-EG';r.interimResults=true;r.continuous=false;r.maxAlternatives=1;
+  r.onstart=()=>{vshow('hear','بسمعك… اتكلم');rec(true);haptic(25);tMax=setTimeout(()=>{if(!heard)stop()},9000)};
+  r.onresult=e=>{
+    heard=true;fin='';itm='';
+    for(let i=0;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=(fin?' ':'')+t.trim();else itm+=(itm?' ':'')+t.trim()}
+    vtext(fin,itm);vst.textContent='سامعك… كمّل، ولما تخلص اسكت أو دوس «خلصت»';armSil();
+  };
+  r.onerror=e=>{
+    if(done||e.error==='aborted')return;
+    const m=e.error==='not-allowed'||e.error==='service-not-allowed'?'اسمح للموقع باستخدام الميكروفون من إعدادات المتصفح':e.error==='no-speech'?'ماسمعتش حاجة، جرّب تاني':e.error==='network'?'مفيش نت، التعرف على الصوت محتاج إنترنت':'التعرف على الصوت مش شغال دلوقتي';
+    fail(m);
+  };
+  r.onend=()=>{if(!done)finish()};
+  cur={stop,cancel:()=>{if(done){clear();vhide();return}done=true;clear();try{r.abort()}catch(_){}vhide()}};
+  vgo.textContent='✔ خلصت كلام، ابحث';vgo.onclick=()=>{if(heard||fin||itm)stop();else vst.textContent='لسه ماسمعتش حاجة… اتكلم'};
+  vtx.textContent='';vshow('','بسمعك… اتكلم');haptic(25);
+  // بنقول «بسمعك» بصوت عالي الأول، وبعدين نفتح الميكروفون عشان صوت الجهاز مايدخلش في التسجيل
   try{SS&&SS.cancel()}catch(_){}
-  const r=new SR();r.lang='ar-EG';r.interimResults=false;r.maxAlternatives=1;
-  rec(true);haptic(25);toast('بسمعك… اتكلم');
-  r.onresult=e=>cb(e.results[0][0].transcript);
-  r.onerror=e=>{rec(false);const m=e.error==='not-allowed'||e.error==='service-not-allowed'?'اسمح للموقع باستخدام الميكروفون من إعدادات المتصفح':e.error==='no-speech'?'ماسمعتش حاجة، جرّب تاني':'التعرف على الصوت مش شغال دلوقتي';toast(m);speak(m)};
-  r.onend=()=>rec(false);
-  try{r.start()}catch(_){rec(false)}
+  if(SS){
+    try{const u=new SpeechSynthesisUtterance('بسمعك، اتكلم');u.lang='ar-EG';if(voice)u.voice=voice;u.rate=1;u.onend=u.onerror=()=>setTimeout(begin,120);SS.speak(u);tStart=setTimeout(begin,2200)}catch(_){begin()}
+  }else begin();
 }
 const NUMS={واحد:1,اول:1,اتنين:2,اثنين:2,تاني:2,ثاني:2,ثلاثه:3,تلاته:3,تالت:3,ثالث:3,اربعه:4,ربعه:4,رابع:4,خمسه:5,خامس:5,سته:6,ستا:6,سادس:6};
 function say(m){toast(m);speak(m)}
