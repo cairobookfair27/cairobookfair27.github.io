@@ -1,17 +1,11 @@
 [
  {
   "id": "shorouk",
-  "name": "دار الشروق",
+  "name": "مكتبات الشروق",
   "base": "https://www.shoroukbookstores.com",
   "publishers": [
    "دار الشروق للنشر",
    "الشروق للمكتبات"
-  ],
-  "start": [
-   "https://www.shoroukbookstores.com/offers",
-   "https://www.shoroukbookstores.com/books/arabic/literature-fiction",
-   "https://www.shoroukbookstores.com/books/english/fiction-literature",
-   "https://www.shoroukbookstores.com/books/kids"
   ],
   "shop": true
  },
