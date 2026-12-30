@@ -341,7 +341,8 @@ document.addEventListener('click',e=>{
 });
 // ترتيب الجولة: القاعات بالترتيب، وجوه كل قاعة نبدأ من المدخل (تحت الخريطة) ونروح للأقرب فالأقرب
 function standCenter(h,code){const S=HALLS.stands[h][code];return S?centroid(S):null}
-function tourOrdered(){
+function tourOrdered(){return typeof planOrder==='function'?planOrder():tourOrderedBasic()}   // الترتيب الذكي في js/planner.js
+function tourOrderedBasic(){
   const ps=tour.map(id=>BYID[id]).filter(Boolean),out=[];
   for(const h of [...new Set(ps.map(p=>p.hall))].sort((a,b)=>a-b)){
     let left=ps.filter(p=>p.hall===h),[vx,vy,vw,vh]=HALLS.vb[h],cur=[vx+vw/2,vy+vh];
@@ -383,10 +384,11 @@ function renderTour(){
     let html='',lastH=0;
     for(const {p,i} of ord){
       if(p.hall!==lastH){if(lastH)html+='</ol>';html+=`<div class="hallhdr"><i style="background:${HC[p.hall]}"></i>قاعة ${p.hall}</div><ol class="tl">`;lastH=p.hall}
-      html+=`<li><span class="num">${i}</span><div class="grow"><b>${esc(p.name)}</b><div class="hl">جناح ${p.stand}${p.area?" · "+p.area+" م²":""}</div></div><button class="ic" data-go="hall-${p.hall}-${p.stand}">📍</button><button class="ic" data-add="${p.id}" aria-label="شيل">✕</button></li>`;
+      html+=`<li><span class="num">${i}</span><div class="grow"><b>${esc(p.name)}</b><div class="hl">جناح ${p.stand}${p.area?" · "+p.area+" م²":""}</div>${typeof stopInfoHTML==='function'?stopInfoHTML(p):''}</div><button class="ic" data-go="hall-${p.hall}-${p.stand}">📍</button><button class="ic" data-add="${p.id}" aria-label="شيل">✕</button></li>`;
     }
     $('tour-list').innerHTML=html+'</ol>';
   }
+  if(typeof renderPlan==='function')renderPlan();
 }
 $('tour-tags').addEventListener('click',e=>{const b=e.target.closest('[data-int]');if(!b)return;const k=b.dataset.int;interests=interests.includes(k)?interests.filter(x=>x!==k):[...interests,k];store.set('interests',interests);renderTour()});
 $('sugg').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){showAll[b.dataset.more]=!showAll[b.dataset.more];renderTour()}});
