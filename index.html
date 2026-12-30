@@ -473,6 +473,11 @@ const HALLNOTE={1:'دور مصرية كبرى وأكاديمي',2:'دور مصر
 const TAGI={lit:'📖',kids:'🧸',rel:'🕌',acad:'🎓',foreign:'🌍',trans:'🔁',arab:'🏙️',gov:'🏛️'};
 const store={get(k,d){try{const v=localStorage.getItem('cibf27_'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('cibf27_'+k,JSON.stringify(v))}catch(_){}}};
 const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
+// عدد + معدود بالقواعد الصحيحة: 1 مفرد، 2 مثنى، 3–10 جمع، 11–99 تمييز منصوب، 100+ مفرد مجرور
+const WD={book:['كتاب واحد','كتابان','كتب','كتاباً','كتاب'],dar:['دار واحدة','داران','دور','داراً','دار'],stop:['محطة واحدة','محطتان','محطات','محطةً','محطة'],site:['موقع واحد','موقعان','مواقع','موقعاً','موقع'],opt:['خيار آخر','خياران آخران','خيارات أخرى','خياراً آخر','خيار آخر']};
+function cn(n,k){const w=WD[k],f=n.toLocaleString('ar-EG');if(n===0)return 'لا '+(k==='book'?'كتب':k==='dar'?'دور':k==='stop'?'محطات':k==='site'?'مواقع':'خيارات أخرى');
+  if(n===1)return w[0];if(n===2)return w[1];const r=n%100;
+  return f+' '+(r>=3&&r<=10?w[2]:r>=11?w[3]:w[4])}
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),1800)};
 
 let BIDX=null,booksReady=false,booksP=null;
@@ -559,7 +564,7 @@ $('brand').onclick=()=>go('home');
 /* ---------------- home & halls ---------------- */
 function hallBox(h){
   const n=PUBS.filter(p=>p.hall===h).length;
-  return `<button class="hbox" style="background:${HC[h]}" data-go="hall-${h}"><span class="c">${n} دار</span><div class="l">قاعة</div><div class="n">${h}</div><div class="k">${HALLNOTE[h]}</div></button>`;
+  return `<button class="hbox" style="background:${HC[h]}" data-go="hall-${h}"><span class="c">${cn(n,'dar')}</span><div class="l">قاعة</div><div class="n">${h}</div><div class="k">${HALLNOTE[h]}</div></button>`;
 }
 function renderResume(){
   const el=$('resume');if(!el)return;el.textContent='';
@@ -765,7 +770,7 @@ function renderTour(){
   const topAll=PUBS.filter(p=>!p.zone&&!/^منطقة|Kids Area/i.test(p.name)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id).slice(0,6);
   $('sugg').innerHTML=sg.length?sg.map(({t,list})=>{
     const n=showAll[t]?list.length:6;
-    return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(أكبر 6 مساحة من ${list.length} دار${tourHall?' في قاعة '+tourHall:''})</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
+    return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(من ${cn(list.length,'dar')}، الأكبر مساحة أولاً${tourHall?' في قاعة '+tourHall:''})</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
   }).join(''):`<h4>⭐ أكبر 6 دور مساحة ${tourHall?'في قاعة '+tourHall:'في المعرض كله'}</h4><div class="boxes" style="margin-top:4px">${topAll.map(card).join('')}</div><p class="note">اختار مجال أو أكتر من فوق علشان تشوف أكبر الدور فيه.</p>`;
   const ord=tourOrdered(); $('tour-count').textContent=ord.length;
   if(!ord.length) $('tour-list').innerHTML='<div class="empty">جولتك لسه فاضية. ضيف دور من الاقتراحات أو من الخريطة.</div>';
@@ -833,7 +838,7 @@ function renderTourNav(){
   if(stopIdx>=o.length)stopIdx=o.length-1;
   const here=o.filter(t=>t.p.hall===H);
   if(!TOUR_ON){
-    el.innerHTML=`<div class="tn-top"><span>🧭 جولتك فيها ${o.length} محطة${here.length?`، منهم ${here.length} في القاعة دي`:''}</span><button class="tn-go" id="tn-start">${stopIdx?'كمّل الجولة':'ابدأ الجولة'} ◀</button></div>`;
+    el.innerHTML=`<div class="tn-top"><span>🧭 جولتك فيها ${cn(o.length,'stop')}${here.length?`، منها ${here.length.toLocaleString('ar-EG')} في القاعة دي`:''}</span><button class="tn-go" id="tn-start">${stopIdx?'كمّل الجولة':'ابدأ الجولة'} ◀</button></div>`;
     $('tn-start').onclick=()=>goStop(stopIdx);
   }else{
     const t=o[stopIdx];
@@ -874,7 +879,7 @@ function renderPub(p){
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
     if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
-    else h+=`<p class="sm">${bs.length} كتاب · ${offers.length} عليهم خصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش عروض دلوقتي.</p>');
+    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش عروض دلوقتي.</p>');
   }
   h+='</div>';
   $('pub-card').innerHTML=h;
@@ -893,7 +898,7 @@ function renderList(t){
   $('list-tags').innerHTML=`<button class="tag" data-go="list" aria-pressed="${!t}">الكل</button>`+Object.entries(TAGS).map(([k,v])=>`<button class="tag" data-go="tag-${k}" aria-pressed="${t===k}">${TAGI[k]} ${v}</button>`).join('');
   const l=PUBS.filter(p=>!t||p.tags.includes(t)).sort(standSort);
   $('list-boxes').innerHTML=l.map(pbox).join('');
-  $('list-note').textContent=`${l.length} دار. التصنيف تقريبي، معمول من اسم الدار والقاعة.`;
+  $('list-note').textContent=`${cn(l.length,'dar')}. التصنيف تقريبي، معمول من اسم الدار والقاعة.`;
 }
 
 /* ---------------- prices ---------------- */
@@ -927,7 +932,7 @@ function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
   g=[min,...g.filter(x=>x!==min)];                       // الأرخص الأول، والباقي ورا سهم
   const row=b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">');
-  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=rest.length===1?'خيار تاني':rest.length===2?'خياريّن تانيين':n+' '+(rest.length<11?'خيارات':'خيار')+' تانية';
+  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt');
   const more=rest.length?`<button class="moreb" type="button" aria-expanded="false" data-more data-lbl="${lbl}"><span class="ar">▾</span> <span class="ml">${lbl}</span></button><div class="restoffers" hidden>${rest.map(row).join('')}</div>`:'';
   return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(min)}${more}</div>`;
 }
@@ -956,7 +961,7 @@ function renderWish(){
     const b=best(g), fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
     rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(shortName(p.name))}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p,b.c)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
   }
-  el.innerHTML=`<div class="wish"><span class="tot">${wish.length} كتاب في قايمتي</span>${miss?`<p class="sm">${miss} كتاب مالهوش سعر متاح دلوقتي.</p>`:''}${rows}
+  el.innerHTML=`<div class="wish"><span class="tot">${cn(wish.length,'book')} في قايمتي</span>${miss?`<p class="sm">${cn(miss,'book')} بدون سعر متاح دلوقتي.</p>`:''}${rows}
   <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
   const wt=$('wish2tour'); if(wt) wt.onclick=()=>{pubIds.forEach(id=>{if(!tour.includes(id))tour.push(id)});saveTour();toast('اتضافت لجولتك ✓')};
   $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
@@ -980,7 +985,7 @@ function renderBrowse(){
   const rk=(g,k)=>Math.min(...g.map(b=>b[k]||1e9));
   gs.sort(sort==='pop'?(a,b)=>rk(a.g,'pop')-rk(b.g,'pop')||b.g.length-a.g.length||b.d-a.d:sort==='new'?(a,b)=>rk(a.g,'new')-rk(b.g,'new')||b.g.length-a.g.length:sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
   $('poffers').innerHTML=!BOOKS.length?'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>':!gs.length&&sort!=='disc'?`<div class="empty">${storeSel&&fieldSel.size?'لا توجد معلومات متوفرة لدينا عن وجود هذا المجال ('+[...fieldSel].map(t=>esc(TAGS[t])).join(' أو ')+') في هذه الدار.':'مفيش كتب بالاختيارات دي. جرّب تشيل مجال أو تغيّر الاختيار.'}</div>`:
-    (sort==='disc'&&!gs.length?'<div class="empty">مفيش كتب عليها خصم في اختيارك ده على المواقع الرسمية.</div>':'')+`<p class="sm">${gs.length.toLocaleString('ar-EG')} كتاب${sort==='disc'?' عليها خصم':''}</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
+    (sort==='disc'&&!gs.length?'<div class="empty">مفيش كتب عليها خصم في اختيارك ده على المواقع الرسمية.</div>':'')+`<p class="sm">${cn(gs.length,'book')}${sort==='disc'?' بخصم':''}</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
   const m=$('pmore'); if(m) m.onclick=()=>{browseN+=30;renderBrowse()};
 }
 
@@ -997,14 +1002,14 @@ function renderChips(){
   }
   if(!ks.length&&!storeSel){                                  // اقتراحات: أكتر 6 دور ليها متجر إلكتروني (سلة ودفع) من حيث عدد الكتب (في القاعة/المجال المختار لو فيه)
     const top=STORES.filter(s=>cnt[s.id]&&(s.shop||SHOPSET.has(s.id))&&(!priceHall||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>cnt[b.id]-cnt[a.id]).slice(0,6);
-    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ أكتر ${top.length} دور عدد كتبها على موقعها في الدليل${priceHall?' في قاعة '+priceHall:''}:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id].toLocaleString('ar-EG')}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
+    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ الدور الأكثر كتباً على موقعها في الدليل${priceHall?' في قاعة '+priceHall:''}:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id].toLocaleString('ar-EG')}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
   }
   $('pstores').innerHTML=h;
   $('phalls').innerHTML=[0,1,2,3,4,5,6].map(x=>`<button data-ph="${x}" aria-pressed="${priceHall===x}">${x?'قاعة '+x:'كل القاعات'}</button>`).join('');
   const fc={};Object.keys(TAGS).forEach(t=>fc[t]=STORES.filter(st=>!storeSel||st.id===storeSel).reduce((n,st)=>n+((STORE_TAGS[st.id]||new Set()).has(t)?(cnt[st.id]||0):0),0));
   $('pfields').innerHTML=Object.entries(TAGS).filter(([t])=>fc[t]>0||fieldSel.has(t)).map(([t,v])=>`<button class="tag" data-fld="${t}" aria-pressed="${fieldSel.has(t)}">${TAGI[t]} ${esc(v)} <span class="sm">${fc[t].toLocaleString('ar-EG')}</span></button>`).join('');
   const n=BOOKS.filter(b=>storeOn.has(b.s)).length, who=storeSel?'الدار: '+nm(STORES.find(s=>s.id===storeSel)||{name:storeSel}):(priceHall?'كل الدور في قاعة '+priceHall:'كل الدور');
-  $('psum').textContent=`${who}${storeSel&&priceHall?' · قاعة '+priceHall:''}${fieldSel.size?' · المجالات: '+[...fieldSel].map(t=>TAGS[t]).join('، '):''} ← ${n.toLocaleString('ar-EG')} كتاب جاهز للعرض`;
+  $('psum').textContent=`${who}${storeSel&&priceHall?' · قاعة '+priceHall:''}${fieldSel.size?' · المجالات: '+[...fieldSel].map(t=>TAGS[t]).join('، '):''} ← عدد الكتب الجاهزة للعرض: ${n.toLocaleString('ar-EG')}`;
 }
 function markStale(){ if(shown) $('pstale').hidden=false }
 function renderPrices(){
@@ -1012,7 +1017,7 @@ function renderPrices(){
   renderChips();
   $('poffers').innerHTML=BOOKS.length?'':'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>';
   renderWish();
-  $('pinfo').innerHTML=BOOKS.length?`📦 فيه <b>${BOOKS.length.toLocaleString('ar-EG')}</b> كتاب من ${new Set(BOOKS.map(b=>b.s)).size} موقع${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}. الأسعار والتوفر حسب آخر تحديث، وممكن يتغيّروا على المواقع الرسمية في أي وقت.`:'📦 الأسعار بتتجمع من مواقع دور النشر والمتاجر الرسمية. لو لسه مش ظاهرة، ارجع بعد شوية.';
+  $('pinfo').innerHTML=BOOKS.length?`📦 فيه <b>${cn(BOOKS.length,'book')}</b> من ${cn(new Set(BOOKS.map(b=>b.s)).size,'site')}${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}. الأسعار والتوفر حسب آخر تحديث، وممكن يتغيّروا على المواقع الرسمية في أي وقت.`:'📦 الأسعار بتتجمع من مواقع دور النشر والمتاجر الرسمية. لو لسه مش ظاهرة، ارجع بعد شوية.';
   if($('pq').value) searchBooks($('pq').value);
 }
 $('pgo').onclick=()=>{
