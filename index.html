@@ -421,6 +421,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <p class="sm" style="margin:0 0 6px">اختار واحد على الأقل من: الدار أو القاعة أو المجال، وتقدر تجمّع بينهم (مثلاً دار + مجال، أو قاعة + مجال). لو اخترت الدار كتبها بتظهر فوراً والقاعة بتتحط لوحدها، وغير كده دوس «اعرض الكتب» والكتب بتظهر من الموقع الرسمي بأسعارها.</p>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏪 الدار</div>
   <input id="pstq" type="search" class="stq" placeholder="اكتب اسم الدار أو المكتبة" autocomplete="off" aria-label="ابحث باسم الدار" style="width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)">
+  <select id="pstsel" aria-label="اختار الدار من القايمة" style="width:100%;margin-top:8px;font:inherit;font-size:15px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)"></select>
   <div class="stores" id="pstores" style="margin-top:8px"></div>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏛️ القاعة</div>
   <div class="stores" id="phalls"></div>
@@ -1008,11 +1009,10 @@ function renderChips(){
     const m=STORES.filter(s=>cnt[s.id]&&s.id!==storeSel&&ks.every(k=>norm(s.name).includes(k)||norm(nm(s)).includes(k))).slice(0,8);
     h+=m.length?m.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):'<span class="sm">مفيش دار بالاسم ده فيها كتب متحمّلة.</span>';
   }
-  if(!ks.length&&!storeSel){                                  // اقتراحات: أكتر 6 دور ليها متجر إلكتروني (سلة ودفع) من حيث عدد الكتب (في القاعة/المجال المختار لو فيه)
-    const top=STORES.filter(s=>cnt[s.id]&&(s.shop||SHOPSET.has(s.id))&&(!priceHall||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((a,b)=>cnt[b.id]-cnt[a.id]).slice(0,6);
-    h+=top.length?`<div class="sm" style="width:100%;margin-bottom:2px">⭐ الدور الأكثر كتباً على موقعها في الدليل${priceHall?' في قاعة '+priceHall:''}:</div>`+top.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id].toLocaleString('ar-EG')}</span></button>`).join(''):`<span class="sm">مفيش دور ليها كتب متحمّلة${priceHall?' في قاعة '+priceHall:''} لسه.</span>`;
-  }
+  // مفيش اقتراحات دور: عشان مايبقاش فيه انحياز لدار عن دار، الدار بتتختار بالبحث بالاسم بس
   $('pstores').innerHTML=h;
+  const all=STORES.filter(s=>cnt[s.id]&&(!priceHall||s.id===storeSel||storeStands(s.id).some(p=>p.hall===priceHall))&&(!fieldSel.size||s.id===storeSel||[...fieldSel].some(t=>(STORE_TAGS[s.id]||new Set()).has(t)))).sort((x,y)=>cnt[y.id]-cnt[x.id]||x.name.localeCompare(y.name,'ar'));   // كل الدور، من الأكتر كتباً أونلاين للأقل
+  $('pstsel').innerHTML=`<option value="">📋 كل الدور (${all.length.toLocaleString('ar-EG')})${priceHall?' في قاعة '+priceHall:''}: من الأكتر كتباً أونلاين للأقل</option>`+all.map(s=>`<option value="${esc(s.id)}"${s.id===storeSel?' selected':''}>${esc(nm(s))} (${cnt[s.id].toLocaleString('ar-EG')})</option>`).join('');
   $('phalls').innerHTML=[0,1,2,3,4,5,6].map(x=>`<button data-ph="${x}" aria-pressed="${priceHall===x}">${x?'قاعة '+x:'كل القاعات'}</button>`).join('');
   const fc={};Object.keys(TAGS).forEach(t=>fc[t]=STORES.filter(st=>!storeSel||st.id===storeSel).reduce((n,st)=>n+((STORE_TAGS[st.id]||new Set()).has(t)?(cnt[st.id]||0):0),0));
   $('pfields').innerHTML=Object.entries(TAGS).filter(([t])=>fc[t]>0||fieldSel.has(t)).map(([t,v])=>`<button class="tag" data-fld="${t}" aria-pressed="${fieldSel.has(t)}">${TAGI[t]} ${esc(v)} <span class="sm">${fc[t].toLocaleString('ar-EG')}</span></button>`).join('');
@@ -1036,7 +1036,7 @@ $('pgo').onclick=()=>{
     const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'nearest'});
     return}
   shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
-$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);
+function pickStore(id){setStoreSel(id&&storeSel!==id?id:null);
   if(storeSel){                                   // القاعة بتتحط أوتوماتيك من جناح الدار (لو في قاعة واحدة)، والمجالات المختارة بتفضل
     const hs=[...new Set(storeStands(storeSel).map(p=>p.hall))];
     if(hs.length===1){if(!hallAuto)hallAuto={prev:priceHall};hallAuto.val=hs[0];priceHall=hs[0]}
@@ -1044,7 +1044,9 @@ $('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');
   }else if(hallAuto){if(priceHall===hallAuto.val)priceHall=hallAuto.prev;hallAuto=null}
   recomputeOn();$('pstq').value='';renderChips();
   if(storeSel){shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})}   // اختيار الدار بيعرض كتبها فوراً
-  else{shown=false;$('pstale').hidden=true;$('poffers').innerHTML=''}});
+  else{shown=false;$('pstale').hidden=true;$('poffers').innerHTML=''}}
+$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(b)pickStore(b.dataset.st)});
+$('pstsel').addEventListener('change',e=>{const id=e.target.value;if(id)pickStore(id);else if(storeSel)pickStore(null)});
 $('pstq').addEventListener('input',()=>renderChips());
 $('phalls').addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(!b)return;priceHall=+b.dataset.ph;store.set('priceHall',priceHall);hallAuto=null;if(storeSel){setStoreSel(null);$('poffers').innerHTML='';shown=false}else recomputeOn();renderChips();markStale()});
 $('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;
