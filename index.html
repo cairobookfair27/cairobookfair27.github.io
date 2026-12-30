@@ -11,7 +11,7 @@
 <meta property="og:description" content="خرائط القاعات، أماكن دور النشر، جولتك، ومقارنة أسعار الكتب. افتحه من الموبايل وانت في المعرض.">
 <meta property="og:image" content="https://cairobookfair27.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_EG"><meta name="twitter:card" content="summary_large_image">
-<script>try{var _t=JSON.parse(localStorage.getItem("cibf27_theme"));if(_t&&_t!=="auto")document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script><meta name="theme-color" content="#0d7a8c"><link rel="manifest" href="manifest.json">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location.href=self.location.href}catch(e){document.documentElement.style.display="none"}}</script><script>try{var _t=JSON.parse(localStorage.getItem("cibf27_theme"));if(_t&&_t!=="auto")document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script><meta name="theme-color" content="#0d7a8c"><link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="معرض الكتاب">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -993,8 +993,8 @@ $('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').val
 /* safe link */
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-leave]'); if(!b)return; e.preventDefault();
-  const u=b.dataset.leave; if(!/^https:\/\//.test(u))return; let host='';try{host=new URL(u).host}catch(_){return}
-  $('leave-c').innerHTML=`<b>هتخرج من الدليل</b><p class="sm" style="margin:6px 0 0">هيفتح موقع:</p><p dir="ltr" style="margin:2px 0;font-weight:800">${esc(host)}</p><p class="sm">الأسعار في الدليل للمقارنة والتصفح بس، ممكن تختلف على الموقع الرسمي.</p>`;
+  const u=b.dataset.leave; if(!/^https?:\/\//.test(u))return; const plain=/^http:/.test(u); let host='';try{host=new URL(u).host}catch(_){return}
+  $('leave-c').innerHTML=`<b>هتخرج من الدليل</b><p class="sm" style="margin:6px 0 0">هيفتح موقع:</p><p dir="ltr" style="margin:2px 0;font-weight:800">${esc(host)}</p><p class="sm">الأسعار في الدليل للمقارنة والتصفح بس، ممكن تختلف على الموقع الرسمي.</p>${plain?'<p class="sm" role="alert">⚠️ الموقع ده مش مشفّر (http)، ماتكتبش عليه بيانات حساسة.</p>':''}`;
   $('leave-go').href=b.hasAttribute('data-utm')?utm(u):u;
   try{$('leave').showModal()}catch(_){window.location.href=$('leave-go').href}
 });
