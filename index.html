@@ -993,16 +993,41 @@ function pickVoice(){if(!SS)return;const v=SS.getVoices();voice=v.find(x=>/^ar[-
 if(SS){pickVoice();SS.onvoiceschanged=pickVoice}
 const clean=t=>String(t||'').replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF\uFE0F\u2190-\u21FF]/gu,' ').replace(/\s+/g,' ').trim();
 function haptic(p){if(A.vib&&navigator.vibrate)try{navigator.vibrate(p||18)}catch(_){}}
+/* القراءة بالصوت. في كروم وسفاري لو عملنا cancel() وبعدها speak() على طول، الكلام بيضيع ومبيتقراش حاجة.
+   عشان كده بنستنى لحظة بعد الإلغاء، وبنفتح الصوت من أول لمسة، وبنمسك الـutterance عشان مايتمسحش من الذاكرة. */
+const keepU=new Set();let unlocked=false,spkTok=0,readyAt=0,warnedSilent=false;
+function unlockSpeech(){
+  if(unlocked||!SS)return;unlocked=true;
+  try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;SS.speak(u)}catch(_){}
+}
+['pointerdown','touchstart','click','keydown'].forEach(ev=>document.addEventListener(ev,unlockSpeech,{capture:true,passive:true}));
 function speak(text,queue){
   if(!SS){toast('جهازك مش بيدعم القراءة بالصوت');return}
-  if(!queue)SS.cancel();
   const t=clean(text); if(!t)return;
   const parts=[];
   t.replace(/([.!؟?،:؛])\s+/g,'$1\n').split('\n').forEach(s=>{while(s.length>170){let i=s.lastIndexOf(' ',170);if(i<50)i=170;parts.push(s.slice(0,i));s=s.slice(i)}if(s.trim())parts.push(s)});
-  parts.forEach(x=>{const u=new SpeechSynthesisUtterance(x);u.lang='ar-EG';if(voice)u.voice=voice;u.rate=.95;SS.speak(u)});
+  if(!parts.length)return;
+  const my=queue?spkTok:++spkTok;
+  const run=()=>{
+    if(my!==spkTok)return;
+    try{SS.resume()}catch(_){}
+    let started=false;
+    parts.forEach((x,i)=>{
+      const u=new SpeechSynthesisUtterance(x);u.lang='ar-EG';if(voice)u.voice=voice;u.rate=.95;
+      keepU.add(u);
+      u.onstart=()=>{started=true};
+      u.onend=()=>keepU.delete(u);
+      u.onerror=ev=>{keepU.delete(u);if(ev.error&&ev.error!=='canceled'&&ev.error!=='interrupted'&&!warnedSilent){warnedSilent=true;toast('الجهاز مش قادر يقرأ بالصوت. اتأكد إن الصوت مفتوح وإن فيه صوت عربي متثبت في إعدادات الجهاز')}};
+      SS.speak(u);
+    });
+    setTimeout(()=>{if(!started&&my===spkTok&&!SS.speaking&&!warnedSilent){warnedSilent=true;toast('مفيش صوت خرج. اتأكد إن الصوت مفتوح وإن فيه صوت عربي متثبت في إعدادات الجهاز')}},4000);
+  };
+  if(queue){setTimeout(run,Math.max(0,readyAt-Date.now()))}
+  else if(SS.speaking||SS.pending){try{SS.cancel()}catch(_){}readyAt=Date.now()+150;setTimeout(run,150)}
+  else run();
   if(!voice&&!warned){warned=true;toast('لو الصوت مش عربي، نزّل صوت عربي من إعدادات الجهاز')}
 }
-function readPage(){const v=document.querySelector('.view.on');if(!v)return;speak(v.innerText.slice(0,2500))}
+function readPage(){const v=document.querySelector('.view.on');if(!v)return;if(!A.touch)toast('بقرأ الصفحة…');speak(v.innerText.slice(0,2500))}
 
 /* حجم الخط + التباين */
 function apply(){
@@ -1017,7 +1042,7 @@ function apply(){
 $('a11y-open').onclick=()=>{try{$('a11y').showModal()}catch(_){}};
 $('a-x').onclick=()=>$('a11y').close();
 $('a-read').onclick=()=>{$('a11y').close();readPage()};
-$('a-stop').onclick=()=>{SS&&SS.cancel()};
+$('a-stop').onclick=()=>{spkTok++;SS&&SS.cancel()};
 $('a-voice').onclick=()=>{$('a11y').close();voiceCommand()};
 $('a-touch').onclick=()=>{A.touch=!A.touch;keep();apply();if(A.touch)speak('القراءة باللمس مفتوحة. دوسة تقرأ العنصر ودوسة تانية على نفسه تنفّذه')};
 $('a-hc').onclick=()=>{A.hc=!A.hc;keep();apply()};
@@ -1129,7 +1154,7 @@ function say(m){toast(m);speak(m)}
 function searchBooksVoice(q){q=q.trim();if(!q){say('قول اسم الكتاب');return}go('prices');setTimeout(()=>{$('pq').value=q;searchBooks(q);setTimeout(()=>speak(clean(($('pres').innerText||'').slice(0,320))||'ملقيتش نتايج'),400)},250)}
 function command(raw){
   const t=norm(raw);let m;
-  if(/(^| )(وقف|اسكت|كفايه|ستوب)( |$)/.test(t)){SS&&SS.cancel();return}
+  if(/(^| )(وقف|اسكت|كفايه|ستوب)( |$)/.test(t)){spkTok++;SS&&SS.cancel();return}
   if(/(^| )(اقرا|اقرالي|اقرا لي|اسمعني)/.test(t)){readPage();return}
   if(/(ساعدني|مساعده|الاوامر|اوامر)/.test(t)){say('تقدر تقول: الرئيسية، القاعات، قاعة ثلاثة، جولتي، قائمتي، أسعار الكتب، ابحث عن اسم كتاب، دار الشروق، أو اقرأ الصفحة');return}
   if((m=t.match(/قاعه\s*(\d|[^\s]+)/))){const n=/^\d$/.test(m[1])?+m[1]:NUMS[m[1]];if(n>=1&&n<=6){go('hall-'+n);say('قاعة '+n);return}}
