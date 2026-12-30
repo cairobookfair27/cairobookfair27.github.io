@@ -474,7 +474,7 @@ function renderPub(p){
   H=p.hall; const S=HALLS.stands[p.hall][p.stand]; const ss=pubStores(p); const inT=tour.includes(p.id);
   const mates=standPubs(p.hall,p.stand).filter(x=>x.id!==p.id);
   let h=`<h2>${esc(p.name)}</h2><div class="badges"><span class="bd big">قاعة ${p.hall}</span><span class="bd big" dir="ltr">${p.stand}</span>${p.area?`<span class="bd">${p.area} م²</span>`:""}${p.note?`<span class="bd">⚠️ ${esc(p.note)}</span>`:""}${p.country?`<span class="bd">${esc(p.country)}</span>`:''}${p.tags.map(t=>`<span class="bd">${TAGI[t]} ${TAGS[t]}</span>`).join('')}</div>
-  <div class="btns"><button class="btn ok" data-add="${p.id}">${inT?'✓ في جولتي':'+ أضف لجولتي'}</button><button class="btn" data-go="hall-${p.hall}-${p.stand}">📍 وريني على الخريطة</button><button class="btn g" id="pub-share">🔗 نسخ الرابط</button></div>
+  <div class="btns"><button class="btn ok" data-add="${p.id}">${inT?'✓ في جولتي':'+ أضف لجولتي'}</button><button class="btn" data-go="hall-${p.hall}-${p.stand}">📍 وريني على الخريطة</button><button class="btn g" id="pub-share">🔗 شارك صفحة الدار</button></div>
   <div class="sec" style="margin-top:14px">على الإنترنت</div><div class="btns">${linkBtns(p,false)}</div>${p.links?'':'<p class="sm">مفيش رابط متأكد منه للدار دي لسه. الزراير بتفتح بحث جاهز باسمها.</p>'}
   <div class="mini" data-go="hall-${p.hall}-${p.stand}"><div class="stage" id="mstage"><svg viewBox="${VB(p.hall).join(' ')}">${hallSVG(p.hall,{text:true,cls:c=>c===p.stand?'sel':'mute'})}</svg></div></div>
   ${mates.length?`<p class="sm">معاها على نفس الجناح: ${mates.map(m=>`<a href="#pub-${m.id}">${esc(m.name)}</a>`).join('، ')}</p>`:''}
@@ -496,7 +496,7 @@ function renderPub(p){
     const r=BOOKS.filter(b=>b.s===inp.dataset.store&&b._n.includes(q)).slice(0,20);
     box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
   });
-  $('pub-share').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);toast('اتنسخ الرابط ✓')}catch(_){toast(location.href)}};
+  $('pub-share').onclick=async()=>{const u=location.origin+location.pathname.replace(/[^/]*$/,'')+'dar/'+p.id+'.html';if(navigator.share){try{await navigator.share({title:p.name,text:`${p.name} · قاعة ${p.hall} جناح ${p.stand} في معرض الكتاب 2027`,url:u});return}catch(_){}}try{await navigator.clipboard.writeText(u);toast('اتنسخ رابط صفحة الدار ✓')}catch(_){toast(u)}};
   requestAnimationFrame(()=>{const box=$('mstage').parentElement,W=box.clientWidth,Hh=box.clientHeight,[x0,y0,x1,y1]=bbox(S),[vx,vy,vw]=VB(p.hall),k=W/vw,sc=Math.min(5,Math.max(2.4,W*0.35/((x1-x0)*k)));$('mstage').style.width=W+'px';$('mstage').style.transform=`translate(${W/2-(((x0+x1)/2-vx)*k)*sc}px,${Hh/2-(((y0+y1)/2-vy)*k)*sc}px) scale(${sc})`});
 }
 
