@@ -1,0 +1,33 @@
+name: تحديث الأسعار
+
+on:
+  schedule:
+    - cron: "0 3 * * *"     # كل يوم 5 الصبح بتوقيت القاهرة
+  workflow_dispatch:         # زرار تشغيل يدوي من تبويب Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: جمع الأسعار من مواقع المتاجر ودور النشر
+        run: timeout 315m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --max 1500 --budget 300 || true
+      - name: حفظ الأسعار الجديدة في الموقع
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add data/books.json
+          git diff --cached --quiet || git commit -m "تحديث الأسعار $(date -u +%F)"
+          git push
