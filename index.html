@@ -621,9 +621,17 @@ function standSVG(h,code,cls,withText){
     if(rot)[w,hh]=[hh,w];
     const ink=lum(fill)>0.55?'#1b2327':'#fff';
     const fs=Math.max(3,Math.min(hh*0.4,w/(code.length*0.62),8));
-    const nm=ps.length?shortName(ps[0].name)+(ps.length>1?` +${ps.length-1}`:''):'';
-    const nf=Math.max(2.2,Math.min(fs*0.62,4.2)),cpl=Math.max(4,Math.floor(w*0.92/(nf*0.52))),maxL=Math.max(0,Math.floor((hh-fs*1.25)/(nf*1.18)));
-    const lines=nm&&maxL?wrap(nm,cpl,maxL):[];
+    const nm=ps.length?ps[0].name+(ps.length>1?` +${ps.length-1}`:''):'';   // الاسم كامل زي ما هو مكتوب في جداول الهيئة، بدون اختصار
+    // بنصغّر الخط لحد ما الاسم كله يتحط في الجناح، ولو مفيش مكان بنقطعه في آخر حاجة
+    let nf=Math.max(2.2,Math.min(fs*0.62,4.2)),cpl,maxL,lines=[];
+    if(nm){
+      for(let f=nf;f>=1.5;f-=0.2){
+        const c=Math.max(4,Math.floor(w*0.92/(f*0.52))),m=Math.max(0,Math.floor((hh-fs*1.25)/(f*1.18)));
+        nf=f;cpl=c;maxL=m;
+        if(m&&nm.split(' ').every(x=>x.length<=c)){const all=wrap(nm,c,99);if(all.length<=m){lines=all;break}}
+      }
+      if(!lines.length&&maxL)lines=wrap(nm,cpl,maxL);
+    }
     const tot=fs+lines.length*nf*1.18, top=-tot/2;
     let t=`<text class="cd" y="${(top+fs*0.8).toFixed(1)}" font-size="${fs.toFixed(1)}" fill="${ink}">${code}</text>`;
     lines.forEach((l,i)=>t+=`<text class="nm" y="${(top+fs*1.05+nf*(i+0.95)*1.18).toFixed(1)}" font-size="${nf.toFixed(1)}" fill="${ink}">${esc(l)}</text>`);
@@ -965,7 +973,7 @@ function renderWish(){
   <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
   const wt=$('wish2tour'); if(wt) wt.onclick=()=>{pubIds.forEach(id=>{if(!tour.includes(id))tour.push(id)});saveTour();toast('اتضافت لجولتك ✓')};
   $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
-  $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>shortName(p.name)+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
+  $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>p.name+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
 }
 function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من قائمتي: ':'أضف إلى قائمتي: ')+(g?g[0].t:''))}})}
 document.addEventListener('click',e=>{
