@@ -30,6 +30,9 @@ try:
 except ImportError:
     sys.exit("ثبّت المكتبات الأول:  pip install requests beautifulsoup4")
 
+POP = {}         # ترتيب الكتب الأكثر مبيعًا في كل متجر (لو المتجر بيقدّمه)
+NEW = {}         # ترتيب أحدث الإصدارات في كل متجر
+RATES = {}       # جنيه لكل وحدة عملة
 STATE = {}       # مكان ما وقفنا في كل متجر، عشان كل تشغيل يكمّل من بعد اللي قبله
 STORE_CUR = {}   # عملة المتجر لو معروفة (من stores.json أو من المتجر نفسه)
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
@@ -377,6 +380,24 @@ def listing_urls(st, http, mx):
     return urls[:mx], list(found.values())[:mx]
 
 
+def popular(st, http, kind):
+    """أكتر 100 كتاب مبيعًا وأحدث 100 إصدار في المتجر (من ترتيب المتجر نفسه)."""
+    for store_, label, sh, wo in ((POP, "الأكثر مبيعًا", "best-selling", "popularity"), (NEW, "الأحدث", "created-descending", "date")):
+        ranks = {}
+        try:
+            if kind == "Shopify":
+                r = http.get(urljoin(st["base"], f"/collections/all/products.json?sort_by={sh}&limit=100"))
+                for i, p in enumerate((r.json().get("products") or []) if r else [], 1):
+                    ranks[urljoin(st["base"], "/products/" + p.get("handle", ""))] = i
+            else:
+                r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?orderby={wo}&order=desc&per_page=100"))
+                for i, p in enumerate((r.json() if r else []) or [], 1):
+                    if isinstance(p, dict) and p.get("permalink"): ranks[p["permalink"]] = i
+        except Exception as e:
+            log(f"   مقدرتش أجيب {label}:", e)
+        if ranks: store_[st["id"]] = ranks; log(f"   {label}: {len(ranks)} كتاب")
+
+
 SAMPLES = {}
 def by_pages(st, http, mx, urls):
     out = []
@@ -405,6 +426,7 @@ def scrape(st, mx):
     for name, fn in (("Shopify", shopify), ("WooCommerce", woo)):
         res = fn(st, http, mx)
         if res:
+            popular(st, http, name)
             log(f"   تم بطريقة {name}: {len(res)} كتاب"); return res
     urls = sitemap_urls(st, http, mx)
     if not urls or st.get("start"):
@@ -459,7 +481,14 @@ def main():
                 if x["d"] >= cutoff: uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
                 x["d"] = today; uniq[(x["s"], x["u"])] = x
-        data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+            for key, src in (("pop", POP), ("new", NEW)):            # الترتيب الجديد بيحل محل القديم
+                if st["id"] not in src: continue
+                for (sid, u), x in uniq.items():
+                    if sid == st["id"]:
+                        rk = src[st["id"]].get(u)
+                        if rk: x[key] = rk
+                        else: x.pop(key, None)
+        data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "rates": RATES,
                 "stores": [{k: s[k] for k in ("id", "name", "base", "publishers")} for s in stores],
                 "books": list(uniq.values())}
         tmp = a.out + ".tmp"
@@ -467,7 +496,14 @@ def main():
         os.replace(tmp, a.out)
         if a.state:
             with open(a.state, "w", encoding="utf-8") as f: json.dump(STATE, f, ensure_ascii=False)
-    from concurrent.futures import ThreadPoolExecutor, as_completed
+    global RATES                                                  # أسعار الصرف بالجنيه، عشان الموقع يعرض كل الأسعار بالجنيه
+    try:
+        j = requests.get("https://open.er-api.com/v6/latest/EGP", timeout=20).json()
+        RATES = {k: round(1 / v, 4) for k, v in (j.get("rates") or {}).items() if v and k in ("USD", "SAR", "AED", "QAR", "KWD", "JOD", "OMR", "BHD", "GBP", "EUR", "INR")}
+        log("أسعار الصرف:", RATES)
+    except Exception as e:
+        log("مقدرتش أجيب أسعار الصرف:", e)
+        from concurrent.futures import ThreadPoolExecutor, as_completed
     lock = threading.Lock()
     def one(st):
         _tl.buf = []

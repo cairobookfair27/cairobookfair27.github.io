@@ -303,6 +303,8 @@ h2.t{font-size:20px;margin:6px 0 10px}
 
 <style>
 .psearch{display:flex;gap:8px;margin-bottom:10px}
+.sortrow{display:flex;align-items:center;gap:8px;margin:4px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.sortrow label{font-weight:800;white-space:nowrap}.sortrow select{flex:1;font:inherit;font-size:15px;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .psearch input{flex:1;min-width:0;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
 .stores{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .stores button{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:3px 12px;cursor:pointer;font-size:13px}
@@ -401,6 +403,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off" aria-label="اسم الكتاب أو المؤلف"><button class="btn g" type="button" id="mic-pq" aria-label="ابحث بالصوت">🎤</button><button class="btn" type="submit">بحث</button></form>
   <div id="pres"></div>
   <div class="sec">📚 تصفّح الكتب</div>
+  <div class="sortrow"><label for="psort">↕️ رتّب حسب</label><select id="psort"><option value="pop">🔥 الأشهر</option><option value="new">🆕 الأحدث إصدارًا</option><option value="disc">🏷️ أكبر خصم</option><option value="low">⬇️ الأرخص</option><option value="high">⬆️ الأغلى</option><option value="az">🔤 أبجدي</option></select></div>
   <p class="sm" style="margin:0 0 6px">اختار الدار وهتظهر كتبها فوراً. أو اختار المجال (أو أكتر) ودوس «اعرض الكتب»، وهتظهر لك الكتب الموجودة على الموقع الرسمي للدار أو المكتبة بأسعارها.</p>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🧭 المجالات</div>
   <div class="stores" id="pfields"></div>
@@ -410,7 +413,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏪 الدار</div>
   <input id="pstq" type="search" class="stq" placeholder="اكتب اسم الدار أو المكتبة" autocomplete="off" aria-label="ابحث باسم الدار" style="width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)">
   <div class="stores" id="pstores" style="margin-top:8px"></div>
-  <div class="filt" id="pfilt"><select id="psort" aria-label="ترتيب"><option value="disc">أكبر خصم</option><option value="low">الأرخص</option><option value="high">الأغلى</option><option value="az">أبجدي</option></select><label>لحد <input id="pmax" type="number" min="0" step="10" placeholder="أي سعر" inputmode="numeric"> ج.م</label><label><input id="poffer" type="checkbox"> عليه خصم بس</label></div>
+  <div class="filt" id="pfilt"><label>لحد <input id="pmax" type="number" min="0" step="10" placeholder="أي سعر" inputmode="numeric"> ج.م</label><label><input id="poffer" type="checkbox"> عليه خصم بس</label></div>
   <p class="sm" id="psum" aria-live="polite"></p>
   <button class="btn ok" id="pgo" style="width:100%;font-size:16px">🔎 اعرض الكتب</button>
   <p class="sm" id="pstale" hidden style="color:var(--hot);font-weight:700">غيّرت الفلاتر. دوس «اعرض الكتب» عشان النتايج تتحدّث.</p>
@@ -478,7 +481,12 @@ function setBooks(d,persist){
   const NONBOOK=/\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b/i;
   const SAYSBOOK=/\b(books?|novel|stories|story|cookbook|handbook)\b/i;
   const notBook=x=>MIXED.has(x.s)&&NONBOOK.test(x.t)&&!SAYSBOOK.test(x.t);
-  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)&&x.st!==false&&!notBook(x));   // الكتب الغير متوفرة مبتظهرش خالص GEN=d.generated||null;
+  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)&&x.st!==false&&!notBook(x));   // الكتب الغير متوفرة مبتظهرش خالص
+  GEN=d.generated||null;
+  // كل الأسعار بالجنيه: أي سعر بعملة تانية بيتحوّل بسعر الصرف (من آخر تحديث، أو تقريبي لو مش موجود)
+  const R=Object.assign({},FX0,d.rates||{});
+  BOOKS=BOOKS.filter(x=>{const c=(x.c||'EGP').toUpperCase();if(c==='EGP'){x.c='EGP';return true}const r=R[c];if(!r)return false;
+    x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true});
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
   STORES.forEach(st=>{const n=new Set(st.publishers||[]);STORE_TAGS[st.id]=new Set(PUBS.filter(p=>!p.zone&&n.has(p.name)).flatMap(p=>p.tags||[]))});
@@ -859,9 +867,10 @@ function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
   return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span><button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
+const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
-const fmt=(n,c)=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' '+(CURL[c||'EGP']||c);
-const egp=b=>!b.c||b.c==='EGP';
+const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
+const egp=b=>true;   // كله بقى بالجنيه
 const best=g=>{let a=g.filter(x=>x.st!==false);a=a.length?a:g;const e=a.filter(egp);a=e.length?e:a;return a.reduce((m,x)=>x.p<m.p?x:m)};
 const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} في ${storeOf(b.s).name}\n${b.u}`)}
@@ -912,7 +921,8 @@ function renderBrowse(){
     const b=best(g); if(max&&(!egp(b)||b.p>max))continue; const d=Math.max(...g.map(disc)); if(onlyOff&&!d)continue;
     gs.push({g,p:b.p,d,t:g[0].t,e:egp(b)});
   }
-  gs.sort(sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
+  const rk=(g,k)=>Math.min(...g.map(b=>b[k]||1e9));
+  gs.sort(sort==='pop'?(a,b)=>rk(a.g,'pop')-rk(b.g,'pop')||b.g.length-a.g.length||b.d-a.d:sort==='new'?(a,b)=>rk(a.g,'new')-rk(b.g,'new')||b.g.length-a.g.length:sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
   $('poffers').innerHTML=!BOOKS.length?'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>':
     `<p class="sm">${gs.length.toLocaleString('ar-EG')} كتاب</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
   const m=$('pmore'); if(m) m.onclick=()=>{browseN+=30;renderBrowse()};
