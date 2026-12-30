@@ -554,5 +554,14 @@
   ],
   "currency": "AED",
   "shop": true
+ },
+ {
+  "id": "seraj",
+  "name": "السراج للنشر والتوزيع",
+  "base": "https://serajpublishing.com",
+  "publishers": [
+   "السراج للنشر والتوزيع"
+  ],
+  "shop": true
  }
 ]
