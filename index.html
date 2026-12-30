@@ -154,7 +154,15 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .st:not(.has) polygon{cursor:default}
 .st.mute{opacity:.5}
 .pin circle{fill:#1f6b36;stroke:#fff;stroke-width:1}
-.route{fill:none;stroke:#1f6b36;stroke-width:2.2;stroke-dasharray:6 4;stroke-linecap:round;stroke-linejoin:round;opacity:.85;pointer-events:none}
+.route{fill:none;stroke:#1f6b36;stroke-width:2.6;stroke-dasharray:6 4;stroke-linecap:round;stroke-linejoin:round;opacity:.9;pointer-events:none;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-20}}
+.leg{stroke:#e8590c;stroke-width:4;stroke-linecap:round;pointer-events:none}
+.here{fill:#e8590c;stroke:#fff;stroke-width:1.5;pointer-events:none}
+.pin.now circle{fill:#e8590c;r:7}
+.door rect{fill:#c92a2a;stroke:#fff;stroke-width:1}
+.door.entrance rect{fill:#2b8a3e}.door.loading rect{fill:#868e96}
+.door text{font:700 6.5px Cairo,sans-serif;fill:#c92a2a;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.door.entrance text{fill:#2b8a3e}.door.loading text{fill:#868e96}
 .pin text{fill:#fff;font:800 6px Cairo,sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none}
 .tip{position:absolute;z-index:3;pointer-events:none;background:var(--card);color:var(--ink);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.22);padding:8px 11px;max-width:260px;font-size:13px;line-height:1.45;display:none;border-top:4px solid var(--acc)}
 .tip.on{display:block}
@@ -163,9 +171,19 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .ctrl{position:absolute;inset-inline-start:8px;top:8px;display:flex;flex-direction:column;gap:6px;z-index:2}
 .ctrl button{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:20px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.1)}
 .maphint{position:absolute;inset-inline:8px;bottom:8px;background:rgba(31,42,46,.82);color:#fff;border-radius:10px;padding:4px 10px;font-size:12px;pointer-events:none;text-align:center}
-.tournav{display:none;align-items:center;gap:8px;margin:8px 0;background:#e6f4ea;color:#1f4d2c;border-radius:12px;padding:8px 12px;font-size:14px}
+.tournav{display:none;flex-direction:column;gap:8px;margin:8px 0;background:#e6f4ea;color:#1f4d2c;border-radius:14px;padding:10px 12px;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .tournav.on{display:flex}
-.tournav button{border:0;background:#1f6b36;color:#fff;border-radius:10px;padding:4px 12px;cursor:pointer}
+.tournav button{border:0;background:#fff;color:#1f6b36;border:1px solid #b7dcc2;border-radius:10px;padding:6px 12px;cursor:pointer;font:inherit}
+.tournav button:disabled{opacity:.4;cursor:default}
+.tournav .tn-go{background:#1f6b36;color:#fff;border-color:#1f6b36;font-weight:700}
+.tn-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tn-top>span:first-child{flex:1}
+.tn-n{background:#1f6b36;color:#fff;border-radius:8px;padding:2px 8px;font-weight:700;flex:none!important}
+.tn-pub{flex:1;font-weight:600}
+.tn-x{padding:2px 9px!important}
+.tn-dir{background:#fff;border-radius:10px;padding:8px 10px;line-height:1.7;color:#1b2327}
+.tn-btns{display:flex;gap:8px}.tn-btns button{flex:1;padding:9px}
+.tn-dots{display:flex;gap:4px;flex-wrap:wrap}.tn-dots button{padding:1px 7px;font-size:12px;min-width:26px}
+.tn-dots .done{background:#cfe8d6}.tn-dots .on{background:#e8590c;color:#fff;border-color:#e8590c}
 .boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:12px}
 .pbox{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:9px 10px;cursor:pointer;text-align:right;display:flex;flex-direction:column;gap:2px;min-height:78px}
 .pbox:hover{border-color:var(--acc)}
@@ -398,7 +416,7 @@ let H=1,selCode=null,letter=null;
 const st={s:1,x:0,y:0};
 const mb=$('mb'),stage=$('stage');
 function bw(){return mb.clientWidth} function bh(){return mb.clientHeight}
-function VB(h){return HALLS.vb[h??H]}
+function VB(h){h=h??H;const v=HALLS.vb[h],p=((HALLS.doors||{})[h]||[]).length?26:6;return[v[0]-p,v[1]-p,v[2]+2*p,v[3]+2*p]}
 function imgW(){return VB()[2]} function imgH(){return VB()[3]}
 let ZC='';
 function apply(){
@@ -440,9 +458,15 @@ function standSVG(h,code,cls,withText){
   }
   return g+'</g>';
 }
+const DOORK={door:'باب',entrance:'مدخل',loading:'باب تحميل'};
+function doorsSVG(h){
+  return ((HALLS.doors||{})[h]||[]).map(d=>{
+    const v=d.side==='left'||d.side==='right',w=v?6:18,hh=v?18:6,lx=d.side==='left'?d.x-6:d.side==='right'?d.x+6:d.x,ly=d.side==='top'?d.y-7:d.side==='bottom'?d.y+8:d.y;
+    return `<g class="door ${d.kind}"><rect x="${d.x-w/2}" y="${d.y-hh/2}" width="${w}" height="${hh}" rx="2"/><text x="${lx}" y="${ly}" ${v?`transform="rotate(${d.side==='left'?-90:90} ${lx} ${ly})"`:''}>🚪 ${DOORK[d.kind]||'باب'}</text></g>`}).join('');
+}
 function hallSVG(h,opt){
-  const [vx,vy,vw,vh]=VB(h);
-  let s=`<rect class="floor" x="${vx}" y="${vy}" width="${vw}" height="${vh}" rx="10"/>`;
+  const [vx,vy,vw,vh]=HALLS.vb[h];
+  let s=`<rect class="floor" x="${vx}" y="${vy}" width="${vw}" height="${vh}" rx="10"/>`+doorsSVG(h);
   for(const [[x,y,w,hh],c] of (HALLS.extra[h]||[])) s+=`<rect class="xtra" x="${x}" y="${y}" width="${w}" height="${hh}" fill="${c}"/>`;
   for(const code in HALLS.stands[h]) s+=standSVG(h,code,opt.cls(code),opt.text);
   return s;
@@ -451,9 +475,15 @@ function drawMap(){
   const svg=$('msvg'),[vx,vy,vw,vh]=VB(); svg.setAttribute('viewBox',`${vx} ${vy} ${vw} ${vh}`);
   const tourCodes=new Map(tourOrdered().filter(t=>t.p.hall===H).map(t=>[t.p.stand,t.i]));
   let s=hallSVG(H,{text:true,cls:code=>(standPubs(H,code).length?'has':'')+(letter&&code[0]!==letter?' dim':'')+(tourCodes.has(code)?' tour':'')+(code===selCode?' sel':'')});
-  const route=tourOrdered().filter(t=>t.p.hall===H).map(t=>standCenter(H,t.p.stand)).filter(Boolean);
-  if(route.length){const [vx,vy,vw,vh]=VB();const pts=[[vx+vw/2,vy+vh-4],...route];s+=`<polyline class="route" points="${pts.map(p=>p.join(',')).join(' ')}"/>`}
-  for(const [code,i] of tourCodes){const S=HALLS.stands[H][code];if(!S)continue;const [x0,y0]=bbox(S);s+=`<g class="pin"><circle cx="${x0+3}" cy="${y0+3}" r="5"/><text x="${x0+3}" y="${y0+3}">${i}</text></g>`}
+  const here=tourOrdered().filter(t=>t.p.hall===H);
+  if(here.length){
+    const pts=[entryPoint(H,here[0].p)].concat(here.map(t=>standCenter(H,t.p.stand)).filter(Boolean));
+    const cur=TOUR_ON?tourOrdered()[stopIdx]:null,ci=cur&&cur.p.hall===H?here.findIndex(t=>t.i===cur.i):-1;
+    s+=`<polyline class="route" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+    if(ci>=0){const a=pts[ci],b=pts[ci+1];s+=`<line class="leg" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" marker-end="url(#arw)"/><circle class="here" cx="${a[0]}" cy="${a[1]}" r="4"/>`}
+  }
+  for(const [code,i] of tourCodes){const S=HALLS.stands[H][code];if(!S)continue;const [x0,y0]=bbox(S),cur=TOUR_ON&&tourOrdered()[stopIdx];s+=`<g class="pin${cur&&cur.i===i?' now':''}"><circle cx="${x0+3}" cy="${y0+3}" r="5.5"/><text x="${x0+3}" y="${y0+3}">${i}</text></g>`}
+  s='<defs><marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker></defs>'+s;
   svg.innerHTML=s; ZC='';
 }
 function openHall(h,code){
@@ -462,7 +492,7 @@ function openHall(h,code){
   const letters=[...new Set(Object.keys(HALLS.stands[h]).map(c=>c[0]))].sort();
   $('legend').innerHTML=`<button data-l="" aria-pressed="${!letter}">الكل</button>`+letters.map(l=>`<button data-l="${l}" aria-pressed="${letter===l}">${l}</button>`).join('');
   hideTip(); drawMap();
-  requestAnimationFrame(()=>{ if(code&&HALLS.stands[h][code]){focus(HALLS.stands[h][code]); openStand(code)} else if(changed) fit(); else apply(); });
+  requestAnimationFrame(()=>{ if(code&&HALLS.stands[h][code]){focus(HALLS.stands[h][code],TOUR_ON?2.2:undefined); if(!TOUR_ON) openStand(code)} else if(changed) fit(); else apply(); });
   renderTourNav();
   const list=PUBS.filter(p=>p.hall===h&&(!letter||p.stand[0]===letter)).sort(standSort);
   $('hall-list-t').textContent=`دور النشر في القاعة ${h} (${list.length})`;
@@ -572,21 +602,70 @@ function renderTour(){
 $('tour-tags').addEventListener('click',e=>{const b=e.target.closest('[data-int]');if(!b)return;const k=b.dataset.int;interests=interests.includes(k)?interests.filter(x=>x!==k):[...interests,k];store.set('interests',interests);renderTour()});
 $('sugg').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){showAll[b.dataset.more]=!showAll[b.dataset.more];renderTour()}});
 $('tour-clear').onclick=()=>{if(!tour.length)return;tour=[];saveTour();renderTour()};
-$('tour-go').onclick=()=>{const o=tourOrdered();if(!o.length){toast('ضيف دور الأول');return}go(`hall-${o[0].p.hall}-${o[0].p.stand}`)};
+$('tour-go').onclick=()=>{const o=tourOrdered();if(!o.length){toast('ضيف دور الأول');return}stopIdx=0;goStop(0)};
 $('tour-share').onclick=async()=>{
   const o=tourOrdered(); if(!o.length){toast('الجولة فاضية');return}
   let t='🧭 جولتي في معرض القاهرة للكتاب 2027\n',lh=0;
   o.forEach(({p,i})=>{if(p.hall!==lh){t+=`\n— قاعة ${p.hall} —\n`;lh=p.hall}t+=`${i}. ${p.name} (جناح ${p.stand})\n`});
   try{await navigator.clipboard.writeText(t);toast('اتنسخت ✓ ابعتها لصحابك')}catch(_){$('tour-msg').textContent=t}
 };
-let stopIdx=0;
+let stopIdx=+(store.get('stop',0))||0, TOUR_ON=false;
+// مقياس تقريبي للمتر من مساحات الأجنحة الرسمية مقابل مساحتها على الخريطة
+const _scale={};
+function mPerPx(h){
+  if(_scale[h]) return _scale[h];
+  const r=[];
+  for(const code in HALLS.stands[h]){const ps=standPubs(h,code),m2=ps.reduce((a,p)=>a+(p.area||0),0);if(!m2||ps.some(p=>p.zone))continue;
+    const px=HALLS.stands[h][code].reduce((a,P)=>a+Math.abs(P.reduce((t,[x,y],i)=>{const [X,Y]=P[(i+1)%P.length];return t+x*Y-X*y},0))/2,0);if(px>20)r.push(m2/px)}
+  r.sort((a,b)=>a-b); return _scale[h]=Math.sqrt(r.length?r[r.length>>1]:0.5);
+}
+const SIDE={left:'الشمال',right:'اليمين',top:'فوق',bottom:'تحت'};
+function doorsOf(h,kinds){return ((HALLS.doors||{})[h]||[]).filter(d=>!kinds||kinds.includes(d.kind))}
+function nearestDoor(h,pt){const ds=doorsOf(h,['entrance','door']);let b=null,bd=1e18;for(const d of ds){const k=(d.x-pt[0])**2+(d.y-pt[1])**2;if(k<bd){bd=k;b=d}}return b}
+function entryPoint(h,p){const c=standCenter(h,p.stand),d=c&&nearestDoor(h,c);if(d)return[d.x,d.y];const [vx,vy,vw,vh]=HALLS.vb[h];return[vx+vw/2,vy+vh]}
+function doorTxt(d){return d?`${DOORK[d.kind]==='مدخل'?'المدخل':'الباب'} اللي ${d.side==='top'||d.side==='bottom'?'':'على '}${SIDE[d.side]} في الخريطة`:'أقرب باب'}
+function legTxt(h,a,b){
+  const k=mPerPx(h),dx=(b[0]-a[0])*k,dy=(b[1]-a[1])*k,parts=[];
+  const ax=Math.abs(dx),ay=Math.abs(dy);
+  if(Math.hypot(dx,dy)<6) return 'الجناح جنبك تقريبًا، بص حواليك.';
+  const H1=ax>=4?`${dx>0?'يمين':'شمال'} حوالي ${Math.max(5,Math.round(ax/5)*5)} متر`:'',V1=ay>=4?`${dy>0?'لتحت':'لفوق'} حوالي ${Math.max(5,Math.round(ay/5)*5)} متر`:'';
+  const first=ay>ax?[V1,H1]:[H1,V1];
+  return 'امشي '+first.filter(Boolean).join('، وبعدين ')+' (الاتجاهات حسب الخريطة).';
+}
+function stepDirections(o,i){
+  const t=o[i],p=t.p,c=standCenter(p.hall,p.stand),prev=o[i-1],out=[];
+  if(!prev){const d=c&&nearestDoor(p.hall,c);out.push(`ادخل <b>قاعة ${p.hall}</b> من ${doorTxt(d)}.`);if(d&&c)out.push(legTxt(p.hall,[d.x,d.y],c));}
+  else if(prev.p.hall!==p.hall){const pc=standCenter(prev.p.hall,prev.p.stand),ed=pc&&nearestDoor(prev.p.hall,pc),d=c&&nearestDoor(p.hall,c);
+    out.push(`اخرج من <b>قاعة ${prev.p.hall}</b> من ${doorTxt(ed)}، وروح على <b>قاعة ${p.hall}</b> (اتبع اليافطات بين القاعات).`);
+    out.push(`ادخل من ${doorTxt(d)}.`); if(d&&c)out.push(legTxt(p.hall,[d.x,d.y],c));}
+  else{const pc=standCenter(prev.p.hall,prev.p.stand);out.push(`من جناح <b>${prev.p.stand}</b>: `+(pc&&c?legTxt(p.hall,pc,c):''));}
+  out.push(`هتلاقي <b>${esc(p.name)}</b> في جناح <b dir="ltr">${p.stand}</b>.`);
+  return out.join(' ');
+}
+function goStop(i){
+  const o=tourOrdered(); if(!o.length)return; stopIdx=Math.max(0,Math.min(o.length-1,i)); store.set('stop',stopIdx); TOUR_ON=true;
+  const t=o[stopIdx];
+  if(curView!=='hall'||H!==t.p.hall){go(`hall-${t.p.hall}-${t.p.stand}`);return}
+  history.replaceState(null,'',`#hall-${t.p.hall}-${t.p.stand}`);
+  selCode=t.p.stand; drawMap(); focus(HALLS.stands[H][t.p.stand],2.2); renderTourNav();
+}
 function renderTourNav(){
-  const o=tourOrdered(),here=o.filter(t=>t.p.hall===H);
-  const el=$('tournav'); if(!o.length){el.classList.remove('on');return}
-  const halls=[...new Set(o.map(t=>t.p.hall))],idx=halls.indexOf(H);
-  const next=halls[idx+1]??(idx<0?halls.find(h=>h>H)??halls[0]:null);
-  el.innerHTML=`<span>🧭 ${here.length?`في القاعة دي ${here.length} محطة من جولتك (المتعلّمة بالأخضر)`:'جولتك مفيهاش محطات في القاعة دي'}</span><span style="flex:1"></span>${here.length?`<button id="nextstop">المحطة الجاية ▶</button>`:''}${next?`<button data-go="hall-${next}">القاعة ${next} ←</button>`:''}`;
-  const nb=$('nextstop'); if(nb) nb.onclick=()=>{const t=here[(stopIdx++)%here.length];selCode=t.p.stand;drawMap();focus(HALLS.stands[H][t.p.stand]);openStand(t.p.stand);history.replaceState(null,'',`#hall-${H}-${t.p.stand}`)};
+  const o=tourOrdered(),el=$('tournav'); if(!o.length){el.classList.remove('on');return}
+  if(stopIdx>=o.length)stopIdx=o.length-1;
+  const here=o.filter(t=>t.p.hall===H);
+  if(!TOUR_ON){
+    el.innerHTML=`<div class="tn-top"><span>🧭 جولتك فيها ${o.length} محطة${here.length?`، منهم ${here.length} في القاعة دي`:''}</span><button class="tn-go" id="tn-start">${stopIdx?'كمّل الجولة':'ابدأ الجولة'} ◀</button></div>`;
+    $('tn-start').onclick=()=>goStop(stopIdx);
+  }else{
+    const t=o[stopIdx];
+    el.innerHTML=`<div class="tn-top"><span class="tn-n">محطة ${stopIdx+1} من ${o.length}</span><span class="tn-pub">${esc(t.p.name)} · <b dir="ltr">${t.p.stand}</b>${t.p.hall!==H?` · قاعة ${t.p.hall}`:''}</span><button class="tn-x" id="tn-x" aria-label="قفل الجولة">✕</button></div>
+      <div class="tn-dir">🗺️ ${stepDirections(o,stopIdx)}</div>
+      <div class="tn-btns"><button id="tn-prev" ${stopIdx?'':'disabled'}>▶ المحطة السابقة</button><button id="tn-next" class="tn-go" ${stopIdx<o.length-1?'':'disabled'}>المحطة التالية ◀</button></div>
+      <div class="tn-dots">${o.map((x,i)=>`<button data-stop="${i}" class="${i===stopIdx?'on':i<stopIdx?'done':''}" title="${esc(x.p.name)}">${i+1}</button>`).join('')}</div>`;
+    $('tn-prev').onclick=()=>goStop(stopIdx-1); $('tn-next').onclick=()=>goStop(stopIdx+1);
+    $('tn-x').onclick=()=>{TOUR_ON=false;drawMap();renderTourNav()};
+    el.querySelectorAll('[data-stop]').forEach(b=>b.onclick=()=>goStop(+b.dataset.stop));
+  }
   el.classList.add('on');
 }
 
