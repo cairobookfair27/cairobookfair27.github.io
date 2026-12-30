@@ -122,7 +122,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
   <div class="sec">بتدوّر على إيه؟</div>
   <div class="tagrow" id="home-tags"></div>
   <p class="note">اضغط مجال يطلع لك دور النشر اللي تناسبه وتضيفها لجولتك.</p>
-  <a class="infobar" id="feedback" hidden target="_blank" rel="noopener" style="margin-top:14px;text-decoration:none"><span style="font-size:22px">💬</span><span style="flex:1"><b>قولنا رأيك أو اقتراحاتك</b><br><span class="sm">رأيك بيساعدنا نحسّن الدليل</span></span><span>←</span></a>
+  <a class="infobar" id="feedback" role="button" target="_blank" rel="noopener" style="margin-top:14px;text-decoration:none"><span style="font-size:22px">💬</span><span style="flex:1"><b>قولنا رأيك أو اقتراحاتك</b><br><span class="sm">رأيك بيساعدنا نحسّن الدليل</span></span><span>←</span></a>
 </section>
 
 <section class="view" id="v-events">
@@ -490,7 +490,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 <script src="js/install.js"></script>
 <script>
 // رابط نموذج الآراء (Google Form). الزرار في الرئيسية بيظهر بس لما الرابط يتحط هنا.
-(function(){var FEEDBACK_URL='';var b=document.getElementById('feedback');if(b&&/^https:\/\/(forms\.gle|docs\.google\.com\/forms)\//.test(FEEDBACK_URL)){b.href=FEEDBACK_URL;b.hidden=false}})();
+(function(){var FEEDBACK_URL='';var b=document.getElementById('feedback');if(!b)return;if(/^https:\/\/(forms\.gle|docs\.google\.com\/forms)\//.test(FEEDBACK_URL)){b.href=FEEDBACK_URL}else{b.addEventListener('click',function(e){e.preventDefault()})}})();
 </script>
 </body>
 </html>
