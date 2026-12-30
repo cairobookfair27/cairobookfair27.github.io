@@ -23,7 +23,7 @@
  {
   "id": "aseer",
   "name": "عصير الكتب",
-  "base": "https://aseeralkotb.org",
+  "base": "https://www.aseeralkotb.com",
   "publishers": [
    "مكتبات عصير الكتب",
    "عصير الكتب للترجمة والنشر"
@@ -92,15 +92,6 @@
   "base": "https://dardawen.com",
   "publishers": [
    "دار دوّن للنشر والتوزيع"
-  ]
- },
- {
-  "id": "aseeralkotb",
-  "name": "مكتبات عصير الكتب",
-  "base": "https://www.aseeralkotb.com",
-  "publishers": [
-   "مكتبات عصير الكتب",
-   "عصير الكتب للترجمة والنشر"
   ]
  },
  {
