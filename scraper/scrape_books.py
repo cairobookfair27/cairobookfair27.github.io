@@ -261,6 +261,11 @@ def parse_product(st, url, html):
         if box:
             ins, dl = box.find("ins"), box.find("del")
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
+    if not price:                                                  # جدول فيه «السعر» وجنبه الرقم (زي دار الساقي)
+        lab = soup.find(lambda t: t.name in ("th", "td", "dt", "span", "label", "strong", "b") and t.get_text(strip=True).rstrip(":：").strip() in ("السعر", "Price", "سعر الكتاب"))
+        if lab:
+            nxt = lab.find_next_sibling() or lab.find_next(["td", "th", "dd", "span"])
+            if nxt: price = num(nxt.get_text(" ")); box = nxt
     h1 = soup.find("h1")
     title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
@@ -305,6 +310,7 @@ def json_in_scripts(st, url, soup):
     return rec(st["id"], best[1], url, best[2], best[3], best[4], "", best[6], cur=best[5]) if best else None
 
 
+IMG = re.compile(r"\.(jpe?g|png|webp|gif|svg|pdf|mp4|zip)$|/wp-content/uploads/", re.I)
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p)/|/\d{3,}", re.I)
 
 
@@ -323,8 +329,10 @@ def sitemap_urls(st, http, mx):
             u = loc.text.strip()
             if u.endswith(".xml") or "sitemap" in u.lower():
                 if re.search(r"product|book|item|sitemap(_index)?\.xml$|sitemap-\d", u, re.I): queue.append(u)
-            elif PRODUCT_HINT.search(urlparse(u).path):
-                urls.append(u)
+            elif PRODUCT_HINT.search(urlparse(u).path) and not IMG.search(urlparse(u).path) and "image" not in loc.tag:
+                urls.append(u)                                     # من غير الصور والملفات
+    salla = [u for u in urls if re.search(r"/p\d{4,}(?:$|[/?])", u)]
+    if salla: urls = salla                                              # متاجر سلة: صفحات المنتجات شكلها /اسم-الكتاب/p12345
     return urls[:mx]
 
 
