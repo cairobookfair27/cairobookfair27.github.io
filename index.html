@@ -311,6 +311,11 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .qlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 </style>
 <main class="wrap">
+<section class="view" id="v-mybooks">
+  <h2 class="t">📒 كتبي</h2>
+  <p class="note">قايمة ملاحظات للكتب اللي عايز تدوّر عليها في المعرض. مفيش شراء ولا دفع من هنا. القايمة محفوظة على جهازك بس. ضيف كتاب بالقلب 🤍 من صفحة أي دار نشر أو من صفحة الأسعار.</p>
+  <div id="mb-list"></div>
+</section>
 <section class="view" id="v-prices">
   <h2 class="t">💸 قارن أسعار الكتب</h2>
   <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off"><button class="btn" type="submit">بحث</button></form>
@@ -340,6 +345,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="home"><span class="i">🏠</span>الرئيسية</button>
   <button data-go="halls"><span class="i">🗺️</span>القاعات</button>
   <button data-go="tour"><span class="i">🧭</span>جولتي <span id="nav-tc"></span></button>
+  <button data-go="mybooks"><span class="i">📒</span>كتبي <span id="nav-wc"></span></button>
   <button data-go="prices"><span class="i">💸</span>الأسعار</button>
 </nav>
 <div class="toast" id="toast"></div>
@@ -388,7 +394,7 @@ function route(){
   if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/))) {show('hall');openHall(+m[1],m[2]||null);return}
   if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]]) {show('pub');renderPub(BYID[m[1]]);return}
   if((m=h.match(/^tag-([a-z]+)$/))) {show('list');renderList(m[1]);return}
-  if(['home','halls','tour','prices','list','info'].includes(h)){show(h); if(h==='tour')renderTour(); if(h==='prices')renderPrices(); if(h==='list')renderList(''); return}
+  if(['home','halls','tour','prices','list','info','mybooks'].includes(h)){show(h); if(h==='mybooks')renderWish(); if(h==='tour')renderTour(); if(h==='prices')renderPrices(); if(h==='list')renderList(''); return}
   show('home');
 }
 function show(v){
@@ -693,11 +699,18 @@ function renderPub(p){
   else for(const s of ss){
     const bs=BOOKS.filter(b=>b.s===s.id), offers=bs.filter(b=>b.o&&b.o>b.p).sort((a,b)=>(b.o-b.p)/b.o-(a.o-a.p)/a.o);
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
+    if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لكتبي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
-    else h+=`<p class="sm">${bs.length} كتاب متاح · ${offers.length} عليهم خصم</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true)).join(''):'<p class="sm">مفيش عروض دلوقتي.</p>');
+    else h+=`<p class="sm">${bs.length} كتاب متاح · ${offers.length} عليهم خصم</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش عروض دلوقتي.</p>');
   }
   h+='</div>';
   $('pub-card').innerHTML=h;
+  document.querySelectorAll('.pbq').forEach(inp=>inp.oninput=()=>{
+    const q=norm(inp.value), box=document.querySelector(`[data-store-res="${inp.dataset.store}"]`);
+    if(q.length<2){box.innerHTML='';return}
+    const r=BOOKS.filter(b=>b.s===inp.dataset.store&&b._n.includes(q)).slice(0,20);
+    box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
+  });
   $('pub-share').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);toast('اتنسخ الرابط ✓')}catch(_){toast(location.href)}};
   requestAnimationFrame(()=>{const box=$('mstage').parentElement,W=box.clientWidth,Hh=box.clientHeight,[x0,y0,x1,y1]=bbox(S),[vx,vy,vw]=VB(p.hall),k=W/vw,sc=Math.min(5,Math.max(2.4,W*0.35/((x1-x0)*k)));$('mstage').style.width=W+'px';$('mstage').style.transform=`translate(${W/2-(((x0+x1)/2-vx)*k)*sc}px,${Hh/2-(((y0+y1)/2-vy)*k)*sc}px) scale(${sc})`});
 }
@@ -713,9 +726,9 @@ function renderList(t){
 /* ---------------- prices ---------------- */
 let storeOn=null;
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
-function offerRow(b,showTitle){
+function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+'</div>':esc(s.name)}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o)}</span>`:''}<span class="pr">${fmt(b.p)}</span><button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
+  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+'</div>':esc(s.name)}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o)}</span>`:''}<span class="pr">${fmt(b.p)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-label="ضيف لكتبي">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
 }
 const fmt=n=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
 const best=g=>{const a=g.filter(x=>x.st!==false);return (a.length?a:g).reduce((m,x)=>x.p<m.p?x:m)};
@@ -734,21 +747,24 @@ function fairPubs(g){
   }
   return [...out.values()].slice(0,3);
 }
-function saveWish(){store.set('wish',wish)}
+function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textContent=wish.length?`(${wish.length})`:''}
 function renderWish(){
-  const el=$('pwish'); if(!wish.length){el.innerHTML='';return}
-  let tot=0,miss=0,rows='';const pubIds=new Set();
+  const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
+  const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 كتبي (${wish.length})</b> · افتح القايمة</a></div>`:'';
+  const el=$('mb-list'); if(!el) return;
+  if(!wish.length){el.innerHTML='<div class="empty">القايمة فاضية. افتح صفحة أي دار نشر، دوّر على الكتاب، وادوس 🤍 يتضاف هنا.</div>';return}
+  let miss=0,rows='';const pubIds=new Set();
   for(const w of wish){
     const g=GROUPS.get(w.k);
-    if(!g){miss++;rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">السعر مش متاح دلوقتي</div></div><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;continue}
-    const b=best(g); tot+=b.p; const fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
-    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">${fmt(b.p)} في ${esc(storeOf(b.s).name)}${fp.length?' · 📍 '+fp.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / '):''}</div></div><button class="btn" style="padding:5px 10px" data-utm data-leave="${esc(b.u)}">شراء</button><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;
+    if(!g){miss++;rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">مش لاقيه في الأسعار دلوقتي</div></div><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;continue}
+    const b=best(g), fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
+    rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(shortName(p.name))}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
   }
-  el.innerHTML=`<div class="wish"><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="tot">🛒 قايمة مشترياتي (${wish.length})</span><span style="flex:1"></span><span class="tot">الإجمالي بأرخص سعر: ${fmt(tot)}</span></div>${miss?`<p class="sm">${miss} كتاب مالهوش سعر متاح دلوقتي ومش داخل في الإجمالي.</p>`:''}${rows}
-  <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دورهم لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
+  el.innerHTML=`<div class="wish"><span class="tot">${wish.length} كتاب في قايمتي</span>${miss?`<p class="sm">${miss} كتاب مالهوش سعر متاح دلوقتي.</p>`:''}${rows}
+  <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare">💬 ابعت القايمة</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
   const wt=$('wish2tour'); if(wt) wt.onclick=()=>{pubIds.forEach(id=>{if(!tour.includes(id))tour.push(id)});saveTour();toast('اتضافت لجولتك ✓')};
-  $('wishclear').onclick=()=>{wish=[];saveWish();renderWish();refreshHearts()};
-  $('wishshare').onclick=()=>{let t='🛒 قايمة كتبي من معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k);t+=`\n${i+1}. ${w.t}${g?' — '+fmt(best(g).p):''}`});t+=`\n\nالإجمالي: ${fmt(tot)}`;$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
+  $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
+  $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>shortName(p.name)+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
 }
 function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️':'🤍'})}
 document.addEventListener('click',e=>{
@@ -822,7 +838,7 @@ gq.addEventListener('keydown',e=>{if(e.key==='Enter'){const f=gd.querySelector('
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.gs'))gd.classList.remove('on')});
 
 /* ---------------- start ---------------- */
-load().then(()=>{renderHome();saveTour();addEventListener('hashchange',route);route()}).catch(err=>{document.body.insertAdjacentHTML('afterbegin',`<p style="padding:20px">حصل خطأ في تحميل البيانات.</p>`);console.error(err)});
+load().then(()=>{renderHome();saveTour();saveWish();addEventListener('hashchange',route);route()}).catch(err=>{document.body.insertAdjacentHTML('afterbegin',`<p style="padding:20px">حصل خطأ في تحميل البيانات.</p>`);console.error(err)});
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
