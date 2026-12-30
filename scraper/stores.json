@@ -563,5 +563,14 @@
    "السراج للنشر والتوزيع"
   ],
   "shop": true
+ },
+ {
+  "id": "alkanzy",
+  "name": "دار الكنزي للنشر والتوزيع",
+  "base": "https://alkanzy.com",
+  "publishers": [
+   "دار الكنزي للنشر والتوزيع"
+  ],
+  "shop": true
  }
 ]
