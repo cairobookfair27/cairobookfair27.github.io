@@ -415,7 +415,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
 </section>
 <section class="view" id="v-prices">
   <h2 class="t">💸 قارن أسعار الكتب</h2>
-  <p class="note" role="note" style="margin:0 0 10px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:13.5px;line-height:1.8">ℹ️ كل الأسعار المعروضة هنا حسب المنشور على المواقع الرسمية لدور النشر والمتاجر وقت آخر تحديث. «الأرخص» معناها الأرخص بين العروض اللي عندنا بس. الأسعار داخل المعرض قابلة للتغيير، فبرجاء التأكد من السعر الحالي من الجناح نفسه.</p>
+  <p class="note" role="note" style="margin:0 0 10px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:13.5px;line-height:1.8">ℹ️ كل الأسعار المعروضة هنا حسب المنشور على المواقع الرسمية لدور النشر والمتاجر وقت آخر تحديث. «الأرخص» معناها الأقل سعراً بين الأسعار المنقولة من هذه المواقع. الأسعار داخل المعرض قابلة للتغيير، فبرجاء التأكد من السعر الحالي من الجناح نفسه.</p>
   <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off" aria-label="اسم الكتاب أو المؤلف"><button class="btn g" type="button" id="mic-pq" aria-label="ابحث بالصوت">🎤</button><button class="btn" type="submit">بحث</button></form>
   <div id="pres"></div>
   <p class="sm" style="margin:0 0 6px">اختار واحد على الأقل من: الدار أو القاعة أو المجال، وتقدر تجمّع بينهم (مثلاً دار + مجال، أو قاعة + مجال). لو اخترت الدار كتبها بتظهر فوراً والقاعة بتتحط لوحدها، وغير كده دوس «اعرض الكتب» والكتب بتظهر من الموقع الرسمي بأسعارها.</p>
@@ -879,7 +879,7 @@ function renderPub(p){
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
     if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
-    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش عروض دلوقتي.</p>');
+    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
   }
   h+='</div>';
   $('pub-card').innerHTML=h;
