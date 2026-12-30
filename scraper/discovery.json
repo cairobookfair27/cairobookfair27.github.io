@@ -1,0 +1,166 @@
+{
+ "checked": {
+  "Kids Area": {
+   "status": "no_store",
+   "url": "",
+   "note": "مش دار نشر (منطقة أطفال) – اتسابت",
+   "date": "2026-12-31"
+  },
+  "دار الإفتاء المصرية": {
+   "status": "no_store",
+   "url": "https://www.dar-alifta.org",
+   "note": "جهة رسمية – اتسابت",
+   "date": "2026-12-31"
+  },
+  "مجلس حكماء المسلمين - أبوظبي": {
+   "status": "no_store",
+   "url": "https://muslim-elders.com",
+   "note": "جهة رسمية – اتسابت",
+   "date": "2026-12-31"
+  },
+  "جي بي إس GPS للطبع والنشر والتوزيع": {
+   "status": "no_store",
+   "url": "https://gpseducation.com",
+   "note": "موقع تعريفي من غير متجر ولا أسعار",
+   "date": "2026-12-31"
+  },
+  "چين أكس لتجارة الكتب": {
+   "status": "no_store",
+   "url": "",
+   "note": "مالقيتش موقع ليها",
+   "date": "2026-12-31"
+  },
+  "الرواق للنشر والتوزيع": {
+   "status": "added",
+   "url": "https://alrewaqpublishing.com",
+   "note": "WooCommerce، جنيه",
+   "date": "2026-12-31"
+  },
+  "الشركة العربية الحديثة للطبع والنشر والتوزيع": {
+   "status": "retailer_only",
+   "url": "",
+   "note": "كتبها في أسفار وجرير بس، مالهاش متجر خاص",
+   "date": "2026-12-31"
+  },
+  "دار التدوين العربي للنشر والتوزيع": {
+   "status": "unclear",
+   "url": "",
+   "note": "مالقيتش موقع مؤكد (فيه «تدوين» تانية مش هي)",
+   "date": "2026-12-31"
+  },
+  "دار الفاروق للاستثمارات الثقافية": {
+   "status": "added",
+   "url": "https://daralfarouk.com",
+   "note": "WooCommerce، جنيه",
+   "date": "2026-12-31"
+  },
+  "مسافات للترجمة والنشر والتوزيع": {
+   "status": "retailer_only",
+   "url": "",
+   "note": "حساب X بس، والكتب عند متاجر تانية",
+   "date": "2026-12-31"
+  },
+  "مكتبة نور العلم": {
+   "status": "added",
+   "url": "https://norelelm.com",
+   "note": "متجر خاص (شركة نقاط)، جنيه",
+   "date": "2026-12-31"
+  },
+  "المكتبة الأكاديمية": {
+   "status": "added",
+   "url": "https://www.abcacademic.com",
+   "note": "Shopify، Academic Bookshop الدقي، جنيه",
+   "date": "2026-12-31"
+  },
+  "شارع العلوم للتكنولوجيا والخدمات التعليمية": {
+   "status": "no_store",
+   "url": "https://sciencestreetlab.com",
+   "note": "أدوات معامل مش كتب",
+   "date": "2026-12-31"
+  },
+  "مكتبة الرشد - ناشرون": {
+   "status": "added",
+   "url": "https://rushd.sa",
+   "note": "متجر زد، ريال",
+   "date": "2026-12-31"
+  },
+  "مكتبة تنمية": {
+   "status": "unclear",
+   "url": "https://tanmiabooks.com",
+   "note": "الموقع مارجعش وقت الفحص، نجرب تاني بعدين",
+   "date": "2026-12-31"
+  },
+  "سما للنشر والتوزيع": {
+   "status": "added",
+   "url": "https://samapublishing.com",
+   "note": "WooCommerce، جنيه",
+   "date": "2026-12-31"
+  },
+  "دار الغد الجديد للنشر والتوزيع والترجمة": {
+   "status": "facebook_only",
+   "url": "",
+   "note": "فيسبوك بس",
+   "date": "2026-12-31"
+  },
+  "دار البيان العربي": {
+   "status": "added",
+   "url": "https://albayan-ph.com",
+   "note": "متجر خاص (الأزهر)، جنيه",
+   "date": "2026-12-31"
+  },
+  "الصفوة لتنمية المهارات": {
+   "status": "unclear",
+   "url": "https://safwatoys.com",
+   "note": "الموقع رفض الطلب وقت الفحص، ومعظمه ألعاب",
+   "date": "2026-12-31"
+  },
+  "دار القلم للطباعة والنشر والتوزيع (سوريا)": {
+   "status": "no_store",
+   "url": "",
+   "note": "تليجرام وفيسبوك بس (darelkalam.com دار تانية)",
+   "date": "2026-12-31"
+  },
+  "دار السنابل للطباعة والنشر والتوزيع (سوريا)": {
+   "status": "facebook_only",
+   "url": "",
+   "note": "فيسبوك بس",
+   "date": "2026-12-31"
+  },
+  "تشكيل للنشر والتوزيع": {
+   "status": "unclear",
+   "url": "https://tashkeell.com",
+   "note": "متجر سلة سعودي بيبيع دور كتير وبالدولار؛ مش متأكد إنها نفس الدار",
+   "date": "2026-12-31"
+  },
+  "دار الحضارة للنشر والتوزيع (السعودية)": {
+   "status": "added",
+   "url": "https://daralhadarah.net",
+   "note": "متجر سلة، ريال",
+   "date": "2026-12-31"
+  },
+  "شركة فلافي بيير للتوزيع": {
+   "status": "unclear",
+   "url": "https://fluffy-bear.com",
+   "note": "ألعاب وبازل أكتر من كتب",
+   "date": "2026-12-31"
+  },
+  "أقلام عربية للنشر والتوزيع": {
+   "status": "no_store",
+   "url": "https://www.daraqlam.com",
+   "note": "موقع تعريفي من غير أسعار",
+   "date": "2026-12-31"
+  },
+  "دار الحلم للنشر والتوزيع": {
+   "status": "unclear",
+   "url": "https://elhelmbookstores.com",
+   "note": "الموقع بيحوّل لمتجر إماراتي تاني",
+   "date": "2026-12-31"
+  },
+  "شركة عطاءات العلم للنشر والتوزيع (السعودية)": {
+   "status": "added",
+   "url": "https://ataat-alalm.com",
+   "note": "متجر سلة الرسمي (من ataat.com.sa)، ريال",
+   "date": "2026-12-31"
+  }
+ }
+}

@@ -656,5 +656,89 @@
   "publishers": [
    "دار الوليد للنشر والتوزيع"
   ]
+ },
+ {
+  "id": "rushd",
+  "name": "مكتبة الرشد - ناشرون",
+  "base": "https://rushd.sa",
+  "publishers": [
+   "مكتبة الرشد - ناشرون"
+  ],
+  "currency": "SAR",
+  "shop": true
+ },
+ {
+  "id": "daralhadarah",
+  "name": "دار الحضارة للنشر والتوزيع (السعودية)",
+  "base": "https://daralhadarah.net",
+  "publishers": [
+   "دار الحضارة للنشر والتوزيع (السعودية)"
+  ],
+  "currency": "SAR",
+  "shop": true
+ },
+ {
+  "id": "ataat",
+  "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
+  "base": "https://ataat-alalm.com",
+  "publishers": [
+   "شركة عطاءات العلم للنشر والتوزيع (السعودية)"
+  ],
+  "currency": "SAR",
+  "shop": true
+ },
+ {
+  "id": "daralfarouk",
+  "name": "دار الفاروق للاستثمارات الثقافية",
+  "base": "https://daralfarouk.com",
+  "publishers": [
+   "دار الفاروق للاستثمارات الثقافية"
+  ],
+  "shop": true
+ },
+ {
+  "id": "alrewaq",
+  "name": "الرواق للنشر والتوزيع",
+  "base": "https://alrewaqpublishing.com",
+  "publishers": [
+   "الرواق للنشر والتوزيع"
+  ],
+  "shop": true
+ },
+ {
+  "id": "samapub",
+  "name": "سما للنشر والتوزيع",
+  "base": "https://samapublishing.com",
+  "publishers": [
+   "سما للنشر والتوزيع"
+  ],
+  "shop": true
+ },
+ {
+  "id": "norelelm",
+  "name": "مكتبة نور العلم",
+  "base": "https://norelelm.com",
+  "publishers": [
+   "مكتبة نور العلم"
+  ],
+  "shop": true
+ },
+ {
+  "id": "albayanph",
+  "name": "دار البيان العربي",
+  "base": "https://albayan-ph.com",
+  "publishers": [
+   "دار البيان العربي"
+  ],
+  "shop": true
+ },
+ {
+  "id": "abcacademic",
+  "name": "المكتبة الأكاديمية",
+  "base": "https://www.abcacademic.com",
+  "publishers": [
+   "المكتبة الأكاديمية"
+  ],
+  "shop": true
  }
 ]
