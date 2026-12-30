@@ -287,7 +287,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .psearch input{flex:1;min-width:0;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
 .stores{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .stores button{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:3px 12px;cursor:pointer;font-size:13px}
-.stores button[aria-pressed=false]{opacity:.45}
+.stores button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
 .book{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px}
 .book h4{margin:0;font-size:16px;line-height:1.4}
 .book .au{font-size:13px;color:var(--mute)}
@@ -346,7 +346,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="halls"><span class="i">🗺️</span>القاعات</button>
   <button data-go="tour"><span class="i">🧭</span>جولتي <span id="nav-tc"></span></button>
   <button data-go="mybooks"><span class="i">📒</span>كتبي <span id="nav-wc"></span></button>
-  <button data-go="prices"><span class="i">💸</span>الأسعار</button>
+  <button data-go="prices"><span class="i">💸</span>أسعار الكتب</button>
 </nav>
 <div class="toast" id="toast"></div>
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
@@ -724,7 +724,10 @@ function renderList(t){
 }
 
 /* ---------------- prices ---------------- */
-let storeOn=null;
+let storeOn=null, storeSel=null;
+// أشهر الدور المصرية بالترتيب. بنعرض أول 10 منهم عندهم كتب محمّلة فعلاً، والباقي في قايمة «دور تانية».
+const TOPPUB=['shorouk','nahdetmisr','almasriah','diwan','aseer','dardawen','elainpublishinghouse','alkarmabooks','battana','kotobkhan','kayanpublishing','riwaq','angloegyptian','alarabipublishing','noonpublishing','albalsam','eabcbooks'];
+function setStoreSel(id){storeSel=id||null;storeOn=new Set(storeSel?[storeSel]:STORES.map(s=>s.id))}
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
@@ -788,13 +791,16 @@ function renderBrowse(){
 }
 
 function renderPrices(){
-  if(!storeOn) storeOn=new Set(STORES.map(s=>s.id));
-  $('pstores').innerHTML=STORES.map(s=>`<button data-st="${s.id}" aria-pressed="${storeOn.has(s.id)}">${esc(s.name)} <span class="sm">${BOOKS.filter(b=>b.s===s.id).length||''}</span></button>`).join('');
+  if(!storeOn) setStoreSel(null);
+  const cnt={};BOOKS.forEach(b=>cnt[b.s]=(cnt[b.s]||0)+1);
+  const top=TOPPUB.filter(id=>cnt[id]&&STORES.some(s=>s.id===id)).slice(0,10), rest=STORES.filter(s=>cnt[s.id]&&!top.includes(s.id)).sort((a,b)=>a.name.localeCompare(b.name,'ar'));
+  $('pstores').innerHTML=`<button data-st="" aria-pressed="${!storeSel}">كل الدور <span class="sm">${BOOKS.length.toLocaleString('ar-EG')}</span></button>`+top.map(id=>{const s=STORES.find(x=>x.id===id);return `<button data-st="${s.id}" aria-pressed="${storeSel===s.id}">${esc(shortName(s.name).length<3?s.name:shortName(s.name))} <span class="sm">${cnt[id]}</span></button>`}).join('')+(rest.length?`<select id="pmore-st" aria-label="دور تانية" style="font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--card);color:var(--ink)"><option value="">دور تانية…</option>${rest.map(s=>`<option value="${s.id}"${storeSel===s.id?' selected':''}>${esc(shortName(s.name))} (${cnt[s.id]})</option>`).join('')}</select>`:'');
   browseN=30; renderBrowse(); renderWish();
   $('pinfo').innerHTML=BOOKS.length?`📦 فيه <b>${BOOKS.length.toLocaleString('ar-EG')}</b> كتاب من ${new Set(BOOKS.map(b=>b.s)).size} متجر${GEN?` · آخر تحديث ${esc(new Date(GEN).toLocaleDateString('ar-EG'))}`:''}. الأسعار بتتحدّث أوتوماتيك كل يوم.`:'📦 الأسعار بتتجمع من مواقع المتاجر ودور النشر وبتتحدّث أوتوماتيك كل يوم. لو لسه مش ظاهرة، ارجع بعد شوية.';
   if($('pq').value) searchBooks($('pq').value);
 }
-$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;storeOn.has(id)?storeOn.delete(id):storeOn.add(id);renderPrices()});
+$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);renderPrices()});
+$('pstores').addEventListener('change',e=>{if(e.target.id==='pmore-st'){setStoreSel(e.target.value||null);renderPrices()}});
 function searchBooks(q){
   const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
   if(!ks.length){out.innerHTML='';return}
