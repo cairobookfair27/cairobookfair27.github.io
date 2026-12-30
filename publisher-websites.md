@@ -83,7 +83,7 @@
 | 5 | Q39 | دار الشروق للنشر | https://www.shorouk.com |  |
 | 5 | Q66 | دار نهضة مصر للنشر | https://www.nahdetmisr.com |  |
 | 5 | R50 | الهيئة المصرية العامة للكتاب | https://www.gebo.gov.eg |  |
-| 5 | R54 | Goodword Books | https://www.goodword.net |  |
+| 5 | R54 | Goodword Books | https://www.goodword.net | https://www.facebook.com/goodwordbooks |
 | 5 | R58 | دار نهضة مصر للنشر | https://www.nahdetmisr.com |  |
 | 5 | R63 | مؤسسة دار المعارف | https://daralmaref.com |  |
 | 5 | R70 | شركة دار البلسم للنشر والتوزيع | https://al-balsam.com | https://www.facebook.com/AlBalsamBookstore |
