@@ -317,6 +317,9 @@ html[data-theme=dark] .stores button[aria-pressed=true]{color:#0b1a1d}
 .book{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px}
 .book h4{margin:0;font-size:19px;line-height:1.45;font-weight:800}
 .book .au{font-size:13px;color:var(--mute);margin-top:2px}
+.moreb{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:6px 0 2px;padding:9px 12px;min-height:44px;border:1.5px dashed var(--line);border-radius:12px;background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.moreb:hover{background:var(--card)}.moreb .ar{font-size:18px;line-height:1}
+.restoffers[hidden]{display:none}
 .bact{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
 .act{flex:1 1 130px;min-height:44px;border:1.5px solid var(--acc);background:var(--card);color:var(--acc);border-radius:12px;font:inherit;font-size:13.5px;font-weight:700;padding:6px 6px;cursor:pointer;line-height:1.35}
 .act.on{background:#ffe1e8;border-color:#e0457b;color:#a3173f}
@@ -921,8 +924,15 @@ const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} في ${storeOf(b.s).name}\n${b.u}`)}
 function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
-  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${g.map(b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">')).join('')}</div>`;
+  g=[min,...g.filter(x=>x!==min)];                       // الأرخص الأول، والباقي ورا سهم
+  const row=b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">');
+  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=rest.length===1?'خيار تاني':rest.length===2?'خياريّن تانيين':n+' '+(rest.length<11?'خيارات':'خيار')+' تانية';
+  const more=rest.length?`<button class="moreb" type="button" aria-expanded="false" data-more data-lbl="${lbl}"><span class="ar">▾</span> <span class="ml">${lbl}</span></button><div class="restoffers" hidden>${rest.map(row).join('')}</div>`:'';
+  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(min)}${more}</div>`;
 }
+document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;
+  const r=b.nextElementSibling,open=r.hidden;r.hidden=!open;b.setAttribute('aria-expanded',open);
+  b.querySelector('.ar').textContent=open?'▴':'▾';b.querySelector('.ml').textContent=open?'إخفاء الخيارات':b.dataset.lbl});
 // الدار في المعرض اللي بتبيع الكتاب ده (من المتجر أو اسم الناشر)
 function fairPubs(g){
   const out=new Map();
