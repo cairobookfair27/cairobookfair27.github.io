@@ -38,7 +38,7 @@ a{color:var(--acc)}
 .brand{font-weight:800;font-size:17px;white-space:nowrap;cursor:pointer}
 .brand small{display:block;font-weight:600;font-size:11px;opacity:.85;line-height:1.1}
 .gs{flex:1;min-width:0;position:relative}
-.gs input{width:100%;font:inherit;font-size:15px;border:0;border-radius:12px;padding:9px 12px;background:rgba(255,255,255,.95);color:#1f2a2e}
+.gs input{width:100%;font:inherit;font-size:16px;border:0;border-radius:12px;padding:9px 12px;background:rgba(255,255,255,.95);color:#1f2a2e}
 .gs input:focus{outline:3px solid rgba(255,255,255,.5)}
 .drop{position:absolute;inset-inline:0;top:calc(100% + 6px);background:var(--card);color:var(--ink);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.2);max-height:70vh;overflow:auto;display:none}
 .drop.on{display:block}
@@ -47,9 +47,11 @@ a{color:var(--acc)}
 .drop button:hover,.drop button:focus{background:var(--acc2)}
 .drop .sub{font-size:12px;color:var(--mute)}
 </style>
+<a href="#" class="skip" id="skip">تخطّى للمحتوى</a>
 <header class="top"><div class="wrap">
   <div class="brand" id="brand">📚 دليلك للمعرض<small>القاهرة 2027 · الدورة 58</small></div>
   <div class="gs"><input id="gq" type="search" autocomplete="off" placeholder="دار نشر، رقم جناح (B12) أو كتاب…" aria-label="بحث"><div class="drop" id="gdrop"></div></div>
+  <button class="hbtn" id="mic-top" aria-label="تحكم بصوتك: قول أمر أو ابحث بالصوت">🎤</button><button class="hbtn" id="a11y-open" aria-label="الوصول والمساعدة: قراءة بالصوت، حجم الخط، تباين عالي">♿</button>
 </div></header>
 
 <style>
@@ -201,7 +203,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
   <div class="legend" id="legend"></div>
   <div class="mapbox" id="mb">
     <div class="ctrl"><button id="zi" aria-label="تكبير">+</button><button id="zo" aria-label="تصغير">−</button><button id="zr" aria-label="إعادة ضبط" style="font-size:15px">⟲</button></div>
-    <div class="stage" id="stage"><svg id="msvg" role="img" aria-label="خريطة القاعة"></svg></div><div class="tip" id="tip"></div>
+    <div class="stage" id="stage"><svg id="msvg" role="img" aria-label="خريطة القاعة (رسم بصري). نفس معلومات الأجنحة موجودة في القايمة اللي تحتها"></svg></div><div class="tip" id="tip"></div>
     <div class="maphint" id="maphint">قف على أي جناح أو اضغط عليه · كبّر علشان تشوف الأسماء</div>
   </div>
   <div class="sec" id="hall-list-t"></div>
@@ -313,6 +315,31 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .wrow{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:8px 0;font-size:14px}.wrow .grow{flex:1;min-width:0}
 .datainfo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13.5px;margin-top:14px}
 .qlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+
+/* ---- إمكانية الوصول ---- */
+.skip{position:absolute;inset-inline-start:8px;top:-60px;background:#000;color:#fff;padding:10px 14px;border-radius:10px;z-index:100}.skip:focus{top:8px}
+@media (max-width:560px){.top .wrap{flex-wrap:wrap;row-gap:6px}.top .brand{flex:1;min-width:0}.gs{order:3;flex:1 1 100%}}
+.hbtn{flex:none;min-width:44px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.22);color:#fff;font-size:20px;cursor:pointer;padding:0 6px}
+.hbtn.rec,.btn.rec{background:#d32f2f!important;color:#fff!important;animation:rec 1s infinite}
+@keyframes rec{50%{opacity:.55}}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top :focus-visible{outline-color:#fff}
+[tabindex="-1"]:focus{outline:none}
+.a11y-focus{outline:4px solid #ffb300!important;outline-offset:2px}
+.nav button,.heart,.ic,.btn,.tag,.stores button,.hbar button,.legend button{min-height:44px}
+.heart{min-width:44px}
+#a11y{max-height:86vh;overflow-y:auto;border:0;border-radius:18px;padding:16px;max-width:min(420px,92vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+#a11y::backdrop{background:rgba(0,0,0,.45)}
+.a11y-list{display:grid;gap:8px}.a11y-list .btn{width:100%;text-align:start}
+.a11y-row{display:flex;align-items:center;gap:8px}.a11y-row span{flex:1;text-align:center;font-weight:700}.a11y-row .btn{width:64px;text-align:center}
+html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd400;--acc2:#262626;--hot:#ff9d7a;--ok:#7dff9a}
+.hc .top{background:#000;color:#ffd400;border-bottom:3px solid #ffd400}
+.hc .hbtn{background:#ffd400;color:#000}
+.hc a{color:#7fdcff;text-decoration:underline}
+.hc .btn,.hc .tag[aria-pressed=true],.hc .stores button[aria-pressed=true],.hc .nav button[aria-current=true],.hc .legend button[aria-pressed=true]{background:#ffd400;color:#000;border-color:#ffd400}
+.hc .btn.g{background:#000;color:#ffd400;border:2px solid #ffd400}
+.hc *{box-shadow:none!important;text-shadow:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main class="wrap">
 <section class="view" id="v-mybooks">
@@ -322,7 +349,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 </section>
 <section class="view" id="v-prices">
   <h2 class="t">💸 قارن أسعار الكتب</h2>
-  <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off"><button class="btn" type="submit">بحث</button></form>
+  <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off" aria-label="اسم الكتاب أو المؤلف"><button class="btn g" type="button" id="mic-pq" aria-label="ابحث بالصوت">🎤</button><button class="btn" type="submit">بحث</button></form>
   <div class="stores" id="pstores"></div>
   <div id="pres"></div>
   <div id="pwish"></div>
@@ -352,7 +379,8 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="mybooks"><span class="i">📒</span>كتبي <span id="nav-wc"></span></button>
   <button data-go="prices"><span class="i">💸</span>أسعار الكتب</button>
 </nav>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="a11y" aria-labelledby="a11y-t"><h3 id="a11y-t" style="margin:0 0 8px">♿ الوصول والمساعدة</h3><div class="a11y-list"><button class="btn" id="a-read">🔊 اقرأ الصفحة دي بصوت عالي</button><button class="btn g" id="a-stop">⏹ وقّف القراءة</button><button class="btn" id="a-voice">🎤 تحكم بصوتك (قول: القاعات، كتبي، قاعة ٣، ابحث عن…)</button><button class="btn g" id="a-touch" aria-pressed="false">👆 القراءة باللمس: مقفولة</button><div class="a11y-row"><button class="btn g" id="a-fm" aria-label="صغّر الخط">A−</button><span id="a-fs">حجم الخط</span><button class="btn g" id="a-fp" aria-label="كبّر الخط">A+</button></div><button class="btn g" id="a-hc" aria-pressed="false">🌓 تباين عالي: مقفول</button><button class="btn g" id="a-vib" aria-pressed="false">📳 اهتزاز للتأكيد: مقفول</button></div><p class="sm" style="margin:10px 0">لو بتستخدم TalkBack أو VoiceOver سيب «القراءة باللمس» مقفولة، لأن القارئ بتاع جهازك شغال مع الموقع. «القراءة باللمس» للي مش بيستخدم قارئ: دوسة أولى تقرأ العنصر، ودوسة تانية على نفس العنصر تنفّذه.</p><button class="btn g" id="a-x" style="width:100%">إغلاق</button></dialog>
 <dialog id="leave"><div id="leave-c"></div><div class="btns" style="margin-top:12px"><a class="btn" id="leave-go" href="#" target="_blank" rel="noopener noreferrer">كمّل للموقع</a><button class="btn g" id="leave-x">رجوع</button></div></dialog>
 
 <script>
@@ -410,6 +438,7 @@ function show(v){
   curView=v; document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
   document.querySelectorAll('.nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===v||(v==='hall'&&b.dataset.go==='halls')));
   scrollTo(0,0);
+  try{a11yShown(v)}catch(_){}
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){go(b.dataset.go)}});
 $('brand').onclick=()=>go('home');
@@ -741,7 +770,7 @@ function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027
 function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-label="ضيف لكتبي">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
+  return `<div class="offer"><div class="st">${showTitle?esc(b.t)+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${heart?`<button class="heart${wish.some(w=>w.k===b._k)?' on':''}" data-wish="${esc(b._k)}" aria-pressed="${wish.some(w=>w.k===b._k)}" aria-label="${wish.some(w=>w.k===b._k)?'شيل من كتبي: ':'ضيف إلى كتبي: '}${esc(b.t)}">${wish.some(w=>w.k===b._k)?'❤️':'🤍'}</button>`:''}<button class="btn" style="padding:6px 12px" data-utm data-leave="${esc(b.u)}">شراء</button></div>`;
 }
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' '+(CURL[c||'EGP']||c);
@@ -751,7 +780,7 @@ const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} في ${storeOf(b.s).name}\n${b.u}`)}
 function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
-  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div><button class="heart${on?' on':''}" data-wish="${esc(k)}" aria-label="قايمتي">${on?'❤️':'🤍'}</button><button class="heart" data-leave="${esc(waLink(g))}" aria-label="ابعت على واتساب">💬</button></div>${g.map(b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">')).join('')}</div>`;
+  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${g[0].a?`<div class="au">${esc(g[0].a)}</div>`:''}</div><button class="heart${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من كتبي: ':'ضيف إلى كتبي: '}${esc(g[0].t)}">${on?'❤️':'🤍'}</button><button class="heart" data-leave="${esc(waLink(g))}" aria-label="ابعت على واتساب">💬</button></div>${g.map(b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">')).join('')}</div>`;
 }
 // الدار في المعرض اللي بتبيع الكتاب ده (من المتجر أو اسم الناشر)
 function fairPubs(g){
@@ -781,7 +810,7 @@ function renderWish(){
   $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
   $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[];t+=`\n${i+1}. ${w.t}${fp.length?' — '+fp.map(p=>shortName(p.name)+' ق'+p.hall+' '+p.stand).join(' / '):''}`});$('leave-c').innerHTML='<b>ابعت القايمة على واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
 }
-function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️':'🤍'})}
+function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️':'🤍';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من كتبي: ':'ضيف إلى كتبي: ')+(g?g[0].t:''))}})}
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-wish]'),u=e.target.closest('[data-unwish]');
   if(b){const k=b.dataset.wish,i=wish.findIndex(w=>w.k===k);if(i>=0){wish.splice(i,1);toast('اتشال من قايمتك')}else{const g=GROUPS.get(k);wish.push({k,t:g?g[0].t:k,a:g?g[0].a:''});toast('اتضاف لقايمتك ❤️')}saveWish();refreshHearts();renderWish()}
@@ -857,6 +886,126 @@ document.addEventListener('pointerdown',e=>{if(!e.target.closest('.gs'))gd.class
 
 /* ---------------- start ---------------- */
 load().then(()=>{renderHome();saveTour();saveWish();addEventListener('hashchange',route);route()}).catch(err=>{document.body.insertAdjacentHTML('afterbegin',`<p style="padding:20px">حصل خطأ في تحميل البيانات.</p>`);console.error(err)});
+</script>
+<script>
+/* ---------------- إمكانية الوصول: صوت، لمس، تباين، حجم خط ---------------- */
+(function(){
+const A=Object.assign({touch:false,hc:false,fs:1,vib:false},store.get('a11y',{}));
+const keep=()=>store.set('a11y',A);
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition, SS=window.speechSynthesis;
+const SIZES=[1,1.15,1.3];
+let voice=null,warned=false;
+function pickVoice(){if(!SS)return;const v=SS.getVoices();voice=v.find(x=>/^ar[-_]EG/i.test(x.lang))||v.find(x=>/^ar/i.test(x.lang))||null}
+if(SS){pickVoice();SS.onvoiceschanged=pickVoice}
+const clean=t=>String(t||'').replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF\uFE0F\u2190-\u21FF]/gu,' ').replace(/\s+/g,' ').trim();
+function haptic(p){if(A.vib&&navigator.vibrate)try{navigator.vibrate(p||18)}catch(_){}}
+function speak(text,queue){
+  if(!SS){toast('جهازك مش بيدعم القراءة بالصوت');return}
+  if(!queue)SS.cancel();
+  const t=clean(text); if(!t)return;
+  const parts=[];
+  t.replace(/([.!؟?،:؛])\s+/g,'$1\n').split('\n').forEach(s=>{while(s.length>170){let i=s.lastIndexOf(' ',170);if(i<50)i=170;parts.push(s.slice(0,i));s=s.slice(i)}if(s.trim())parts.push(s)});
+  parts.forEach(x=>{const u=new SpeechSynthesisUtterance(x);u.lang='ar-EG';if(voice)u.voice=voice;u.rate=.95;SS.speak(u)});
+  if(!voice&&!warned){warned=true;toast('لو الصوت مش عربي، نزّل صوت عربي من إعدادات الجهاز')}
+}
+function readPage(){const v=document.querySelector('.view.on');if(!v)return;speak(v.innerText.slice(0,2500))}
+
+/* حجم الخط + التباين */
+function apply(){
+  document.body.style.zoom=A.fs===1?'':A.fs;
+  $('a11y').style.maxHeight=(82/A.fs)+'vh';
+  document.documentElement.classList.toggle('hc',A.hc);
+  const set=(id,on,txt)=>{const b=$(id);b.setAttribute('aria-pressed',on);b.textContent=txt+(on?'مفتوح':'مقفول')};
+  set('a-touch',A.touch,'👆 القراءة باللمس: ');set('a-hc',A.hc,'🌓 تباين عالي: ');set('a-vib',A.vib,'📳 اهتزاز للتأكيد: ');
+  $('a-fs').textContent='حجم الخط '+Math.round(A.fs*100)+'٪'.replace('٪','%');
+  $('a-fm').disabled=A.fs<=SIZES[0];$('a-fp').disabled=A.fs>=SIZES[SIZES.length-1];
+}
+$('a11y-open').onclick=()=>{try{$('a11y').showModal()}catch(_){}};
+$('a-x').onclick=()=>$('a11y').close();
+$('a-read').onclick=()=>{$('a11y').close();readPage()};
+$('a-stop').onclick=()=>{SS&&SS.cancel()};
+$('a-voice').onclick=()=>{$('a11y').close();voiceCommand()};
+$('a-touch').onclick=()=>{A.touch=!A.touch;keep();apply();if(A.touch)speak('القراءة باللمس مفتوحة. دوسة تقرأ العنصر ودوسة تانية على نفسه تنفّذه')};
+$('a-hc').onclick=()=>{A.hc=!A.hc;keep();apply()};
+$('a-vib').onclick=()=>{A.vib=!A.vib;keep();apply();haptic([60,40,60])};
+$('a-fm').onclick=()=>{A.fs=SIZES[Math.max(0,SIZES.indexOf(A.fs)-1)]||1;keep();apply()};
+$('a-fp').onclick=()=>{A.fs=SIZES[Math.min(SIZES.length-1,SIZES.indexOf(A.fs)+1)]||1.15;keep();apply()};
+$('skip').onclick=e=>{e.preventDefault();const h=document.querySelector('.view.on h2');if(h){h.setAttribute('tabindex','-1');h.focus()}};
+const br=$('brand');br.setAttribute('role','button');br.setAttribute('tabindex','0');br.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go('home')}});
+
+/* إعلان تغيير الصفحة */
+window.a11yShown=function(v){const h=document.querySelector('#v-'+v+' h2');if(!h)return;h.setAttribute('tabindex','-1');setTimeout(()=>{try{h.focus({preventScroll:true})}catch(_){}},60);if(A.touch)speak(h.innerText)};
+
+/* اهتزاز + قراءة رسائل التأكيد */
+new MutationObserver(()=>{const t=$('toast').textContent;if(!t)return;haptic([30,40,30]);if(A.touch)speak(t,true)}).observe($('toast'),{childList:true,characterData:true,subtree:true});
+document.addEventListener('click',e=>{if(e.target.closest('button,a,[data-go]'))haptic(12)},true);
+
+/* القراءة باللمس: دوسة تقرأ، دوسة تانية على نفس العنصر تنفّذ */
+let lastEl=null,lastT=0;
+const ACT='button,a,[data-go],[data-pub],[data-wish],[data-st]';
+function labelOf(el){
+  if(el.matches('[data-wish]')){return el.getAttribute('aria-label')||''}
+  let t=el.getAttribute('aria-label')||el.innerText||el.textContent||'';
+  t=clean(t).slice(0,el.matches(ACT)?200:420);
+  if(el.matches('a')) t+='، رابط'; else if(el.matches('button,[data-go],[data-pub]')) t+='، زرار';
+  const pr=el.getAttribute('aria-pressed'); if(pr==='true')t+='، مختار'; 
+  return t;
+}
+document.addEventListener('click',e=>{
+  if(!A.touch)return;
+  if(e.target.closest('#a11y,#leave'))return;
+  const el=e.target.closest('button,a,[data-go],[data-pub],.book,.offer,.wrow,.ib,.pbox,li,h2,h3,h4,.sec,.note,.empty');
+  if(!el||/^(INPUT|SELECT|TEXTAREA|LABEL)$/.test(el.tagName))return;
+  const act=el.matches(ACT)||!!el.closest(ACT);
+  const now=Date.now();
+  if(act&&el===lastEl&&now-lastT<9000){lastEl=null;document.querySelectorAll('.a11y-focus').forEach(x=>x.classList.remove('a11y-focus'));return}
+  e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+  lastEl=el;lastT=now;haptic(15);
+  document.querySelectorAll('.a11y-focus').forEach(x=>x.classList.remove('a11y-focus'));el.classList.add('a11y-focus');
+  speak(labelOf(el)+(act?'. دوس تاني للتنفيذ':''));
+},true);
+
+/* الأوامر والبحث بالصوت */
+const mics=[$('mic-top'),$('mic-pq')];
+if(!SR) mics.forEach(m=>m.title='التعرف على الصوت مش متاح في المتصفح ده (جرّب Chrome)');
+function rec(on){mics.forEach(m=>m.classList.toggle('rec',on))}
+function listen(cb){
+  if(!SR){toast('المتصفح ده مش بيدعم التعرف على الصوت. جرّب Chrome');return}
+  try{SS&&SS.cancel()}catch(_){}
+  const r=new SR();r.lang='ar-EG';r.interimResults=false;r.maxAlternatives=1;
+  rec(true);haptic(25);toast('بسمعك… اتكلم');
+  r.onresult=e=>cb(e.results[0][0].transcript);
+  r.onerror=e=>{rec(false);const m=e.error==='not-allowed'||e.error==='service-not-allowed'?'اسمح للموقع باستخدام الميكروفون من إعدادات المتصفح':e.error==='no-speech'?'ماسمعتش حاجة، جرّب تاني':'التعرف على الصوت مش شغال دلوقتي';toast(m);speak(m)};
+  r.onend=()=>rec(false);
+  try{r.start()}catch(_){rec(false)}
+}
+const NUMS={واحد:1,اول:1,اتنين:2,اثنين:2,تاني:2,ثاني:2,ثلاثه:3,تلاته:3,تالت:3,ثالث:3,اربعه:4,ربعه:4,رابع:4,خمسه:5,خامس:5,سته:6,ستا:6,سادس:6};
+function say(m){toast(m);speak(m)}
+function searchBooksVoice(q){q=q.trim();if(!q){say('قول اسم الكتاب');return}go('prices');setTimeout(()=>{$('pq').value=q;searchBooks(q);setTimeout(()=>speak(clean(($('pres').innerText||'').slice(0,320))||'ملقيتش نتايج'),400)},250)}
+function command(raw){
+  const t=norm(raw);let m;
+  if(/(^| )(وقف|اسكت|كفايه|ستوب)( |$)/.test(t)){SS&&SS.cancel();return}
+  if(/(^| )(اقرا|اقرالي|اقرا لي|اسمعني)/.test(t)){readPage();return}
+  if(/(ساعدني|مساعده|الاوامر|اوامر)/.test(t)){say('تقدر تقول: الرئيسية، القاعات، قاعة ثلاثة، جولتي، كتبي، أسعار الكتب، ابحث عن اسم كتاب، دار الشروق، أو اقرأ الصفحة');return}
+  if((m=t.match(/قاعه\s*(\d|[^\s]+)/))){const n=/^\d$/.test(m[1])?+m[1]:NUMS[m[1]];if(n>=1&&n<=6){go('hall-'+n);say('قاعة '+n);return}}
+  if((m=raw.match(/(?:ابحث عن|دور على|دورلي على|دور لي على|عايز|عاوز|كتاب)\s+(.+)/))){searchBooksVoice(m[1]);return}
+  if((m=t.match(/(?:^| )دار\s+(.+)/))){
+    const ks=norm(m[1]).split(' ').filter(Boolean),ps=PUBS.filter(p=>ks.every(k=>p._n.includes(k)));
+    if(!ps.length){say('ملقيتش دار بالاسم ده');return}
+    if(ps.length===1){go('pub-'+ps[0].id);say(ps[0].name+'، قاعة '+ps[0].hall+'، جناح '+ps[0].stand);return}
+    gq.value=m[1];gq.dispatchEvent(new Event('input'));say('لقيت '+ps.length+' دور. أول ثلاثة: '+ps.slice(0,3).map(p=>p.name+' قاعة '+p.hall+' جناح '+p.stand).join('، '));return}
+  if(/رئيسي/.test(t)){go('home');return}
+  if(/(قاعات|خريط)/.test(t)){go('halls');return}
+  if(/جول/.test(t)){go('tour');return}
+  if(/(كتبي|قايمتي|قايمه)/.test(t)){go('mybooks');return}
+  if(/(اسعار|مقارنه)/.test(t)){go('prices');return}
+  searchBooksVoice(raw);   // أي كلام تاني نعتبره اسم كتاب
+}
+function voiceCommand(){listen(t=>{toast('«'+t+'»');command(t)})}
+$('mic-top').onclick=voiceCommand;
+$('mic-pq').onclick=()=>listen(t=>{const q=t.replace(/[.،؟?]+$/,'');$('pq').value=q;searchBooks(q);setTimeout(()=>speak(clean(($('pres').innerText||'').slice(0,320))),400)});
+apply();
+})();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
