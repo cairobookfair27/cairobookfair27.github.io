@@ -846,7 +846,8 @@
    "https://www.thebookhome.com/Home/selectedCategory/4"
   ],
   "follow_rx": "/Home/selectedCategory/\\d+",
-  "currency": "USD"
+  "currency": "USD",
+  "force_currency": true
  },
  {
   "id": "tashkeel",

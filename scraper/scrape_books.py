@@ -36,6 +36,7 @@ RATES = {}       # جنيه لكل وحدة عملة
 STATE = {}       # مكان ما وقفنا في كل متجر، عشان كل تشغيل يكمّل من بعد اللي قبله
 STORE_HOST = {}  # دومين كل متجر، عشان نرفض أي رابط كتاب بيروح موقع تاني
 SAFE_RX = re.compile(r"[\x00-\x1f\x7f<>]")
+FORCE_CUR = set()   # متاجر عملتها ثابتة ومعروفة، فبنتجاهل العملة اللي بتظهر في الصفحة
 STORE_CUR = {}   # عملة المتجر لو معروفة (من stores.json أو من المتجر نفسه)
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
 DELAY = 1.0
@@ -130,7 +131,7 @@ def rec(store, title, url, price, old=None, author="", publisher="", stock=None,
     old = float(old) if old and float(old) > price else None
     return {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),
             "s": store, "p": round(price, 2), "o": round(old, 2) if old else None,
-            "st": stock, "u": url, "c": cur or STORE_CUR.get(store)}
+            "st": stock, "u": url, "c": (STORE_CUR.get(store) if store in FORCE_CUR else None) or cur or STORE_CUR.get(store)}
 
 
 # ---------- 1) Shopify ----------
@@ -527,6 +528,7 @@ def main():
     stores = json.load(open(a.stores, encoding="utf-8"))
     for s_ in stores:
         if s_.get("currency"): STORE_CUR[s_["id"]] = s_["currency"]
+        if s_.get("currency") and s_.get("force_currency"): FORCE_CUR.add(s_["id"])
         h_ = (urlparse(s_.get("base", "")).hostname or "").lower()
         if h_: STORE_HOST[s_["id"]] = h_[4:] if h_.startswith("www.") else h_
     if a.only: stores = [s for s in stores if s["id"] == a.only]
