@@ -34,6 +34,8 @@ POP = {}         # ترتيب الكتب الأكثر مبيعًا في كل م�
 NEW = {}         # ترتيب أحدث الإصدارات في كل متجر
 RATES = {}       # جنيه لكل وحدة عملة
 STATE = {}       # مكان ما وقفنا في كل متجر، عشان كل تشغيل يكمّل من بعد اللي قبله
+STORE_HOST = {}  # دومين كل متجر، عشان نرفض أي رابط كتاب بيروح موقع تاني
+SAFE_RX = re.compile(r"[\x00-\x1f\x7f<>]")
 STORE_CUR = {}   # عملة المتجر لو معروفة (من stores.json أو من المتجر نفسه)
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
 DELAY = 1.0
@@ -111,6 +113,18 @@ def cur_of(text):
 def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img="", cur=None):
     if not title or price is None or not url: return None
     if stock is False: return None          # مبنسحبش غير الكتب المتوفرة في المخزون
+    # حماية من بيانات متسمّمة: الرابط لازم يكون على دومين المتجر، والسعر والنصوص جوه حدود منطقية
+    try:
+        u = urlparse(str(url)); host = (u.hostname or "").lower()
+        if u.scheme not in ("http", "https") or not host: return None
+        base = STORE_HOST.get(store)
+        if base and not (host == base or host.endswith("." + base) or base.endswith("." + host)): return None
+        price = float(price)
+    except (ValueError, TypeError): return None
+    if not (0 < price <= 200000): return None
+    title = SAFE_RX.sub(" ", str(title)).strip()[:300]; author = SAFE_RX.sub(" ", str(author or "")).strip()[:150]
+    publisher = SAFE_RX.sub(" ", str(publisher or "")).strip()[:150]
+    if not title: return None
     price = float(price)
     old = float(old) if old and float(old) > price else None
     return {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),
@@ -469,6 +483,8 @@ def main():
     stores = json.load(open(a.stores, encoding="utf-8"))
     for s_ in stores:
         if s_.get("currency"): STORE_CUR[s_["id"]] = s_["currency"]
+        h_ = (urlparse(s_.get("base", "")).hostname or "").lower()
+        if h_: STORE_HOST[s_["id"]] = h_[4:] if h_.startswith("www.") else h_
     if a.only: stores = [s for s in stores if s["id"] == a.only]
     skipped = [s["id"] for s in stores if not s.get("publishers")]
     if skipped: log("تم تجاهل متاجر مش مربوطة بدار في المعرض (publishers فاضية):", skipped)

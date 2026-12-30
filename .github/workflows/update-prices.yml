@@ -17,11 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4
+      - run: pip install -r scraper/requirements.txt
       - name: جمع الأسعار من مواقع المتاجر ودور النشر
         run: timeout 35m python scraper/scrape_books.py --stores scraper/stores.json --out data/books.json --state scraper/state.json --max 0 --budget 840 --workers 30 --rest 6 || true
       - name: تقسيم الأسعار لملف لكل متجر (عشان الموقع يفتح أسرع)
