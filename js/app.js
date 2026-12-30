@@ -95,7 +95,7 @@ function show(v){
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){go(b.dataset.go)}});
 $('brand').onclick=()=>go('home');
 
-/* ---------------- extras: countdown, deals, share tour, events, author ---------------- */
+/* ---------------- extras: countdown, share tour, events, author ---------------- */
 const FAIR_START=new Date('2027-01-20T10:00:00+02:00'), FAIR_END=new Date('2027-02-02T22:00:00+02:00');
 function renderCountdown(){
   const el=$('cdown'); if(!el) return; const now=new Date();
@@ -104,18 +104,6 @@ function renderCountdown(){
   else if(now<=FAIR_END){const d=Math.floor((now-FAIR_START)/864e5)+1,left=Math.ceil((FAIR_END-now)/864e5);t=`🎉 المعرض شغال دلوقتي · اليوم ${d.toLocaleString('ar-EG')} من ١٤ · باقي ${left.toLocaleString('ar-EG')} يوم`}
   else t='📚 المعرض خلص. نشوفك في الدورة الجاية!';
   el.innerHTML=`${t} <button class="ic" data-go="info">🚌 إزاي أروح</button>`;
-}
-let HIGH=null;
-function renderDeals(){
-  const el=$('home-deals'); if(!el) return;
-  const draw=()=>{ if(!HIGH||!(HIGH.deals||[]).length){el.innerHTML='';return}
-    const R=Object.assign({},FX0,HIGH.rates||{}),eg=b=>{const c=(b.c||'EGP').toUpperCase();return c==='EGP'?[b.p,b.o,'']:R[c]?[Math.round(b.p*R[c]),b.o?Math.round(b.o*R[c]):null,'≈ ']:null};
-    const it=HIGH.deals.map(b=>({b,e:eg(b)})).filter(x=>x.e).slice(0,6);
-    if(!it.length){el.innerHTML='';return}
-    el.innerHTML=`<div class="deals"><div class="dh"><b>🔥 عروض النهارده</b><button class="ic" data-go="prices">كل الكتب ←</button></div><div class="dl">${it.map(({b,e})=>`<button class="deal" data-leave="${esc(b.u)}" data-utm><span class="dd">-${Math.round((1-b.p/b.o)*100)}%</span><span class="dt">${esc(b.t)}</span><span class="dp"><s>${e[1].toLocaleString('ar-EG')}</s> ${e[2]}${e[0].toLocaleString('ar-EG')} ج.م</span><span class="sm">${esc((STORES.find(s=>s.id===b.s)||{}).name||HIGH.names?.[b.s]||'')}</span></button>`).join('')}</div><p class="sm">الأسعار من المواقع الرسمية للدور وقت آخر تحديث.</p></div>`;
-  };
-  if(HIGH) return draw();
-  fetch('data/highlights.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{HIGH=d;draw()}).catch(()=>{});
 }
 // مشاركة الجولة كرابط: #t-51.52.60
 function tourLink(){return location.origin+location.pathname+'#t-'+tourOrdered().map(t=>t.p.id).join('.')}
@@ -172,7 +160,7 @@ function renderResume(){
   const b=document.createElement('button');b.className='btn g';b.style.cssText='width:100%;margin:0 0 12px';b.textContent='↩ كمّل من حيث وقفت: '+label;b.onclick=()=>go(h);el.appendChild(b);
 }
 function renderHome(){
-  renderResume(); renderCountdown(); renderDeals();
+  renderResume(); renderCountdown();
   $('info-halls').innerHTML=[1,2,3,4,5,6].map(h=>`<button data-go="hall-${h}" style="background:${HC[h]}">${h}</button>`).join('');
   $('cnt-pubs').textContent=PUBS.length+' دار نشر';
   const g=[1,2,3,4,5,6].map(hallBox).join(''); $('home-halls').innerHTML=g; $('halls-grid').innerHTML=g;
