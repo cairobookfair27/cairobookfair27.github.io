@@ -1,14 +1,19 @@
 // يخلي الموقع يشتغل من غير نت جوه المعرض: أول فتحة بتحفظ الخرايط والدور على الموبايل
-const C = 'cibf27-v8';
-const CORE = ['./', 'index.html', 'js/app.js', 'js/search.js', 'js/feedback.js', 'js/a11y.js', 'js/install.js', 'js/sw-register.js', 'data/halls.json', 'data/publishers.json', 'data/books-index.json', 'icon-192.png', 'manifest.json'];
+const C = 'cibf27-v8', P = 'cibf27-prices';   // P: أسعار المتاجر المحمّلة للاستخدام من غير نت (ما بتتمسحش مع تحديث النسخة)
+const CORE = ['./', 'index.html', 'js/app.js', 'js/a11y.js', 'js/install.js', 'js/sw-register.js', 'js/offline.js', 'data/halls.json', 'data/publishers.json', 'data/books-index.json', 'icon-192.png', 'manifest.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C && k !== P).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const r = e.request; if (r.method !== 'GET') return;
   const u = new URL(r.url);
   const mine = u.origin === location.origin, font = /fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);
   if (!mine && !font) return;
-  // النت الأول عشان الأسعار والبيانات تبقى محدّثة، ولو مفيش نت نستخدم النسخة المحفوظة
-  e.respondWith(fetch(mine ? new Request(r, { cache: 'no-cache' }) : r).then(res => { if (res.ok || res.type === 'opaque') { const cp = res.clone(); caches.open(C).then(c => c.put(r, cp)); } return res; })
-    .catch(() => caches.match(r, { ignoreSearch: true }).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : undefined))));
+  // النت الأول عشان الأسعار والبيانات تبقى محدّثة. لو النت بطيء (أكتر من 5 ثواني) أو مقطوع نستخدم النسخة المحفوظة
+  const cached = () => caches.match(r, { ignoreSearch: true });
+  const net = fetch(mine ? new Request(r, { cache: 'no-cache' }) : r).then(res => {
+    if (res.ok || res.type === 'opaque') { const cp = res.clone(); caches.open(/\/data\/books\//.test(u.pathname) ? P : C).then(c => c.put(r, cp)); }
+    return res; });
+  const slow = new Promise(res => setTimeout(() => res(null), 5000));
+  e.respondWith(Promise.race([net, slow]).then(res => res || cached().then(m => m || net))
+    .catch(() => cached().then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : undefined))));
 });
