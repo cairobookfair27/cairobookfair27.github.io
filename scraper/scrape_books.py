@@ -30,6 +30,7 @@ try:
 except ImportError:
     sys.exit("ثبّت المكتبات الأول:  pip install requests beautifulsoup4")
 
+STATE = {}       # مكان ما وقفنا في كل متجر، عشان كل تشغيل يكمّل من بعد اللي قبله
 STORE_CUR = {}   # عملة المتجر لو معروفة (من stores.json أو من المتجر نفسه)
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
 DELAY = 1.0
@@ -117,12 +118,19 @@ def rec(store, title, url, price, old=None, author="", publisher="", stock=None,
 def shopify(st, http, mx):
     out, seen = [], set()
     first = True
-    for page in range(1, 200):
+    sst = STATE.setdefault(st["id"], {}); start = int(sst.get("page") or 1)
+    page = start - 1
+    while True:
+        page += 1
+        if time.time() - http.t0 > BUDGET: sst["page"] = page; log("   وقت المتجر خلص، هنكمّل من هنا المرة الجاية"); break
         r = http.get(urljoin(st["base"], f"/products.json?limit=250&page={page}"))
-        if not r: break
+        if not r: sst["page"] = 1; break
         try: items = r.json().get("products", [])
         except ValueError: break
-        if not items: break
+        if not items:
+            sst["page"] = 1                                       # خلّصنا المتجر كله، المرة الجاية نبدأ من الأول
+            if start > 1 and not out: start = 1; page = 0; continue
+            break
         if first:
             first = False
             m = http.get(urljoin(st["base"], "/meta.json"))
@@ -134,21 +142,31 @@ def shopify(st, http, mx):
             x = rec(st["id"], p.get("title"), urljoin(st["base"], "/products/" + p.get("handle", "")),
                     num(v.get("price")), num(v.get("compare_at_price")), "", p.get("vendor", ""), v.get("available"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
-        if not new: break
+        if not new: sst["page"] = 1; break
         log(f"   Shopify صفحة {page}: {len(out)}")
-        if len(out) >= mx: break
+        if len(out) >= mx: sst["page"] = page + 1; break
     return out
 
 
 # ---------- 2) WooCommerce Store API ----------
 def woo(st, http, mx):
     out, seen = [], set()
-    for page in range(1, 500):
+    sst = STATE.setdefault(st["id"], {}); start = int(sst.get("page") or 1)
+    page = start - 1
+    while True:
+        page += 1
+        if time.time() - http.t0 > BUDGET: sst["page"] = page; log("   وقت المتجر خلص، هنكمّل من هنا المرة الجاية"); break
         r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?per_page=100&page={page}"))
-        if not r: break
+        if not r:
+            sst["page"] = 1
+            if start > 1 and not out: start = 1; page = 0; continue
+            break
         try: items = r.json()
         except ValueError: break
-        if not isinstance(items, list) or not items: break
+        if not isinstance(items, list) or not items:
+            sst["page"] = 1
+            if start > 1 and not out: start = 1; page = 0; continue
+            break
         new = 0
         for p in items:
             pr = p.get("prices") or {}
@@ -158,9 +176,9 @@ def woo(st, http, mx):
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
                     "", "", p.get("is_in_stock"), cur=pr.get("currency_code"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
-        if not new: break
+        if not new: sst["page"] = 1; break
         log(f"   WooCommerce صفحة {page}: {len(out)}")
-        if len(out) >= mx: break
+        if len(out) >= mx: sst["page"] = page + 1; break
     return out
 
 
@@ -297,7 +315,9 @@ def cards(st, base_url, soup):
 
 
 def listing_urls(st, http, mx):
-    urls, found, pages = [], {}, list(st.get("start", [])) or [urljoin(st["base"], p) for p in ("/shop/", "/products/", "/books/", "/")]
+    sst = STATE.setdefault(st["id"], {})
+    first_pages = list(st.get("start", [])) or [urljoin(st["base"], p) for p in ("/shop/", "/products/", "/books/", "/")]
+    urls, found, pages = [], {}, list(sst.get("pending") or []) or first_pages
     host = urlparse(st["base"]).netloc
     seen = set()
     while pages and len(urls) < mx and len(found) < mx and len(seen) < 300:
@@ -317,13 +337,17 @@ def listing_urls(st, http, mx):
                 if u not in seen and u not in pages: pages.append(u)
             elif PRODUCT_HINT.search(urlparse(u).path) and u not in urls: urls.append(u)
         if len(found) > before and len(seen) % 10 == 0: log(f"   قوايم: {len(seen)} صفحة ← {len(found)} كتاب")
+    sst["pending"] = pages[:300]                                 # الصفحات اللي لسه ماوصلنالهاش
     return urls[:mx], list(found.values())[:mx]
 
 
 SAMPLES = {}
 def by_pages(st, http, mx, urls):
     out = []
+    sst = STATE.setdefault(st["id"], {}); k = int(sst.get("idx") or 0) % max(1, len(urls))
+    urls = urls[k:] + urls[:k]; done = 0                          # نبدأ من مكان ما وقفنا المرة اللي فاتت
     for i, u in enumerate(urls, 1):
+        done = i - 1
         if i == 31 and not out: log("   أول 30 صفحة مفيهاش أسعار، وقفنا"); break
         if time.time() - getattr(http, 't0', time.time()) > BUDGET:
             log("   وقت المتجر خلص، كمّلنا للي بعده"); break
@@ -333,6 +357,8 @@ def by_pages(st, http, mx, urls):
             if x: out.append(x)
             elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
+    else: done = len(urls)
+    if urls: sst["idx"] = (k + done) % len(urls)
     return out
 
 
@@ -365,6 +391,8 @@ def main():
     ap.add_argument("--out", default="books.json")
     ap.add_argument("--budget", type=int, default=480, help="أقصى ثواني لكل متجر")
     ap.add_argument("--debug-dir", help="فولدر لعينات صفحات المتاجر اللي فشلت")
+    ap.add_argument("--state", help="ملف بيحفظ مكان ما وقفنا في كل متجر")
+    ap.add_argument("--keep-days", type=int, default=14, help="نشيل الكتاب لو ماشفناهوش من المدة دي")
     ap.add_argument("--workers", type=int, default=12, help="كام متجر في نفس الوقت")
     a = ap.parse_args()
     global BUDGET; BUDGET = a.budget
@@ -376,6 +404,11 @@ def main():
     if skipped: log("تم تجاهل متاجر مش مربوطة بدار في المعرض (publishers فاضية):", skipped)
     stores = [s for s in stores if s.get("publishers")]   # بنجمع بس من متاجر الدور اللي ليها جناح في المعرض
     import os
+    if a.state and os.path.exists(a.state):
+        try: STATE.update(json.load(open(a.state, encoding="utf-8")))
+        except Exception: pass
+    today = time.strftime("%Y-%m-%d")
+    cutoff = time.strftime("%Y-%m-%d", time.gmtime(time.time() - a.keep_days * 86400))
     prev = {}
     if os.path.exists(a.out):
         try:
@@ -383,16 +416,21 @@ def main():
         except Exception: pass
     got, report = {}, {}
     def save():
-        books = []
-        for st in stores:
-            books += got.get(st["id"]) or prev.get(st["id"], [])   # لو المتجر فشل المرة دي، نحتفظ بآخر أسعار ليه
-        uniq = {(x["s"], x["u"]): x for x in books}
+        uniq = {}
+        for st in stores:                                          # الكتب القديمة + الجديدة، والجديد بيحدّث سعر القديم
+            for x in prev.get(st["id"], []):
+                x.setdefault("d", today)
+                if x["d"] >= cutoff: uniq[(x["s"], x["u"])] = x
+            for x in got.get(st["id"], []):
+                x["d"] = today; uniq[(x["s"], x["u"])] = x
         data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
                 "stores": [{k: s[k] for k in ("id", "name", "base", "publishers")} for s in stores],
                 "books": list(uniq.values())}
         tmp = a.out + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         os.replace(tmp, a.out)
+        if a.state:
+            with open(a.state, "w", encoding="utf-8") as f: json.dump(STATE, f, ensure_ascii=False)
     from concurrent.futures import ThreadPoolExecutor, as_completed
     lock = threading.Lock()
     def one(st):
@@ -415,7 +453,8 @@ def main():
             if report.get(sid): continue
             for j, (u, html) in enumerate(smp):
                 with open(os.path.join(a.debug_dir, f"{sid}-{j}.html"), "w", encoding="utf-8") as f: f.write(f"<!-- {u} -->\n" + html)
-    log("\nالنتيجة:", report, "→", a.out)
+    total = len(json.load(open(a.out, encoding="utf-8"))["books"])
+    log("\nالنتيجة:", report, "→", a.out, "| إجمالي الكتب المحفوظة:", total)
 
 
 if __name__ == "__main__":
