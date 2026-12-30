@@ -13,3 +13,17 @@
   - مفيش sitemap ولا صفحات منتجات اتلقت (404): arab-pa، kotopia، almutawassit، jarir، adambookshop، daraladab، elrayyesbooks، almasriah، sufaraalhedaya، austinmacauley، daralsaqi، aseeralkotb، daralrafidain.
   - الصفحات اتقرت بس مفيش أسعار اتلقت: ibiidipublishing، nahdetmisr، shorouk.
 - **ملاحظة:** الجدول بقى كل ساعة (الدقيقة 17) بقرار في ملاحظات المشروع؛ ماغيّرتوش. عينات `scraper/debug/` بقت مش في الريبو (gitignore) فمكنش فيه عينات أبص عليها.
+
+## 2026-12-30 ‏23:50 بتوقيت القاهرة
+- **آخر تشغيل:** 52844093962 (بدأ 21:31 UTC، السحب خلص في ~14 دقيقة بنجاح).
+- **إجمالي الكتب:** 52394 (كان 44231 في السحب اللي قبله). الـJSON سليم وفيه `books` و`rates`.
+- **المتاجر اللي فيها كتب:** albalsam 14870، eabcbooks 8600، مكتبة البحر الأحمر (id `new`) 7909 ← اشتغلت أخيرًا بـWooCommerce، almasriah 4016، diwan 2122، alkarmabooks 1668، nilepublishing 1604، angloegyptian 1450، caus 1194، alarabipublishing 1125، kalimatgroup 717، darrawafed 717، hbkupress 689، shorouk 681، goodword 664، elainpublishinghouse 601، noonpublishing 453، qindeel 366، iiph 345، ketapstore 336، tabsier 321، kayanpublishing 315، kotobkhan 301، alfurqan 251، elmasrypublishing 247، takweenkw 239، alkanzy 192 (جديد)، madaratrp 113، nahdetmisr 81، daralkaf 72، mahrousaeg 46، daralsaqi 41، aspbooks 18، sufaraalhedaya 18، shorok 12.
+- **لسه صفر والسبب:**
+  - ممنوع في robots.txt: aucpress، sonocairo، daralsalam.
+  - رافضين البرامج الآلية (403): ebdaa، daralkhan، bibliomania، dardawen، darathar، alminhaj.
+  - الموقع مش بيرد / بيرجع 5xx: darkhotot، dar-layan، darannor (الدومين مش بيتحل DNS)، daralhilal، daralmada (503)، darmolhimon (502، وقبلها 202).
+  - شهادة TLS بايظة (مش هنقفل التحقق): battana، يتخيلون.
+  - مفيش sitemap ولا صفحات كتب (404): arab-pa، kotopia، elrayyesbooks، daraladab، almutawassit، adambookshop، jarir، austinmacauley، aseer (محمي أصلاً ومش بنسحب منه)، daralrafidain.
+  - صفحات اتقرت ومالقيناش روابط/أسعار: ibiidipublishing، seraj.
+- **اللي صلّحته (commit 9796be0):** السحب بقى يتعرّف على صفحات منتجات Wix (`/product-page/...`)، وزوّدت سطر «تشخيص» في السجل لما الـsitemap يتقري ومايطلعش روابط كتب (عدد الروابط وأمثلة منها)، علشان التشغيلة الجاية توضح ليه ibiidi وseraj وغيرهم صفر. اتجرب على متجرين وهميين محليًا. هيبان أثره من التشغيلة الجاية.
+- **ملاحظة:** من هنا مقدرش أفتح مواقع المتاجر نفسها (الشبكة مقفولة)، فالتشخيص بيعتمد على سجل الـActions.
