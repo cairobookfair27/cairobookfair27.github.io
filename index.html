@@ -646,13 +646,18 @@ function suggestions(){
   if(!interests.length) return [];
   return interests.map(t=>({t,list:PUBS.filter(p=>p.tags.includes(t)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id)}));
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(!b)return;const el=$(b.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
+// الخطوة اللي بتنوّر هي اللي إنت دوست عليها أو واقف عندها في الصفحة، مش حسب اللي مختاره
+let curStep='st0',stepLock=0;
+function setStep(id){curStep=id;document.querySelectorAll('.steps [data-jump]').forEach(b=>b.classList.toggle('on',b.id===id))}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(!b)return;setStep(b.id);stepLock=Date.now();const el=$(b.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
+addEventListener('scroll',()=>{if(curView!=='tour'||Date.now()-stepLock<900)return;let best=null;
+  document.querySelectorAll('.steps [data-jump]').forEach(b=>{const el=$(b.dataset.jump);if(el&&el.getBoundingClientRect().top<innerHeight*0.45)best=b.id});setStep(best||'st0')},{passive:true});
 let showAll={};
 function renderTour(){
   $('tour-halls').innerHTML=[0,1,2,3,4,5,6].map(h=>`<button data-th="${h}" aria-pressed="${tourHall===h}">${h?'قاعة '+h:'كل القاعات'}</button>`).join('');
   $('tour-tags').innerHTML=Object.entries(TAGS).map(([k,v])=>`<button data-int="${k}" aria-pressed="${interests.includes(k)}"><span class="e">${TAGI[k]}</span>${v}</button>`).join('');
   const sg=suggestions();
-  $('st0').classList.toggle('on',!!tourHall); $('st1').classList.toggle('on',!interests.length); $('st2').classList.toggle('on',!!interests.length&&!tour.length); $('st3').classList.toggle('on',!!tour.length);
+  setStep(curStep);
   $('sugg').innerHTML=sg.length?sg.map(({t,list})=>{
     const n=showAll[t]?list.length:6;
     return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(أكبر 6 مساحة من ${list.length} دار${tourHall?' في قاعة '+tourHall:''})</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
