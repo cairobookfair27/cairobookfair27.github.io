@@ -40,6 +40,7 @@ STORE_CUR = {}   # عملة المتجر لو معروفة (من stores.json أ�
 UA = "Mozilla/5.0 (compatible; CIBF2027-PriceGuide/1.0; personal non-commercial)"
 DELAY = 1.0
 import threading
+from collections import Counter
 _tl = threading.local()
 class _S:
     """جلسة لكل خيط، عشان المتاجر تشتغل في نفس الوقت من غير ما تتلخبط."""
@@ -98,7 +99,7 @@ def num(x):
     return float(m.group(0).replace(",", "")) if m else None
 
 
-CUR = [("EGP", r"ج\.?\s?م|جني[هة]|EGP|L\.?E\b|E£"), ("SAR", r"ر\.?\s?س|ريال سعودي|SAR"), ("AED", r"د\.?\s?إ|درهم|AED"),
+CUR = [("EGP", r"ج\.?\s?م|جني[هة]|EGP|\bL\.?E\b|E£"), ("SAR", r"ر\.?\s?س|ريال سعودي|SAR"), ("AED", r"د\.?\s?إ|درهم|AED"),
        ("KWD", r"د\.?\s?ك|دينار كويتي|KWD"), ("QAR", r"ر\.?\s?ق|ريال قطري|QAR"), ("JOD", r"دينار أردني|JOD|JD\b"),
        ("GBP", r"£|GBP"), ("EUR", r"€|EUR"), ("INR", r"₹|INR|Rs\.?"), ("USD", r"\$|USD|دولار")]
 
@@ -281,13 +282,17 @@ def parse_product(st, url, html):
             nxt = lab.find_next_sibling() or lab.find_next(["td", "th", "dd", "span"])
             if nxt: price = num(nxt.get_text(" ")); box = nxt
     h1 = soup.find("h1")
+    from_text = False
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
-        price, old, box = text_price(h1)
+        price, old, box = text_price(h1); from_text = bool(price)
     title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
-    return rec(st["id"], title, url, price, old, cur=cur) if price else None
+    x = rec(st["id"], title, url, price, old, cur=cur) if price else None
+    if x and from_text: FROM_TEXT.add(url)
+    return x
 
 
+FROM_TEXT = set()   # روابط الكتب اللي سعرها جه من النص المكتوب (مش من بيانات منظمة)
 PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,8}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
 CUR_TXT = re.compile("|".join(rx for _, rx in CUR) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر
 
@@ -296,7 +301,7 @@ def text_price(h1):
     """يدوّر بعد الـh1 على أول عنصر نصه سعر وعملة بس. لو قبله أو جنبه سعر مشطوب (del/s/strike) يبقى ده السعر القديم."""
     STRUCK = ("del", "s", "strike")
     old = None
-    for el in h1.find_all_next(string=True, limit=400):
+    for el in h1.find_all_next(string=True, limit=80):
         t = el.strip(); par = el.parent
         if not t or len(t) > 30 or par is None or par.name in ("script", "style", "option", "title"): continue
         full = par.get_text(" ", strip=True); holder = par
@@ -468,6 +473,12 @@ def by_pages(st, http, mx, urls):
             elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
     else: done = len(urls)
+    ft = [x for x in out if x["u"] in FROM_TEXT]                   # لو أغلب الأسعار اللي من النص رقم واحد، يبقى مش سعر الكتاب (شحن/تقييم…)
+    if len(ft) >= 10:
+        top = max(Counter(x["p"] for x in ft).values())
+        if top / len(ft) > 0.5:
+            log(f"   شلنا {len(ft)} سعر من النص لأن {top} منهم نفس الرقم (غالبًا مش سعر الكتاب)")
+            out = [x for x in out if x["u"] not in FROM_TEXT]
     if urls:
         if k + done >= len(urls): sst["full"] = time.time()      # لفّينا المتجر كله
         sst["idx"] = (k + done) % len(urls)
@@ -538,6 +549,8 @@ def main():
         uniq = {}
         for st in stores:                                          # الكتب القديمة + الجديدة، والجديد بيحدّث سعر القديم
             prx = re.compile(st["product_rx"]) if st.get("product_rx") else None
+            if st.get("reset") and STATE.setdefault(st["id"], {}).get("reset") != st["reset"]:
+                prev[st["id"]] = []; STATE[st["id"]]["reset"] = st["reset"]   # مسح كتب المتجر القديمة مرة واحدة (بيانات غلط اتسحبت قبل كده)
             for x in prev.get(st["id"], []):
                 if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
                 x.setdefault("d", today)
