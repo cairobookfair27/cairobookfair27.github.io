@@ -150,8 +150,37 @@ def shopify(st, http, mx):
 
 
 # ---------- 2) WooCommerce Store API ----------
+# متاجر مختلطة (زي ديوان بتبيع قرطاسية وألعاب وكتب): بنسيب الكتب بس
+NONBOOK = re.compile(r"\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b", re.I)
+
+
+def woo_book_cats(st, http):
+    """أرقام تصنيف «الكتب» وكل التصنيفات اللي تحته (من الـ Store API) علشان نسيب الكتب بس في المتاجر المختلطة."""
+    slug = st.get("books_cat")
+    if not slug: return None
+    cats = {}
+    for page in range(1, 30):
+        r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products/categories?per_page=100&page={page}"))
+        if not r: break
+        try: items = r.json()
+        except ValueError: break
+        if not isinstance(items, list) or not items: break
+        for c in items: cats[c.get("id")] = c
+        if len(items) < 100: break
+    keep = {i for i, c in cats.items() if str(c.get("slug", "")).lower() == slug.lower() or str(c.get("name", "")).strip().lower() == slug.lower()}
+    if not keep: log(f"   مالقيتش تصنيف «{slug}»، هنفلتر بالاسم"); return None
+    grow = True
+    while grow:
+        grow = False
+        for i, c in cats.items():
+            if i not in keep and c.get("parent") in keep: keep.add(i); grow = True
+    log(f"   تصنيفات الكتب: {len(keep)} من {len(cats)}")
+    return keep
+
+
 def woo(st, http, mx):
     out, seen = [], set()
+    keep = woo_book_cats(st, http); seen_all = set(); skipped = 0
     sst = STATE.setdefault(st["id"], {}); start = int(sst.get("page") or 1)
     page = start - 1
     while True:
@@ -170,15 +199,21 @@ def woo(st, http, mx):
             break
         new = 0
         for p in items:
+            u0 = p.get("permalink")
+            if u0 in seen_all: continue
+            seen_all.add(u0); new += 1                       # بنعد كل منتج جديد (حتى لو مش كتاب) علشان الصفحات متقفلش بدري
             pr = p.get("prices") or {}
             minor = int(pr.get("currency_minor_unit", 2) or 0)
             f = lambda v: (int(v) / (10 ** minor)) if v not in (None, "") else None
             name = BeautifulSoup(p.get("name", ""), "html.parser").get_text()
+            if keep is not None:
+                if not ({c.get("id") for c in (p.get("categories") or [])} & keep): skipped += 1; continue
+            elif st.get("mixed") and NONBOOK.search(name) and not re.search(r"\b(books?|novel|stories|story|cookbook|handbook)\b", name, re.I): skipped += 1; continue
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
                     "", "", p.get("is_in_stock"), cur=pr.get("currency_code"))
-            if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
+            if x and x["u"] not in seen: seen.add(x["u"]); out.append(x)
         if not new: sst["page"] = 1; break
-        log(f"   WooCommerce صفحة {page}: {len(out)}")
+        log(f"   WooCommerce صفحة {page}: {len(out)} كتاب" + (f" (اتخطّى {skipped} منتج مش كتاب)" if skipped else ""))
         if len(out) >= mx: sst["page"] = page + 1; break
     return out
 

@@ -381,7 +381,8 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div class="stores" id="pfields"></div>
   <p class="sm" style="margin:2px 0 8px">المجال بيتحدد حسب نشاط الدار صاحبة المتجر، مش كل كتاب لوحده.</p>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏪 الدار</div>
-  <div class="stores" id="pstores"></div>
+  <input id="pstq" type="search" class="stq" placeholder="اكتب اسم الدار أو المكتبة" autocomplete="off" aria-label="ابحث باسم الدار" style="width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)">
+  <div class="stores" id="pstores" style="margin-top:8px"></div>
   <div class="filt" id="pfilt"><select id="psort" aria-label="ترتيب"><option value="disc">أكبر خصم</option><option value="low">الأرخص</option><option value="high">الأغلى</option><option value="az">أبجدي</option></select><label>لحد <input id="pmax" type="number" min="0" step="10" placeholder="أي سعر" inputmode="numeric"> ج.م</label><label><input id="poffer" type="checkbox"> عليه خصم بس</label></div>
   <p class="sm" id="psum" aria-live="polite"></p>
   <button class="btn ok" id="pgo" style="width:100%;font-size:16px">🔎 اعرض الكتب</button>
@@ -445,7 +446,11 @@ function setBooks(d,persist){
   const fairNames=new Set(PUBS.filter(x=>!x.zone).map(x=>x.name));
   STORES=(d.stores||STORES).filter(st=>(st.publishers||[]).some(n=>fairNames.has(n)));
   const okStore=new Set(STORES.map(st=>st.id));
-  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)&&x.st!==false);   // الكتب الغير متوفرة مبتظهرش خالص GEN=d.generated||null;
+  const MIXED=new Set(['diwan']);   // متاجر بتبيع قرطاسية وألعاب مع الكتب
+  const NONBOOK=/\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b/i;
+  const SAYSBOOK=/\b(books?|novel|stories|story|cookbook|handbook)\b/i;
+  const notBook=x=>MIXED.has(x.s)&&NONBOOK.test(x.t)&&!SAYSBOOK.test(x.t);
+  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&/^https:\/\//.test(x.u)&&okStore.has(x.s)&&x.st!==false&&!notBook(x));   // الكتب الغير متوفرة مبتظهرش خالص GEN=d.generated||null;
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
   STORES.forEach(st=>{const n=new Set(st.publishers||[]);STORE_TAGS[st.id]=new Set(PUBS.filter(p=>!p.zone&&n.has(p.name)).flatMap(p=>p.tags||[]))});
@@ -887,9 +892,15 @@ function renderBrowse(){
 function renderChips(){
   if(!storeOn) setStoreSel(null);
   const cnt={};BOOKS.forEach(b=>cnt[b.s]=(cnt[b.s]||0)+1);
-  const top=TOPPUB.filter(id=>cnt[id]&&STORES.some(s=>s.id===id)).slice(0,10), rest=STORES.filter(s=>cnt[s.id]&&!top.includes(s.id)).sort((a,b)=>a.name.localeCompare(b.name,'ar'));
   const nm=s=>shortName(s.name).length<3?s.name:shortName(s.name);
-  $('pstores').innerHTML=`<button data-st="" aria-pressed="${!storeSel}">كل الدور <span class="sm">${BOOKS.length.toLocaleString('ar-EG')}</span></button>`+top.map(id=>{const s=STORES.find(x=>x.id===id);return `<button data-st="${s.id}" aria-pressed="${storeSel===s.id}">${esc(nm(s))} <span class="sm">${cnt[id]}</span></button>`}).join('')+(rest.length?`<select id="pmore-st" aria-label="دور تانية" style="font:inherit;font-size:16px;width:100%;max-width:100%;border:1.5px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--card);color:var(--ink)"><option value="">دور تانية…</option>${rest.map(s=>`<option value="${s.id}"${storeSel===s.id?' selected':''}>${esc(nm(s))} (${cnt[s.id]})</option>`).join('')}</select>`:'');
+  const q=norm($('pstq').value), ks=q.split(' ').filter(Boolean);
+  let h='';
+  if(storeSel){const s=STORES.find(x=>x.id===storeSel)||{name:storeSel};h+=`<button data-st="" aria-pressed="true">✓ الدار: ${esc(nm(s))} ✕ <span class="sm">إلغاء</span></button>`}
+  if(ks.length){
+    const m=STORES.filter(s=>cnt[s.id]&&s.id!==storeSel&&ks.every(k=>norm(s.name).includes(k)||norm(nm(s)).includes(k))).slice(0,8);
+    h+=m.length?m.map(s=>`<button data-st="${s.id}" aria-pressed="false">${esc(nm(s))} <span class="sm">${cnt[s.id]}</span></button>`).join(''):'<span class="sm">مفيش دار بالاسم ده فيها كتب متحمّلة.</span>';
+  }
+  $('pstores').innerHTML=h;
   const fc={};Object.keys(TAGS).forEach(t=>fc[t]=STORES.reduce((n,st)=>n+((STORE_TAGS[st.id]||new Set()).has(t)?(cnt[st.id]||0):0),0));
   $('pfields').innerHTML=Object.entries(TAGS).filter(([t])=>fc[t]>0).map(([t,v])=>`<button class="tag" data-fld="${t}" aria-pressed="${fieldSel.has(t)}">${TAGI[t]} ${esc(v)} <span class="sm">${fc[t].toLocaleString('ar-EG')}</span></button>`).join('');
   const n=BOOKS.filter(b=>storeOn.has(b.s)).length, who=storeSel?'الدار: '+nm(STORES.find(s=>s.id===storeSel)||{name:storeSel}):'كل الدور';
@@ -905,8 +916,8 @@ function renderPrices(){
   if($('pq').value) searchBooks($('pq').value);
 }
 $('pgo').onclick=()=>{shown=true;$('pstale').hidden=true;browseN=30;renderBrowse();const o=$('poffers');if(o.scrollIntoView)o.scrollIntoView({behavior:'smooth',block:'start'})};
-$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);renderChips();markStale()});
-$('pstores').addEventListener('change',e=>{if(e.target.id==='pmore-st'){setStoreSel(e.target.value||null);renderChips();markStale()}});
+$('pstores').addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const id=b.dataset.st;setStoreSel(id&&storeSel!==id?id:null);$('pstq').value='';renderChips();markStale()});
+$('pstq').addEventListener('input',()=>renderChips());
 $('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;fieldSel.has(t)?fieldSel.delete(t):fieldSel.add(t);recomputeOn();renderChips();markStale()});
 function searchBooks(q){
   const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
