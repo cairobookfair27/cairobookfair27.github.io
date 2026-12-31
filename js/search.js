@@ -69,8 +69,9 @@ function render(){
   h+=`<div class="grp">أسعار</div><button data-book="${esc(q)}">💸 دوّر على «${esc(q)}» في كل المتاجر</button>`;
   ngd.innerHTML=h;ngd.classList.add('on');
 }
-nq.addEventListener('focus',()=>{ensureBooks().then(()=>{if(document.activeElement===nq)render()});render()});
-nq.addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,120)});
+nq.addEventListener('focus',render);   // مابنحمّلش الأسعار بمجرد الضغط على البحث، بس لما الزائر يكتب حرفين
+let ldq=0;
+nq.addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,120);if(!booksReady&&!ldq&&nq.value.trim().length>=2){ldq=1;ensureBooks().then(()=>{ldq=0;if(document.activeElement===nq)render()})}});
 nq.addEventListener('blur',()=>setTimeout(()=>ngd.classList.remove('on'),200));
 ngd.addEventListener('mousedown',e=>e.preventDefault());
 ngd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;

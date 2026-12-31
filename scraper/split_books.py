@@ -10,6 +10,12 @@ d = json.load(open(SRC, encoding="utf-8"))
 books_all = d.get("books", [])
 # الموقع أصلًا بيتجاهل أي كتاب من غير سعر صالح، فمفيش داعي نحمّله للزوار
 books = [b for b in books_all if isinstance(b.get("p"), (int, float)) and 0 < b["p"] <= 200000 and b.get("t")]
+def slim(b):
+    """بيشيل الحقول الفاضية أو الافتراضية عشان الملفات تبقى أخف (الموقع بيفترض: عملة EGP، متوفر، من غير خصم)."""
+    b = dict(b)
+    for k, dv in (("o", None), ("a", ""), ("pub", ""), ("st", True), ("c", "EGP"), ("m", None)):
+        if k in b and (b[k] == dv or b[k] is None): del b[k]
+    return b
 by = {}
 for b in books:
     s = str(b.get("s", ""))
@@ -20,7 +26,7 @@ keep = set()
 for s, lst in by.items():
     keep.add(s + ".json")
     with open(os.path.join(OUT, "books", s + ".json"), "w", encoding="utf-8") as f:
-        json.dump(lst, f, ensure_ascii=False, separators=(",", ":"))
+        json.dump([slim(b) for b in lst], f, ensure_ascii=False, separators=(",", ":"))
 for fn in os.listdir(os.path.join(OUT, "books")):          # شيل ملفات متاجر اتشالت
     if fn.endswith(".json") and fn not in keep:
         os.remove(os.path.join(OUT, "books", fn))
