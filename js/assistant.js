@@ -10,9 +10,27 @@ const has=(t,re)=>re.test(t);
 
 /* ---------- شكل الشات ---------- */
 const css=`
-#asst-fab{position:fixed;z-index:31;inset-inline-start:14px;bottom:calc(78px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:50%;border:0;background:var(--acc,#0d7a8c);color:#fff;font-size:26px;box-shadow:0 6px 18px rgba(0,0,0,.28);cursor:pointer;display:flex;align-items:center;justify-content:center}
-#asst-fab:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
-#asst-fab .lbl{position:absolute;inset-inline-start:62px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:1px solid var(--line,#ddd);border-radius:99px;padding:4px 10px;font-size:13px;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+#asst-fab{position:fixed;z-index:31;inset-inline-start:8px;bottom:calc(72px + env(safe-area-inset-bottom));width:70px;height:88px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#asst-fab svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))}
+#asst-fab:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
+#asst-fab .bub{position:absolute;bottom:72px;inset-inline-start:52px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0d7a8c);border-radius:14px;border-end-start-radius:4px;padding:5px 10px;font:inherit;font-size:13px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
+#asst-fab.talk .bub,#asst-fab:hover .bub,#asst-fab:focus-visible .bub{opacity:1;transform:none}
+#asst-fab .rd-all{transform-origin:30px 76px;animation:rd-bob 3.2s ease-in-out infinite}
+#asst-fab .rd-head{transform-origin:30px 30px;transition:transform .3s}
+#asst-fab:hover .rd-head,#asst-fab.talk .rd-head{transform:rotate(-8deg)}
+#asst-fab .rd-lid{transform-origin:center;transform-box:fill-box;animation:rd-blink 4.6s infinite}
+#asst-fab .rd-page{transform-origin:30px 46px;transform-box:view-box;animation:rd-flip 5.5s ease-in-out infinite}
+#asst-fab .rd-arm{transform-origin:43px 38px;transform-box:view-box}
+#asst-fab:hover .rd-arm,#asst-fab.talk .rd-arm{animation:rd-wave .9s ease-in-out 2}
+#asst-fab:active .rd-all{animation:none;transform:scale(.94)}
+#asst-fab .rd-spark{opacity:0;animation:rd-spark 5.5s infinite}
+@keyframes rd-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+@keyframes rd-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes rd-flip{0%,55%{transform:scaleX(1);opacity:1}75%{transform:scaleX(-1);opacity:1}76%,98%{transform:scaleX(1);opacity:0}100%{transform:scaleX(1);opacity:1}}
+@keyframes rd-wave{0%,100%{transform:rotate(0)}30%{transform:rotate(-28deg)}65%{transform:rotate(-10deg)}}
+@keyframes rd-spark{0%,62%{opacity:0;transform:translateY(0)}68%{opacity:1}85%{opacity:0;transform:translateY(-6px)}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#asst-fab *{animation:none!important;transition:none!important}}
+#asst header .rd-mini{width:30px;height:30px;flex:none}
 body.asst-open #asst-fab{display:none}
 #asst{position:fixed;z-index:41;inset-inline:8px;bottom:calc(70px + env(safe-area-inset-bottom));max-width:460px;margin-inline-end:auto;height:min(72vh,620px);background:var(--card,#fff);color:var(--ink,#1f2a2e);border:1px solid var(--line,#ddd);border-radius:18px;box-shadow:0 14px 44px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
 body.asst-open #asst{display:flex}
@@ -37,14 +55,41 @@ body.asst-open #asst{display:flex}
 `;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
+const READER=(mini)=>`<svg viewBox="${mini?'9 2 42 42':'0 0 60 80'}" aria-hidden="true" focusable="false"${mini?' class="rd-mini"':''}>
+${mini?'<circle cx="30" cy="23" r="20.5" fill="#fff"/>':''}<g class="rd-all">
+${mini?'':'<ellipse cx="30" cy="77" rx="15" ry="2.6" fill="#000" opacity=".18"/>'}
+${mini?'':`<rect x="22" y="58" width="6.5" height="15" rx="3" fill="#2d3a63"/><rect x="31.5" y="58" width="6.5" height="15" rx="3" fill="#2d3a63"/>
+<ellipse cx="24.5" cy="74" rx="5" ry="2.6" fill="#3b2a20"/><ellipse cx="35.5" cy="74" rx="5" ry="2.6" fill="#3b2a20"/>`}
+<rect x="15" y="33" width="30" height="28" rx="11" fill="#0d7a8c"/>
+<path d="M24 33 L30 40 L36 33" fill="#fff" opacity=".9"/>
+<g class="rd-arm"><path d="M43 38 Q51 44 44 50" stroke="#0d7a8c" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="43.5" cy="50" r="3.4" fill="#d9976a"/></g>
+<path d="M17 38 Q9 44 16 50" stroke="#0d7a8c" stroke-width="6" fill="none" stroke-linecap="round"/>
+<g class="rd-book">
+<path d="M14 43 L30 46 L30 57 L14 54 Z" fill="#e8590c"/><path d="M46 43 L30 46 L30 57 L46 54 Z" fill="#c2410c"/>
+<path d="M15.5 43.2 L30 45.6 L30 55.6 L15.5 53 Z" fill="#fffaf0"/><path d="M44.5 43.2 L30 45.6 L30 55.6 L44.5 53 Z" fill="#fff3dc"/>
+<path d="M18 46.5 L27 48 M18 49 L27 50.5 M33 48 L42 46.5 M33 50.5 L42 49" stroke="#c9b48a" stroke-width=".9"/>
+<path class="rd-page" d="M30 45.6 L42.5 43.6 L42.5 53.4 L30 55.6 Z" fill="#fffdf6" stroke="#e6d6b0" stroke-width=".5"/>
+</g>
+<circle cx="16" cy="50" r="3.4" fill="#d9976a"/>
+<g class="rd-head">
+<circle cx="30" cy="20" r="13" fill="#e0a676"/>
+<path d="M17.2 19 Q16 6 30 6 Q44 6 42.8 19 Q40 11 33 11.5 Q27 9 22 13 Q18.5 15 17.2 19Z" fill="#3b2a20"/>
+<circle cx="18" cy="22" r="2.2" fill="#d9976a"/><circle cx="42" cy="22" r="2.2" fill="#d9976a"/>
+<g class="rd-eyes"><g class="rd-lid"><circle cx="25.2" cy="21" r="1.7" fill="#1f2a2e"/></g><g class="rd-lid"><circle cx="34.8" cy="21" r="1.7" fill="#1f2a2e"/></g></g>
+<circle cx="25.2" cy="21" r="4.3" fill="none" stroke="#1f2a2e" stroke-width="1.3"/><circle cx="34.8" cy="21" r="4.3" fill="none" stroke="#1f2a2e" stroke-width="1.3"/><path d="M29.5 21 L30.5 21" stroke="#1f2a2e" stroke-width="1.3"/>
+<circle cx="21.5" cy="26" r="1.8" fill="#f08a8a" opacity=".55"/><circle cx="38.5" cy="26" r="1.8" fill="#f08a8a" opacity=".55"/>
+<path d="M26.5 27.5 Q30 30.5 33.5 27.5" stroke="#7a3b2a" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</g>
+${mini?'':'<text class="rd-spark" x="47" y="40" font-size="8">✨</text>'}
+</g></svg>`;
 const fab=document.createElement('button');
 fab.id='asst-fab';fab.type='button';fab.setAttribute('aria-label','افتح مساعد المعرض');fab.setAttribute('aria-haspopup','dialog');
-fab.innerHTML='🤖';
+fab.innerHTML=READER(false)+'<span class="bub">عندك سؤال؟ 📚</span>';
 document.body.appendChild(fab);
 
 const box=document.createElement('section');
 box.id='asst';box.setAttribute('role','dialog');box.setAttribute('aria-label','مساعد المعرض');
-box.innerHTML=`<header><span aria-hidden="true">🤖</span><b>مساعد المعرض</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
+box.innerHTML=`<header>${READER(true)}<b>مساعد المعرض</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
 <div id="asst-log" role="log" aria-live="polite"></div>
 <div class="asst-chips" id="asst-chips"></div>
 <form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اسألني: فين دار الشروق؟ سعر رواية كذا؟" aria-label="اكتب سؤالك"><button type="submit">ابعت</button></form>`;
@@ -60,6 +105,18 @@ let started=false;
 function open(){document.body.classList.add('asst-open');if(!started){started=true;hello()}setTimeout(()=>q.focus(),50)}
 function close(){document.body.classList.remove('asst-open');fab.focus()}
 fab.onclick=open;
+/* العينين بتبص ناحية الصباع/الماوس، والفقاعة بتسلّم مرة في الزيارة */
+const eyes=fab.querySelector('.rd-eyes'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let raf=0,px=0,py=0;
+if(eyes&&!RM)addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(raf)return;raf=requestAnimationFrame(()=>{raf=0;if(document.body.classList.contains('asst-open'))return;
+  const r=fab.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height*.25,dx=px-cx,dy=py-cy,d=Math.hypot(dx,dy)||1,k=Math.min(1,d/160)*1.6;
+  eyes.setAttribute('transform',`translate(${(dx/d*k).toFixed(2)} ${(dy/d*k).toFixed(2)})`)})},{passive:true});
+const HI=['عندك سؤال؟ 📚','اسألني على أي كتاب','تايه؟ قولي جناحك','أوصّلك لأي دار 🧭'];
+let hiN=0;
+function talk(){if(document.body.classList.contains('asst-open'))return;fab.querySelector('.bub').textContent=HI[hiN++%HI.length];fab.classList.add('talk');setTimeout(()=>fab.classList.remove('talk'),4200)}
+let seenHi=false;try{seenHi=!!sessionStorage.getItem('asst_hi')}catch(_){}
+if(!seenHi)setTimeout(()=>{talk();try{sessionStorage.setItem('asst_hi','1')}catch(_){}},2500);
+setInterval(()=>{if(!started&&!document.hidden)talk()},60000);
 box.querySelector('#asst-x').onclick=close;
 box.querySelector('#asst-clear').onclick=()=>{hello();q.focus()};
 box.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
