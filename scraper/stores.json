@@ -789,6 +789,11 @@
     "id": "almasryalloloum",
     "name": "الدار المصرية للعلوم",
     "base": "https://www.almasryalloloum.com",
+    "start": [
+      "https://www.almasryalloloum.com/products/Red-book",
+      "https://www.almasryalloloum.com/products"
+    ],
+    "link_rx": "^/products/[^/]+/?$",
     "publishers": [
       "الدار المصرية للعلوم"
     ]
