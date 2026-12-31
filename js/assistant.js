@@ -10,14 +10,14 @@ const has=(t,re)=>re.test(t);
 
 /* ---------- شكل الشات ---------- */
 const css=`
-#asst-fab{position:fixed;z-index:31;inset-inline-start:8px;bottom:calc(72px + env(safe-area-inset-bottom));width:70px;height:88px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#asst-fab{position:fixed;z-index:31;inset-inline-start:8px;bottom:calc(70px + env(safe-area-inset-bottom));width:46px;height:58px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 #asst-fab .rd-wrap{display:block;width:100%;height:100%}
 #asst-fab .rd-wrap.pop{animation:rd-pop .55s cubic-bezier(.3,1.6,.5,1)}
 @keyframes rd-pop{0%{transform:scale(.2) rotate(-12deg);opacity:0}100%{transform:none;opacity:1}}
 #asst header .rd-mwrap{display:flex}
-#asst-fab svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))}
+#asst-fab svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 4px rgba(0,0,0,.28))}
 #asst-fab:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
-#asst-fab .bub{position:absolute;bottom:72px;inset-inline-start:52px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0d7a8c);border-radius:14px;border-end-start-radius:4px;padding:5px 10px;font:inherit;font-size:13px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
+#asst-fab .bub{position:absolute;bottom:46px;inset-inline-start:34px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0d7a8c);border-radius:14px;border-end-start-radius:4px;padding:4px 9px;font:inherit;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
 #asst-fab.talk .bub,#asst-fab:hover .bub,#asst-fab:focus-visible .bub{opacity:1;transform:none}
 #asst-fab .rd-all{transform-origin:30px 76px;animation:rd-bob 3.2s ease-in-out infinite}
 #asst-fab .rd-head{transform-origin:30px 30px;transition:transform .3s}
