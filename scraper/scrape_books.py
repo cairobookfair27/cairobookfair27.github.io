@@ -436,7 +436,9 @@ def listing_urls(st, http, mx):
     host = urlparse(st["base"]).netloc
     seen = set()
     while pages and len(urls) < mx and len(found) < mx and len(seen) < 300:
-        if time.time() - getattr(http, 't0', time.time()) > BUDGET: break
+        el = time.time() - getattr(http, 't0', time.time())
+        if el > BUDGET: break
+        if el > BUDGET / 2 and urls and not found: break           # القوايم مفيهاش أسعار: نسيب نص الوقت لصفحات الكتب نفسها (زي دار أصالة)
         pg = pages.pop(0)
         if pg in seen: continue
         seen.add(pg)
@@ -476,6 +478,21 @@ def popular(st, http, kind):
 
 
 SAMPLES = {}
+def page_hint(u, html):
+    """وصف قصير لصفحة مالقيناش فيها سعر (في السجل بس، من غير مانحفظ الصفحة نفسها)."""
+    soup = BeautifulSoup(html, "html.parser")
+    lds = []
+    for tag in soup.find_all("script", type="application/ld+json"):
+        try: d = json.loads(tag.string or "")
+        except Exception: lds.append("?"); continue
+        for y in (d if isinstance(d, list) else d.get("@graph", [d]) if isinstance(d, dict) else []):
+            if isinstance(y, dict): lds.append(str(y.get("@type")))
+    h1 = soup.find("h1"); txt = soup.get_text(" ", strip=True)
+    m = CUR_TXT.search(txt)
+    near = re.sub(r"\s+", " ", txt[max(0, m.start() - 40):m.end() + 15]) if m else "-"
+    og = (soup.find("meta", attrs={"property": "og:type"}) or {}).get("content", "-")
+    return (f"{u} | {len(html)} حرف | h1: {(h1.get_text(' ', strip=True)[:40] if h1 else 'مفيش')} | JSON-LD: {','.join(lds[:5]) or 'مفيش'}"
+            f" | og:type: {og} | عملة في النص: {len(CUR_TXT.findall(txt))} ({near[:80]}) | غير متوفر: {'أيوه' if OUT_TXT.search(txt) else 'لأ'}")
 def by_pages(st, http, mx, urls):
     out = []
     sst = STATE.setdefault(st["id"], {}); k = int(sst.get("idx") or 0) % max(1, len(urls))
@@ -492,6 +509,7 @@ def by_pages(st, http, mx, urls):
             elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
     else: done = len(urls)
+    if not out and SAMPLES.get(st["id"]): log("   شكل أول صفحة: " + page_hint(*SAMPLES[st["id"]][0]))
     ft = [x for x in out if x["u"] in FROM_TEXT]                   # لو أغلب الأسعار اللي من النص رقم واحد، يبقى مش سعر الكتاب (شحن/تقييم…)
     if len(ft) >= 10:
         top = max(Counter(x["p"] for x in ft).values())
@@ -628,6 +646,11 @@ def main():
         if a.rest and sst.get("full") and time.time() - sst["full"] < a.rest * 3600 and prev.get(st["id"]):
             with lock:                                             # المتجر ده خلّصناه من قريب، نريّحه شوية
                 print(f"\n== {st['name']}: خلّصناه من {round((time.time() - sst['full']) / 3600, 1)} ساعة، هنرجعله بعد {a.rest} ساعات", file=sys.stderr, flush=True)
+                report[st["id"]] = len(prev.get(st["id"], []))
+            return
+        if st.get("skip"):                                         # متجر متفقين مانسحبش منه (حماية ضد البرامج الآلية)
+            with lock:
+                print(f"\n== {st['name']}: مش بنسحب منه ({st['skip']})", file=sys.stderr, flush=True)
                 report[st["id"]] = len(prev.get(st["id"], []))
             return
         _tl.buf = []
