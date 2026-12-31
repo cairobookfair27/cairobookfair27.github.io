@@ -557,10 +557,23 @@ const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximu
 const egp=b=>true;   // كله بقى بالجنيه
 const best=g=>{let a=g.filter(x=>x.st!==false);a=a.length?a:g;const e=a.filter(egp);a=e.length?e:a;return a.reduce((m,x)=>x.p<m.p?x:m)};
 const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
-// جودريدز: مفيش API مفتوح نجيب منه رقم كل كتاب، فاللينك بيفتح بحث جودريدز بالعنوان والكاتب (أول نتيجة غالبًا هي الكتاب)، وللكاتب بحث بالاسم في خانة المؤلف
-const GR='https://www.goodreads.com/search?q=',grA=a=>String(a||'').split(/[،,؛;&]| و /)[0].trim();
-function grBook(t,a){if(!t)return '';const q=(t+' '+grA(a)).trim();return `<button class="gr" type="button" data-leave="${esc(GR+encodeURIComponent(q))}" aria-label="${esc(t)} على جودريدز" title="الكتاب على جودريدز">📗<span>جودريدز</span></button>`}
-function grAuthor(a){a=grA(a);if(!a)return '';return `<button class="gr" type="button" data-leave="${esc(GR+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author')}" aria-label="${esc(a)} على جودريدز" title="الكاتب على جودريدز">📗<span>جودريدز</span></button>`}
+// جودريدز: لينك مباشر لصفحة الكتاب/الكاتب لو موجود في data/goodreads.json (روايات الجوايز، اتجمعت ومتراجعة بالعنوان والمؤلف)، وإلا بحث جودريدز بالعنوان والكاتب
+const GR='https://www.goodreads.com/',grA=a=>String(a||'').split(/[،,؛;&]| و /)[0].trim();
+let GRB=new Map(),GRAU=new Map();
+fetch('data/goodreads.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)return;
+  const cnt=new Map();(d.b||[]).forEach(([t])=>cnt.set(norm(t),(cnt.get(norm(t))||0)+1));
+  (d.b||[]).forEach(([t,a,id])=>{const k=norm(t)+'|'+norm(grA(a));if(!GRB.has(k))GRB.set(k,id);
+    const n=norm(t),w=n.split(' ');if(cnt.get(n)===1&&((w.length>=2&&n.length>=7)||n.length>=8))GRB.set(n+'|',id)});   // من غير مؤلف: العنوان لازم يكون مميز ومايتكررش (نفس قاعدة روايات الجوايز)
+  (d.a||[]).forEach(([a,id])=>{const k=norm(a);if(!GRAU.has(k))GRAU.set(k,id)});
+  document.querySelectorAll('.gr[data-grt]').forEach(b=>{const id=GRB.get(b.dataset.grt);if(id){b.dataset.leave=GR+'book/show/'+id;b.title='صفحة الكتاب على جودريدز'}});
+  document.querySelectorAll('.gr[data-gra]').forEach(b=>{const id=GRAU.get(b.dataset.gra);if(id){b.dataset.leave=GR+'author/show/'+id;b.title='صفحة الكاتب على جودريدز'}});
+}).catch(()=>{});
+function grBook(t,a){if(!t)return '';const k=norm(t)+'|'+norm(grA(a)),id=GRB.get(k);
+  const u=id?GR+'book/show/'+id:GR+'search?q='+encodeURIComponent((t+' '+grA(a)).trim());
+  return `<button class="gr" type="button" data-grt="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(t)} على جودريدز" title="${id?'صفحة الكتاب على جودريدز':'ابحث عن الكتاب على جودريدز'}">📗<span>جودريدز</span></button>`}
+function grAuthor(a){a=grA(a);if(!a)return '';const k=norm(a),id=GRAU.get(k);
+  const u=id?GR+'author/show/'+id:GR+'search?q='+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author';
+  return `<button class="gr" type="button" data-gra="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(a)} على جودريدز" title="${id?'صفحة الكاتب على جودريدز':'ابحث عن الكاتب على جودريدز'}">📗<span>جودريدز</span></button>`}
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)${b.u?'\n'+b.u:''}`)}
 function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
