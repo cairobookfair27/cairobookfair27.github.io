@@ -36,3 +36,17 @@
   - آخر حل في صفحة الكتاب: أول سعر مكتوب بعملة بعد الـh1 (والمشطوب = القديم)، ومايتاخدش لو الصفحة بتقول «غير متوفر». ولو أغلب الأسعار دي في متجر طلعت نفس الرقم بنشيلها (حصل مع أوستن ماكولي: 834 كتاب بسعر 5 غلط، واتمسحوا).
   - خيارات جديدة في `stores.json`: `link_rx` (شكل رابط الكتاب)، `follow_rx` (صفحات أقسام نمشي فيها)، `reset` (مسح كتب المتجر القديمة مرة واحدة)، `force_currency` (عملة المتجر ثابتة).
   - تصليح كشف عملة `L.E` (كان بيلقط «SALE» كجنيه).
+
+## 2026-12-31 ‏02:55 بتوقيت القاهرة
+- **آخر تشغيل خلص:** 52868140367 (بدأ 00:10 UTC، نجح في 39 دقيقة). فيه تشغيل يدوي جديد شغال دلوقتي (52873650660) بدأ قبل إصلاحي.
+- **إجمالي الكتب:** 75638 (كانت 76484 في التحديث اللي قبله؛ النقص ده هو كتب أوستن ماكولي الـ834 اللي سعرها كله 5 واتشالت قصد). الـJSON سليم وفيه `books` و`rates`.
+- **المتاجر اللي فيها كتب:** albalsam 14870، eabcbooks 8600، مكتبة البحر الأحمر (`new`) 7909، abcacademic 7401، diamondpub 4439، almasriah 4016، daralfarouk 3174، diwan 2122، alkarmabooks 1668، nilepublishing 1604، angloegyptian 1450، rewayatmasreya 1271، caus 1194، alarabipublishing 1125، kalimatgroup 717، darrawafed 717، adabbook 709، shorouk 701 (قديمة محفوظة)، hbkupress 689، ebdaa 668، goodword 664، easyt 656، elainpublishinghouse 601، darelrawy 535، faslapub 490، noonpublishing 453، baytelhekma 442، afaq 439، altadwen 375، alrewaq 372، rushd 370، qindeel 366، tashkeel 346، iiph 345، elrasm 339، ketapstore 336، dreambook 330، tabsier 321، kayanpublishing 315، kotobkhan 301، thebookhome 262، alfurqan 251، elmasrypublishing 247، deerbooks 246، takweenkw 239، alkanzy 192، darak 149، madaratrp 113، ibiidipublishing 91، nahdetmisr 81، daralkaf 72، mahrousaeg 46، daralsaqi 41، albayanph 36، darmasar 35، aspbooks 18، sufaraalhedaya 18، darelahram 16، shorok 12، alamalkotob 12، daralhadarah 11، daralwalid 7، infinityknowledge 2، wahetalkotob 1.
+- **لسه صفر والسبب:**
+  - ممنوع في robots.txt: darmolhimon (جديد، كان 502)، sonocairo، daralsalam، aucpress، sefsafa.
+  - رافضين البرامج الآلية (403): bibliomania، daralkhan، yasminpub، dardawen، alminhaj، darathar، ataat.
+  - الدومين مش بيتحل / مش بيرد: daralhilal، dar-layan، darkhotot، darannor؛ daralmada (503)، almasryalloloum (410/500).
+  - شهادة TLS بايظة (مش هنقفل التحقق): battana، يتخيلون.
+  - مفيش sitemap/صفحات (404): arab-pa، samapub، elrayyesbooks، daraladab، almutawassit، adambookshop، aseer، daralrafidain، jarir (الـsitemap فيه 20 رابط مش كتب).
+  - صفحات اتقرت ومالقيناش سعر: shorouk (5504 رابط)، alrabie، norelelm؛ seraj الـsitemap بايظ.
+  - austinmacauley وkotopia: اتسحبوا بس اتشالوا لأن السعر كله نفس الرقم (فلتر الأسعار الغلط شغال).
+- **اللي صلّحته (commit c73004b):** الشروق نزلت لـ0 جديد في التشغيلة دي بعد commit 0d8a3e7 اللي بيشيل الكتاب لو «غير متوفر» في أول 150 نص بعد العنوان — وده بيلقط كتب مقترحة أو فروع تحت الصفحة. خليت الفحص يبص من العنوان لحد السعر و12 نص بعده بس. اتجرب على صفحة وهمية: «غير متوفر» بعيد → الكتاب يتاخد، جنب السعر → يتشال. هيبان أثره في تشغيلة الساعة الجاية (ممكن تفيد الربيع ونور العلم كمان).
