@@ -275,7 +275,7 @@
 {"id": 274, "name": "رؤية للنشر والتوزيع", "hall": 2, "stand": "E35", "area": 36, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/RoyaBooks/"}},
 {"id": 275, "name": "مكتبة زهران", "hall": 2, "stand": "E36", "area": 18, "country": "", "tags": ["gen"]},
 {"id": 276, "name": "المركز القومي للبحوث الاجتماعية والجنائية", "hall": 2, "stand": "E37", "area": 18, "country": "", "tags": ["thought", "gov"]},
-{"id": 277, "name": "Frankfurter Buchmesse", "hall": 2, "stand": "E38", "area": 36, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/frankfurterbuchmesse"}},
+{"id": 277, "name": "Frankfurter Buchmesse", "hall": 2, "stand": "E38", "area": 36, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/frankfurterbuchmesse", "web": "https://www.buchmesse.de"}},
 {"id": 278, "name": "مركز التسويق الدولي I.M.C", "hall": 2, "stand": "E39", "area": 27, "country": "", "tags": ["gen"]},
 {"id": 279, "name": "The American University In Cairo Press", "hall": 2, "stand": "E40", "area": 90, "country": "", "tags": ["lit", "acad", "foreign"], "links": {"web": "https://aucpress.com", "fb": "https://www.facebook.com/aucpress/"}},
 {"id": 280, "name": "المكتبة الدولية للغات", "hall": 2, "stand": "E41", "area": 54, "country": "", "tags": ["gen"]},
