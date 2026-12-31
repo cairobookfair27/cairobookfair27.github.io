@@ -1265,5 +1265,23 @@
     "start": [
       "https://www.80fekra.com/home"
     ]
+  },
+  {
+    "id": "islamibook",
+    "name": "المكتبة الإسلامية",
+    "base": "https://islamibook.org",
+    "publishers": [
+      "المكتبة الإسلامية للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "daralathar",
+    "name": "دار الآثار",
+    "base": "https://www.daralathar.com",
+    "publishers": [
+      "دار الآثار للنشر والتوزيع"
+    ],
+    "shop": true
   }
 ]
