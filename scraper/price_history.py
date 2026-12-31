@@ -10,7 +10,7 @@ today = dt.date.today().isoformat()
 
 def key(b): return f"{b.get('s')}|{b.get('u') or b.get('t')}"
 def ok(b):
-    p = b.get("p"); return isinstance(p, (int, float)) and 0 < p <= 200000 and b.get("t")
+    p = b.get("p"); return isinstance(p, (int, float)) and 0 < p <= 200000 and b.get("t") and not b.get("m")
 def load_new():
     return {key(b): b for b in json.load(open(NEW, encoding="utf-8")).get("books", []) if ok(b)}
 def load_old():

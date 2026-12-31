@@ -48,6 +48,7 @@ for sid, n in idx["counts"].items():
         bad = 0
         for b in bk:
             h = (urlparse(b.get("u", "")).hostname or "").lower()
+            if b.get("m"): h = base   # قوائم أسعار يدوية من الدار (بدون رابط)
             if base and not (h == base or h.endswith("." + base) or base.endswith("." + h)): bad += 1
             if not (0 < float(b.get("p", 0)) <= 200000) or not b.get("t"): bad += 1
         check(bad == 0, f"{sid}: {bad} كتاب برابط غريب أو سعر مش منطقي")

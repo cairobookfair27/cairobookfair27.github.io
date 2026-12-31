@@ -562,6 +562,28 @@ def full_day(sst):
     """تاريخ آخر مرة لفّينا فيها المتجر كله (أو None لو لسه مالفّيناش)"""
     return time.strftime("%Y-%m-%d", time.gmtime(sst["full"])) if sst.get("full") else None
 
+def manual_books(stores, folder=None):
+    """قوائم أسعار اتبعتت من الدور نفسها (data/manual/<معرّف المتجر>.tsv: العنوان، المؤلف، السعر). بدون رابط شراء (m=1).
+    تاريخ القائمة من أول سطر اختياري '#date=YYYY-MM-DD' أو تاريخ تعديل الملف."""
+    import os, csv
+    folder = folder or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "manual")
+    out = []
+    for st in stores:
+        for fn in ("%s.tsv" % st["id"],):
+            f = os.path.join(folder, fn)
+            if os.path.exists(f): break
+        else:
+            continue
+        date = time.strftime("%Y-%m-%d", time.gmtime(os.path.getmtime(f)))
+        for r in csv.reader(open(f, encoding="utf-8"), delimiter="\t", quotechar=None):
+            if r and r[0].startswith("#date="): date = r[0][6:].strip(); continue
+            if len(r) < 3 or not r[0].strip(): continue
+            try: p = float(r[2])
+            except ValueError: continue
+            if not 0 < p <= 200000: continue
+            out.append({"t": r[0].strip(), "a": r[1].strip(), "pub": (st.get("publishers") or [st["name"]])[0], "s": st["id"], "p": p, "c": "EGP", "st": True, "m": 1, "d": date})
+    return out
+
 def keep_old(d, fullday, cutoff):
     """الكتاب بيتشال بس لو عدّى عليه أكتر من keep-days وماظهرش، ولفّينا المتجر كله بعد آخر مرة اتشاف فيها
     (يعني اتأكدنا إنه اتشال من موقع الدار). لو موقع الدار وقع أو قفل السحب ومالفّيناش، البيانات القديمة بتفضل زي ما هي."""
@@ -610,6 +632,7 @@ def main():
             if st.get("reset") and STATE.setdefault(st["id"], {}).get("reset") != st["reset"]:
                 prev[st["id"]] = []; STATE[st["id"]]["reset"] = st["reset"]   # مسح كتب المتجر القديمة مرة واحدة (بيانات غلط اتسحبت قبل كده)
             for x in prev.get(st["id"], []):
+                if x.get("m"): continue                                    # الكتب اليدوية بتتقرا من data/manual كل مرة
                 if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
                 if st.get("url_param") and not x["u"].endswith("?" + st["url_param"]): continue   # النسخ التانية من نفس الكتاب (عملة تانية)
                 x.setdefault("d", today)
@@ -623,6 +646,7 @@ def main():
                         rk = src[st["id"]].get(u)
                         if rk: x[key] = rk
                         else: x.pop(key, None)
+        for x in manual_books(stores): uniq[(x["s"], "m|" + x["t"] + "|" + x.get("a", "") + "|" + str(x["p"]))] = x   # قوائم الأسعار اليدوية من الدور
         data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "rates": RATES,
                 "stores": [{k: s[k] for k in ("id", "name", "base", "publishers", "shop") if k in s} for s in stores],
                 "books": list(uniq.values())}
