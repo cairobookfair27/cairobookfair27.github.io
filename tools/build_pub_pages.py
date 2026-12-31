@@ -48,6 +48,7 @@ for p in P:
 {f'<p class="sm">معاها على نفس الجناح: {e("، ".join(mates[:8]))}</p>' if mates else ""}
 <p class="sm">من 20 يناير لحد 2 فبراير 2027 · مركز مصر للمعارض الدولية، التجمع الخامس.</p>
 <p class="sm">هذا الموقع غير رسمي وغير حكومي، وهو مجرد دليل لمعرض الكتاب. أماكن الأجنحة مأخوذة من خرائط وجداول الهيئة المصرية العامة للكتاب الرسمية.</p>
+<p class="sm">© 2026 عمر أسامة. جميع الحقوق محفوظة للكود والتصميم. البيانات متاحة للاستخدام غير التجاري مع ذكر المصدر، وأسماء الكتب وأسعارها ملك المتاجر ودور النشر. <a href="https://github.com/cairobookfair27/cairobookfair27.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">تفاصيل الترخيص</a></p>
 </main></body></html>
 '''
     open(os.path.join("dar", fn), "w", encoding="utf-8").write(page)

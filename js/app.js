@@ -685,7 +685,7 @@ $('preset').onclick=()=>{                          // زرار «ابدأ من �
 
 /* safe link */
 /* بنفتح بس مواقع المتاجر ودور النشر المسجّلة عندنا + بحث جوجل وفيسبوك وواتساب، وأي رابط تاني بيتتجاهل */
-const FIXED_HOSTS=['google.com','facebook.com','wa.me','instagram.com','x.com','twitter.com','youtube.com','tiktok.com','linkedin.com'];
+const FIXED_HOSTS=['google.com','facebook.com','wa.me','instagram.com','x.com','twitter.com','youtube.com','tiktok.com','linkedin.com','github.com'];
 let _okh=null;
 function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(_){return ''}}
 function hostOK(u){
