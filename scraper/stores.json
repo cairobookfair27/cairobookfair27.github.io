@@ -1,906 +1,921 @@
 [
- {
-  "id": "shorouk",
-  "name": "مكتبات الشروق",
-  "base": "https://www.shoroukbookstores.com",
-  "publishers": [
-   "دار الشروق للنشر",
-   "الشروق للمكتبات"
-  ],
-  "shop": true,
-  "product_rx": "/books/view\\.aspx\\?id="
- },
- {
-  "id": "diwan",
-  "name": "ديوان",
-  "base": "https://diwanegypt.com",
-  "start": [
-   "https://diwanegypt.com/product-category/books/"
-  ],
-  "publishers": [
-   "شركة الشرق للمكتبات (ديوان)",
-   "شركة ديوان الشرق لإدارة المكتبات"
-  ],
-  "books_cat": "books",
-  "mixed": true,
-  "shop": true
- },
- {
-  "id": "aseer",
-  "name": "عصير الكتب",
-  "base": "https://www.aseeralkotb.com",
-  "publishers": [
-   "مكتبات عصير الكتب",
-   "عصير الكتب للترجمة والنشر"
-  ],
-  "shop": true
- },
- {
-  "id": "elainpublishinghouse",
-  "name": "دار العين للنشر والتوزيع",
-  "base": "https://elainpublishinghouse.com",
-  "publishers": [
-   "دار العين للنشر والتوزيع"
-  ]
- },
- {
-  "id": "battana",
-  "name": "بتانة للطباعة والنشر",
-  "base": "https://battana.org",
-  "publishers": [
-   "بتانة للطباعة والنشر"
-  ],
-  "shop": true
- },
- {
-  "id": "madaratrp",
-  "name": "شركة مدارات للأبحاث والنشر",
-  "base": "https://madarat-rp.com",
-  "publishers": [
-   "شركة مدارات للأبحاث والنشر"
-  ]
- },
- {
-  "id": "kotopia",
-  "name": "دار كتوبيا لطباعة ونشر وتوزيع الكتب",
-  "base": "https://m.kotopia.store",
-  "publishers": [
-   "دار كتوبيا لطباعة ونشر وتوزيع الكتب"
-  ],
-  "product_rx": "/s/kotopia/product/"
- },
- {
-  "id": "kotobkhan",
-  "name": "الكتب خان للنشر والتوزيع",
-  "base": "https://kotobkhan.com",
-  "publishers": [
-   "الكتب خان للنشر والتوزيع"
-  ]
- },
- {
-  "id": "almasriah",
-  "name": "الدار المصرية اللبنانية",
-  "base": "https://almasriahbookstores.com",
-  "publishers": [
-   "الدار المصرية اللبنانية"
-  ],
-  "shop": true
- },
- {
-  "id": "dardawen",
-  "name": "دار دوّن للنشر والتوزيع",
-  "base": "https://dardawen.com",
-  "publishers": [
-   "دار دوّن للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "alkarmabooks",
-  "name": "الكرمة للنشر والتوزيع",
-  "base": "https://alkarmabooks.com",
-  "publishers": [
-   "الكرمة للنشر والتوزيع"
-  ]
- },
- {
-  "id": "kayanpublishing",
-  "name": "كيان للنشر والتوزيع",
-  "base": "https://kayanpublishing.com",
-  "publishers": [
-   "كيان للنشر والتوزيع"
-  ]
- },
- {
-  "id": "nahdetmisr",
-  "name": "دار نهضة مصر للنشر",
-  "base": "https://nahdetmisrbookstore.com",
-  "publishers": [
-   "دار نهضة مصر للنشر",
-   "شركة نهضة مصر للصحافة والإعلام"
-  ],
-  "shop": true
- },
- {
-  "id": "daralsalam",
-  "name": "دار السلام للطباعة والنشر والتوزيع والترجمة",
-  "base": "https://daralsalam.com",
-  "publishers": [
-   "دار السلام للطباعة والنشر والتوزيع والترجمة"
-  ],
-  "start": [
-   "https://daralsalam.com/ar"
-  ]
- },
- {
-  "id": "mahrousaeg",
-  "name": "المحروسة للنشر والمعلومات الصحفية والبحوث",
-  "base": "https://www.mahrousaeg.com",
-  "publishers": [
-   "المحروسة للنشر والمعلومات الصحفية والبحوث"
-  ],
-  "shop": true
- },
- {
-  "id": "sonocairo",
-  "name": "شركة صوت القاهرة للصوتيات والمرئيات",
-  "base": "https://sonocairo.com",
-  "publishers": [
-   "شركة صوت القاهرة للصوتيات والمرئيات"
-  ]
- },
- {
-  "id": "arabpa",
-  "name": "اتحاد الناشرين العرب",
-  "base": "https://arab-pa.org",
-  "publishers": [
-   "اتحاد الناشرين العرب"
-  ]
- },
- {
-  "id": "xnpgbi0eijic",
-  "name": "شركة يتخيلون المحدودة للنشر (السعودية)",
-  "base": "https://xn--pgbi0eijic.com",
-  "publishers": [
-   "شركة يتخيلون المحدودة للنشر (السعودية)"
-  ],
-  "currency": "SAR"
- },
- {
-  "id": "ibiidipublishing",
-  "name": "منشورات إبييدي",
-  "base": "https://ibiidico.com",
-  "publishers": [
-   "منشورات إبييدي"
-  ]
- },
- {
-  "id": "alarabipublishing",
-  "name": "دار العربي للنشر والتوزيع",
-  "base": "https://alarabipublishing.com.eg",
-  "publishers": [
-   "دار العربي للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "qindeel",
-  "name": "قنديل للطباعة والنشر (الإمارات)",
-  "base": "https://qindeel.ae",
-  "publishers": [
-   "قنديل للطباعة والنشر (الإمارات)"
-  ],
-  "currency": "AED",
-  "shop": true
- },
- {
-  "id": "shorok",
-  "name": "دار الشروق للنشر والتوزيع (الأردن)",
-  "base": "https://shorok.com",
-  "publishers": [
-   "دار الشروق للنشر والتوزيع (الأردن)"
-  ],
-  "currency": "JOD"
- },
- {
-  "id": "darkhotot",
-  "name": "دار خطوط وظلال للنشر والتوزيع (الأردن)",
-  "base": "https://darkhotot.com",
-  "publishers": [
-   "دار خطوط وظلال للنشر والتوزيع (الأردن)"
-  ],
-  "currency": "JOD"
- },
- {
-  "id": "darathar",
-  "name": "دار أثر للنشر والتوزيع (السعودية)",
-  "base": "https://darathar.net",
-  "publishers": [
-   "دار أثر للنشر والتوزيع (السعودية)"
-  ],
-  "currency": "SAR"
- },
- {
-  "id": "kalimatgroup",
-  "name": "مجموعة كلمات (الإمارات)",
-  "base": "https://kalimatgroup.ae",
-  "publishers": [
-   "مجموعة كلمات (الإمارات)"
-  ],
-  "currency": "AED"
- },
- {
-  "id": "daralkhan",
-  "name": "دار الخان للنشر والتوزيع (الكويت)",
-  "base": "https://daralkhan.com",
-  "publishers": [
-   "دار الخان للنشر والتوزيع (الكويت)"
-  ],
-  "currency": "KWD"
- },
- {
-  "id": "almutawassit",
-  "name": "منشورات المتوسط (ميلانو)",
-  "base": "https://almutawassit.it",
-  "publishers": [
-   "منشورات المتوسط (ميلانو)"
-  ],
-  "currency": "EUR"
- },
- {
-  "id": "darlayan",
-  "name": "ليان للنشر والتوزيع",
-  "base": "https://www.dar-layan.com",
-  "publishers": [
-   "ليان للنشر والتوزيع"
-  ]
- },
- {
-  "id": "eabcbooks",
-  "name": "المركز المصري الأمريكي للكتاب",
-  "base": "https://eabcbooks.com",
-  "publishers": [
-   "المركز المصري الأمريكي للكتاب"
-  ],
-  "shop": true
- },
- {
-  "id": "daralmada",
-  "name": "مؤسسة المدى للإعلام والثقافة والفنون (العراق)",
-  "base": "https://daralmada.com",
-  "publishers": [
-   "مؤسسة المدى للإعلام والثقافة والفنون (العراق)"
-  ],
-  "currency": "USD"
- },
- {
-  "id": "jarir",
-  "name": "مكتبة جرير (السعودية)",
-  "base": "https://www.jarir.com",
-  "publishers": [
-   "مكتبة جرير (السعودية)"
-  ],
-  "currency": "SAR"
- },
- {
-  "id": "darmolhimon",
-  "name": "دار ملهمون للنشر والتوزيع",
-  "base": "https://darmolhimon.com",
-  "publishers": [
-   "دار ملهمون للنشر والتوزيع"
-  ]
- },
- {
-  "id": "ketapstore",
-  "name": "دار كتاب للنشر والتوزيع",
-  "base": "https://ketapstore.com",
-  "publishers": [
-   "دار كتاب للنشر والتوزيع"
-  ]
- },
- {
-  "id": "noonpublishing",
-  "name": "ن للنشر والتوزيع",
-  "base": "https://www.noonpublishing.com",
-  "publishers": [
-   "ن للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "elmasrypublishing",
-  "name": "دار المصري للنشر والتوزيع",
-  "base": "https://elmasrypublishing.com",
-  "publishers": [
-   "دار المصري للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "aucpress",
-  "name": "The American University In Cairo Press",
-  "base": "https://aucpress.com",
-  "publishers": [
-   "The American University In Cairo Press"
-  ]
- },
- {
-  "id": "adambookshop",
-  "name": "مكتبة آدم Adam Bookshop",
-  "base": "https://www.adambookshop.com",
-  "publishers": [
-   "مكتبة آدم Adam Bookshop"
-  ]
- },
- {
-  "id": "nilepublishing",
-  "name": "شركة النيل للنشر",
-  "base": "https://www.nilepublishing.net",
-  "publishers": [
-   "شركة النيل للنشر"
-  ],
-  "shop": true
- },
- {
-  "id": "new",
-  "name": "مكتبة البحر الأحمر",
-  "base": "https://redseabookstores.com",
-  "publishers": [
-   "مكتبة البحر الأحمر"
-  ],
-  "start": [
-   "https://redseabookstores.com/ar/"
-  ]
- },
- {
-  "id": "angloegyptian",
-  "name": "مكتبة الأنجلو المصرية",
-  "base": "https://www.anglo-egyptian.com",
-  "publishers": [
-   "مكتبة الأنجلو المصرية"
-  ],
-  "product_rx": "/ar/book/\\d+-",
-  "url_param": "currency=egp",
-  "currency": "EGP"
- },
- {
-  "id": "takweenkw",
-  "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
-  "base": "https://takweenkw.com",
-  "publishers": [
-   "منشورات تكوين للنشر والتوزيع (الكويت)"
-  ],
-  "currency": "KWD"
- },
- {
-  "id": "bibliomaniapublishin",
-  "name": "دار ببلومانيا للنشر والتوزيع",
-  "base": "https://bibliomaniapublishing.com",
-  "publishers": [
-   "دار ببلومانيا للنشر والتوزيع"
-  ]
- },
- {
-  "id": "austinmacauley",
-  "name": "أوستن ماكولي للنشر (الإمارات)",
-  "base": "https://austinmacauley.ae",
-  "publishers": [
-   "أوستن ماكولي للنشر (الإمارات)"
-  ],
-  "currency": "AED",
-  "reset": "2026-12-31",
-  "force_currency": true
- },
- {
-  "id": "daralkaf",
-  "name": "الكاف للنشر والترجمة",
-  "base": "https://www.daralkaf.com",
-  "publishers": [
-   "الكاف للنشر والترجمة"
-  ],
-  "shop": true
- },
- {
-  "id": "hbkupress",
-  "name": "دار جامعة حمد بن خليفة للنشر (قطر)",
-  "base": "https://hbkupress.com",
-  "publishers": [
-   "دار جامعة حمد بن خليفة للنشر (قطر)"
-  ],
-  "currency": "QAR",
-  "shop": true
- },
- {
-  "id": "daralsaqi",
-  "name": "دار الساقي (بيروت)",
-  "base": "https://www.daralsaqi.com",
-  "publishers": [
-   "دار الساقي (بيروت)"
-  ],
-  "currency": "USD"
- },
- {
-  "id": "caus",
-  "name": "مركز دراسات الوحدة العربية (بيروت)",
-  "base": "https://caus.org.lb",
-  "publishers": [
-   "مركز دراسات الوحدة العربية (بيروت)"
-  ],
-  "currency": "USD",
-  "shop": true
- },
- {
-  "id": "aspbooks",
-  "name": "الدار العربية للعلوم ناشرون (بيروت)",
-  "base": "https://www.aspbooks.com",
-  "publishers": [
-   "الدار العربية للعلوم ناشرون (بيروت)"
-  ],
-  "currency": "USD"
- },
- {
-  "id": "daralrafidain",
-  "name": "دار الرافدين للطباعة والنشر والتوزيع (بيروت)",
-  "base": "https://www.daralrafidain.com",
-  "publishers": [
-   "دار الرافدين للطباعة والنشر والتوزيع (بيروت)"
-  ],
-  "currency": "USD"
- },
- {
-  "id": "daraladab",
-  "name": "دار الآداب للطباعة والنشر والتوزيع (بيروت)",
-  "base": "https://daraladab.net",
-  "publishers": [
-   "دار الآداب للطباعة والنشر والتوزيع (بيروت)"
-  ],
-  "currency": "USD"
- },
- {
-  "id": "darrawafed",
-  "name": "دار الروافد الثقافية (بيروت)",
-  "base": "https://www.dar-rawafed.com",
-  "publishers": [
-   "دار الروافد الثقافية (بيروت)"
-  ],
-  "currency": "USD",
-  "shop": true
- },
- {
-  "id": "elrayyesbooks",
-  "name": "شركة رياض الريس للكتب والنشر (بيروت)",
-  "base": "https://www.elrayyesbooks.com",
-  "publishers": [
-   "شركة رياض الريس للكتب والنشر (بيروت)"
-  ],
-  "currency": "USD"
- },
- {
-  "id": "daralhilal",
-  "name": "مؤسسة دار الهلال",
-  "base": "https://www.daralhilal.com.eg",
-  "publishers": [
-   "مؤسسة دار الهلال"
-  ]
- },
- {
-  "id": "alminhaj",
-  "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
-  "base": "https://alminhaj.com",
-  "publishers": [
-   "دار المنهاج للنشر والتوزيع - جدة (السعودية)"
-  ],
-  "currency": "SAR"
- },
- {
-  "id": "iiph",
-  "name": "الدار العالمية للكتاب الإسلامي (السعودية)",
-  "base": "https://iiph.com",
-  "publishers": [
-   "الدار العالمية للكتاب الإسلامي (السعودية)"
-  ],
-  "currency": "SAR",
-  "shop": true
- },
- {
-  "id": "darannor",
-  "name": "دار النور المبين للدراسات والنشر (الأردن)",
-  "base": "https://www.darannor.com",
-  "publishers": [
-   "دار النور المبين للدراسات والنشر (الأردن)"
-  ],
-  "currency": "JOD"
- },
- {
-  "id": "sufaraalhedaya",
-  "name": "جمعية سفراء الهداية",
-  "base": "https://www.sufaraalhedaya.com",
-  "publishers": [
-   "جمعية سفراء الهداية"
-  ]
- },
- {
-  "id": "alfurqan",
-  "name": "مؤسسة الفرقان للتراث الإسلامي",
-  "base": "https://al-furqan.com",
-  "publishers": [
-   "مؤسسة الفرقان للتراث الإسلامي"
-  ]
- },
- {
-  "id": "goodword",
-  "name": "Goodword Books",
-  "base": "https://www.goodword.net",
-  "publishers": [
-   "Goodword Books"
-  ],
-  "shop": true
- },
- {
-  "id": "albalsam",
-  "name": "شركة دار البلسم للنشر والتوزيع",
-  "base": "https://al-balsam.com",
-  "publishers": [
-   "شركة دار البلسم للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "tabsier",
-  "name": "مركز تبصير للنشر والتوزيع",
-  "base": "https://tabsier.center",
-  "publishers": [
-   "مركز تبصير للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "ebdaa",
-  "name": "مؤسسة إبداع للترجمة والنشر",
-  "base": "https://ibda3eg.com",
-  "publishers": [
-   "مؤسسة إبداع للترجمة والنشر"
-  ]
- },
- {
-  "id": "seraj",
-  "name": "السراج للنشر والتوزيع",
-  "base": "https://serajpublishing.com",
-  "publishers": [
-   "السراج للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "alkanzy",
-  "name": "دار الكنزي للنشر والتوزيع",
-  "base": "https://alkanzy.com",
-  "publishers": [
-   "دار الكنزي للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "deerbooks",
-  "name": "ديير للطباعة والنشر والتوزيع",
-  "base": "https://deer-books.com",
-  "publishers": [
-   "ديير للطباعة والنشر والتوزيع"
-  ]
- },
- {
-  "id": "adabbook",
-  "name": "مركز الأدب العربي للنشر والتوزيع",
-  "base": "https://adab-book.com",
-  "publishers": [
-   "مركز الأدب العربي للنشر والتوزيع"
-  ],
-  "start": [
-   "https://adab-book.com/ar-eg/"
-  ]
- },
- {
-  "id": "alamalkotob",
-  "name": "عالم الكتب",
-  "base": "https://www.alamalkotob.com",
-  "publishers": [
-   "عالم الكتب"
-  ]
- },
- {
-  "id": "afaq",
-  "name": "آفاق للنشر والتوزيع",
-  "base": "https://afaqpublishinghouse.com",
-  "publishers": [
-   "آفاق للنشر والتوزيع"
-  ],
-  "start": [
-   "https://afaqpublishinghouse.com/ar/"
-  ]
- },
- {
-  "id": "darak",
-  "name": "دارك للنشر والتوزيع",
-  "base": "https://darak-egy.com",
-  "publishers": [
-   "دارك للنشر والتوزيع"
-  ]
- },
- {
-  "id": "baytelhekma",
-  "name": "مجموعة بيت الحكمة للصناعات الثقافية",
-  "base": "https://baytelhekma.com",
-  "publishers": [
-   "مجموعة بيت الحكمة للصناعات الثقافية"
-  ]
- },
- {
-  "id": "alrabie",
-  "name": "منشورات الربيع",
-  "base": "https://alrabiepublication.cloud",
-  "publishers": [
-   "منشورات الربيع"
-  ],
-  "start": [
-   "https://alrabiepublication.cloud/books"
-  ]
- },
- {
-  "id": "darelrawy",
-  "name": "دار الراوي للنشر والتوزيع",
-  "base": "https://dar-elrawy.com",
-  "publishers": [
-   "دار الراوي للنشر والتوزيع"
-  ]
- },
- {
-  "id": "daralwalid",
-  "name": "دار الوليد للنشر والتوزيع",
-  "base": "https://daralwalid.com",
-  "publishers": [
-   "دار الوليد للنشر والتوزيع"
-  ]
- },
- {
-  "id": "rushd",
-  "name": "مكتبة الرشد - ناشرون",
-  "base": "https://rushd.sa",
-  "publishers": [
-   "مكتبة الرشد - ناشرون"
-  ],
-  "currency": "SAR",
-  "shop": true
- },
- {
-  "id": "daralhadarah",
-  "name": "دار الحضارة للنشر والتوزيع (السعودية)",
-  "base": "https://daralhadarah.net",
-  "publishers": [
-   "دار الحضارة للنشر والتوزيع (السعودية)"
-  ],
-  "currency": "SAR",
-  "shop": true
- },
- {
-  "id": "ataat",
-  "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
-  "base": "https://ataat-alalm.com",
-  "publishers": [
-   "شركة عطاءات العلم للنشر والتوزيع (السعودية)"
-  ],
-  "currency": "SAR",
-  "shop": true
- },
- {
-  "id": "daralfarouk",
-  "name": "دار الفاروق للاستثمارات الثقافية",
-  "base": "https://daralfarouk.com",
-  "publishers": [
-   "دار الفاروق للاستثمارات الثقافية"
-  ],
-  "shop": true
- },
- {
-  "id": "alrewaq",
-  "name": "الرواق للنشر والتوزيع",
-  "base": "https://alrewaqpublishing.com",
-  "publishers": [
-   "الرواق للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "samapub",
-  "name": "سما للنشر والتوزيع",
-  "base": "https://samapublishing.com",
-  "publishers": [
-   "سما للنشر والتوزيع"
-  ],
-  "shop": true
- },
- {
-  "id": "norelelm",
-  "name": "مكتبة نور العلم",
-  "base": "https://norelelm.com",
-  "publishers": [
-   "مكتبة نور العلم"
-  ],
-  "shop": true
- },
- {
-  "id": "albayanph",
-  "name": "دار البيان العربي",
-  "base": "https://albayan-ph.com",
-  "publishers": [
-   "دار البيان العربي"
-  ],
-  "shop": true
- },
- {
-  "id": "abcacademic",
-  "name": "المكتبة الأكاديمية",
-  "base": "https://www.abcacademic.com",
-  "publishers": [
-   "المكتبة الأكاديمية"
-  ],
-  "shop": true
- },
- {
-  "id": "darelahram",
-  "name": "دار الأهرامات للإصدارات القانونية",
-  "base": "https://www.darelahram.com",
-  "publishers": [
-   "دار الأهرامات للإصدارات القانونية"
-  ]
- },
- {
-  "id": "darmasar",
-  "name": "دار مسار للنشر والتوزيع (الكويت)",
-  "base": "https://darmasar.com.kw",
-  "publishers": [
-   "دار مسار للنشر والتوزيع (الكويت)"
-  ],
-  "currency": "KWD"
- },
- {
-  "id": "dreambook",
-  "name": "دريم بوك للنشر والتوزيع (الكويت)",
-  "base": "https://dardreambookstore.com",
-  "publishers": [
-   "دريم بوك للنشر والتوزيع (الكويت)"
-  ],
-  "currency": "KWD"
- },
- {
-  "id": "sefsafa",
-  "name": "دار صفصافة للنشر والتوزيع",
-  "base": "https://sefsafa.almatjar.store",
-  "publishers": [
-   "دار صفصافة للنشر والتوزيع"
-  ],
-  "start": [
-   "https://sefsafa.almatjar.store/ar"
-  ]
- },
- {
-  "id": "almasryalloloum",
-  "name": "الدار المصرية للعلوم",
-  "base": "https://www.almasryalloloum.com",
-  "publishers": [
-   "الدار المصرية للعلوم"
-  ]
- },
- {
-  "id": "easyt",
-  "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
-  "base": "https://easyt.online",
-  "publishers": [
-   "المركز المصري لتبسيط العلوم - إيزي توتريالز"
-  ],
-  "start": [
-   "https://easyt.online/books"
-  ]
- },
- {
-  "id": "rewayatmasreya",
-  "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
-  "base": "https://rewayatmasreya.com",
-  "publishers": [
-   "الشركة العربية الحديثة للطبع والنشر والتوزيع"
-  ]
- },
- {
-  "id": "altadwen",
-  "name": "دار التدوين العربي للنشر والتوزيع",
-  "base": "https://altadwenalaraby.com",
-  "publishers": [
-   "دار التدوين العربي للنشر والتوزيع"
-  ]
- },
- {
-  "id": "infinityknowledge",
-  "name": "المعرفة اللا محدودة للنشر والتوزيع",
-  "base": "https://www.infinityknowledgebook.com",
-  "publishers": [
-   "المعرفة اللا محدودة للنشر والتوزيع"
-  ],
-  "start": [
-   "https://www.infinityknowledgebook.com/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9",
-   "https://www.infinityknowledgebook.com/%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%D8%A7%D8%AA"
-  ],
-  "link_rx": "^/[a-z0-9][a-z0-9-]{3,}$"
- },
- {
-  "id": "faslapub",
-  "name": "دار فاصلة للنشر والتوزيع",
-  "base": "https://faslapub.com",
-  "publishers": [
-   "دار فاصلة للنشر والتوزيع"
-  ]
- },
- {
-  "id": "thebookhome",
-  "name": "بيت الكتب للنشر والتوزيع",
-  "base": "https://www.thebookhome.com",
-  "publishers": [
-   "بيت الكتب للنشر والتوزيع"
-  ],
-  "start": [
-   "https://www.thebookhome.com/",
-   "https://www.thebookhome.com/Home/selectedCategory/4"
-  ],
-  "follow_rx": "/Home/selectedCategory/\\d+",
-  "currency": "USD",
-  "force_currency": true,
-  "reset": "2026-12-31"
- },
- {
-  "id": "tashkeel",
-  "name": "تشكيل للنشر والتوزيع",
-  "base": "https://tashkeel-eg.com",
-  "publishers": [
-   "تشكيل للنشر والتوزيع"
-  ]
- },
- {
-  "id": "yasminpub",
-  "name": "بيت الياسمين للنشر والتوزيع",
-  "base": "https://yasmin-pub.com",
-  "publishers": [
-   "بيت الياسمين للنشر والتوزيع"
-  ],
-  "start": [
-   "https://yasmin-pub.com/%d8%a7%d9%84%d9%85%d8%aa%d8%ac%d8%b1/"
-  ]
- },
- {
-  "id": "elrasm",
-  "name": "دار الرسم بالكلمات",
-  "base": "https://elrasm-blkalemat.com",
-  "publishers": [
-   "دار الرسم بالكلمات"
-  ]
- },
- {
-  "id": "wahetalkotob",
-  "name": "واحة الكتب للنشر والتوزيع",
-  "base": "https://wahetalkotob.com",
-  "publishers": [
-   "واحة الكتب للنشر والتوزيع"
-  ],
-  "start": [
-   "https://wahetalkotob.com/books"
-  ]
- },
- {
-  "id": "diamondpub",
-  "name": "دايموند للنشر والتوزيع",
-  "base": "https://diamond-pub.com",
-  "publishers": [
-   "دايموند للنشر والتوزيع"
-  ],
-  "start": [
-   "https://diamond-pub.com/ar"
-  ]
- }
+  {
+    "id": "shorouk",
+    "name": "مكتبات الشروق",
+    "base": "https://www.shoroukbookstores.com",
+    "publishers": [
+      "دار الشروق للنشر",
+      "الشروق للمكتبات"
+    ],
+    "shop": true,
+    "product_rx": "/books/view\\.aspx\\?id="
+  },
+  {
+    "id": "diwan",
+    "name": "ديوان",
+    "base": "https://diwanegypt.com",
+    "start": [
+      "https://diwanegypt.com/product-category/books/"
+    ],
+    "publishers": [
+      "شركة الشرق للمكتبات (ديوان)",
+      "شركة ديوان الشرق لإدارة المكتبات"
+    ],
+    "books_cat": "books",
+    "mixed": true,
+    "shop": true
+  },
+  {
+    "id": "aseer",
+    "name": "عصير الكتب",
+    "base": "https://www.aseeralkotb.com",
+    "publishers": [
+      "مكتبات عصير الكتب",
+      "عصير الكتب للترجمة والنشر"
+    ],
+    "shop": true
+  },
+  {
+    "id": "elainpublishinghouse",
+    "name": "دار العين للنشر والتوزيع",
+    "base": "https://elainpublishinghouse.com",
+    "publishers": [
+      "دار العين للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "battana",
+    "name": "بتانة للطباعة والنشر",
+    "base": "https://battana.org",
+    "publishers": [
+      "بتانة للطباعة والنشر"
+    ],
+    "shop": true
+  },
+  {
+    "id": "madaratrp",
+    "name": "شركة مدارات للأبحاث والنشر",
+    "base": "https://madarat-rp.com",
+    "publishers": [
+      "شركة مدارات للأبحاث والنشر"
+    ]
+  },
+  {
+    "id": "kotopia",
+    "name": "دار كتوبيا لطباعة ونشر وتوزيع الكتب",
+    "base": "https://m.kotopia.store",
+    "publishers": [
+      "دار كتوبيا لطباعة ونشر وتوزيع الكتب"
+    ],
+    "product_rx": "/s/kotopia/product/"
+  },
+  {
+    "id": "kotobkhan",
+    "name": "الكتب خان للنشر والتوزيع",
+    "base": "https://kotobkhan.com",
+    "publishers": [
+      "الكتب خان للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "almasriah",
+    "name": "الدار المصرية اللبنانية",
+    "base": "https://almasriahbookstores.com",
+    "publishers": [
+      "الدار المصرية اللبنانية"
+    ],
+    "shop": true
+  },
+  {
+    "id": "dardawen",
+    "name": "دار دوّن للنشر والتوزيع",
+    "base": "https://dardawen.com",
+    "publishers": [
+      "دار دوّن للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "alkarmabooks",
+    "name": "الكرمة للنشر والتوزيع",
+    "base": "https://alkarmabooks.com",
+    "publishers": [
+      "الكرمة للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "kayanpublishing",
+    "name": "كيان للنشر والتوزيع",
+    "base": "https://kayanpublishing.com",
+    "publishers": [
+      "كيان للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "nahdetmisr",
+    "name": "دار نهضة مصر للنشر",
+    "base": "https://nahdetmisrbookstore.com",
+    "publishers": [
+      "دار نهضة مصر للنشر",
+      "شركة نهضة مصر للصحافة والإعلام"
+    ],
+    "shop": true
+  },
+  {
+    "id": "daralsalam",
+    "name": "دار السلام للطباعة والنشر والتوزيع والترجمة",
+    "base": "https://daralsalam.com",
+    "publishers": [
+      "دار السلام للطباعة والنشر والتوزيع والترجمة"
+    ],
+    "start": [
+      "https://daralsalam.com/ar"
+    ]
+  },
+  {
+    "id": "mahrousaeg",
+    "name": "المحروسة للنشر والمعلومات الصحفية والبحوث",
+    "base": "https://www.mahrousaeg.com",
+    "publishers": [
+      "المحروسة للنشر والمعلومات الصحفية والبحوث"
+    ],
+    "shop": true
+  },
+  {
+    "id": "sonocairo",
+    "name": "شركة صوت القاهرة للصوتيات والمرئيات",
+    "base": "https://sonocairo.com",
+    "publishers": [
+      "شركة صوت القاهرة للصوتيات والمرئيات"
+    ]
+  },
+  {
+    "id": "arabpa",
+    "name": "اتحاد الناشرين العرب",
+    "base": "https://arab-pa.org",
+    "publishers": [
+      "اتحاد الناشرين العرب"
+    ]
+  },
+  {
+    "id": "xnpgbi0eijic",
+    "name": "شركة يتخيلون المحدودة للنشر (السعودية)",
+    "base": "https://xn--pgbi0eijic.com",
+    "publishers": [
+      "شركة يتخيلون المحدودة للنشر (السعودية)"
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "ibiidipublishing",
+    "name": "منشورات إبييدي",
+    "base": "https://ibiidico.com",
+    "publishers": [
+      "منشورات إبييدي"
+    ]
+  },
+  {
+    "id": "alarabipublishing",
+    "name": "دار العربي للنشر والتوزيع",
+    "base": "https://alarabipublishing.com.eg",
+    "publishers": [
+      "دار العربي للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "qindeel",
+    "name": "قنديل للطباعة والنشر (الإمارات)",
+    "base": "https://qindeel.ae",
+    "publishers": [
+      "قنديل للطباعة والنشر (الإمارات)"
+    ],
+    "currency": "AED",
+    "shop": true
+  },
+  {
+    "id": "shorok",
+    "name": "دار الشروق للنشر والتوزيع (الأردن)",
+    "base": "https://shorok.com",
+    "publishers": [
+      "دار الشروق للنشر والتوزيع (الأردن)"
+    ],
+    "currency": "JOD"
+  },
+  {
+    "id": "darkhotot",
+    "name": "دار خطوط وظلال للنشر والتوزيع (الأردن)",
+    "base": "https://darkhotot.com",
+    "publishers": [
+      "دار خطوط وظلال للنشر والتوزيع (الأردن)"
+    ],
+    "currency": "JOD"
+  },
+  {
+    "id": "darathar",
+    "name": "دار أثر للنشر والتوزيع (السعودية)",
+    "base": "https://darathar.net",
+    "publishers": [
+      "دار أثر للنشر والتوزيع (السعودية)"
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "kalimatgroup",
+    "name": "مجموعة كلمات (الإمارات)",
+    "base": "https://kalimatgroup.ae",
+    "publishers": [
+      "مجموعة كلمات (الإمارات)"
+    ],
+    "currency": "AED"
+  },
+  {
+    "id": "daralkhan",
+    "name": "دار الخان للنشر والتوزيع (الكويت)",
+    "base": "https://daralkhan.com",
+    "publishers": [
+      "دار الخان للنشر والتوزيع (الكويت)"
+    ],
+    "currency": "KWD"
+  },
+  {
+    "id": "almutawassit",
+    "name": "منشورات المتوسط (ميلانو)",
+    "base": "https://almutawassit.it",
+    "publishers": [
+      "منشورات المتوسط (ميلانو)"
+    ],
+    "currency": "EUR"
+  },
+  {
+    "id": "darlayan",
+    "name": "ليان للنشر والتوزيع",
+    "base": "https://www.dar-layan.com",
+    "publishers": [
+      "ليان للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "eabcbooks",
+    "name": "المركز المصري الأمريكي للكتاب",
+    "base": "https://eabcbooks.com",
+    "publishers": [
+      "المركز المصري الأمريكي للكتاب"
+    ],
+    "shop": true
+  },
+  {
+    "id": "daralmada",
+    "name": "مؤسسة المدى للإعلام والثقافة والفنون (العراق)",
+    "base": "https://daralmada.com",
+    "publishers": [
+      "مؤسسة المدى للإعلام والثقافة والفنون (العراق)"
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "jarir",
+    "name": "مكتبة جرير (السعودية)",
+    "base": "https://www.jarir.com",
+    "publishers": [
+      "مكتبة جرير (السعودية)"
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "darmolhimon",
+    "name": "دار ملهمون للنشر والتوزيع",
+    "base": "https://darmolhimon.com",
+    "publishers": [
+      "دار ملهمون للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "ketapstore",
+    "name": "دار كتاب للنشر والتوزيع",
+    "base": "https://ketapstore.com",
+    "publishers": [
+      "دار كتاب للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "noonpublishing",
+    "name": "ن للنشر والتوزيع",
+    "base": "https://www.noonpublishing.com",
+    "publishers": [
+      "ن للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "elmasrypublishing",
+    "name": "دار المصري للنشر والتوزيع",
+    "base": "https://elmasrypublishing.com",
+    "publishers": [
+      "دار المصري للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "aucpress",
+    "name": "The American University In Cairo Press",
+    "base": "https://aucpress.com",
+    "publishers": [
+      "The American University In Cairo Press"
+    ]
+  },
+  {
+    "id": "adambookshop",
+    "name": "مكتبة آدم Adam Bookshop",
+    "base": "https://www.adambookshop.com",
+    "publishers": [
+      "مكتبة آدم Adam Bookshop"
+    ]
+  },
+  {
+    "id": "nilepublishing",
+    "name": "شركة النيل للنشر",
+    "base": "https://www.nilepublishing.net",
+    "publishers": [
+      "شركة النيل للنشر"
+    ],
+    "shop": true
+  },
+  {
+    "id": "new",
+    "name": "مكتبة البحر الأحمر",
+    "base": "https://redseabookstores.com",
+    "publishers": [
+      "مكتبة البحر الأحمر"
+    ],
+    "start": [
+      "https://redseabookstores.com/ar/"
+    ]
+  },
+  {
+    "id": "angloegyptian",
+    "name": "مكتبة الأنجلو المصرية",
+    "base": "https://www.anglo-egyptian.com",
+    "publishers": [
+      "مكتبة الأنجلو المصرية"
+    ],
+    "product_rx": "/ar/book/\\d+-",
+    "url_param": "currency=egp",
+    "currency": "EGP"
+  },
+  {
+    "id": "takweenkw",
+    "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
+    "base": "https://takweenkw.com",
+    "publishers": [
+      "منشورات تكوين للنشر والتوزيع (الكويت)"
+    ],
+    "currency": "KWD"
+  },
+  {
+    "id": "bibliomaniapublishin",
+    "name": "دار ببلومانيا للنشر والتوزيع",
+    "base": "https://bibliomaniapublishing.com",
+    "publishers": [
+      "دار ببلومانيا للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "austinmacauley",
+    "name": "أوستن ماكولي للنشر (الإمارات)",
+    "base": "https://austinmacauley.ae",
+    "publishers": [
+      "أوستن ماكولي للنشر (الإمارات)"
+    ],
+    "currency": "AED",
+    "reset": "2026-12-31",
+    "force_currency": true
+  },
+  {
+    "id": "daralkaf",
+    "name": "الكاف للنشر والترجمة",
+    "base": "https://www.daralkaf.com",
+    "publishers": [
+      "الكاف للنشر والترجمة"
+    ],
+    "shop": true
+  },
+  {
+    "id": "hbkupress",
+    "name": "دار جامعة حمد بن خليفة للنشر (قطر)",
+    "base": "https://hbkupress.com",
+    "publishers": [
+      "دار جامعة حمد بن خليفة للنشر (قطر)"
+    ],
+    "currency": "QAR",
+    "shop": true
+  },
+  {
+    "id": "daralsaqi",
+    "name": "دار الساقي (بيروت)",
+    "base": "https://www.daralsaqi.com",
+    "publishers": [
+      "دار الساقي (بيروت)"
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "caus",
+    "name": "مركز دراسات الوحدة العربية (بيروت)",
+    "base": "https://caus.org.lb",
+    "publishers": [
+      "مركز دراسات الوحدة العربية (بيروت)"
+    ],
+    "currency": "USD",
+    "shop": true
+  },
+  {
+    "id": "aspbooks",
+    "name": "الدار العربية للعلوم ناشرون (بيروت)",
+    "base": "https://www.aspbooks.com",
+    "publishers": [
+      "الدار العربية للعلوم ناشرون (بيروت)"
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "daralrafidain",
+    "name": "دار الرافدين للطباعة والنشر والتوزيع (بيروت)",
+    "base": "https://www.daralrafidain.com",
+    "publishers": [
+      "دار الرافدين للطباعة والنشر والتوزيع (بيروت)"
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "daraladab",
+    "name": "دار الآداب للطباعة والنشر والتوزيع (بيروت)",
+    "base": "https://daraladab.net",
+    "publishers": [
+      "دار الآداب للطباعة والنشر والتوزيع (بيروت)"
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "darrawafed",
+    "name": "دار الروافد الثقافية (بيروت)",
+    "base": "https://www.dar-rawafed.com",
+    "publishers": [
+      "دار الروافد الثقافية (بيروت)"
+    ],
+    "currency": "USD",
+    "shop": true
+  },
+  {
+    "id": "elrayyesbooks",
+    "name": "شركة رياض الريس للكتب والنشر (بيروت)",
+    "base": "https://www.elrayyesbooks.com",
+    "publishers": [
+      "شركة رياض الريس للكتب والنشر (بيروت)"
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "daralhilal",
+    "name": "مؤسسة دار الهلال",
+    "base": "https://www.daralhilal.com.eg",
+    "publishers": [
+      "مؤسسة دار الهلال"
+    ]
+  },
+  {
+    "id": "alminhaj",
+    "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
+    "base": "https://alminhaj.com",
+    "publishers": [
+      "دار المنهاج للنشر والتوزيع - جدة (السعودية)"
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "iiph",
+    "name": "الدار العالمية للكتاب الإسلامي (السعودية)",
+    "base": "https://iiph.com",
+    "publishers": [
+      "الدار العالمية للكتاب الإسلامي (السعودية)"
+    ],
+    "currency": "SAR",
+    "shop": true
+  },
+  {
+    "id": "darannor",
+    "name": "دار النور المبين للدراسات والنشر (الأردن)",
+    "base": "https://www.darannor.com",
+    "publishers": [
+      "دار النور المبين للدراسات والنشر (الأردن)"
+    ],
+    "currency": "JOD"
+  },
+  {
+    "id": "sufaraalhedaya",
+    "name": "جمعية سفراء الهداية",
+    "base": "https://www.sufaraalhedaya.com",
+    "publishers": [
+      "جمعية سفراء الهداية"
+    ]
+  },
+  {
+    "id": "alfurqan",
+    "name": "مؤسسة الفرقان للتراث الإسلامي",
+    "base": "https://al-furqan.com",
+    "publishers": [
+      "مؤسسة الفرقان للتراث الإسلامي"
+    ]
+  },
+  {
+    "id": "goodword",
+    "name": "Goodword Books",
+    "base": "https://www.goodword.net",
+    "publishers": [
+      "Goodword Books"
+    ],
+    "shop": true
+  },
+  {
+    "id": "albalsam",
+    "name": "شركة دار البلسم للنشر والتوزيع",
+    "base": "https://al-balsam.com",
+    "publishers": [
+      "شركة دار البلسم للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "tabsier",
+    "name": "مركز تبصير للنشر والتوزيع",
+    "base": "https://tabsier.center",
+    "publishers": [
+      "مركز تبصير للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "ebdaa",
+    "name": "مؤسسة إبداع للترجمة والنشر",
+    "base": "https://ibda3eg.com",
+    "publishers": [
+      "مؤسسة إبداع للترجمة والنشر"
+    ]
+  },
+  {
+    "id": "seraj",
+    "name": "السراج للنشر والتوزيع",
+    "base": "https://serajpublishing.com",
+    "publishers": [
+      "السراج للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "alkanzy",
+    "name": "دار الكنزي للنشر والتوزيع",
+    "base": "https://alkanzy.com",
+    "publishers": [
+      "دار الكنزي للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "deerbooks",
+    "name": "ديير للطباعة والنشر والتوزيع",
+    "base": "https://deer-books.com",
+    "publishers": [
+      "ديير للطباعة والنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "adabbook",
+    "name": "مركز الأدب العربي للنشر والتوزيع",
+    "base": "https://adab-book.com",
+    "publishers": [
+      "مركز الأدب العربي للنشر والتوزيع"
+    ],
+    "start": [
+      "https://adab-book.com/ar-eg/"
+    ]
+  },
+  {
+    "id": "alamalkotob",
+    "name": "عالم الكتب",
+    "base": "https://www.alamalkotob.com",
+    "publishers": [
+      "عالم الكتب"
+    ]
+  },
+  {
+    "id": "afaq",
+    "name": "آفاق للنشر والتوزيع",
+    "base": "https://afaqpublishinghouse.com",
+    "publishers": [
+      "آفاق للنشر والتوزيع"
+    ],
+    "start": [
+      "https://afaqpublishinghouse.com/ar/"
+    ]
+  },
+  {
+    "id": "darak",
+    "name": "دارك للنشر والتوزيع",
+    "base": "https://darak-egy.com",
+    "publishers": [
+      "دارك للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "baytelhekma",
+    "name": "مجموعة بيت الحكمة للصناعات الثقافية",
+    "base": "https://baytelhekma.com",
+    "publishers": [
+      "مجموعة بيت الحكمة للصناعات الثقافية"
+    ]
+  },
+  {
+    "id": "alrabie",
+    "name": "منشورات الربيع",
+    "base": "https://alrabiepublication.cloud",
+    "publishers": [
+      "منشورات الربيع"
+    ],
+    "start": [
+      "https://alrabiepublication.cloud/books"
+    ]
+  },
+  {
+    "id": "darelrawy",
+    "name": "دار الراوي للنشر والتوزيع",
+    "base": "https://dar-elrawy.com",
+    "publishers": [
+      "دار الراوي للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "daralwalid",
+    "name": "دار الوليد للنشر والتوزيع",
+    "base": "https://daralwalid.com",
+    "publishers": [
+      "دار الوليد للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "rushd",
+    "name": "مكتبة الرشد - ناشرون",
+    "base": "https://rushd.sa",
+    "publishers": [
+      "مكتبة الرشد - ناشرون"
+    ],
+    "currency": "SAR",
+    "shop": true
+  },
+  {
+    "id": "daralhadarah",
+    "name": "دار الحضارة للنشر والتوزيع (السعودية)",
+    "base": "https://daralhadarah.net",
+    "publishers": [
+      "دار الحضارة للنشر والتوزيع (السعودية)"
+    ],
+    "currency": "SAR",
+    "shop": true
+  },
+  {
+    "id": "ataat",
+    "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
+    "base": "https://ataat-alalm.com",
+    "publishers": [
+      "شركة عطاءات العلم للنشر والتوزيع (السعودية)"
+    ],
+    "currency": "SAR",
+    "shop": true
+  },
+  {
+    "id": "daralfarouk",
+    "name": "دار الفاروق للاستثمارات الثقافية",
+    "base": "https://daralfarouk.com",
+    "publishers": [
+      "دار الفاروق للاستثمارات الثقافية"
+    ],
+    "shop": true
+  },
+  {
+    "id": "alrewaq",
+    "name": "الرواق للنشر والتوزيع",
+    "base": "https://alrewaqpublishing.com",
+    "publishers": [
+      "الرواق للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "samapub",
+    "name": "سما للنشر والتوزيع",
+    "base": "https://samapublishing.com",
+    "publishers": [
+      "سما للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "norelelm",
+    "name": "مكتبة نور العلم",
+    "base": "https://norelelm.com",
+    "publishers": [
+      "مكتبة نور العلم"
+    ],
+    "shop": true
+  },
+  {
+    "id": "albayanph",
+    "name": "دار البيان العربي",
+    "base": "https://albayan-ph.com",
+    "publishers": [
+      "دار البيان العربي"
+    ],
+    "shop": true
+  },
+  {
+    "id": "abcacademic",
+    "name": "المكتبة الأكاديمية",
+    "base": "https://www.abcacademic.com",
+    "publishers": [
+      "المكتبة الأكاديمية"
+    ],
+    "shop": true
+  },
+  {
+    "id": "darelahram",
+    "name": "دار الأهرامات للإصدارات القانونية",
+    "base": "https://www.darelahram.com",
+    "publishers": [
+      "دار الأهرامات للإصدارات القانونية"
+    ]
+  },
+  {
+    "id": "darmasar",
+    "name": "دار مسار للنشر والتوزيع (الكويت)",
+    "base": "https://darmasar.com.kw",
+    "publishers": [
+      "دار مسار للنشر والتوزيع (الكويت)"
+    ],
+    "currency": "KWD"
+  },
+  {
+    "id": "dreambook",
+    "name": "دريم بوك للنشر والتوزيع (الكويت)",
+    "base": "https://dardreambookstore.com",
+    "publishers": [
+      "دريم بوك للنشر والتوزيع (الكويت)"
+    ],
+    "currency": "KWD"
+  },
+  {
+    "id": "sefsafa",
+    "name": "دار صفصافة للنشر والتوزيع",
+    "base": "https://sefsafa.almatjar.store",
+    "publishers": [
+      "دار صفصافة للنشر والتوزيع"
+    ],
+    "start": [
+      "https://sefsafa.almatjar.store/ar"
+    ]
+  },
+  {
+    "id": "almasryalloloum",
+    "name": "الدار المصرية للعلوم",
+    "base": "https://www.almasryalloloum.com",
+    "publishers": [
+      "الدار المصرية للعلوم"
+    ]
+  },
+  {
+    "id": "easyt",
+    "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
+    "base": "https://easyt.online",
+    "publishers": [
+      "المركز المصري لتبسيط العلوم - إيزي توتريالز"
+    ],
+    "start": [
+      "https://easyt.online/books"
+    ]
+  },
+  {
+    "id": "rewayatmasreya",
+    "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
+    "base": "https://rewayatmasreya.com",
+    "publishers": [
+      "الشركة العربية الحديثة للطبع والنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "altadwen",
+    "name": "دار التدوين العربي للنشر والتوزيع",
+    "base": "https://altadwenalaraby.com",
+    "publishers": [
+      "دار التدوين العربي للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "infinityknowledge",
+    "name": "المعرفة اللا محدودة للنشر والتوزيع",
+    "base": "https://www.infinityknowledgebook.com",
+    "publishers": [
+      "المعرفة اللا محدودة للنشر والتوزيع"
+    ],
+    "start": [
+      "https://www.infinityknowledgebook.com/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9",
+      "https://www.infinityknowledgebook.com/%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%D8%A7%D8%AA"
+    ],
+    "link_rx": "^/[a-z0-9][a-z0-9-]{3,}$"
+  },
+  {
+    "id": "faslapub",
+    "name": "دار فاصلة للنشر والتوزيع",
+    "base": "https://faslapub.com",
+    "publishers": [
+      "دار فاصلة للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "thebookhome",
+    "name": "بيت الكتب للنشر والتوزيع",
+    "base": "https://www.thebookhome.com",
+    "publishers": [
+      "بيت الكتب للنشر والتوزيع"
+    ],
+    "start": [
+      "https://www.thebookhome.com/",
+      "https://www.thebookhome.com/Home/selectedCategory/4"
+    ],
+    "follow_rx": "/Home/selectedCategory/\\d+",
+    "currency": "USD",
+    "force_currency": true,
+    "reset": "2026-12-31"
+  },
+  {
+    "id": "tashkeel",
+    "name": "تشكيل للنشر والتوزيع",
+    "base": "https://tashkeel-eg.com",
+    "publishers": [
+      "تشكيل للنشر والتوزيع"
+    ]
+  },
+  {
+    "id": "yasminpub",
+    "name": "بيت الياسمين للنشر والتوزيع",
+    "base": "https://yasmin-pub.com",
+    "publishers": [
+      "بيت الياسمين للنشر والتوزيع"
+    ],
+    "start": [
+      "https://yasmin-pub.com/%d8%a7%d9%84%d9%85%d8%aa%d8%ac%d8%b1/"
+    ]
+  },
+  {
+    "id": "elrasm",
+    "name": "دار الرسم بالكلمات",
+    "base": "https://elrasm-blkalemat.com",
+    "publishers": [
+      "دار الرسم بالكلمات"
+    ]
+  },
+  {
+    "id": "wahetalkotob",
+    "name": "واحة الكتب للنشر والتوزيع",
+    "base": "https://wahetalkotob.com",
+    "publishers": [
+      "واحة الكتب للنشر والتوزيع"
+    ],
+    "start": [
+      "https://wahetalkotob.com/books"
+    ]
+  },
+  {
+    "id": "diamondpub",
+    "name": "دايموند للنشر والتوزيع",
+    "base": "https://diamond-pub.com",
+    "publishers": [
+      "دايموند للنشر والتوزيع"
+    ],
+    "start": [
+      "https://diamond-pub.com/ar"
+    ]
+  },
+  {
+    "id": "asala",
+    "name": "دار أصالة (بيروت)",
+    "base": "https://asalapublishers.com",
+    "publishers": [
+      "دار أصالة للنشر والتوزيع (بيروت)"
+    ],
+    "shop": true,
+    "start": [
+      "https://asalapublishers.com/ar/books"
+    ],
+    "product_rx": "/ar/books/details/",
+    "follow_rx": "[?&]per_page=\\d+",
+    "currency": "USD"
+  }
 ]
