@@ -1,0 +1,50 @@
+حقوق النشر والترخيص: دليل معرض القاهرة الدولي للكتاب 2027
+Copyright and license: Cairo International Book Fair 2027 guide
+
+© 2026 عمر (cairobookfair27). كل الحقوق محفوظة.
+© 2026 Omar (cairobookfair27). All rights reserved.
+
+1) الكود: كل الحقوق محفوظة
+   ده بيشمل index.html و status.html و js/ و sw.js و scraper/ (ما عدا
+   ملفات البيانات اللي فيه) و tools/ و tests/ و .github/ وأي كود تاني في
+   المشروع، وكمان التصميم والشكل.
+   مسموح تشوف الكود وتقراه هنا على GitHub. ممنوع تنسخه أو تعدّله أو تعيد
+   نشره أو تشغّله على موقع أو تطبيق تاني، كله أو جزء منه، إلا بإذن مكتوب
+   من صاحب المشروع. وجود الكود في مشروع عام (Public) مش معناه إنه مفتوح
+   المصدر.
+
+   Code (all rights reserved): index.html, status.html, js/, sw.js,
+   scraper/ (except its data files), tools/, tests/, .github/ and any other
+   code in this repository, plus the site's design. You may view and read it
+   on GitHub. You may not copy, modify, redistribute, or deploy it, in whole
+   or in part, without prior written permission. Being in a public
+   repository does not make it open source.
+
+2) البيانات: Creative Commons BY-NC 4.0
+   ده بيشمل التجميع والتنظيم في data/ و scraper/stores.json و
+   scraper/discovery.json و publisher-websites.* : ربط الدور بالأجنحة
+   والقاعات ومتاجرها، وتجميع الأسعار وسجلها.
+   مسموح تستخدمها لأي غرض مش تجاري، بشرط تذكر المصدر بوضوح مع رابط:
+   https://cairobookfair27.github.io
+   الاستخدام التجاري محتاج إذن مكتوب.
+   https://creativecommons.org/licenses/by-nc/4.0/deed.ar
+
+   Data (CC BY-NC 4.0): the compilation and structure in data/,
+   scraper/stores.json, scraper/discovery.json and publisher-websites.*,
+   including the publisher-to-stand mapping and the collected prices and
+   price history. Non-commercial use only, with clear attribution and a link
+   to https://cairobookfair27.github.io. Commercial use requires written
+   permission. https://creativecommons.org/licenses/by-nc/4.0/
+
+3) حقوق الغير
+   أسماء الكتب والمؤلفين والأسعار والصور بتاعة أصحابها (دور النشر
+   والمتاجر)، والروابط بتودّي لمواقعهم. خرايط القاعات وأسماء الدور مأخوذة
+   من بيانات المعرض الرسمية. الترخيص ده بيغطي التجميع والتنظيم بس، مش
+   المحتوى ده نفسه.
+
+   Third-party rights: book titles, authors, prices and images belong to
+   their publishers and stores; hall maps and exhibitor names come from the
+   fair's official data. This license covers only the compilation, not that
+   content itself.
+
+للإذن: من خلال صفحة المشروع على GitHub.
