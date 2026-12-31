@@ -4,7 +4,6 @@
     "name": "مكتبات الشروق",
     "base": "https://www.shoroukbookstores.com",
     "publishers": [
-      "دار الشروق للنشر",
       "الشروق للمكتبات"
     ],
     "shop": true,
@@ -1245,7 +1244,7 @@
   },
   {
     "id": "shorouk-com",
-    "name": "دار الشروق (الموقع الرسمي)",
+    "name": "دار الشروق للنشر",
     "base": "https://www.shorouk.com",
     "publishers": [
       "دار الشروق للنشر"
