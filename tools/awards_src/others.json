@@ -1,0 +1,2442 @@
+{
+ "prizes": [
+  {
+   "prize": "جائزة الملتقى للقصة القصيرة العربية",
+   "prize_id": "multaqa",
+   "url": "https://www.almultaqaprize.com/",
+   "entries": [
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "winner",
+     "title": "سرير بنت الملك",
+     "author": "شهلا العجيلي",
+     "publisher": "منشورات ضفاف",
+     "country": "سوريا",
+     "source": "https://gate.ahram.org.eg/News/1650991.aspx"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "shortlist",
+     "title": "ضيف على العالم",
+     "author": "محمود الريماوي",
+     "publisher": "",
+     "country": "فلسطين",
+     "source": "https://arablit.org/2017/11/02/two-syrian-writers-make-2017-al-multaqa-prize-shortlist/"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "shortlist",
+     "title": "ليثيوم",
+     "author": "تميم هنيدي",
+     "publisher": "",
+     "country": "سوريا",
+     "source": "https://arablit.org/2017/11/02/two-syrian-writers-make-2017-al-multaqa-prize-shortlist/"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "shortlist",
+     "title": "قرب شجرة عالية",
+     "author": "لؤي حمزة عباس",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://arablit.org/2017/11/02/two-syrian-writers-make-2017-al-multaqa-prize-shortlist/"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "shortlist",
+     "title": "لم يكن ضحكًا فحسب",
+     "author": "محمود الرحبي",
+     "publisher": "",
+     "country": "عُمان",
+     "source": "https://arablit.org/2017/11/02/two-syrian-writers-make-2017-al-multaqa-prize-shortlist/"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "longlist",
+     "title": "شكولاتة سوداء",
+     "author": "آمال سيد رضوان فايد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://gate.ahram.org.eg/News/1590932.aspx"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "longlist",
+     "title": "ماكينة كبيرة تدهس المارة",
+     "author": "زهير كريم",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://gate.ahram.org.eg/News/1590932.aspx"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "longlist",
+     "title": "حديقة الأرامل",
+     "author": "ضياء جبيلي",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://gate.ahram.org.eg/News/1590932.aspx"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "longlist",
+     "title": "حائط غاندي",
+     "author": "عزة محمد رشاد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://gate.ahram.org.eg/News/1590932.aspx"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "longlist",
+     "title": "شوارع السماء",
+     "author": "وجدي سيد الكومي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://gate.ahram.org.eg/News/1590932.aspx"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "winner",
+     "title": "لا طواحين هواء في البصرة",
+     "author": "ضياء جبيلي",
+     "publisher": "دار سطور للنشر والتوزيع",
+     "country": "العراق",
+     "source": "https://arablit.org/2018/12/04/diaa-jubaili-wins-2018-almultaqa-prize-for-the-arabic-short-story/"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "shortlist",
+     "title": "مأوى الغياب",
+     "author": "منصورة عز الدين",
+     "publisher": "دار سرد ودار ممدوح عدوان",
+     "country": "مصر",
+     "source": "https://arablit.org/2018/11/01/almultaqa-prize-announces-5-book-shortlist-for-2018/"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "shortlist",
+     "title": "ابتكار الألم",
+     "author": "محمد جعفر",
+     "publisher": "منشورات ضفاف والاختلاف",
+     "country": "الجزائر",
+     "source": "https://arablit.org/2018/11/01/almultaqa-prize-announces-5-book-shortlist-for-2018/"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "shortlist",
+     "title": "كونكان",
+     "author": "سعد محمد رحيم",
+     "publisher": "نينوى للدراسات",
+     "country": "العراق",
+     "source": "https://arablit.org/2018/11/01/almultaqa-prize-announces-5-book-shortlist-for-2018/"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "shortlist",
+     "title": "هل تشتري ثيابي",
+     "author": "بلقيس الملحم",
+     "publisher": "مكتبة دار المتنبي",
+     "country": "السعودية",
+     "source": "https://arablit.org/2018/11/01/almultaqa-prize-announces-5-book-shortlist-for-2018/"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "longlist",
+     "title": "أبناء الأزمنة الأخيرة",
+     "author": "فيصل الحبيني",
+     "publisher": "منشورات تكوين",
+     "country": "الكويت",
+     "source": "https://www.youm7.com/story/2018/9/30/تعرف-على-المجموعات-القصصية-فى-القائمة-الطويلة-لجائزة-ملتقى-القصة/3971184"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "longlist",
+     "title": "حيث تشير البوصلة",
+     "author": "سناء عون",
+     "publisher": "منشورات المتوسط",
+     "country": "سوريا",
+     "source": "https://www.youm7.com/story/2018/9/30/تعرف-على-المجموعات-القصصية-فى-القائمة-الطويلة-لجائزة-ملتقى-القصة/3971184"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "longlist",
+     "title": "كأي جثة مباركة",
+     "author": "سامية العطعوط",
+     "publisher": "دار الأردن الأهلية للنشر والتوزيع",
+     "country": "الأردن",
+     "source": "https://www.youm7.com/story/2018/9/30/تعرف-على-المجموعات-القصصية-فى-القائمة-الطويلة-لجائزة-ملتقى-القصة/3971184"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "longlist",
+     "title": "كللوش",
+     "author": "رغد غالب علي السهيل",
+     "publisher": "المؤسسة العربية للدراسات والنشر",
+     "country": "العراق",
+     "source": "https://www.youm7.com/story/2018/9/30/تعرف-على-المجموعات-القصصية-فى-القائمة-الطويلة-لجائزة-ملتقى-القصة/3971184"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "longlist",
+     "title": "وحوش مركبة",
+     "author": "المتوكل طه",
+     "publisher": "دار طباق للنشر والتوزيع",
+     "country": "فلسطين",
+     "source": "https://www.youm7.com/story/2018/9/30/تعرف-على-المجموعات-القصصية-فى-القائمة-الطويلة-لجائزة-ملتقى-القصة/3971184"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "winner",
+     "title": "الطلبية C345",
+     "author": "شيخة حسين حليوى",
+     "publisher": "منشورات المتوسط",
+     "country": "فلسطين",
+     "source": "https://arablit.org/2019/12/03/palestinian-sheikha-hussein-helawy-wins-almultaqa-prize-for-order-c345/"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "shortlist",
+     "title": "احتراق الرغيف",
+     "author": "وفاء الحربي",
+     "publisher": "دار ميلاد للنشر",
+     "country": "السعودية",
+     "source": "https://arablit.org/2019/11/03/almultaqa-prize-announces-2019-shortlist"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "shortlist",
+     "title": "الساعة الأخيرة",
+     "author": "سفيان رجب",
+     "publisher": "دار ميارة للنشر",
+     "country": "تونس",
+     "source": "https://arablit.org/2019/11/03/almultaqa-prize-announces-2019-shortlist"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "shortlist",
+     "title": "صرخة مونش",
+     "author": "محمود الرحبي",
+     "publisher": "الآن ناشرون وموزعون",
+     "country": "عُمان",
+     "source": "https://arablit.org/2019/11/03/almultaqa-prize-announces-2019-shortlist"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "shortlist",
+     "title": "مدن تأكل نفسها",
+     "author": "شريف صالح",
+     "publisher": "دار بتانة",
+     "country": "مصر",
+     "source": "https://arablit.org/2019/11/03/almultaqa-prize-announces-2019-shortlist"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "longlist",
+     "title": "الأرض المشتعلة",
+     "author": "سحر ياسين ملص",
+     "publisher": "دار اليازوري العلمية للنشر والتوزيع",
+     "country": "الأردن",
+     "source": "https://al-ain.com/article/forum-award-arab-short-story"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "longlist",
+     "title": "سواد",
+     "author": "سعد هادي",
+     "publisher": "دار نينوى",
+     "country": "العراق",
+     "source": "https://al-ain.com/article/forum-award-arab-short-story"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "longlist",
+     "title": "صدفة جارية",
+     "author": "نجوى بن شتوان",
+     "publisher": "دار رياض الريس",
+     "country": "ليبيا",
+     "source": "https://al-ain.com/article/forum-award-arab-short-story"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "longlist",
+     "title": "قميص تكويه امرأتان",
+     "author": "أحمد الدريني",
+     "publisher": "دار الشروق",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/forum-award-arab-short-story"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "stage": "longlist",
+     "title": "كذلك",
+     "author": "برهان المفتي",
+     "publisher": "منشورات نصوص في المتنبي",
+     "country": "العراق",
+     "source": "https://al-ain.com/article/forum-award-arab-short-story"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "winner",
+     "title": "سيرك الحيوانات المتوهّمة",
+     "author": "أنيس الرافعي",
+     "publisher": "دار خطوط وظلال للنشر والتوزيع",
+     "country": "المغرب",
+     "source": "https://www.ajnet.me/culture/2023/2/7/فوز-المغربي-أنيس-الرافعي-بجائزة"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "shortlist",
+     "title": "في مديح الكائنات",
+     "author": "محمد رفيع",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.youm7.com/6030206"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "shortlist",
+     "title": "مدينة المرايا",
+     "author": "الأزهر الزنّاد",
+     "publisher": "",
+     "country": "تونس",
+     "source": "https://www.youm7.com/6030206"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "shortlist",
+     "title": "النمر الذي يدّعي أنه بورخس",
+     "author": "ضياء جبيلي",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://www.youm7.com/6030206"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "shortlist",
+     "title": "فالس الغراب",
+     "author": "يوسف ضمرة",
+     "publisher": "",
+     "country": "الأردن",
+     "source": "https://www.youm7.com/6030206"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "longlist",
+     "title": "غيمة يتدلّى منها حبلٌ سميك",
+     "author": "أماني سليمان داود",
+     "publisher": "",
+     "country": "الأردن",
+     "source": "https://www.youm7.com/story/2022/10/2/تعرف-على-المجموعات-القصصية-المرشحة-ضمن-القائمة-القصيرة-لجائزة-ملتقى/5926325"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "longlist",
+     "title": "بلاد الطاخ طاخ",
+     "author": "إنعام كجه جي",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://www.youm7.com/story/2022/10/2/تعرف-على-المجموعات-القصصية-المرشحة-ضمن-القائمة-القصيرة-لجائزة-ملتقى/5926325"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "longlist",
+     "title": "دُعابة الكاتب",
+     "author": "عبد الله طاهر",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://www.youm7.com/story/2022/10/2/تعرف-على-المجموعات-القصصية-المرشحة-ضمن-القائمة-القصيرة-لجائزة-ملتقى/5926325"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "longlist",
+     "title": "موسم الأوقات العالية",
+     "author": "ياسر عبد اللطيف",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.youm7.com/story/2022/10/2/تعرف-على-المجموعات-القصصية-المرشحة-ضمن-القائمة-القصيرة-لجائزة-ملتقى/5926325"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "stage": "longlist",
+     "title": "أرض الخيرات الملعونة",
+     "author": "ياسمين حنّوش",
+     "publisher": "",
+     "country": "العراق",
+     "source": "https://www.youm7.com/story/2022/10/2/تعرف-على-المجموعات-القصصية-المرشحة-ضمن-القائمة-القصيرة-لجائزة-ملتقى/5926325"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "winner",
+     "title": "دمى حزينة",
+     "author": "سمير الفيل",
+     "publisher": "مؤسسة بتانة الثقافية",
+     "country": "مصر",
+     "source": "https://www.alquds.co.uk/%D8%B3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D9%84-%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%B9%D9%86-%D9%85%D8%AC%D9%85%D9%88/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "المَقْطَر",
+     "author": "عبد الهادي الجميل",
+     "publisher": "دار أثر",
+     "country": "الكويت",
+     "source": "https://www.arabafenicenet.it/?p=5283"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "ثملاً على متن دراجة هوائية",
+     "author": "إسماعيل الغزالي",
+     "publisher": "منشورات المتوسط",
+     "country": "المغرب",
+     "source": "https://www.arabafenicenet.it/?p=5283"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "دو، يَك",
+     "author": "روعة سنبل",
+     "publisher": "دار ممدوح عدوان",
+     "country": "سوريا",
+     "source": "https://www.arabafenicenet.it/?p=5283"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "وقت قصير للهلع",
+     "author": "يحيى سلام المنذري",
+     "publisher": "دار عرب",
+     "country": "عُمان",
+     "source": "https://www.arabafenicenet.it/?p=5283"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "longlist",
+     "title": "الرسائل المفقودة للمدعو آدم حلزون",
+     "author": "محمد المطرفي",
+     "publisher": "منشورات جدل",
+     "country": "السعودية",
+     "source": "https://gate.ahram.org.eg/News/4616062.aspx"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "longlist",
+     "title": "امرأة عند النافذة",
+     "author": "رامي الطويل",
+     "publisher": "دار الساقي",
+     "country": "سوريا",
+     "source": "https://gate.ahram.org.eg/News/4616062.aspx"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "longlist",
+     "title": "سترى ما أتخيّله",
+     "author": "سعد هادي",
+     "publisher": "دار نينوى",
+     "country": "العراق",
+     "source": "https://gate.ahram.org.eg/News/4616062.aspx"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "longlist",
+     "title": "شياطين الدومينو",
+     "author": "منى مرعي",
+     "publisher": "دار النهضة العربية",
+     "country": "لبنان",
+     "source": "https://gate.ahram.org.eg/News/4616062.aspx"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "longlist",
+     "title": "كأنّه هو",
+     "author": "هشام النهّام",
+     "publisher": "إسكرايب للنشر",
+     "country": "البحرين",
+     "source": "https://gate.ahram.org.eg/News/4616062.aspx"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "winner",
+     "title": "كنفاه",
+     "author": "نجمة إدريس",
+     "publisher": "دار صوفيا للنشر والتوزيع",
+     "country": "الكويت",
+     "source": "https://asharq.com/culture/116788/نجمة-إدريس-تفوز-بجائزة-الملتقى-للقصة-القصيرة/"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "shortlist",
+     "title": "حفيف صندل",
+     "author": "أحمد الخميسي",
+     "publisher": "كيان للنشر",
+     "country": "مصر",
+     "source": "https://arablit.org/2025/01/15/almultaqa-prize-for-the-arabic-short-story-announces-2025-shortlist/"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "shortlist",
+     "title": "الجراح تدل علينا",
+     "author": "زياد خدّاش",
+     "publisher": "منشورات المتوسط",
+     "country": "فلسطين",
+     "source": "https://arablit.org/2025/01/15/almultaqa-prize-for-the-arabic-short-story-announces-2025-shortlist/"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "shortlist",
+     "title": "الإشارة الرابعة",
+     "author": "محمد الراشدي",
+     "publisher": "e-Kutub Ltd",
+     "country": "السعودية",
+     "source": "https://arablit.org/2025/01/15/almultaqa-prize-for-the-arabic-short-story-announces-2025-shortlist/"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "shortlist",
+     "title": "روزنامة الأغبرة أيام الأمل",
+     "author": "عبد الرحمن عفيف",
+     "publisher": "منشورات رامينا",
+     "country": "سوريا - الدنمارك",
+     "source": "https://arablit.org/2025/01/15/almultaqa-prize-for-the-arabic-short-story-announces-2025-shortlist/"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "longlist",
+     "title": "ليلة صيد الخنازير",
+     "author": "إيناس العباسي",
+     "publisher": "دار ممدوح عدوان للنشر",
+     "country": "تونس",
+     "source": "https://aawsat.com/node/5091863"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "longlist",
+     "title": "صوت الصمت",
+     "author": "خالد الشبيب",
+     "publisher": "موزاييك للدراسات والنشر",
+     "country": "سوريا",
+     "source": "https://aawsat.com/node/5091863"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "longlist",
+     "title": "شائعات عابرة للمدن",
+     "author": "سامر أنور الشمالي",
+     "publisher": "دار كتبنا",
+     "country": "سوريا",
+     "source": "https://aawsat.com/node/5091863"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "longlist",
+     "title": "إقامة في القلق",
+     "author": "محمد خلفوف",
+     "publisher": "دار إتقان للنشر",
+     "country": "المغرب",
+     "source": "https://aawsat.com/node/5091863"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "stage": "longlist",
+     "title": "رصاصة بألف عين",
+     "author": "هوشنك أوسي",
+     "publisher": "بتانة الثقافية",
+     "country": "سوريا - بلجيكا",
+     "source": "https://aawsat.com/node/5091863"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "winner",
+     "title": "لا بارَ في شيكاغو",
+     "author": "محمود الرحبي",
+     "publisher": "أوكسجين للنشر",
+     "country": "عُمان",
+     "source": "https://www.omandaily.om/ampArticle/1196218"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "جبل الجليد",
+     "author": "أماني سليمان داوود",
+     "publisher": "المؤسسة العربية للدراسات والنشر",
+     "country": "الأردن",
+     "source": "https://www.alraimedia.com/ampArticle/1752989"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "عازف التشيلّو",
+     "author": "شيرين فتحي",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://www.alraimedia.com/ampArticle/1752989"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "قلب مُنقَّط",
+     "author": "ندى الشهراني",
+     "publisher": "دار جامعة حمد بن خليفة للنشر",
+     "country": "قطر",
+     "source": "https://www.alraimedia.com/ampArticle/1752989"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "حين يمشي الجبل",
+     "author": "هيثم حسين",
+     "publisher": "منشورات رامينا",
+     "country": "سوريا - بريطانيا",
+     "source": "https://www.alraimedia.com/ampArticle/1752989"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "longlist",
+     "title": "أقرأ كافكا وكلبتي تحتضر",
+     "author": "شيخة حليوي",
+     "publisher": "دار النهضة العربية",
+     "country": "فلسطين",
+     "source": "https://kitabat.com/cultural/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89/"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "longlist",
+     "title": "أقاصيص أقصر من عمر أبطالها",
+     "author": "طارق إمام",
+     "publisher": "دار الشروق",
+     "country": "مصر",
+     "source": "https://kitabat.com/cultural/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89/"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "longlist",
+     "title": "توقيت غير مناسب لشراء السمك",
+     "author": "غزلان تواتي",
+     "publisher": "دار هُنّ للنشر والتوزيع",
+     "country": "الجزائر",
+     "source": "https://kitabat.com/cultural/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89/"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "longlist",
+     "title": "تدريبات شاقة على الاستغناء",
+     "author": "مقبول العلوي",
+     "publisher": "دار نوفل",
+     "country": "السعودية",
+     "source": "https://kitabat.com/cultural/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89/"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "longlist",
+     "title": "نَحْت",
+     "author": "وجدان أبو محمود",
+     "publisher": "الآن ناشرون وموزّعون",
+     "country": "سوريا",
+     "source": "https://kitabat.com/cultural/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89/"
+    }
+   ]
+  },
+  {
+   "prize": "جائزة نجيب محفوظ للأدب",
+   "prize_id": "mahfouz",
+   "url": "https://aucpress.com/yst_prominent_words/mahfouz-medal/",
+   "entries": [
+    {
+     "year": 2017,
+     "category": "",
+     "stage": "winner",
+     "title": "مخمل",
+     "author": "حزامة حبايب",
+     "publisher": "المؤسسة العربية للدراسات والنشر",
+     "country": "فلسطين",
+     "source": "https://al-ain.com/article/huzama-habayeb-awarded-the-naguib-mahfouz-medal"
+    },
+    {
+     "year": 2018,
+     "category": "",
+     "stage": "winner",
+     "title": "مسرى الغرانيق في مدن العقيق",
+     "author": "أميمة الخميس",
+     "publisher": "دار الساقي",
+     "country": "السعودية",
+     "source": "https://www.alarabiya.net/ar/culture-and-art/2018/12/12/-السعودية-أميمة-الخميس-تفوز-بجائزة-نجيب-محفوظ-للرواية"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "stage": "winner",
+     "title": "اختفاء السيد لا أحد",
+     "author": "أحمد طيباوي",
+     "publisher": "",
+     "country": "الجزائر",
+     "source": "https://www.aucegypt.edu/ar/media/media-releases/%D8%AF%D8%A7%D8%B1-%D9%86%D8%B4%D8%B1-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%81%D9%88%D8%B2-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B7%D9%8A%D8%A8%D8%A7%D9%88%D9%8A-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "stage": "shortlist",
+     "title": "في مدن الغبار",
+     "author": "أمل رضوان",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://www.youm7.com/story/2021/2/10/تعرف-على-روايات-القائمة-القصيرة-لجائزة-نجيب-محفوظ-الأدبية-لعام/5198282"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "stage": "shortlist",
+     "title": "حصن الزيدي",
+     "author": "الغربي عمران",
+     "publisher": "دار هاشيت أنطوان - نوفل",
+     "country": "اليمن",
+     "source": "https://www.youm7.com/story/2021/2/10/تعرف-على-روايات-القائمة-القصيرة-لجائزة-نجيب-محفوظ-الأدبية-لعام/5198282"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "stage": "shortlist",
+     "title": "حي الدهشة",
+     "author": "مها حسن",
+     "publisher": "دار ممدوح عدوان",
+     "country": "سوريا",
+     "source": "https://www.youm7.com/story/2021/2/10/تعرف-على-روايات-القائمة-القصيرة-لجائزة-نجيب-محفوظ-الأدبية-لعام/5198282"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "stage": "shortlist",
+     "title": "حجر بيت خلاف",
+     "author": "محمد علي إبراهيم",
+     "publisher": "دار المثقف للنشر والتوزيع",
+     "country": "مصر",
+     "source": "https://www.youm7.com/story/2021/2/10/تعرف-على-روايات-القائمة-القصيرة-لجائزة-نجيب-محفوظ-الأدبية-لعام/5198282"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "stage": "shortlist",
+     "title": "كحل وحبهان",
+     "author": "عمر طاهر",
+     "publisher": "دار الكرمة",
+     "country": "مصر",
+     "source": "https://www.youm7.com/story/2021/2/10/تعرف-على-روايات-القائمة-القصيرة-لجائزة-نجيب-محفوظ-الأدبية-لعام/5198282"
+    },
+    {
+     "year": 2022,
+     "category": "",
+     "stage": "winner",
+     "title": "أقفاص فارغة",
+     "author": "فاطمة قنديل",
+     "publisher": "الكتب خان",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/43491/مصر-فاطمة-قنديل-تفوز-بجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "winner",
+     "title": "ميكروفون كاتم صوت",
+     "author": "محمد طرزي",
+     "publisher": "",
+     "country": "لبنان",
+     "source": "https://www.aucegypt.edu/ar/media/media-releases/%D9%81%D9%88%D8%B2-%D9%85%D8%AD%D9%85%D8%AF-%D8%B7%D8%B1%D8%B2%D9%8A-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8-%D9%84%D9%84%D8%A3%D8%AF%D8%A8-%D9%84%D8%B9%D8%A7%D9%85-2024"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "السماء تدخّن السجائر",
+     "author": "وجدي الأهدل",
+     "publisher": "",
+     "country": "اليمن",
+     "source": "https://asharq.com/culture/98964/إعلان-القائمة-القصيرة-لجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "السيدة الزجاجية",
+     "author": "عمرو العادلي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/98964/إعلان-القائمة-القصيرة-لجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "اسمي زيزفون",
+     "author": "سوسن جميل حسن",
+     "publisher": "",
+     "country": "سوريا",
+     "source": "https://asharq.com/culture/98964/إعلان-القائمة-القصيرة-لجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "الوراق أبو حيان التوحيدي",
+     "author": "هشام عيد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/98964/إعلان-القائمة-القصيرة-لجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "stage": "shortlist",
+     "title": "بيت القاضي",
+     "author": "محمود عادل طه",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/98964/إعلان-القائمة-القصيرة-لجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "winner",
+     "title": "لا بريد إلى غزة",
+     "author": "محمد جبعيتي",
+     "publisher": "دار الآداب",
+     "country": "فلسطين",
+     "source": "https://www.aucegypt.edu/ar/media/media-releases/%D8%AF%D8%A7%D8%B1-%D9%86%D8%B4%D8%B1-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%81%D9%88%D8%B2-%D9%85%D8%AD%D9%85%D8%AF-%D8%AC%D8%A8%D8%B9%D9%8A%D8%AA%D9%8A-%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8-%D9%84%D9%84%D8%A3%D8%AF%D8%A8"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "هذه ليست رصاصة",
+     "author": "عبد الله ناصر",
+     "publisher": "دار الكرمة",
+     "country": "السعودية",
+     "source": "https://www.annahar.com/culture/344128/القائمة-القصيرة-لجائزة-نجيب-محفوظ-للأدب-العربي-يكتب-ما-يثقل-ذاكرته"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "أصل الأنواع",
+     "author": "أحمد عبد اللطيف",
+     "publisher": "منشورات حياة",
+     "country": "مصر",
+     "source": "https://www.annahar.com/culture/344128/القائمة-القصيرة-لجائزة-نجيب-محفوظ-للأدب-العربي-يكتب-ما-يثقل-ذاكرته"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "لونجا: القاهرة – نويبع",
+     "author": "جنة عادل",
+     "publisher": "دار وزيز للكتب",
+     "country": "مصر",
+     "source": "https://www.annahar.com/culture/344128/القائمة-القصيرة-لجائزة-نجيب-محفوظ-للأدب-العربي-يكتب-ما-يثقل-ذاكرته"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "صيف سويسري",
+     "author": "إنعام كجه جي",
+     "publisher": "الدار المصرية اللبنانية",
+     "country": "العراق",
+     "source": "https://www.annahar.com/culture/344128/القائمة-القصيرة-لجائزة-نجيب-محفوظ-للأدب-العربي-يكتب-ما-يثقل-ذاكرته"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "stage": "shortlist",
+     "title": "جنون مصري قديم",
+     "author": "طلال فيصل",
+     "publisher": "دار ديوان",
+     "country": "مصر",
+     "source": "https://www.annahar.com/culture/344128/القائمة-القصيرة-لجائزة-نجيب-محفوظ-للأدب-العربي-يكتب-ما-يثقل-ذاكرته"
+    },
+    {
+     "year": 2020,
+     "category": "المجلس الأعلى للثقافة - أفضل رواية مصرية",
+     "stage": "winner",
+     "title": "أولاد الناس.. ثلاثية المماليك",
+     "author": "ريم بسيوني",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.skynewsarabia.com/varieties/1342616-%D8%A7%D9%94%D9%88%D9%84%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%B3-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D8%A7%D9%84%D9%8A%D9%83-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D9%8A%D9%94%D8%B2%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8"
+    },
+    {
+     "year": 2020,
+     "category": "المجلس الأعلى للثقافة - أفضل رواية عربية",
+     "stage": "winner",
+     "title": "كتاب الردة",
+     "author": "محمد عبد اللطيف",
+     "publisher": "",
+     "country": "موريتانيا",
+     "source": "https://www.skynewsarabia.com/varieties/1342616-%D8%A7%D9%94%D9%88%D9%84%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%B3-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D8%A7%D9%84%D9%8A%D9%83-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D9%8A%D9%94%D8%B2%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8"
+    },
+    {
+     "year": 2023,
+     "category": "المجلس الأعلى للثقافة - أفضل رواية مصرية",
+     "stage": "winner",
+     "title": "قارئة القطار",
+     "author": "إبراهيم فرغلي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/47400/مصري-وفلسطيني-يفوزان-بجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2023,
+     "category": "المجلس الأعلى للثقافة - أفضل رواية عربية",
+     "stage": "winner",
+     "title": "ناغوغي الصغير",
+     "author": "حسن حميد بن أحمد",
+     "publisher": "",
+     "country": "فلسطين",
+     "source": "https://asharq.com/culture/47400/مصري-وفلسطيني-يفوزان-بجائزة-نجيب-محفوظ/"
+    },
+    {
+     "year": 2025,
+     "category": "المجلس الأعلى للثقافة - أفضل رواية مصرية",
+     "stage": "winner",
+     "title": "عسل السنيورة",
+     "author": "شريف سعيد محمد سليمان",
+     "publisher": "دار الشروق",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/164770/%D9%83%D8%A7%D8%AA%D8%A8%D8%A9-%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D9%88%D8%B1%D9%88%D8%A7%D8%A6%D9%8A-%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D9%81%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8/"
+    },
+    {
+     "year": 2025,
+     "category": "المجلس الأعلى للثقافة - أفضل رواية عربية",
+     "stage": "winner",
+     "title": "هذه ليست حكاية عبده سعيد",
+     "author": "نادية يحيى الكوكباني",
+     "publisher": "دار الحوار",
+     "country": "اليمن",
+     "source": "https://asharq.com/culture/164770/%D9%83%D8%A7%D8%AA%D8%A8%D8%A9-%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D9%88%D8%B1%D9%88%D8%A7%D8%A6%D9%8A-%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D9%81%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8/"
+    },
+    {
+     "year": 2026,
+     "category": "معرض القاهرة الدولي للكتاب - جائزة نجيب محفوظ للرواية العربية",
+     "stage": "winner",
+     "title": "أيام الفاطمي المقتول",
+     "author": "نزار شقرون",
+     "publisher": "دار صفصافة للثقافة والنشر",
+     "country": "تونس",
+     "source": "https://www.youm7.com/story/2026/2/4/أيام-الفاطمى-المقتول-تفوز-بجائزة-نجيب-محفوظ-للرواية-أحداثها-فى/7292758"
+    }
+   ]
+  },
+  {
+   "prize": "جائزة ساويرس الثقافية",
+   "prize_id": "sawiris",
+   "url": "https://sawirisfoundation.org/",
+   "entries": [
+    {
+     "year": 2017,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "معبد أنامل الحرير",
+     "author": "إبراهيم فرغلي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2017,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "خير الله الجبل",
+     "author": "علاء فرغلي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2017,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "عطارد",
+     "author": "محمد ربيع",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2017,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "ماندرولا",
+     "author": "أحمد الفخراني",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2017,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "صياد الملائكة",
+     "author": "هدرا جرجس",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2017,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "أنا وأنت",
+     "author": "أحمد الخميسي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2017,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "الجنتلمان يفضل القضايا الخاسرة",
+     "author": "أحمد مجدي همام",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2017,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "ثلاثة تمارين كتابة لميلان كوندرا",
+     "author": "طه عبد المنعم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2017,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "عدودة",
+     "author": "هند جعفر",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2018,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "العشب",
+     "author": "سعد عبد الفتاح",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "باولو",
+     "author": "يوسف رخا",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "أنثى موازية",
+     "author": "علي سيد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "في غرفة العنكبوت",
+     "author": "محمد عبد النبي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "حكايات الحسن والحزن",
+     "author": "أحمد شوقي علي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2018,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "مقام غيابك",
+     "author": "مينا هاني",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2018,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "سورة الأفعى",
+     "author": "مصطفى الشيمي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2017/12/17/1221933/جائزة-ساويرس-الثقافية-تعلن-القوائم-القصيرة-لشباب-الأدباء-وكتاب-السيناريو"
+    },
+    {
+     "year": 2018,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "الرجل النملة",
+     "author": "هشام البواردي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2017/12/17/1221933/جائزة-ساويرس-الثقافية-تعلن-القوائم-القصيرة-لشباب-الأدباء-وكتاب-السيناريو"
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "كشك الأورام",
+     "author": "سعيد نوح",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "في بيت مصاص دماء",
+     "author": "سمر نور",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "خط انتحار",
+     "author": "أمير زكي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "موسم الهجرة لأركيديا",
+     "author": "محمد علاء الدين",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "نشيد الجنرال",
+     "author": "مارك أمجد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "البطلة لا يجب أن تكون بدينة",
+     "author": "شيرين فتحي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "جنازة ثانية لرجل وحيد",
+     "author": "دعاء إبراهيم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2017/12/17/1221933/جائزة-ساويرس-الثقافية-تعلن-القوائم-القصيرة-لشباب-الأدباء-وكتاب-السيناريو"
+    },
+    {
+     "year": 2018,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "زعربانة",
+     "author": "محمد أحمد فؤاد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2017/12/17/1221933/جائزة-ساويرس-الثقافية-تعلن-القوائم-القصيرة-لشباب-الأدباء-وكتاب-السيناريو"
+    },
+    {
+     "year": 2019,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "مسك التل",
+     "author": "سحر الموجي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 1
+    },
+    {
+     "year": 2019,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "المولودة",
+     "author": "نادية كامل",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 1
+    },
+    {
+     "year": 2019,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "الفابريكة",
+     "author": "أحمد الملواني",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 1
+    },
+    {
+     "year": 2019,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "قريبًا من البهجة",
+     "author": "أحمد سمير",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 2
+    },
+    {
+     "year": 2019,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "سرايا الجابي",
+     "author": "إسلام البنا",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2019/1/5/1491337/الإعلان-عن-القائمة-القصيرة-لجائزة-ساويرس-الثقافية"
+    },
+    {
+     "year": 2019,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "وأنا أحبك يا سليمة",
+     "author": "شريف سعيد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2019/1/5/1491337/الإعلان-عن-القائمة-القصيرة-لجائزة-ساويرس-الثقافية"
+    },
+    {
+     "year": 2019,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "بنات الباشا",
+     "author": "نورا ناجي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2019/1/5/1491337/الإعلان-عن-القائمة-القصيرة-لجائزة-ساويرس-الثقافية"
+    },
+    {
+     "year": 2019,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "مشاهد عابرة لرجل وحيد",
+     "author": "أحمد أبو خنيجر",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 1
+    },
+    {
+     "year": 2019,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "لا أحد يرثي لقطط المدينة",
+     "author": "محمد الحاج",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 1
+    },
+    {
+     "year": 2019,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "الجالسون في الشرفة حتى تجيء زينب",
+     "author": "نهى محمود",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-award-culture-writing-literature-cinema",
+     "rank": 2
+    },
+    {
+     "year": 2019,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "كلنا عبده العبيط",
+     "author": "محمود فطين",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2019/1/5/1491337/الإعلان-عن-القائمة-القصيرة-لجائزة-ساويرس-الثقافية"
+    },
+    {
+     "year": 2019,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "الموت يريد أن أقبل اعتذاره",
+     "author": "نهلة كرم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2019/1/5/1491337/الإعلان-عن-القائمة-القصيرة-لجائزة-ساويرس-الثقافية"
+    },
+    {
+     "year": 2019,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "نشاطركم الأرواح",
+     "author": "يارا كمال",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2019/1/5/1491337/الإعلان-عن-القائمة-القصيرة-لجائزة-ساويرس-الثقافية"
+    },
+    {
+     "year": 2020,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "الوصايا",
+     "author": "عادل عصمت",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2020,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "جوائز للأبطال",
+     "author": "أحمد عوني",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2020,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "درب الإمبابي",
+     "author": "محمد عبد الله سامي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2020,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "المقاعد الخلفية",
+     "author": "نهلة كرم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2020,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "تشيخوف والسيدة صاحبة الشيواوا",
+     "author": "شريف عبد الصمد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.mobtada.com/details/899164"
+    },
+    {
+     "year": 2020,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "ليلة يلدا",
+     "author": "غادة العبسي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.mobtada.com/details/899164"
+    },
+    {
+     "year": 2020,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "حكايات شتوية",
+     "author": "رضا البهات",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2020,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "مسيح باب زويلة",
+     "author": "مصطفى زكي",
+     "publisher": "دار العين",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 1
+    },
+    {
+     "year": 2020,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "أفلام عبده باراديزو.. الشركة السرية",
+     "author": "محمد عثمان الفندي",
+     "publisher": "دار العين",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2020,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "زار",
+     "author": "هبة خميس",
+     "publisher": "الهيئة المصرية العامة للكتاب",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2021/5/21/2026583/جائزة-ساويرس-الثقافية-حصاد-16-عام-ا-من-الأدب-والإبداع-تقرير-",
+     "rank": 2
+    },
+    {
+     "year": 2020,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "قميص تكويه امرأتان",
+     "author": "أحمد الدريني",
+     "publisher": "دار الشروق",
+     "country": "مصر",
+     "source": "https://www.youm7.com/story/2019/12/17/تعرف-على-المجموعات-القصصية-المنافسة-فى-القائمة-القصيرة-لـ-جائزة/4549475"
+    },
+    {
+     "year": 2020,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "تقرير عن الرفاعية",
+     "author": "محمد الفولي",
+     "publisher": "الكتب خان",
+     "country": "مصر",
+     "source": "https://www.youm7.com/story/2019/12/17/تعرف-على-المجموعات-القصصية-المنافسة-فى-القائمة-القصيرة-لـ-جائزة/4549475"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "الزوجة المكسيكية",
+     "author": "إيمان يحيى",
+     "publisher": "دار الشروق",
+     "country": "مصر",
+     "source": "https://english.ahram.org.eg/News/411630.aspx",
+     "rank": 1
+    },
+    {
+     "year": 2021,
+     "category": "رواية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "حصن التراب",
+     "author": "أحمد عبد اللطيف",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "بيت القبطية",
+     "author": "أشرف العشماوي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "غيوم فرنسية",
+     "author": "ضحى عاصي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "جنازة جديدة لعماد حمدي",
+     "author": "وحيد الطويلة",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "كيميا",
+     "author": "وليد علاء الدين",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "أوتوبيس خط 77",
+     "author": "سمير الفيل",
+     "publisher": "الهيئة المصرية العامة للكتاب",
+     "country": "مصر",
+     "source": "https://english.ahram.org.eg/News/411630.aspx",
+     "rank": 1
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "السرب",
+     "author": "إيمان سند",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "صولو الخليفة",
+     "author": "شريف عبد المجيد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "الأميرة والرجل من العامة",
+     "author": "محمد إبراهيم طه",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "shortlist",
+     "title": "كان يا ما كان",
+     "author": "محمد عبد النبي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "بياصة الشوام",
+     "author": "أحمد الفخراني",
+     "publisher": "دار العين",
+     "country": "مصر",
+     "source": "https://english.ahram.org.eg/News/411630.aspx",
+     "rank": 1
+    },
+    {
+     "year": 2021,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "ما تبقى من الشمس",
+     "author": "أحمد المرسي",
+     "publisher": "دار البشير",
+     "country": "مصر",
+     "source": "https://english.ahram.org.eg/News/411630.aspx",
+     "rank": 2
+    },
+    {
+     "year": 2021,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "ترتيبات عشوائية",
+     "author": "دنيا كمال القلش",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "أحمر لارنج",
+     "author": "شارل عقل",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "أطياف كاميليا",
+     "author": "نورا ناجي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "كأن تنقصه الحكاية",
+     "author": "جيلان الشمسي",
+     "publisher": "دار العين",
+     "country": "مصر",
+     "source": "https://english.ahram.org.eg/News/411630.aspx",
+     "rank": 1
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "خطط طويلة الأجل",
+     "author": "محمد فرج",
+     "publisher": "دار العين",
+     "country": "مصر",
+     "source": "https://english.ahram.org.eg/News/411630.aspx",
+     "rank": 2
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "لصوص النوم",
+     "author": "أمجد الصبان",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "رؤى المدينة المقدسة",
+     "author": "أميمة صبحي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2021,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "تقرير عن الرفاعية",
+     "author": "محمد الفولي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://al-ain.com/article/sawiris-prize"
+    },
+    {
+     "year": 2022,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "خيوط أقمشة الذات",
+     "author": "عادل أسعد الميري",
+     "publisher": "منشورات إبيدي",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 1
+    },
+    {
+     "year": 2022,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "عنكبوت في القلب",
+     "author": "محمد أبو زيد",
+     "publisher": "الهيئة المصرية العامة للكتاب",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 1
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "حاول ألا تراني",
+     "author": "أسامة حبشي",
+     "publisher": "الهيئة العامة لقصور الثقافة",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 1
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "كان يا ما كان",
+     "author": "محمد عبد النبي",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 1
+    },
+    {
+     "year": 2022,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "أنا أروى يا مريم",
+     "author": "أريج جمال",
+     "publisher": "دار الساقي",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 1
+    },
+    {
+     "year": 2022,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "اللقاء الأخير",
+     "author": "يوسف نبيل",
+     "publisher": "دار المحروسة",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 2
+    },
+    {
+     "year": 2022,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "ستة أرواح تكفي للهو",
+     "author": "دعاء إبراهيم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://ireadhub.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d8%a7/"
+    },
+    {
+     "year": 2022,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "لون مثالي للغرق",
+     "author": "ضحى صلاح",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://ireadhub.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d8%a7/"
+    },
+    {
+     "year": 2022,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "سمك برتقال حشيش",
+     "author": "هدى عمران",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://ireadhub.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d8%a7/"
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "رؤى المدينة المقدسة",
+     "author": "أميمة صبحي",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 1
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "ست زوايا للصلاة",
+     "author": "أميرة بدوي",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 2
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "نابليون والقرد",
+     "author": "محمد عبد الله سامي",
+     "publisher": "دار المحروسة",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4501651",
+     "rank": 2
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "دمية خشب",
+     "author": "سعاد محمد التهامي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://ireadhub.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d8%a7/"
+    },
+    {
+     "year": 2022,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "رأس مستعمل للبيع",
+     "author": "شيرين فتحي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://ireadhub.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d8%a7/"
+    },
+    {
+     "year": 2023,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "تاريخ موجز للخليقة وشرق القاهرة",
+     "author": "شادي لويس",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/44715/روائي-مصري-يفوز-بـجائزة-ساويرس-ويتنازل/",
+     "rank": 1
+    },
+    {
+     "year": 2023,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "مملكة مارك زوكربيرج وطيوره الخرافية",
+     "author": "أحمد عبد اللطيف",
+     "publisher": "منشورات المتوسط",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/44715/روائي-مصري-يفوز-بـجائزة-ساويرس-ويتنازل/",
+     "rank": 1
+    },
+    {
+     "year": 2023,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "أحمر لارنج",
+     "author": "شارل عقل",
+     "publisher": "دار الكرمة",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/44715/روائي-مصري-يفوز-بـجائزة-ساويرس-ويتنازل/",
+     "rank": 1
+    },
+    {
+     "year": 2023,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "أبو جامع",
+     "author": "أحمد إبراهيم إسماعيل",
+     "publisher": "دار الهالة للنشر",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/44715/روائي-مصري-يفوز-بـجائزة-ساويرس-ويتنازل/",
+     "rank": 2
+    },
+    {
+     "year": 2023,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "ذئب وحيد",
+     "author": "إبراهيم أحمد عيسى",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2022/12/18/2341736"
+    },
+    {
+     "year": 2023,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "من حلب إلى فيينا",
+     "author": "محمود فريد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2022/12/18/2341736"
+    },
+    {
+     "year": 2023,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "القداس الأخير",
+     "author": "ولاء كمال",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2022/12/18/2341736"
+    },
+    {
+     "year": 2023,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "ثلاثة فخاخ لذئب أعور",
+     "author": "محمد سرور",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/44715/روائي-مصري-يفوز-بـجائزة-ساويرس-ويتنازل/",
+     "rank": 1
+    },
+    {
+     "year": 2023,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "للمحبين والأوغاد وقطاع الطرق",
+     "author": "محمد البرمي",
+     "publisher": "الهيئة العامة لقصور الثقافة",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/44715/روائي-مصري-يفوز-بـجائزة-ساويرس-ويتنازل/",
+     "rank": 2
+    },
+    {
+     "year": 2023,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "روح صفية",
+     "author": "محمود سعيد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2022/12/18/2341736"
+    },
+    {
+     "year": 2023,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "نواحي البطرخانة",
+     "author": "مينا عادل جيد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2022/12/18/2341736"
+    },
+    {
+     "year": 2023,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "أوتار مشدودة",
+     "author": "ناهد بدوي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/arts/zoom/details/2022/12/18/2341736"
+    },
+    {
+     "year": 2024,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "رقص الإبل",
+     "author": "فتحي إمبابي",
+     "publisher": "الهيئة المصرية العامة للكتاب",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4941719",
+     "rank": 1
+    },
+    {
+     "year": 2024,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "ثورة الفانيليا",
+     "author": "هبة الله أحمد",
+     "publisher": "دار المثقف للنشر",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4941719",
+     "rank": 1
+    },
+    {
+     "year": 2024,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "النهايات السعيدة",
+     "author": "أحمد ناجي",
+     "publisher": "دار المحروسة للنشر",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4941719",
+     "rank": 1
+    },
+    {
+     "year": 2024,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "فيكتوريا",
+     "author": "كارولين كامل",
+     "publisher": "دار الكرمة",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4941719",
+     "rank": 2
+    },
+    {
+     "year": 2024,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "هذه ليست غرفتك",
+     "author": "كريم محسن",
+     "publisher": "دار المرايا",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4941719",
+     "rank": 1
+    },
+    {
+     "year": 2024,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "مساحة للمناورة",
+     "author": "أحمد فؤاد الدين",
+     "publisher": "دار المحروسة للنشر",
+     "country": "مصر",
+     "source": "https://www.albawabhnews.com/4941719",
+     "rank": 2
+    },
+    {
+     "year": 2025,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "كوتسيكا",
+     "author": "غادة العبسي",
+     "publisher": "دار المحروسة",
+     "country": "مصر",
+     "source": "https://sawirisfoundation.org/wp-content/uploads/2025/01/Booklet-SCA-2024.pdf",
+     "rank": 1
+    },
+    {
+     "year": 2025,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "زغرودة تليق بجنازة",
+     "author": "أحمد إبراهيم الشريف",
+     "publisher": "الهيئة المصرية العامة للكتاب",
+     "country": "مصر",
+     "source": "https://sawirisfoundation.org/wp-content/uploads/2025/01/Booklet-SCA-2024.pdf",
+     "rank": 1
+    },
+    {
+     "year": 2025,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "الصبي",
+     "author": "سيد عمر",
+     "publisher": "مزيج للنشر والتوزيع",
+     "country": "مصر",
+     "source": "https://sawirisfoundation.org/wp-content/uploads/2025/01/Booklet-SCA-2024.pdf",
+     "rank": 1
+    },
+    {
+     "year": 2025,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "فريدة وسيدي المظلوم",
+     "author": "هبة أحمد حسب",
+     "publisher": "دار المحروسة",
+     "country": "مصر",
+     "source": "https://sawirisfoundation.org/wp-content/uploads/2025/01/Booklet-SCA-2024.pdf",
+     "rank": 2
+    },
+    {
+     "year": 2025,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "في صيف 88",
+     "author": "دينا علي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://algomhuria.gomhuriaonline.com/?p=69405"
+    },
+    {
+     "year": 2025,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "الأولى لجيجي",
+     "author": "محمد حمامة",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://algomhuria.gomhuriaonline.com/?p=69405"
+    },
+    {
+     "year": 2025,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "أبشاق الغزال",
+     "author": "محمد عبد العال",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://algomhuria.gomhuriaonline.com/?p=69405"
+    },
+    {
+     "year": 2025,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "احتمالات لا نهائية للغياب",
+     "author": "آية طنطاوي",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://sawirisfoundation.org/wp-content/uploads/2025/01/Booklet-SCA-2024.pdf",
+     "rank": 1
+    },
+    {
+     "year": 2025,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "الراقص مع الماريونت",
+     "author": "محمود يوسف",
+     "publisher": "دار روافد للنشر والتوزيع",
+     "country": "مصر",
+     "source": "https://sawirisfoundation.org/wp-content/uploads/2025/01/Booklet-SCA-2024.pdf",
+     "rank": 2
+    },
+    {
+     "year": 2025,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "لا أسمع صوتي",
+     "author": "تيسير النجار",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://algomhuria.gomhuriaonline.com/?p=69405"
+    },
+    {
+     "year": 2025,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "يجذب المعادن ويحب الكلاب",
+     "author": "محمد البرمي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://algomhuria.gomhuriaonline.com/?p=69405"
+    },
+    {
+     "year": 2025,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "قلق لا يمكن تفويته",
+     "author": "محمد العتر",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://algomhuria.gomhuriaonline.com/?p=69405"
+    },
+    {
+     "year": 2026,
+     "category": "رواية - كبار الكتاب",
+     "stage": "winner",
+     "title": "عصور دانيال في مدينة الخيوط",
+     "author": "أحمد عبد اللطيف",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/167114/الفائزون-بجائزة-ساويرس-الثقافية-في-القصة-والنقد-والنشر/",
+     "rank": 1
+    },
+    {
+     "year": 2026,
+     "category": "مجموعة قصصية - كبار الكتاب",
+     "stage": "winner",
+     "title": "أبناء الظبية",
+     "author": "ألفت عاطف",
+     "publisher": "دار الهالة للنشر والتوزيع",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/167114/الفائزون-بجائزة-ساويرس-الثقافية-في-القصة-والنقد-والنشر/",
+     "rank": 1
+    },
+    {
+     "year": 2026,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "سواكن الأولى",
+     "author": "وليد مكي",
+     "publisher": "دار العين للنشر",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/167114/الفائزون-بجائزة-ساويرس-الثقافية-في-القصة-والنقد-والنشر/",
+     "rank": 1
+    },
+    {
+     "year": 2026,
+     "category": "رواية - شباب الكتاب",
+     "stage": "winner",
+     "title": "صورة مريم",
+     "author": "مريم العجمي",
+     "publisher": "الهيئة المصرية العامة للكتاب",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/167114/الفائزون-بجائزة-ساويرس-الثقافية-في-القصة-والنقد-والنشر/",
+     "rank": 2
+    },
+    {
+     "year": 2026,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "ما ألقاه الطير",
+     "author": "دينا شحاته",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2025/12/15/2908135"
+    },
+    {
+     "year": 2026,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "سنوات الجري في المكان",
+     "author": "نورا ناجي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2025/12/15/2908135"
+    },
+    {
+     "year": 2026,
+     "category": "رواية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "هواء مالح",
+     "author": "هبة خميس",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2025/12/15/2908135"
+    },
+    {
+     "year": 2026,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "winner",
+     "title": "فئران أليفة",
+     "author": "نسمة عودة",
+     "publisher": "دار المحرر",
+     "country": "مصر",
+     "source": "https://asharq.com/culture/167114/الفائزون-بجائزة-ساويرس-الثقافية-في-القصة-والنقد-والنشر/",
+     "rank": 2
+    },
+    {
+     "year": 2026,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "للموت طرقات ثلاث",
+     "author": "إيمان أبو غزالة",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2025/12/15/2908135"
+    },
+    {
+     "year": 2026,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "مسافة تصلح للخيانة",
+     "author": "نهى الشاذلي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2025/12/15/2908135"
+    },
+    {
+     "year": 2026,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "stage": "shortlist",
+     "title": "حب عنيف",
+     "author": "هدى عمران",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.masrawy.com/news/news_egypt/details/2025/12/15/2908135"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "year = the year winners were announced. Multaqa cycle 2 -> 2017, 3 -> 2018, 4 -> 2019, 5 -> 2023, 6 -> 2024, 7 -> 2025, 8 -> 2026. Sawiris round 12 -> 2017 ... round 21 -> 2026 (the foundation labels each round by the previous year, e.g. 'SCA 2024' = Jan 2025).",
+  "Mahfouz: AUC Press still awards the medal (2024 and 2026 included). Separate prizes, the Supreme Council for Culture's جائزة نجيب محفوظ للرواية and the Cairo International Book Fair's جائزة نجيب محفوظ للرواية العربية (first edition 2026), are told apart in 'category'.",
+  "Sawiris winners have an extra 'rank' field (1/2; shared places repeat the rank)."
+ ],
+ "missing": [
+  {
+   "prize_id": "multaqa",
+   "year": 2020,
+   "stage": "all",
+   "why": "No cycle concluded this year: 4th cycle ended Dec 2019; 5th cycle (labelled 2021/2022) announced its longlist Oct 2022 and winner Feb 2023, recorded under 2023."
+  },
+  {
+   "prize_id": "multaqa",
+   "year": 2021,
+   "stage": "all",
+   "why": "No cycle concluded this year: 4th cycle ended Dec 2019; 5th cycle (labelled 2021/2022) announced its longlist Oct 2022 and winner Feb 2023, recorded under 2023."
+  },
+  {
+   "prize_id": "multaqa",
+   "year": 2022,
+   "stage": "all",
+   "why": "No cycle concluded this year: 4th cycle ended Dec 2019; 5th cycle (labelled 2021/2022) announced its longlist Oct 2022 and winner Feb 2023, recorded under 2023."
+  },
+  {
+   "prize_id": "multaqa",
+   "year": 2017,
+   "stage": "shortlist/longlist",
+   "why": "Publishers not given in the sources found (only the winner's publisher known)."
+  },
+  {
+   "prize_id": "multaqa",
+   "year": 2023,
+   "stage": "shortlist/longlist",
+   "why": "Publishers not given in the sources found; the shortlist is taken from a Youm7 report of 5 titles that matches Al Jazeera's shortlist countries (Tunisia, Egypt, Jordan, Iraq, Morocco)."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2019,
+   "stage": "all",
+   "why": "AUC medal not awarded in 2019 (it switched to a shortlist system; the next medal, labelled 2020, was announced March 2021 and is recorded under 2021)."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2020,
+   "stage": "all",
+   "why": "No AUC medal announced in 2020 (the '2020' medal went to Ahmed Taibaoui in March 2021). Only the Supreme Council for Culture prize is recorded for 2020."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2022,
+   "stage": "shortlist",
+   "why": "No published 2022 AUC shortlist was found."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2023,
+   "stage": "all",
+   "why": "No AUC medal found for 2023 (it appears to be biennial since 2022: 2022, 2024, 2026). Only the Supreme Council prize is recorded."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2025,
+   "stage": "all",
+   "why": "No AUC medal found for 2025. Only the Supreme Council prize (Dec 2025) is recorded."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2017,
+   "stage": "shortlist",
+   "why": "AUC had no shortlist system before 2020/21; also the Supreme Council prize (revived 2017) was not checked for 2017-2019, 2021-2022, 2024 or 2026."
+  },
+  {
+   "prize_id": "mahfouz",
+   "year": 2024,
+   "stage": "shortlist",
+   "why": "Publishers of the 2024 AUC shortlist were not given in the sources; the winner's original publisher is also unknown."
+  },
+  {
+   "prize_id": "sawiris",
+   "year": 2017,
+   "stage": "shortlist",
+   "why": "12th-round shortlists (Dec 2016) not found in Arabic; publishers of the winners unknown."
+  },
+  {
+   "prize_id": "sawiris",
+   "year": 2024,
+   "stage": "shortlist",
+   "why": "19th-round young-writer shortlists found only in English (arablit 2023/12/16); Arabic titles for non-winners were not verified, so they are left out."
+  },
+  {
+   "prize_id": "sawiris",
+   "year": null,
+   "stage": "shortlist",
+   "why": "Senior-writer (كبار الكتاب) shortlists were found only for 2021 (16th round); for other years only the winners are recorded."
+  },
+  {
+   "prize_id": "sawiris",
+   "year": 2026,
+   "stage": "winner",
+   "why": "Young writers' short story first prize withheld by the jury (only the 2nd place is recorded)."
+  }
+ ]
+}

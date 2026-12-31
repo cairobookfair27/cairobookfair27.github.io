@@ -1,0 +1,1609 @@
+{
+ "prize": "الجائزة العالمية للرواية العربية (البوكر العربية)",
+ "prize_id": "ipaf",
+ "url": "https://ar.arabicfiction.org/",
+ "notes": "publisher = Arabic name where an Arabic source gave it, else empty; publisher_en = English publisher from the official English site or arablit.org longlist tables (2017, 2019-2026). Countries for 2021-2025 translated from arablit.org English tables. Arabic titles/authors 2021-2026 from ar.arabicfiction.org prize-year pages.",
+ "entries": [
+  {
+   "year": 2026,
+   "stage": "winner",
+   "title": "أغالب مجرى النهر",
+   "author": "سعيد خطيبي",
+   "publisher": "هاشيت أنطوان",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/features-and-updates/shortlist-announced-2026-international-prize-arabic-fiction",
+   "publisher_en": "Hachette Antoine"
+  },
+  {
+   "year": 2026,
+   "stage": "shortlist",
+   "title": "أصل الأنواع",
+   "author": "أحمد عبد اللطيف",
+   "publisher": "منشورات حياة",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/features-and-updates/shortlist-announced-2026-international-prize-arabic-fiction",
+   "publisher_en": "Hayat Publications"
+  },
+  {
+   "year": 2026,
+   "stage": "shortlist",
+   "title": "منام القيلولة",
+   "author": "أمين الزاوي",
+   "publisher": "دار العين",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/features-and-updates/shortlist-announced-2026-international-prize-arabic-fiction",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2026,
+   "stage": "shortlist",
+   "title": "فوق رأسي سحابة",
+   "author": "دعاء إبراهيم",
+   "publisher": "دار العين",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/features-and-updates/shortlist-announced-2026-international-prize-arabic-fiction",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2026,
+   "stage": "shortlist",
+   "title": "الرائي",
+   "author": "ضياء جبيلي",
+   "publisher": "دار رشم للنشر والتوزيع",
+   "country": "العراق",
+   "source": "https://ar.arabicfiction.org/features-and-updates/shortlist-announced-2026-international-prize-arabic-fiction",
+   "publisher_en": "Dar Rashm"
+  },
+  {
+   "year": 2026,
+   "stage": "shortlist",
+   "title": "غيبة مَي",
+   "author": "نجوى بركات",
+   "publisher": "دار الآداب",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/features-and-updates/shortlist-announced-2026-international-prize-arabic-fiction",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "عزلة الكنجرو",
+   "author": "عبد السلام إبراهيم",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Tanmia"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "البيرق، هبوب الريح",
+   "author": "شريفة التوبي",
+   "publisher": "",
+   "country": "عُمان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Alaan Publishing"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "عمة آل مشرق",
+   "author": "أميمة الخميس",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "الاختباء في عجلة هامستر",
+   "author": "عصام الزيّات",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Dar Dawen"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "خمس منازل لله وغرفة لجدتي",
+   "author": "مروان الغفوري",
+   "publisher": "",
+   "country": "اليمن",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "في متاهات الأستاذ ف ن",
+   "author": "عبد المجيد سباطة",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Al-Markez al-Thaqafi al-Arabi"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "أيام الفاطمي المقتول",
+   "author": "نزار شقرون",
+   "publisher": "",
+   "country": "تونس",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Dar Safsafa"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "ماء العروس",
+   "author": "خليل صويلح",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "All Prints"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "حبل الجدة طوما",
+   "author": "عبد الوهاب عيساوي",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Tashkeel"
+  },
+  {
+   "year": 2026,
+   "stage": "longlist",
+   "title": "الحياة ليست رواية",
+   "author": "عبده وازن",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2026",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2025,
+   "stage": "winner",
+   "title": "صلاة القلق",
+   "author": "محمد سمير ندا",
+   "publisher": "منشورات ميسكلياني",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Masciliana"
+  },
+  {
+   "year": 2025,
+   "stage": "shortlist",
+   "title": "دانشمند",
+   "author": "أحمد فال الدين",
+   "publisher": "",
+   "country": "موريتانيا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Masciliana"
+  },
+  {
+   "year": 2025,
+   "stage": "shortlist",
+   "title": "ميثاق النساء",
+   "author": "حنين الصايغ",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2025,
+   "stage": "shortlist",
+   "title": "ملمس الضوء",
+   "author": "نادية النجار",
+   "publisher": "",
+   "country": "الإمارات",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2025,
+   "stage": "shortlist",
+   "title": "وادي الفراشات",
+   "author": "أزهر جرجيس",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar al-Rafidain"
+  },
+  {
+   "year": 2025,
+   "stage": "shortlist",
+   "title": "المسيح الأندلسي",
+   "author": "تيسير خلف",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "ما رأت زينة وما لم ترَ",
+   "author": "رشيد الضعيف",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "أحلام سعيدة",
+   "author": "أحمد الملواني",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Kotopia"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "البكّاؤون",
+   "author": "عقيل الموسوي",
+   "publisher": "",
+   "country": "البحرين",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Takween – Kuwait"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "هوّارية",
+   "author": "إنعام بيوض",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar Mim"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "وارثة المفاتيح",
+   "author": "سوسن جميل حسن",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Al-Rabie Publications"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "أغنيات للعتمة",
+   "author": "إيمان حميدان",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "الأسير الفرنسي",
+   "author": "جان دوست",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "الآن بدأت حياتي",
+   "author": "سومر شحادة",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Dar al-Karma"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "المشعلجي",
+   "author": "أيمن رجب طاهر",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Kayyan"
+  },
+  {
+   "year": 2025,
+   "stage": "longlist",
+   "title": "الرواية المسروقة",
+   "author": "حسن كمال",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2025",
+   "publisher_en": "Diwan"
+  },
+  {
+   "year": 2024,
+   "stage": "winner",
+   "title": "قناع بلون السماء",
+   "author": "باسم خندقجي",
+   "publisher": "دار الآداب",
+   "country": "فلسطين",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2024,
+   "stage": "shortlist",
+   "title": "سماء القدس السابعة",
+   "author": "أسامة العيسة",
+   "publisher": "",
+   "country": "فلسطين",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2024,
+   "stage": "shortlist",
+   "title": "مقامرة على شرف الليدي ميتسي",
+   "author": "أحمد المرسي",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar Dawen"
+  },
+  {
+   "year": 2024,
+   "stage": "shortlist",
+   "title": "خاتم سليمى",
+   "author": "ريما بالي",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Tanmia Publishing"
+  },
+  {
+   "year": 2024,
+   "stage": "shortlist",
+   "title": "باهبل: مكة Multiverse 2009-1945",
+   "author": "رجاء عالم",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar Tanweer – Lebanon"
+  },
+  {
+   "year": 2024,
+   "stage": "shortlist",
+   "title": "الفسيفسائي",
+   "author": "عيسى ناصري",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Masciliana"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "فومبي",
+   "author": "بدرية البدري",
+   "publisher": "",
+   "country": "عُمان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "عين الحدأة",
+   "author": "صالح الحمد",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar Rashm"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "الأصنام",
+   "author": "أمين الزاوي",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Editions Daliman Algeria"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "سمعتُ كل شيء",
+   "author": "سارة الصرّاف",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar al-Hikma"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "الوجه الآخر للظلّ",
+   "author": "رشيد الضعيف",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "أخفي الهوى",
+   "author": "درّة الفازع",
+   "publisher": "",
+   "country": "تونس",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Sindbad"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "كل يوم تقريباً",
+   "author": "محمد عبد النبي",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Markez al-Mahrusa"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "قارئة نهج الدباغين",
+   "author": "سفيان رجب",
+   "publisher": "",
+   "country": "تونس",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Masciliana"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "دائرة التوابل",
+   "author": "صالحة عبيد",
+   "publisher": "",
+   "country": "الإمارات",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2024,
+   "stage": "longlist",
+   "title": "عاصفة على الجزر",
+   "author": "أحمد منور",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2024",
+   "publisher_en": "Dar al-Tanweer Algeria"
+  },
+  {
+   "year": 2023,
+   "stage": "winner",
+   "title": "تغريبة القافر",
+   "author": "زهران القاسمي",
+   "publisher": "دار رشم للنشر والتوزيع",
+   "country": "عُمان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Rashm"
+  },
+  {
+   "year": 2023,
+   "stage": "shortlist",
+   "title": "مَنّا",
+   "author": "الصدّيق حاج أحمد",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar Dwaya"
+  },
+  {
+   "year": 2023,
+   "stage": "shortlist",
+   "title": "الأفق الأعلى",
+   "author": "فاطمة عبد الحميد",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Masciliana – UAE"
+  },
+  {
+   "year": 2023,
+   "stage": "shortlist",
+   "title": "أيام الشمس المشرقة",
+   "author": "ميرال الطحاوي",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2023,
+   "stage": "shortlist",
+   "title": "كونشيرتو قورينا إدواردو",
+   "author": "نجوى بنشتوان",
+   "publisher": "",
+   "country": "ليبيا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Takween – Iraq"
+  },
+  {
+   "year": 2023,
+   "stage": "shortlist",
+   "title": "حجر السعادة",
+   "author": "أزهر جرجيس",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar Al-Rafidain – Lebanon"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "صندوق الرمل",
+   "author": "عائشة إبراهيم",
+   "publisher": "",
+   "country": "ليبيا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "الكل يقول أحبك",
+   "author": "مي التلمساني",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "حاكمة القلعتين",
+   "author": "لينا هويان الحسن",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "بار ليالينا",
+   "author": "أحمد الفخراني",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "عصور دانيال في مدينة الخيوط",
+   "author": "أحمد عبد اللطيف",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "معزوفة الأرنب",
+   "author": "محمد الهرادي",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "ليلة واحدة تكفي",
+   "author": "قاسم توفيق",
+   "publisher": "",
+   "country": "الأردن",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Alaan"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "اسمي زيزفون",
+   "author": "سوسن جميل حسن",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Al-Rabie Publications"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "بيتنا الكبير",
+   "author": "ربيعة ريحان",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2023,
+   "stage": "longlist",
+   "title": "الأنتكخانة",
+   "author": "ناصر عراق",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2023",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2022,
+   "stage": "winner",
+   "title": "خبز على طاولة الخال ميلاد",
+   "author": "محمد النعّاس",
+   "publisher": "رشم للنشر والتوزيع",
+   "country": "ليبيا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Rashm"
+  },
+  {
+   "year": 2022,
+   "stage": "shortlist",
+   "title": "ماكيت القاهرة",
+   "author": "طارق إمام",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2022,
+   "stage": "shortlist",
+   "title": "يوميات روز",
+   "author": "ريم الكمالي",
+   "publisher": "",
+   "country": "الإمارات",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2022,
+   "stage": "shortlist",
+   "title": "الخط الأبيض من الليل",
+   "author": "خالد النصر الله",
+   "publisher": "",
+   "country": "الكويت",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2022,
+   "stage": "shortlist",
+   "title": "أسير البرتغاليين",
+   "author": "محسن الوكيلي",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar Mim"
+  },
+  {
+   "year": 2022,
+   "stage": "shortlist",
+   "title": "دلشاد: سيرة الجوع والشبع",
+   "author": "بشرى خلفان",
+   "publisher": "",
+   "country": "عُمان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Takween – Iraq"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "البحث عن عازار",
+   "author": "نزار آغري",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Al Kotob Khan"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "أين اسمي؟",
+   "author": "ديمة الشكر",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "خادمات المقام",
+   "author": "منى الشمري",
+   "publisher": "",
+   "country": "الكويت",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "المئذنة البيضاء",
+   "author": "يعرب العيسى",
+   "publisher": "",
+   "country": "سوريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "زنقة الطليان",
+   "author": "بومدين بلكبير",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Al-Ikhtilef"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "همس العقرب",
+   "author": "محمد توفيق",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "رامبو الحبشي",
+   "author": "حجي جابر",
+   "publisher": "",
+   "country": "إريتريا",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Takween – Kuwait"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "الهنغاري",
+   "author": "رشدي رضوان",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "أم ميمي",
+   "author": "بلال فضل",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar al-Mada"
+  },
+  {
+   "year": 2022,
+   "stage": "longlist",
+   "title": "حكاية فرح",
+   "author": "عز الدين شكري فشير",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2022",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2021,
+   "stage": "winner",
+   "title": "دفاتر الورّاق",
+   "author": "جلال برجس",
+   "publisher": "المؤسسة العربية للدراسات والنشر",
+   "country": "الأردن",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "The Arabic Institute for Research and Publishing"
+  },
+  {
+   "year": 2021,
+   "stage": "shortlist",
+   "title": "الاشتياق إلى الجارة",
+   "author": "الحبيب السالمي",
+   "publisher": "",
+   "country": "تونس",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2021,
+   "stage": "shortlist",
+   "title": "الملف 42",
+   "author": "عبد المجيد سباطة",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Al-Markez al-Thaqafi al-Arabi"
+  },
+  {
+   "year": 2021,
+   "stage": "shortlist",
+   "title": "عين حمورابي",
+   "author": "عبد اللطيف ولد عبدالله",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar Mim"
+  },
+  {
+   "year": 2021,
+   "stage": "shortlist",
+   "title": "نازلة دار الأكابر",
+   "author": "أميرة غنيم",
+   "publisher": "",
+   "country": "تونس",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar Mesaa"
+  },
+  {
+   "year": 2021,
+   "stage": "shortlist",
+   "title": "وشم الطائر",
+   "author": "دنيا ميخائيل",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Rafidain"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "قاف قاتل، سين سعيد",
+   "author": "عبدالله البصيص",
+   "publisher": "",
+   "country": "الكويت",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Riwayat"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "بساتين البصرة",
+   "author": "منصورة عز الدين",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "بنت دجلة",
+   "author": "محسن الرملي",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Mada"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "عينان خضراوان",
+   "author": "حامد الناظر",
+   "publisher": "",
+   "country": "السودان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar Tanweer – Lebanon"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "جيم",
+   "author": "سارة النمس",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "عُلب الرغبة",
+   "author": "عباس بيضون",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "فاكهة للغربان",
+   "author": "أحمد زين",
+   "publisher": "",
+   "country": "اليمن",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "حفرة إلى السماء",
+   "author": "عبدالله آل عياف",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Dar al-Rashm"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "حياة الفراشات",
+   "author": "يوسف فاضل",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2021,
+   "stage": "longlist",
+   "title": "طير الليل",
+   "author": "عمارة لخوص",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://ar.arabicfiction.org/prize-years/ipaf-2021",
+   "publisher_en": "Manshurat al-Hibr"
+  },
+  {
+   "year": 2020,
+   "stage": "winner",
+   "title": "الديوان الإسبرطي",
+   "author": "عبد الوهاب عيساوي",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://www.aljazeera.net/culture/2020/4/14/الديوان-الإسبرطي-تفوز-بالجائزة",
+   "publisher_en": "Dar Min"
+  },
+  {
+   "year": 2020,
+   "stage": "shortlist",
+   "title": "حطب سراييفو",
+   "author": "سعيد خطيبي",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://gate.ahram.org.eg/News/2367508.aspx",
+   "publisher_en": "Al-Ikhtilef"
+  },
+  {
+   "year": 2020,
+   "stage": "shortlist",
+   "title": "ملك الهند",
+   "author": "جبور الدويهي",
+   "publisher": "دار الساقي",
+   "country": "لبنان",
+   "source": "https://www.ajnet.me/culture/2020/2/4/قصص-العرب-الحزينة-في-القائمة-القصيرة",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2020,
+   "stage": "shortlist",
+   "title": "الحي الروسي",
+   "author": "خليل الرز",
+   "publisher": "منشورات ضفاف",
+   "country": "سوريا",
+   "source": "https://www.enabbaladi.net/349862/?amp=1",
+   "publisher_en": "Difaf Publishing"
+  },
+  {
+   "year": 2020,
+   "stage": "shortlist",
+   "title": "فردقان: اعتقال الشيخ الرئيس",
+   "author": "يوسف زيدان",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://www.ajnet.me/culture/2020/2/4/قصص-العرب-الحزينة-في-القائمة-القصيرة",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2020,
+   "stage": "shortlist",
+   "title": "التانكي",
+   "author": "عالية ممدوح",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://gate.ahram.org.eg/News/2367508.aspx",
+   "publisher_en": "Al-Mutawassit"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "حرب الغزالة",
+   "author": "عائشة إبراهيم",
+   "publisher": "",
+   "country": "ليبيا",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Tripoli Scientific Bookshop"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "رباط المتنبي",
+   "author": "حسن أوريد",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Al-Markez al-Thaqafi al-Arabi"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "ماذا عن السيدة اليهودية راحيل؟",
+   "author": "سليم بركات",
+   "publisher": "المؤسسة العربية للدراسات والنشر",
+   "country": "سوريا",
+   "source": "https://www.enabbaladi.net/349862/?amp=1",
+   "publisher_en": "Arabic Institute for Research and Publishing"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "النوم في حقل الكرز",
+   "author": "أزهر جرجيس",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Dar al-Rafidain"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "لم يصل عليهم أحد",
+   "author": "خالد خليفة",
+   "publisher": "هاشيت أنطوان/ نوفل",
+   "country": "سوريا",
+   "source": "https://www.enabbaladi.net/349862/?amp=1",
+   "publisher_en": "Hachette Antoine/Naufal"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "آخر أيام الباشا",
+   "author": "رشا عدلي",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Arab Scientific Publishers"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "سفربرلك",
+   "author": "مقبول العلوي",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "سلالم ترولار",
+   "author": "سمير قسيمي",
+   "publisher": "منشورات المتوسط",
+   "country": "الجزائر",
+   "source": "https://aawsat.com/node/2093441",
+   "publisher_en": "Editions Barzakh"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "حمام الذهب",
+   "author": "محمد عيسى المؤدب",
+   "publisher": "",
+   "country": "تونس",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Mesaa"
+  },
+  {
+   "year": 2020,
+   "stage": "longlist",
+   "title": "اختلاط المواسم",
+   "author": "بشير مفتي",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://www.youm7.com/story/2019/12/17/شاهد-أغلفة-الروايات-المنافسة-فى-القائمة-الطويلة-بجائزة-البوكر-العربية/4549628",
+   "publisher_en": "Al-Ikhtilef"
+  },
+  {
+   "year": 2019,
+   "stage": "winner",
+   "title": "بريد الليل",
+   "author": "هدى بركات",
+   "publisher": "دار الآداب",
+   "country": "لبنان",
+   "source": "https://www.ajnet.me/culture/2019/2/5/أربع-كاتبات-بالقائمة-القصيرة-للجائزة",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2019,
+   "stage": "shortlist",
+   "title": "شمس بيضاء باردة",
+   "author": "كفى الزعبي",
+   "publisher": "دار الآداب",
+   "country": "الأردن",
+   "source": "https://www.ajnet.me/culture/2019/2/5/أربع-كاتبات-بالقائمة-القصيرة-للجائزة",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2019,
+   "stage": "shortlist",
+   "title": "صيف مع العدو",
+   "author": "شهلا العجيلي",
+   "publisher": "منشورات ضفاف",
+   "country": "سوريا",
+   "source": "https://www.ajnet.me/culture/2019/2/5/أربع-كاتبات-بالقائمة-القصيرة-للجائزة",
+   "publisher_en": "Difaf Publishing"
+  },
+  {
+   "year": 2019,
+   "stage": "shortlist",
+   "title": "الوصايا",
+   "author": "عادل عصمت",
+   "publisher": "الكتب خان",
+   "country": "مصر",
+   "source": "https://www.ajnet.me/culture/2019/2/5/أربع-كاتبات-بالقائمة-القصيرة-للجائزة",
+   "publisher_en": "Kotob Khan"
+  },
+  {
+   "year": 2019,
+   "stage": "shortlist",
+   "title": "النبيذة",
+   "author": "إنعام كجه جي",
+   "publisher": "دار الجديد",
+   "country": "العراق",
+   "source": "https://www.ajnet.me/culture/2019/2/5/أربع-كاتبات-بالقائمة-القصيرة-للجائزة",
+   "publisher_en": "Dar al-Jadid"
+  },
+  {
+   "year": 2019,
+   "stage": "shortlist",
+   "title": "بأي ذنب رحلت؟",
+   "author": "محمد المعزوز",
+   "publisher": "المركز الثقافي للكتاب",
+   "country": "المغرب",
+   "source": "https://www.ajnet.me/culture/2019/2/5/أربع-كاتبات-بالقائمة-القصيرة-للجائزة",
+   "publisher_en": "Cultural Book Centre"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "نساء بلا أثر",
+   "author": "محمد أبي سمرا",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Riyad al-Rayyes"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "مي: ليالي إيزيس كوبيا",
+   "author": "واسيني الأعرج",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "سيدات الحواس الخمس",
+   "author": "جلال برجس",
+   "publisher": "",
+   "country": "الأردن",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Arabic Institute for Research and Publishing"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "رغوة سوداء",
+   "author": "حجي جابر",
+   "publisher": "",
+   "country": "إريتريا",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Dar Tanweer, Lebanon"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "مسرى الغرانيق في مدن العقيق",
+   "author": "أميمة الخميس",
+   "publisher": "",
+   "country": "السعودية",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "غرب المتوسط",
+   "author": "مبارك ربيع",
+   "publisher": "",
+   "country": "المغرب",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Arabic Institute for Research and Publishing"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "أنا وحاييم",
+   "author": "الحبيب السائح",
+   "publisher": "",
+   "country": "الجزائر",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Dar Mim"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "قتلت أمي لأحيا",
+   "author": "مي منسي",
+   "publisher": "",
+   "country": "لبنان",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Riyad al-Rayyes"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "إخوة محمد",
+   "author": "ميسلون هادي",
+   "publisher": "",
+   "country": "العراق",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Dar al-Dhakira"
+  },
+  {
+   "year": 2019,
+   "stage": "longlist",
+   "title": "الزوجة المكسيكية",
+   "author": "إيمان يحيى",
+   "publisher": "",
+   "country": "مصر",
+   "source": "https://www.aljarida.com/articles/1546874114741425000",
+   "publisher_en": "Dar al-Shorouk"
+  },
+  {
+   "year": 2018,
+   "stage": "winner",
+   "title": "حرب الكلب الثانية",
+   "author": "إبراهيم نصر الله",
+   "publisher": "الدار العربية للعلوم (ناشرون)",
+   "country": "فلسطين",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "shortlist",
+   "title": "ساعة بغداد",
+   "author": "شهد الراوي",
+   "publisher": "دار الحكمة - لندن",
+   "country": "العراق",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "shortlist",
+   "title": "زهور تأكلها النار",
+   "author": "أمير تاج السر",
+   "publisher": "دار الساقي",
+   "country": "السودان",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "shortlist",
+   "title": "وارث الشواهد",
+   "author": "وليد الشرفا",
+   "publisher": "دار الأهلية",
+   "country": "فلسطين",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "shortlist",
+   "title": "الحالة الحرجة للمدعو ك",
+   "author": "عزيز محمد",
+   "publisher": "دار التنوير - لبنان",
+   "country": "السعودية",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "shortlist",
+   "title": "الخائفون",
+   "author": "ديمة ونّوس",
+   "publisher": "دار الآداب",
+   "country": "سوريا",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "الحاجّة كريستينا",
+   "author": "عاطف أبو سيف",
+   "publisher": "دار الأهلية",
+   "country": "فلسطين",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "آخر الأراضي",
+   "author": "أنطوان الدويهي",
+   "publisher": "الدار العربية للعلوم (ناشرون)",
+   "country": "لبنان",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "النجدي",
+   "author": "طالب الرفاعي",
+   "publisher": "ذات السلاسل",
+   "country": "الكويت",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "الساق فوق الساق - في ثبوت رؤية هلال العشاق",
+   "author": "أمين الزاوي",
+   "publisher": "منشورات الاختلاف",
+   "country": "الجزائر",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "حصن التراب",
+   "author": "أحمد عبد اللطيف",
+   "publisher": "دار العين",
+   "country": "مصر",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "شغف",
+   "author": "رشا عدلي",
+   "publisher": "الدار العربية للعلوم (ناشرون)",
+   "country": "مصر",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "بيت حدد",
+   "author": "فادي عزام",
+   "publisher": "دار الآداب",
+   "country": "سوريا",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "هنا الوردة",
+   "author": "أمجد ناصر",
+   "publisher": "دار الآداب",
+   "country": "الأردن",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "الطاووس الأسود",
+   "author": "حامد الناظر",
+   "publisher": "دار مداد للنشر والتوزيع",
+   "country": "السودان",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2018,
+   "stage": "longlist",
+   "title": "علي قصة رجل مستقيم",
+   "author": "حسين ياسين",
+   "publisher": "دار الرعاة للدراسات والنشر",
+   "country": "فلسطين",
+   "source": "https://aawsat.com/node/1146936",
+   "publisher_en": ""
+  },
+  {
+   "year": 2017,
+   "stage": "winner",
+   "title": "موت صغير",
+   "author": "محمد حسن علوان",
+   "publisher": "دار الساقي",
+   "country": "السعودية",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2017,
+   "stage": "shortlist",
+   "title": "السبيليات",
+   "author": "إسماعيل فهد إسماعيل",
+   "publisher": "نوفا بلس للنشر والتوزيع",
+   "country": "الكويت",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Nova"
+  },
+  {
+   "year": 2017,
+   "stage": "shortlist",
+   "title": "زرايب العبيد",
+   "author": "نجوى بن شتوان",
+   "publisher": "دار الساقي",
+   "country": "ليبيا",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2017,
+   "stage": "shortlist",
+   "title": "أولاد الغيتو - اسمي آدم",
+   "author": "إلياس خوري",
+   "publisher": "دار الآداب",
+   "country": "لبنان",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar al-Adab"
+  },
+  {
+   "year": 2017,
+   "stage": "shortlist",
+   "title": "مقتل بائع الكتب",
+   "author": "سعد محمد رحيم",
+   "publisher": "دار ومكتبة سطور",
+   "country": "العراق",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar wa Maktabat Sutur"
+  },
+  {
+   "year": 2017,
+   "stage": "shortlist",
+   "title": "في غرفة العنكبوت",
+   "author": "محمد عبد النبي",
+   "publisher": "دار العين",
+   "country": "مصر",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "فهرس",
+   "author": "سنان أنطون",
+   "publisher": "منشورات الجمل",
+   "country": "العراق",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Al-Jamal"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "المغاربة",
+   "author": "عبد الكريم جويطي",
+   "publisher": "المركز الثقافي العربي",
+   "country": "المغرب",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Al-Markez al-Thaqafi al-Arabi"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "سنة الراديو",
+   "author": "رينيه الحايك",
+   "publisher": "دار التنوير لبنان",
+   "country": "لبنان",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar Tanweer, Lebanon"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "مذبحة الفلاسفة",
+   "author": "تيسير خلف",
+   "publisher": "المؤسسة العربية للدراسات والنشر",
+   "country": "سوريا",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Arabic Scientific Institute for Research and Publishing"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "باولو",
+   "author": "يوسف رخا",
+   "publisher": "دار التنوير مصر",
+   "country": "مصر",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar Tanweer, Egypt"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "منتجع الساحرات",
+   "author": "أمير تاج السر",
+   "publisher": "دار الساقي",
+   "country": "السودان",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar Al Saqi"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "هوت ماروك",
+   "author": "ياسين عدنان",
+   "publisher": "دار العين",
+   "country": "المغرب",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar al-Ain"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "غرفة واحدة لا تكفي",
+   "author": "سلطان العميمي",
+   "publisher": "منشورات ضفاف",
+   "country": "الإمارات",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Difaf Publishing"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "سفاستيكا",
+   "author": "علي غدير",
+   "publisher": "دار ومكتبة سطور",
+   "country": "العراق",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar wa Maktabat Sutur"
+  },
+  {
+   "year": 2017,
+   "stage": "longlist",
+   "title": "أيام التراب",
+   "author": "زهير الهيتي",
+   "publisher": "دار التنوير تونس",
+   "country": "العراق",
+   "source": "https://gate.ahram.org.eg/News/1381479.aspx",
+   "publisher_en": "Dar Tanweer, Tunis"
+  }
+ ],
+ "missing": []
+}

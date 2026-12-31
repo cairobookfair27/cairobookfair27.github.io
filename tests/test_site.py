@@ -41,7 +41,7 @@ try:
         pg.on("request", lambda r: reqs.append(r.url))
 
         # كل الصفحات الأساسية بتفتح من غير أخطاء
-        for h in ["halls", "hall-1", "hall-3-A1", "hall-6", "tour", "info", "list", "tag-kids", "pub-5", "prices", "mybooks"]:
+        for h in ["halls", "hall-1", "hall-3-A1", "hall-6", "tour", "info", "list", "tag-kids", "pub-5", "prices", "mybooks", "awards"]:
             pg.evaluate("h=>location.hash=h", h); pg.wait_for_timeout(350)
             check(pg.evaluate("document.querySelector('.view.on')!==null"), f"صفحة #{h} بتتعرض")
         check(pg.locator("#msvg").count() >= 0, "الخريطة")
