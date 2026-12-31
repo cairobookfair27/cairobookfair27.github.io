@@ -1283,5 +1283,15 @@
       "دار الآثار للنشر والتوزيع"
     ],
     "shop": true
+  },
+  {
+    "id": "farouk-haditha",
+    "name": "الفاروق الحديثة للطباعة والنشر",
+    "base": "https://www.dar-alfarouk.com",
+    "publishers": [
+      "دار الفاروق - المنصورة"
+    ],
+    "shop": true,
+    "currency": "EGP"
   }
 ]
