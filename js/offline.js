@@ -10,7 +10,7 @@
     const el=$('offcard');if(!el)return;
     const s=get();
     el.innerHTML=`<div class="datainfo" style="margin-top:10px"><b>📥 الأسعار من غير نت</b>
-      <p class="sm" style="margin:6px 0">النت جوه المعرض ممكن يبقى ضعيف. حمّل الأسعار مرة وإنت على واي فاي، وتفضل شغالة بعد كده من غير نت.</p>
+      <p class="sm" style="margin:6px 0">النت جوه المعرض ممكن يبقى ضعيف. حمّل الأسعار مرة واحدة، وتفضل شغالة بعد كده من غير نت.</p>
       ${s?`<p class="sm" style="margin:6px 0">✅ محمّلة على جهازك: ${ar(s.n)} متجر (${ar(s.mb)} ميجا)، آخر تحميل ${esc(when(s.t))}. الأسعار حسب الموقع الرسمي وقت التحميل، وممكن تختلف.</p>`:''}
       ${extra?`<p class="sm" role="status" aria-live="polite" style="margin:6px 0;font-weight:700">${extra}</p>`:''}
       <button class="btn ok" id="offgo" style="width:100%"${busy?' disabled':''}>${busy?'بيحمّل…':s?'🔄 حدّث الأسعار المحمّلة':'📥 حمّل الأسعار للاستخدام من غير نت'}</button></div>`;
