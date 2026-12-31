@@ -50,3 +50,19 @@
   - صفحات اتقرت ومالقيناش سعر: shorouk (5504 رابط)، alrabie، norelelm؛ seraj الـsitemap بايظ.
   - austinmacauley وkotopia: اتسحبوا بس اتشالوا لأن السعر كله نفس الرقم (فلتر الأسعار الغلط شغال).
 - **اللي صلّحته (commit c73004b):** الشروق نزلت لـ0 جديد في التشغيلة دي بعد commit 0d8a3e7 اللي بيشيل الكتاب لو «غير متوفر» في أول 150 نص بعد العنوان — وده بيلقط كتب مقترحة أو فروع تحت الصفحة. خليت الفحص يبص من العنوان لحد السعر و12 نص بعده بس. اتجرب على صفحة وهمية: «غير متوفر» بعيد → الكتاب يتاخد، جنب السعر → يتشال. هيبان أثره في تشغيلة الساعة الجاية (ممكن تفيد الربيع ونور العلم كمان).
+
+## 2026-12-31 ‏05:55 بتوقيت القاهرة
+- **آخر تشغيل خلص:** 52891978971 (بدأ 03:11 UTC، نجح في 30 دقيقة). فيه تشغيل جديد شغال (52895772038) بدأ قبل إصلاحي.
+- **إجمالي الكتب:** 78422 (كانت 78399 في الـcommit اللي قبله). الـJSON سليم وفيه `books` و`rates`، واختبار البيانات عدّى.
+- **المتاجر اللي فيها كتب:** albalsam 14870، eabcbooks 8600، new 7909، abcacademic 7401، diamondpub 4439، almasriah 4016، daralfarouk 3174، diwan 2122، angloegyptian 2101، alkarmabooks 1932، nilepublishing 1927، rewayatmasreya 1271، caus 1194، alarabipublishing 1125، kalimatgroup 956، austinmacauley 800 (رجعت بأسعار سليمة)، shorouk 720 (قديمة محفوظة)، darrawafed 717، adabbook 709، hbkupress 689، ebdaa 668، goodword 664، easyt 656، elainpublishinghouse 601، darelrawy 535، faslapub 490، noonpublishing 453، kotopia 447 (اشتغلت بعد ظبط `/s/kotopia/product/`)، baytelhekma 442، afaq 439، altadwen 375، alrewaq 372، rushd 370، qindeel 366، tashkeel 346، iiph 345، elrasm 339، ketapstore 336، dreambook 330، tabsier 321، kayanpublishing 315، kotobkhan 301، thebookhome 262، alfurqan 251، elmasrypublishing 247، deerbooks 246، takweenkw 243، alkanzy 192، darak 149، madaratrp 113، ibiidipublishing 91، nahdetmisr 81، daralkaf 72، daralsaqi 64، mahrousaeg 46، albayanph 36، darmasar 35، aspbooks 32، sufaraalhedaya 18، darelahram 16، shorok 12، alamalkotob 12، daralhadarah 11، daralwalid 7، infinityknowledge 2، wahetalkotob 1.
+- **لسه صفر والسبب:** زي التحديث اللي فات بالظبط:
+  - robots.txt: darmolhimon، sonocairo، daralsalam، aucpress، sefsafa.
+  - 403: yasminpub، daralkhan، bibliomania، dardawen، darathar، alminhaj، ataat.
+  - مش بيرد/DNS/5xx: dar-layan، darkhotot، darannor، daralhilal، daralmada (503)، almasryalloloum (410/500).
+  - TLS بايظة: battana، يتخيلون.
+  - 404 / مفيش صفحات كتب: arab-pa، samapub، elrayyesbooks، daraladab، almutawassit، adambookshop، daralrafidain، jarir، aseer (محمي ومش بنسحب منه).
+  - seraj: الـsitemap بايظ (اتقرا 0).
+  - shorouk (5504 رابط)، alrabie (312)، norelelm: الصفحات بتتقري بس أول 30 صفحة مفيهاش سعر حتى بعد إصلاح c73004b. مفيش عينات HTML في السجل ومقدرش أفتح المواقع من هنا، فسايبهم.
+- **اللي صلّحته (commit 69bc4dd):**
+  - الأنجلو: كل كتاب كان متسجل 4 مرات (`/ar` و`/en`، وكل واحدة بالدولار ومرة `?currency=egp` بالجنيه)، وكمان صفحات قوايم زي «وصلنا حديثاً» كانت داخلة ككتب. خيار جديد في `stores.json` اسمه `url_param`: بيخلّي رابط كل كتاب نسخة واحدة بالباراميتر ده، وبيشيل النسخ القديمة اللي من غيره. الأنجلو بقت `/ar/book/` بس و`currency=egp`. اتجرب على متجر وهمي محليًا (اتشال `/en` والدولار وصفحة القايمة، وفضل الجنيه). متوقع عدد الأنجلو ينزل من 2101 لحوالي 500 في التشغيلة الجاية، وده مقصود (تكرار مش نقص).
+  - أوستن ماكولي: 798 كتاب كانوا متسجلين بالريال القطري مع إن المتجر إماراتي، فخليت العملة ثابتة AED (`force_currency`). هيتصلحوا لما المتجر يخلص راحته.
