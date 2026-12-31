@@ -1,13 +1,37 @@
 {
- "books_generated": "2026-12-30T21:06:09+0000",
- "total": 43068,
+ "books_generated": "2026-12-31T00:24:28+0000",
+ "total": 74475,
  "priceless": 1163,
  "stores": {
+  "abcacademic": {
+   "count": 7401,
+   "last_seen": "2026-12-30",
+   "name": "المكتبة الأكاديمية",
+   "peak": 7401
+  },
+  "adabbook": {
+   "count": 709,
+   "last_seen": "2026-12-30",
+   "name": "مركز الأدب العربي للنشر والتوزيع",
+   "peak": 709
+  },
   "adambookshop": {
    "count": 0,
    "last_seen": "",
    "name": "مكتبة آدم Adam Bookshop",
    "peak": 0
+  },
+  "afaq": {
+   "count": 439,
+   "last_seen": "2026-12-30",
+   "name": "آفاق للنشر والتوزيع",
+   "peak": 439
+  },
+  "alamalkotob": {
+   "count": 12,
+   "last_seen": "2026-12-30",
+   "name": "عالم الكتب",
+   "peak": 12
   },
   "alarabipublishing": {
    "count": 0,
@@ -21,6 +45,12 @@
    "name": "شركة دار البلسم للنشر والتوزيع",
    "peak": 14870
   },
+  "albayanph": {
+   "count": 36,
+   "last_seen": "2026-12-30",
+   "name": "دار البيان العربي",
+   "peak": 36
+  },
   "alfurqan": {
    "count": 251,
    "last_seen": "2026-12-30",
@@ -28,10 +58,10 @@
    "peak": 251
   },
   "alkanzy": {
-   "count": 0,
-   "last_seen": "",
+   "count": 192,
+   "last_seen": "2026-12-30",
    "name": "دار الكنزي للنشر والتوزيع",
-   "peak": 0
+   "peak": 192
   },
   "alkarmabooks": {
    "count": 1668,
@@ -45,6 +75,12 @@
    "name": "الدار المصرية اللبنانية",
    "peak": 4016
   },
+  "almasryalloloum": {
+   "count": 0,
+   "last_seen": "",
+   "name": "الدار المصرية للعلوم",
+   "peak": 0
+  },
   "alminhaj": {
    "count": 0,
    "last_seen": "",
@@ -56,6 +92,24 @@
    "last_seen": "",
    "name": "منشورات المتوسط (ميلانو)",
    "peak": 0
+  },
+  "alrabie": {
+   "count": 0,
+   "last_seen": "",
+   "name": "منشورات الربيع",
+   "peak": 0
+  },
+  "alrewaq": {
+   "count": 372,
+   "last_seen": "2026-12-30",
+   "name": "الرواق للنشر والتوزيع",
+   "peak": 372
+  },
+  "altadwen": {
+   "count": 375,
+   "last_seen": "2026-12-30",
+   "name": "دار التدوين العربي للنشر والتوزيع",
+   "peak": 375
   },
   "angloegyptian": {
    "count": 1450,
@@ -81,6 +135,12 @@
    "name": "الدار العربية للعلوم ناشرون (بيروت)",
    "peak": 18
   },
+  "ataat": {
+   "count": 0,
+   "last_seen": "",
+   "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
+   "peak": 0
+  },
   "aucpress": {
    "count": 0,
    "last_seen": "",
@@ -99,6 +159,12 @@
    "name": "بتانة للطباعة والنشر",
    "peak": 0
   },
+  "baytelhekma": {
+   "count": 442,
+   "last_seen": "2026-12-30",
+   "name": "مجموعة بيت الحكمة للصناعات الثقافية",
+   "peak": 442
+  },
   "bibliomaniapublishin": {
    "count": 0,
    "last_seen": "",
@@ -111,11 +177,29 @@
    "name": "مركز دراسات الوحدة العربية (بيروت)",
    "peak": 1194
   },
+  "darak": {
+   "count": 149,
+   "last_seen": "2026-12-30",
+   "name": "دارك للنشر والتوزيع",
+   "peak": 149
+  },
   "daraladab": {
    "count": 0,
    "last_seen": "",
    "name": "دار الآداب للطباعة والنشر والتوزيع (بيروت)",
    "peak": 0
+  },
+  "daralfarouk": {
+   "count": 3174,
+   "last_seen": "2026-12-30",
+   "name": "دار الفاروق للاستثمارات الثقافية",
+   "peak": 3174
+  },
+  "daralhadarah": {
+   "count": 11,
+   "last_seen": "2026-12-30",
+   "name": "دار الحضارة للنشر والتوزيع (السعودية)",
+   "peak": 11
   },
   "daralhilal": {
    "count": 0,
@@ -159,6 +243,12 @@
    "name": "دار الساقي (بيروت)",
    "peak": 41
   },
+  "daralwalid": {
+   "count": 7,
+   "last_seen": "2026-12-30",
+   "name": "دار الوليد للنشر والتوزيع",
+   "peak": 7
+  },
   "darannor": {
    "count": 0,
    "last_seen": "",
@@ -177,6 +267,18 @@
    "name": "دار دوّن للنشر والتوزيع",
    "peak": 0
   },
+  "darelahram": {
+   "count": 16,
+   "last_seen": "2026-12-31",
+   "name": "دار الأهرامات للإصدارات القانونية",
+   "peak": 16
+  },
+  "darelrawy": {
+   "count": 535,
+   "last_seen": "2026-12-30",
+   "name": "دار الراوي للنشر والتوزيع",
+   "peak": 535
+  },
   "darkhotot": {
    "count": 0,
    "last_seen": "",
@@ -188,6 +290,12 @@
    "last_seen": "",
    "name": "ليان للنشر والتوزيع",
    "peak": 0
+  },
+  "darmasar": {
+   "count": 35,
+   "last_seen": "2026-12-30",
+   "name": "دار مسار للنشر والتوزيع (الكويت)",
+   "peak": 35
   },
   "darmolhimon": {
    "count": 0,
@@ -201,11 +309,29 @@
    "name": "دار الروافد الثقافية (بيروت)",
    "peak": 708
   },
+  "deerbooks": {
+   "count": 246,
+   "last_seen": "2026-12-30",
+   "name": "ديير للطباعة والنشر والتوزيع",
+   "peak": 246
+  },
+  "diamondpub": {
+   "count": 4439,
+   "last_seen": "2026-12-30",
+   "name": "دايموند للنشر والتوزيع",
+   "peak": 4439
+  },
   "diwan": {
    "count": 2122,
    "last_seen": "2026-12-30",
    "name": "ديوان",
    "peak": 2122
+  },
+  "dreambook": {
+   "count": 330,
+   "last_seen": "2026-12-30",
+   "name": "دريم بوك للنشر والتوزيع (الكويت)",
+   "peak": 330
   },
   "eabcbooks": {
    "count": 8597,
@@ -213,11 +339,17 @@
    "name": "المركز المصري الأمريكي للكتاب",
    "peak": 8597
   },
+  "easyt": {
+   "count": 656,
+   "last_seen": "2026-12-30",
+   "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
+   "peak": 656
+  },
   "ebdaa": {
-   "count": 0,
-   "last_seen": "",
+   "count": 668,
+   "last_seen": "2026-12-30",
    "name": "مؤسسة إبداع للترجمة والنشر",
-   "peak": 0
+   "peak": 668
   },
   "elainpublishinghouse": {
    "count": 601,
@@ -231,11 +363,23 @@
    "name": "دار المصري للنشر والتوزيع",
    "peak": 246
   },
+  "elrasm": {
+   "count": 339,
+   "last_seen": "2026-12-30",
+   "name": "دار الرسم بالكلمات",
+   "peak": 339
+  },
   "elrayyesbooks": {
    "count": 0,
    "last_seen": "",
    "name": "شركة رياض الريس للكتب والنشر (بيروت)",
    "peak": 0
+  },
+  "faslapub": {
+   "count": 490,
+   "last_seen": "2026-12-30",
+   "name": "دار فاصلة للنشر والتوزيع",
+   "peak": 490
   },
   "goodword": {
    "count": 662,
@@ -250,16 +394,22 @@
    "peak": 689
   },
   "ibiidipublishing": {
-   "count": 0,
-   "last_seen": "",
+   "count": 91,
+   "last_seen": "2026-12-30",
    "name": "منشورات إبييدي",
-   "peak": 0
+   "peak": 91
   },
   "iiph": {
    "count": 345,
    "last_seen": "2026-12-30",
    "name": "الدار العالمية للكتاب الإسلامي (السعودية)",
    "peak": 345
+  },
+  "infinityknowledge": {
+   "count": 2,
+   "last_seen": "2026-12-30",
+   "name": "المعرفة اللا محدودة للنشر والتوزيع",
+   "peak": 2
   },
   "jarir": {
    "count": 0,
@@ -316,10 +466,10 @@
    "peak": 81
   },
   "new": {
-   "count": 0,
-   "last_seen": "",
+   "count": 7909,
+   "last_seen": "2026-12-30",
    "name": "مكتبة البحر الأحمر",
-   "peak": 0
+   "peak": 7909
   },
   "nilepublishing": {
    "count": 1604,
@@ -333,11 +483,41 @@
    "name": "ن للنشر والتوزيع",
    "peak": 453
   },
+  "norelelm": {
+   "count": 0,
+   "last_seen": "",
+   "name": "مكتبة نور العلم",
+   "peak": 0
+  },
   "qindeel": {
    "count": 349,
    "last_seen": "2026-12-30",
    "name": "قنديل للطباعة والنشر (الإمارات)",
    "peak": 349
+  },
+  "rewayatmasreya": {
+   "count": 1271,
+   "last_seen": "2026-12-30",
+   "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
+   "peak": 1271
+  },
+  "rushd": {
+   "count": 370,
+   "last_seen": "2026-12-30",
+   "name": "مكتبة الرشد - ناشرون",
+   "peak": 370
+  },
+  "samapub": {
+   "count": 0,
+   "last_seen": "",
+   "name": "سما للنشر والتوزيع",
+   "peak": 0
+  },
+  "sefsafa": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار صفصافة للنشر والتوزيع",
+   "peak": 0
   },
   "seraj": {
    "count": 0,
@@ -352,10 +532,10 @@
    "peak": 12
   },
   "shorouk": {
-   "count": 619,
+   "count": 701,
    "last_seen": "2026-12-30",
    "name": "مكتبات الشروق",
-   "peak": 619
+   "peak": 701
   },
   "sonocairo": {
    "count": 0,
@@ -381,13 +561,37 @@
    "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
    "peak": 239
   },
+  "tashkeel": {
+   "count": 346,
+   "last_seen": "2026-12-30",
+   "name": "تشكيل للنشر والتوزيع",
+   "peak": 346
+  },
+  "thebookhome": {
+   "count": 262,
+   "last_seen": "2026-12-31",
+   "name": "بيت الكتب للنشر والتوزيع",
+   "peak": 262
+  },
+  "wahetalkotob": {
+   "count": 1,
+   "last_seen": "2026-12-30",
+   "name": "واحة الكتب للنشر والتوزيع",
+   "peak": 1
+  },
   "xnpgbi0eijic": {
    "count": 0,
    "last_seen": "",
    "name": "شركة يتخيلون المحدودة للنشر (السعودية)",
    "peak": 0
+  },
+  "yasminpub": {
+   "count": 0,
+   "last_seen": "",
+   "name": "بيت الياسمين للنشر والتوزيع",
+   "peak": 0
   }
  },
  "problems": [],
- "generated": "2026-12-30T21:13:39Z"
+ "generated": "2026-12-31T00:50:03Z"
 }
