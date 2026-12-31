@@ -486,6 +486,7 @@ def popular(st, http, kind):
 
 
 SAMPLES = {}
+KNOWN = set()   # المتاجر اللي ليها كتب محفوظة من تشغيلات قبل كده
 def page_hint(u, html):
     """وصف قصير لصفحة مالقيناش فيها سعر (في السجل بس، من غير مانحفظ الصفحة نفسها)."""
     soup = BeautifulSoup(html, "html.parser")
@@ -507,7 +508,8 @@ def by_pages(st, http, mx, urls):
     urls = urls[k:] + urls[:k]; done = 0                          # نبدأ من مكان ما وقفنا المرة اللي فاتت
     for i, u in enumerate(urls, 1):
         done = i - 1
-        if i == 31 and not out: log("   أول 30 صفحة مفيهاش أسعار، وقفنا"); break
+        lim = 200 if st["id"] in KNOWN else 30                   # متجر طلّع كتب قبل كده (زي مكتبات الشروق): ممكن يبقى فيه 30 كتاب ورا بعض مش متوفرين
+        if i == lim + 1 and not out: log(f"   أول {lim} صفحة مفيهاش أسعار، وقفنا"); break
         if time.time() - getattr(http, 't0', time.time()) > BUDGET:
             log("   وقت المتجر خلص، كمّلنا للي بعده"); break
         r = http.get(u)
@@ -625,6 +627,7 @@ def main():
         try:
             for x in json.load(open(a.out, encoding="utf-8")).get("books", []): prev.setdefault(x["s"], []).append(x)
         except Exception: pass
+    KNOWN.update(k for k, v in prev.items() if v)
     got, report = {}, {}
     def save():
         uniq = {}
