@@ -557,7 +557,7 @@
 {"id": 556, "name": "مكتبة أولاد الشيخ للتراث", "hall": 4, "stand": "N10", "area": 27, "country": "", "tags": ["rel"], "links": {"fb": "https://www.facebook.com/AwladElsheikhBookshop"}},
 {"id": 557, "name": "الشركة القومية للتوزيع", "hall": 4, "stand": "N11", "area": 36, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/elkawmiah"}},
 {"id": 558, "name": "مؤسسة دار التحرير للطباعة والنشر (جريدة الجمهورية)", "hall": 4, "stand": "N12", "area": 54, "country": "", "tags": ["gen", "gov"], "links": {"fb": "https://www.facebook.com/DarAltahrirofficial"}},
-{"id": 559, "name": "دار روائع الكتب للنشر والتوزيع", "hall": 4, "stand": "N13", "area": 36, "country": "", "tags": ["gen"], "links": {"web": "https://rwaeaelkotb.com"}},
+{"id": 559, "name": "دار روائع الكتب للنشر والتوزيع", "hall": 4, "stand": "N13", "area": 36, "country": "", "tags": ["gen"], "links": {"web": "https://rwaeaelkotb.com", "fb": "https://www.facebook.com/rwaeaelkotb/"}},
 {"id": 560, "name": "وعي الدولية", "hall": 4, "stand": "N14", "area": 18, "country": "", "tags": ["gen"]},
 {"id": 561, "name": "دار السندس للتراث الإسلامي", "hall": 4, "stand": "N15", "area": 9, "country": "", "tags": ["rel"]},
 {"id": 562, "name": "مركز إحياء للبحوث والدراسات العربية", "hall": 4, "stand": "N16", "area": 18, "country": "", "tags": ["thought"], "links": {"fb": "https://www.facebook.com/I.C.F.R.S"}},
