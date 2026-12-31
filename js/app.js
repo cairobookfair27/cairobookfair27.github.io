@@ -694,7 +694,8 @@ function searchBooks(q){
     `<div class="qlinks">${links}</div>`;
 }
 $('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').value)});
-['psort','pmax','poffer'].forEach(id=>$(id).addEventListener(id==='pmax'?'input':'change',markStale));
+['pmax'].forEach(id=>$(id).addEventListener('input',markStale));
+['psort','poffer'].forEach(id=>$(id).addEventListener('change',()=>{if(shown){$('pstale').hidden=true;browseN=30;renderBrowse()}else markStale()}));   // تغيير الترتيب أو «عليه خصم» بيحدّث النتايج فوراً
 $('preset').onclick=()=>{                          // زرار «ابدأ من جديد»: يمسح البحث وكل الفلاتر ويرجّع الصفحة زي أول مرة
   $('pq').value='';$('pres').innerHTML='';$('pstq').value='';
   $('pmax').value='';$('poffer').checked=false;$('psort').value='pop';
