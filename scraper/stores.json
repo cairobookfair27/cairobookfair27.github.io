@@ -790,9 +790,12 @@
     "name": "الدار المصرية للعلوم",
     "base": "https://www.almasryalloloum.com",
     "start": [
-      "https://www.almasryalloloum.com/products/Red-book",
-      "https://www.almasryalloloum.com/products"
+      "https://www.almasryalloloum.com/collections/Psychology-books-Books-on-psychology-Psychology-self-help-Best-psychology-books",
+      "https://www.almasryalloloum.com/collections/all",
+      "https://www.almasryalloloum.com/collections",
+      "https://www.almasryalloloum.com/products/Red-book"
     ],
+    "follow_rx": "/collections/[^/?#]+/?(?:\\?page=\\d+)?$",
     "link_rx": "^/products/[^/]+/?$",
     "publishers": [
       "الدار المصرية للعلوم"
