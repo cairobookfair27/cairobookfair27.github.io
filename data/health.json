@@ -1,6 +1,6 @@
 {
- "books_generated": "2026-12-31T12:56:00+0000",
- "total": 92769,
+ "books_generated": "2026-12-31T16:15:42+0000",
+ "total": 94797,
  "priceless": 1163,
  "stores": {
   "abcacademic": {
@@ -88,10 +88,10 @@
    "peak": 192
   },
   "alkarmabooks": {
-   "count": 1932,
+   "count": 2086,
    "last_seen": "2026-12-31",
    "name": "الكرمة للنشر والتوزيع",
-   "peak": 1932
+   "peak": 2086
   },
   "almarefa-eg": {
    "count": 462,
@@ -100,10 +100,10 @@
    "peak": 462
   },
   "almasriah": {
-   "count": 4016,
+   "count": 4017,
    "last_seen": "2026-12-31",
    "name": "الدار المصرية اللبنانية",
-   "peak": 4016
+   "peak": 4017
   },
   "almasryalloloum": {
    "count": 1,
@@ -148,7 +148,7 @@
    "peak": 375
   },
   "angloegyptian": {
-   "count": 768,
+   "count": 1308,
    "last_seen": "2026-12-31",
    "name": "مكتبة الأنجلو المصرية",
    "peak": 1450
@@ -166,10 +166,10 @@
    "peak": 0
   },
   "asala": {
-   "count": 703,
+   "count": 1068,
    "last_seen": "2026-12-31",
    "name": "دار أصالة (بيروت)",
-   "peak": 703
+   "peak": 1068
   },
   "aseer": {
    "count": 0,
@@ -220,10 +220,10 @@
    "peak": 655
   },
   "caus": {
-   "count": 1194,
+   "count": 1195,
    "last_seen": "2026-12-31",
    "name": "مركز دراسات الوحدة العربية (بيروت)",
-   "peak": 1194
+   "peak": 1195
   },
   "darak": {
    "count": 149,
@@ -514,10 +514,10 @@
    "peak": 33
   },
   "goodword": {
-   "count": 662,
+   "count": 664,
    "last_seen": "2026-12-31",
    "name": "Goodword Books",
-   "peak": 662
+   "peak": 664
   },
   "hasimiya": {
    "count": 5,
@@ -658,10 +658,10 @@
    "peak": 7909
   },
   "nilepublishing": {
-   "count": 2513,
+   "count": 2926,
    "last_seen": "2026-12-31",
    "name": "شركة النيل للنشر",
-   "peak": 2513
+   "peak": 2926
   },
   "noonpublishing": {
    "count": 453,
@@ -749,7 +749,7 @@
   },
   "sufaraalhedaya": {
    "count": 13,
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "name": "جمعية سفراء الهداية",
    "peak": 13
   },
@@ -766,10 +766,10 @@
    "peak": 321
   },
   "takweenkw": {
-   "count": 243,
+   "count": 272,
    "last_seen": "2026-12-31",
    "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
-   "peak": 243
+   "peak": 272
   },
   "tashkeel": {
    "count": 346,
@@ -778,10 +778,10 @@
    "peak": 346
   },
   "thebookhome": {
-   "count": 262,
+   "count": 785,
    "last_seen": "2026-12-31",
    "name": "بيت الكتب للنشر والتوزيع",
-   "peak": 262
+   "peak": 785
   },
   "wahetalkotob": {
    "count": 268,
@@ -809,5 +809,5 @@
   }
  },
  "problems": [],
- "generated": "2026-12-31T13:29:54Z"
+ "generated": "2026-12-31T16:41:21Z"
 }
