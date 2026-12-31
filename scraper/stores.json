@@ -918,5 +918,70 @@
     "product_rx": "/ar/books/details/",
     "follow_rx": "[?&]per_page=\\d+",
     "currency": "USD"
+  },
+  {
+    "id": "fikr",
+    "name": "دار الفكر (سوريا)",
+    "base": "https://fikr.com",
+    "publishers": [
+      "دار الفكر للطباعة والتوزيع والنشر (سوريا)"
+    ],
+    "shop": true,
+    "currency": "USD"
+  },
+  {
+    "id": "academiaint",
+    "name": "أكاديميا إنترناشيونال (بيروت)",
+    "base": "https://academiaint.com",
+    "publishers": [
+      "شركة أكاديميا إنترناشيونال (بيروت)"
+    ],
+    "shop": true
+  },
+  {
+    "id": "arabgroup",
+    "name": "المجموعة العربية للتدريب والنشر",
+    "base": "https://arabgroup.net.eg",
+    "publishers": [
+      "المجموعة العربية للتدريب والنشر"
+    ],
+    "shop": true,
+    "start": [
+      "https://arabgroup.net.eg/fronts/books-feature",
+      "https://arabgroup.net.eg/fronts/books-latest",
+      "https://arabgroup.net.eg/fronts/book-offers",
+      "https://arabgroup.net.eg/fronts/books/65",
+      "https://arabgroup.net.eg/fronts/books/66",
+      "https://arabgroup.net.eg/fronts/books/71",
+      "https://arabgroup.net.eg/fronts/books/72",
+      "https://arabgroup.net.eg/fronts/books/75",
+      "https://arabgroup.net.eg/fronts/books/78",
+      "https://arabgroup.net.eg/fronts/books/79",
+      "https://arabgroup.net.eg/fronts/books/82",
+      "https://arabgroup.net.eg/fronts/books/85",
+      "https://arabgroup.net.eg/fronts/books/86",
+      "https://arabgroup.net.eg/fronts/books/87",
+      "https://arabgroup.net.eg/fronts/books/89",
+      "https://arabgroup.net.eg/fronts/books/95",
+      "https://arabgroup.net.eg/fronts/books/96",
+      "https://arabgroup.net.eg/fronts/books/102",
+      "https://arabgroup.net.eg/fronts/books/103",
+      "https://arabgroup.net.eg/fronts/books/104",
+      "https://arabgroup.net.eg/fronts/books/105",
+      "https://arabgroup.net.eg/fronts/books/106",
+      "https://arabgroup.net.eg/fronts/books/107",
+      "https://arabgroup.net.eg/fronts/books/108",
+      "https://arabgroup.net.eg/fronts/books/109",
+      "https://arabgroup.net.eg/fronts/books/110",
+      "https://arabgroup.net.eg/fronts/books/111",
+      "https://arabgroup.net.eg/fronts/books/112",
+      "https://arabgroup.net.eg/fronts/books/113",
+      "https://arabgroup.net.eg/fronts/books/114",
+      "https://arabgroup.net.eg/fronts/books/115",
+      "https://arabgroup.net.eg/fronts/books/116"
+    ],
+    "product_rx": "/fronts/book/\\d+",
+    "currency": "EGP",
+    "cards_only": true
   }
 ]

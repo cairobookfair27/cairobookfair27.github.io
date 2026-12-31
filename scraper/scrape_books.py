@@ -536,6 +536,8 @@ def scrape(st, mx):
         lu, found = listing_urls(st, http, mx)
         if len(found) >= 5:
             log(f"   تم من صفحات القوايم: {len(found)} كتاب"); return found
+        if st.get("cards_only"):                                  # صفحة الكتاب فيها أسعار كتب تانية قبل سعره (زي المجموعة العربية): القوايم بس
+            log(f"   تم من صفحات القوايم: {len(found)} كتاب" if found else "   لم أستطع قراءة هذا المتجر (السبب: القوايم مفيهاش أسعار، وصفحات الكتب مقفولة بـcards_only)"); return found
         urls = urls or lu
     if st.get("url_param"):                                       # نسخة واحدة من كل كتاب بعملة ثابتة (زي ?currency=egp)
         urls = list(dict.fromkeys(u.split("?")[0] + "?" + st["url_param"] for u in urls))
