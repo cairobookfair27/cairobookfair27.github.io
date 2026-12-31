@@ -983,5 +983,288 @@
     "product_rx": "/fronts/book/\\d+",
     "currency": "EGP",
     "cards_only": true
+  },
+  {
+    "id": "ibnkatheer",
+    "name": "دار ابن كثير",
+    "base": "https://www.ibn-katheer.com",
+    "publishers": [
+      "دار ابن كثير للطباعة والنشر والتوزيع (بيروت)",
+      "دار ابن كثير للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "maarefpublisher",
+    "name": "دار المعارف (بيروت)",
+    "base": "https://daralmaarefpublisher.com",
+    "publishers": [
+      "شركة دار مكتبة المعارف - ناشرون (بيروت)"
+    ],
+    "shop": true,
+    "start": [
+      "https://daralmaarefpublisher.com/collections/best-sellers"
+    ]
+  },
+  {
+    "id": "daralyamama",
+    "name": "دار اليمامة (سوريا)",
+    "base": "https://www.dar-alymama.com",
+    "publishers": [
+      "دار اليمامة للطباعة والنشر والتوزيع (سوريا)"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.dar-alymama.com/index.php?page=category&category_id=19&lang=ar"
+    ]
+  },
+  {
+    "id": "alshamiya",
+    "name": "الدار الشامية",
+    "base": "https://www.alshamiya.com.tr",
+    "publishers": [
+      "الدار الشامية للنشر والتوزيع (سوريا)"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.alshamiya.com.tr/ar/category/altfsyr-o-aalom-alkran-alkrym"
+    ]
+  },
+  {
+    "id": "zadbooks",
+    "name": "مجموعة زاد للنشر",
+    "base": "https://zad-books.com",
+    "publishers": [
+      "مجموعة زاد للنشر (السعودية)"
+    ],
+    "shop": true,
+    "start": [
+      "https://zad-books.com/ar"
+    ]
+  },
+  {
+    "id": "dartaybaa",
+    "name": "دار طيبة",
+    "base": "https://dartaybaa.com",
+    "publishers": [
+      "مؤسسة دار طيبة للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true
+  },
+  {
+    "id": "afaqpub",
+    "name": "آفاق المعرفة",
+    "base": "https://afaqpub.com",
+    "publishers": [
+      "شركة آفاق المعرفة للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true
+  },
+  {
+    "id": "gharhira",
+    "name": "دار غار حراء",
+    "base": "https://gharhira.com",
+    "publishers": [
+      "دار غار حراء"
+    ],
+    "shop": true
+  },
+  {
+    "id": "rwaeaelkotb",
+    "name": "دار روائع الكتب",
+    "base": "https://rwaeaelkotb.com",
+    "publishers": [
+      "دار روائع الكتب - ناشرون وموزعون (سوريا)",
+      "دار روائع الكتب للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "qudsbook",
+    "name": "شركة القدس",
+    "base": "https://qudsbook.com",
+    "publishers": [
+      "شركة القدس للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "ahramstore",
+    "name": "مؤسسة الأهرام",
+    "base": "https://store.ahram.org.eg",
+    "publishers": [
+      "مؤسسة الأهرام - وكالة الأهرام للتوزيع",
+      "مؤسسة الأهرام - مركز الأهرام للترجمة"
+    ],
+    "shop": true,
+    "start": [
+      "https://store.ahram.org.eg/ar/InnerBook?bookListId=39"
+    ]
+  },
+  {
+    "id": "darelollaa",
+    "name": "دار العلا",
+    "base": "https://darelollaa.com",
+    "publishers": [
+      "دار العلا للبرمجيات ونشر وتوزيع الكتب"
+    ],
+    "shop": true
+  },
+  {
+    "id": "ibnaljawzi",
+    "name": "دار ابن الجوزي",
+    "base": "https://ibnaljawzi.com",
+    "publishers": [
+      "مكتبة دار ابن الجوزي للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR"
+  },
+  {
+    "id": "alasryaa",
+    "name": "المكتبة العصرية",
+    "base": "https://www.alasryaa.com",
+    "publishers": [
+      "المكتبة العصرية للنشر والتوزيع"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.alasryaa.com/ar"
+    ]
+  },
+  {
+    "id": "daraldeyaa",
+    "name": "دار الضياء (الكويت)",
+    "base": "https://www.daraldeyaa.net",
+    "publishers": [
+      "دار الضياء للنشر والتوزيع (الكويت)"
+    ],
+    "shop": true
+  },
+  {
+    "id": "daratlas",
+    "name": "دار أطلس الخضراء",
+    "base": "https://daratlas.sa",
+    "publishers": [
+      "دار أطلس الخضراء (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR"
+  },
+  {
+    "id": "elzahby",
+    "name": "مكتبة الإمام الذهبي",
+    "base": "https://elzahby.com",
+    "publishers": [
+      "مكتبة الإمام الذهبي (الكويت)"
+    ],
+    "shop": true
+  },
+  {
+    "id": "hasimiya",
+    "name": "المكتبة الهاشمية (تركيا)",
+    "base": "https://www.hasimiyayinevi.com",
+    "publishers": [
+      "المكتبة الهاشمية (تركيا)"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.hasimiyayinevi.com/tr/"
+    ]
+  },
+  {
+    "id": "daralmaaly",
+    "name": "مكتبة المعالي",
+    "base": "https://daralma3aly.com",
+    "publishers": [
+      "مكتبة المعالي للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "imamupress",
+    "name": "جامعة الإمام محمد بن سعود",
+    "base": "https://imampublishing.imamu.edu.sa",
+    "publishers": [
+      "دار النشر بجامعة الإمام محمد بن سعود الإسلامية (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR"
+  },
+  {
+    "id": "almarefa-eg",
+    "name": "دار المعرفة",
+    "base": "https://almarefapublishing-eg.com",
+    "publishers": [
+      "دار المعرفة للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "ithraa",
+    "name": "إثراء المتون",
+    "base": "https://ithraa.sa",
+    "publishers": [
+      "شركة إثراء المتون المحدودة (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR",
+    "start": [
+      "https://ithraa.sa/books"
+    ]
+  },
+  {
+    "id": "ibnragb",
+    "name": "دار ابن رجب",
+    "base": "https://ibnragb.com",
+    "publishers": [
+      "دار ابن رجب للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "daralbayan",
+    "name": "دار البيان",
+    "base": "https://www.daralbayan.com.lb",
+    "publishers": [
+      "دار البيان للنشر والتوزيع"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.daralbayan.com.lb/product-category/book/"
+    ]
+  },
+  {
+    "id": "fluffybear",
+    "name": "شركة فلافي بيير للتوزيع",
+    "base": "https://fluffy-bear.com",
+    "publishers": [
+      "شركة فلافي بيير للتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "shorouk-com",
+    "name": "دار الشروق (الموقع الرسمي)",
+    "base": "https://www.shorouk.com",
+    "publishers": [
+      "دار الشروق للنشر"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.shorouk.com/books/type.aspx?id=b7f3bc76-654b-43ed-bb88-d89fab9f3de3"
+    ]
+  },
+  {
+    "id": "fekra80",
+    "name": "80 فكرة",
+    "base": "https://www.80fekra.com",
+    "publishers": [
+      "80 فكرة"
+    ],
+    "shop": true,
+    "start": [
+      "https://www.80fekra.com/home"
+    ]
   }
 ]
