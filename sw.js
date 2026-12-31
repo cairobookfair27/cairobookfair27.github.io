@@ -1,5 +1,5 @@
 // يخلي الموقع يشتغل من غير نت جوه المعرض: أول فتحة بتحفظ الخرايط والدور على الموبايل
-const C = 'cibf27-v34', P = 'cibf27-prices';   // P: أسعار المتاجر المحمّلة للاستخدام من غير نت (ما بتتمسحش مع تحديث النسخة)
+const C = 'cibf27-v35', P = 'cibf27-prices';   // P: أسعار المتاجر المحمّلة للاستخدام من غير نت (ما بتتمسحش مع تحديث النسخة)
 const CORE = ['./', 'index.html', 'js/app.js', 'js/meetpoint.js', 'js/planner.js', 'js/tools.js', 'js/print.js', 'js/a11y.js', 'js/simple.js', 'js/simple-early.js', 'css/simple.css', 'js/install.js', 'js/onboarding.js', 'js/sw-register.js', 'js/offline.js', 'js/search.js', 'js/feedback.js', 'js/delight.js', 'js/fun.js', 'js/assistant.js', 'js/family.js', 'js/awards.js', 'data/awards.json', 'data/goodreads.json', 'js/budget.js', 'data/events.json', 'data/halls.json', 'data/publishers.json', 'data/books-index.json', 'icon-192.png', 'manifest.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C && k !== P).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

@@ -64,9 +64,9 @@ const CHARS=[
  {k:'boy',n:'ولد صغير',sc:.8,skin:'#e0a676',cl:'#f08c00',lg:'#1c4f8a',hair:'boy',hi:['أنا بحب القصص! 📚','اسألني على أي كتاب','عايز تروح أنهي دار؟']},
  {k:'man',n:'راجل',sc:1,skin:'#d9976a',cl:'#0d7a8c',lg:'#2d3a63',hair:'man',gl:1,hi:['عندك سؤال؟ 📚','أوصّلك لأي دار 🧭','تايه؟ قولي جناحك']},
  {k:'oldman',n:'شيخ كبير',sc:.97,skin:'#c98b5e',cl:'#6b4f3a',lg:'#4a3b2e',hair:'oldman',gl:1,beard:1,hi:['أهلاً وسهلاً 🌿','دوّر معايا على كتابك','اسألني عن أي دار']},
- {k:'girl',n:'بنت صغيرة',sc:.8,skin:'#e8b48a',cl:'#e64980',lg:'#e64980',hair:'girl',dress:1,hi:['تعالى نقرا سوا! 📖','عندك سؤال؟','أوريك القاعات؟']},
- {k:'woman',n:'ست',sc:1,skin:'#d9976a',cl:'#5f3dc4',lg:'#343a40',hair:'hijab',hj:'#9775fa',dress:1,hi:['أهلاً بيك 🌸','اسألني عن سعر أي كتاب','عايز توصل لدار معيّنة؟']},
- {k:'oldwoman',n:'ست كبيرة',sc:.95,skin:'#e0a676',cl:'#862e9c',lg:'#495057',hair:'oldwoman',gl:1,dress:1,hi:['نوّرت المعرض 🌷','قولي عايز تقرا إيه','أساعدك تلاقي كتابك']}
+ {k:'girl',f:1,n:'بنت صغيرة',sc:.8,skin:'#e8b48a',cl:'#e64980',lg:'#e64980',hair:'girl',dress:1,hi:['تعالى نقرا سوا! 📖','عندك سؤال؟','أوريك القاعات؟']},
+ {k:'woman',f:1,n:'ست',sc:1,skin:'#d9976a',cl:'#5f3dc4',lg:'#343a40',hair:'hijab',hj:'#9775fa',dress:1,hi:['أهلاً بيك 🌸','اسألني عن سعر أي كتاب','عايز توصل لدار معيّنة؟']},
+ {k:'oldwoman',f:1,n:'ست كبيرة',sc:.95,skin:'#e0a676',cl:'#862e9c',lg:'#495057',hair:'oldwoman',gl:1,dress:1,hi:['نوّرت المعرض 🌷','قولي عايز تقرا إيه','أساعدك تلاقي كتابك']}
 ];
 function hairBack(c){
   if(c.hair==='girl')return `<circle cx="15.5" cy="17" r="4.2" fill="#2b1d14"/><circle cx="44.5" cy="17" r="4.2" fill="#2b1d14"/><path d="M12.5 13.5 l4 2 l-4 2z M47.5 13.5 l-4 2 l4 2z" fill="#ff8fab"/>`;
@@ -116,14 +116,17 @@ ${c.hair==='oldwoman'||c.hair==='oldman'?'<path d="M21 16.5 q2-1 4 0 M35 16.5 q2
 ${mini?'':'<text class="rd-spark" x="47" y="40" font-size="8">✨</text>'}
 </g></g></svg>`};
 let curC=Math.floor(Math.random()*CHARS.length);
+/* الكلام عن نفسه بيمشي مع الشخصية: مساعد للولد والراجل والشيخ، ومساعدة للبنت والست والست الكبيرة */
+const G=(m,f)=>CHARS[curC].f?f:m;
+const TITLE=()=>G('مساعد','مساعدة')+' المعرض';
 const fab=document.createElement('button');
-fab.id='asst-fab';fab.type='button';fab.setAttribute('aria-label','افتح مساعد المعرض');fab.setAttribute('aria-haspopup','dialog');
+fab.id='asst-fab';fab.type='button';fab.setAttribute('aria-label','افتح '+TITLE());fab.setAttribute('aria-haspopup','dialog');
 fab.innerHTML='<span class="rd-wrap">'+READER(false)+'</span><span class="bub">عندك سؤال؟ 📚</span>';
 document.body.appendChild(fab);
 
 const box=document.createElement('section');
-box.id='asst';box.setAttribute('role','dialog');box.setAttribute('aria-label','مساعد المعرض');
-box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b>مساعد المعرض</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
+box.id='asst';box.setAttribute('role','dialog');box.setAttribute('aria-label',TITLE());
+box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b id="asst-title">${TITLE()}</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
 <div id="asst-log" role="log" aria-live="polite"></div>
 <div class="asst-chips" id="asst-chips"></div>
 <form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اسألني: فين دار الشروق؟ سعر رواية كذا؟" aria-label="اكتب سؤالك"><button type="submit">ابعت</button></form>`;
@@ -134,7 +137,7 @@ const CHIPS=['فين دار الشروق؟','سعر رواية أولاد حار
 chips.innerHTML=CHIPS.map(c=>`<button type="button" data-asq="${esc(c)}">${esc(c)}</button>`).join('');
 
 function add(cls,html){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;log.appendChild(d);log.scrollTop=cls==='b'&&d.offsetHeight>log.clientHeight?d.offsetTop-log.offsetTop-8:log.scrollHeight;return d}
-function hello(){log.innerHTML='';add('b',`أهلاً بيك 👋 أنا مساعد المعرض. أقدر أقولك:<ul><li>📍 الدار أو الجناح فين، وتروحله إزاي من أقرب باب</li><li>💸 سعر كتاب أونلاين، وتلاقيه عند أنهي جناح</li><li>🏛️ كل قاعة فيها إيه</li><li>🧭 أضيف دار لجولتك</li><li>ℹ️ المواعيد والتذاكر وإزاي تروح المعرض</li></ul><span class="sub">بردّ من بيانات الدليل بس، والأسئلة مابتخرجش من موبايلك.</span>`)}
+function hello(){log.innerHTML='';add('b',`أهلاً بيك 👋 أنا ${TITLE()}. أقدر أقولك:<ul><li>📍 الدار أو الجناح فين، وتروحله إزاي من أقرب باب</li><li>💸 سعر كتاب أونلاين، وتلاقيه عند أنهي جناح</li><li>🏛️ كل قاعة فيها إيه</li><li>🧭 أضيف دار لجولتك</li><li>ℹ️ المواعيد والتذاكر وإزاي تروح المعرض</li></ul><span class="sub">بردّ من بيانات الدليل بس، والأسئلة مابتخرجش من موبايلك.</span>`)}
 let started=false;
 function open(){document.body.classList.add('asst-open');if(!started){started=true;hello()}setTimeout(()=>q.focus(),50)}
 function close(){document.body.classList.remove('asst-open');fab.focus()}
@@ -149,7 +152,7 @@ if(!RM)addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(raf)retur
 let hiN=0;
 function talk(){if(document.body.classList.contains('asst-open'))return;const H=CHARS[curC].hi;fab.querySelector('.bub').textContent=H[hiN++%H.length];fab.classList.add('talk');clearTimeout(talk._);talk._=setTimeout(()=>fab.classList.remove('talk'),4200)}
 function setChar(n){curC=n;const w=fab.querySelector('.rd-wrap');w.innerHTML=READER(false);box.querySelector('.rd-mwrap').innerHTML=READER(true);
-  fab.dataset.char=CHARS[n].k;w.classList.remove('pop');void w.offsetWidth;w.classList.add('pop');hiN=0;talk()}
+  fab.dataset.char=CHARS[n].k;const t=TITLE();box.querySelector('#asst-title').textContent=t;box.setAttribute('aria-label',t);fab.setAttribute('aria-label','افتح '+t);w.classList.remove('pop');void w.offsetWidth;w.classList.add('pop');hiN=0;talk()}
 fab.dataset.char=CHARS[curC].k;
 window.asstSetChar=k=>{const n=CHARS.findIndex(c=>c.k===k);if(n>=0)setChar(n)};
 /* كل 5 دقايق شخصية تانية عشوائي (مش نفس اللي قبلها) */
@@ -304,7 +307,7 @@ async function reply(raw){
     if(ps0.length&&ps0[0].s>=1.8)return answerPub(ps0,raw);
     if(wantBook)return `مالقيتش «${esc(ent)}» في الأسعار اللي عندنا. ممكن الكتاب مش متاح أونلاين، أو مكتوب بشكل تاني. جرّب كلمة واحدة مميزة من العنوان، أو اسم المؤلف.<div class="btns"><button class="ic" data-asb="${esc(ent)}">💸 دوّر في صفحة الأسعار</button></div>`;
   }
-  return 'مش متأكد إني فهمتك 🙏 '+HELP;
+  return 'مش '+G('متأكد','متأكدة')+' إني فهمتك 🙏 '+HELP;
 }
 
 let busy=false;
