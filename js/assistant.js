@@ -11,6 +11,10 @@ const has=(t,re)=>re.test(t);
 /* ---------- شكل الشات ---------- */
 const css=`
 #asst-fab{position:fixed;z-index:31;inset-inline-start:8px;bottom:calc(72px + env(safe-area-inset-bottom));width:70px;height:88px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#asst-fab .rd-wrap{display:block;width:100%;height:100%}
+#asst-fab .rd-wrap.pop{animation:rd-pop .55s cubic-bezier(.3,1.6,.5,1)}
+@keyframes rd-pop{0%{transform:scale(.2) rotate(-12deg);opacity:0}100%{transform:none;opacity:1}}
+#asst header .rd-mwrap{display:flex}
 #asst-fab svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))}
 #asst-fab:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
 #asst-fab .bub{position:absolute;bottom:72px;inset-inline-start:52px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0d7a8c);border-radius:14px;border-end-start-radius:4px;padding:5px 10px;font:inherit;font-size:13px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
@@ -55,41 +59,71 @@ body.asst-open #asst{display:flex}
 `;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
-const READER=(mini)=>`<svg viewBox="${mini?'9 2 42 42':'0 0 60 80'}" aria-hidden="true" focusable="false"${mini?' class="rd-mini"':''}>
-${mini?'<circle cx="30" cy="23" r="20.5" fill="#fff"/>':''}<g class="rd-all">
+/* الشخصيات: بتتغيّر عشوائي كل 5 دقايق (طلب عمر). كلها مرسومة هنا، مش مأخوذة من أي شخصية معروفة */
+const CHARS=[
+ {k:'boy',n:'ولد صغير',sc:.8,skin:'#e0a676',cl:'#f08c00',lg:'#1c4f8a',hair:'boy',hi:['أنا بحب القصص! 📚','اسألني على أي كتاب','عايز تروح أنهي دار؟']},
+ {k:'man',n:'راجل',sc:1,skin:'#d9976a',cl:'#0d7a8c',lg:'#2d3a63',hair:'man',gl:1,hi:['عندك سؤال؟ 📚','أوصّلك لأي دار 🧭','تايه؟ قولي جناحك']},
+ {k:'oldman',n:'شيخ كبير',sc:.97,skin:'#c98b5e',cl:'#6b4f3a',lg:'#4a3b2e',hair:'oldman',gl:1,beard:1,hi:['أهلاً وسهلاً 🌿','دوّر معايا على كتابك','اسألني عن أي دار']},
+ {k:'girl',n:'بنت صغيرة',sc:.8,skin:'#e8b48a',cl:'#e64980',lg:'#e64980',hair:'girl',dress:1,hi:['تعالى نقرا سوا! 📖','عندك سؤال؟','أوريك القاعات؟']},
+ {k:'woman',n:'ست',sc:1,skin:'#d9976a',cl:'#5f3dc4',lg:'#343a40',hair:'hijab',hj:'#9775fa',dress:1,hi:['أهلاً بيك 🌸','اسألني عن سعر أي كتاب','عايز توصل لدار معيّنة؟']},
+ {k:'oldwoman',n:'ست كبيرة',sc:.95,skin:'#e0a676',cl:'#862e9c',lg:'#495057',hair:'oldwoman',gl:1,dress:1,hi:['نوّرت المعرض 🌷','قولي عايز تقرا إيه','أساعدك تلاقي كتابك']}
+];
+function hairBack(c){
+  if(c.hair==='girl')return `<circle cx="15.5" cy="17" r="4.2" fill="#2b1d14"/><circle cx="44.5" cy="17" r="4.2" fill="#2b1d14"/><path d="M12.5 13.5 l4 2 l-4 2z M47.5 13.5 l-4 2 l4 2z" fill="#ff8fab"/>`;
+  if(c.hair==='hijab')return `<path d="M30 4.5 C45 4.5 47 18 45.5 27 C45 34 40 37 30 38 C20 37 15 34 14.5 27 C13 18 15 4.5 30 4.5Z" fill="${c.hj}"/>`;
+  if(c.hair==='oldwoman')return `<circle cx="30" cy="6.5" r="5" fill="#e9ecef"/>`;
+  return '';
+}
+function hairFront(c){
+  switch(c.hair){
+    case 'boy':return `<path d="M17.4 18 Q17 6.5 30 6.5 Q43 6.5 42.6 18 Q41 12 37 11 L35 14 L33 10.5 L30 13.5 L27 10.5 L24.5 13.5 Q19.5 12.5 17.4 18Z" fill="#2b1d14"/>`;
+    case 'man':return `<path d="M17.2 19 Q16 6 30 6 Q44 6 42.8 19 Q40 11 33 11.5 Q27 9 22 13 Q18.5 15 17.2 19Z" fill="#3b2a20"/>`;
+    case 'oldman':return `<path d="M17.3 22 Q16.5 13 20 12 Q19 18 19.5 22Z M42.7 22 Q43.5 13 40 12 Q41 18 40.5 22Z" fill="#f1f3f5"/>`;
+    case 'girl':return `<path d="M17.4 19 Q17 6.5 30 6.5 Q43 6.5 42.6 19 Q39 12 30 12.5 Q21 12 17.4 19Z" fill="#2b1d14"/>`;
+    case 'oldwoman':return `<path d="M17.3 20 Q16.5 7.5 30 7.5 Q43.5 7.5 42.7 20 Q40 12.5 30 12.5 Q20 12.5 17.3 20Z" fill="#e9ecef"/>`;
+  }
+  return '';
+}
+const READER=(mini,c)=>{c=c||CHARS[curC];const kid=c.sc<.9,face=c.hair==='hijab'?11:13;
+return `<svg viewBox="${mini?'9 2 42 42':'0 0 60 80'}" aria-hidden="true" focusable="false"${mini?' class="rd-mini"':''}>
+${mini?'<circle cx="30" cy="23" r="20.5" fill="#fff"/>':''}<g class="rd-all"><g transform="${mini?'':`translate(30 76) scale(${c.sc}) translate(-30 -76)`}">
 ${mini?'':'<ellipse cx="30" cy="77" rx="15" ry="2.6" fill="#000" opacity=".18"/>'}
-${mini?'':`<rect x="22" y="58" width="6.5" height="15" rx="3" fill="#2d3a63"/><rect x="31.5" y="58" width="6.5" height="15" rx="3" fill="#2d3a63"/>
-<ellipse cx="24.5" cy="74" rx="5" ry="2.6" fill="#3b2a20"/><ellipse cx="35.5" cy="74" rx="5" ry="2.6" fill="#3b2a20"/>`}
-<rect x="15" y="33" width="30" height="28" rx="11" fill="#0d7a8c"/>
-<path d="M24 33 L30 40 L36 33" fill="#fff" opacity=".9"/>
-<g class="rd-arm"><path d="M43 38 Q51 44 44 50" stroke="#0d7a8c" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="43.5" cy="50" r="3.4" fill="#d9976a"/></g>
-<path d="M17 38 Q9 44 16 50" stroke="#0d7a8c" stroke-width="6" fill="none" stroke-linecap="round"/>
+${mini?'':`<rect x="22" y="${c.dress?62:58}" width="6.5" height="${c.dress?11:15}" rx="3" fill="${c.dress?c.skin:c.lg}"/><rect x="31.5" y="${c.dress?62:58}" width="6.5" height="${c.dress?11:15}" rx="3" fill="${c.dress?c.skin:c.lg}"/>
+<ellipse cx="24.5" cy="74" rx="5" ry="2.6" fill="${c.dress?c.lg:'#3b2a20'}"/><ellipse cx="35.5" cy="74" rx="5" ry="2.6" fill="${c.dress?c.lg:'#3b2a20'}"/>`}
+${c.dress?`<path d="M19 33 Q30 30 41 33 L47 65 Q30 69 13 65Z" fill="${c.cl}"/>`:`<rect x="15" y="33" width="30" height="28" rx="11" fill="${c.cl}"/>`}
+${c.hair==='hijab'?'':`<path d="M24 33 L30 40 L36 33" fill="#fff" opacity=".9"/>`}
+<g class="rd-arm"><path d="M43 38 Q51 44 44 50" stroke="${c.cl}" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="43.5" cy="50" r="3.4" fill="${c.skin}"/></g>
+<path d="M17 38 Q9 44 16 50" stroke="${c.cl}" stroke-width="6" fill="none" stroke-linecap="round"/>
 <g class="rd-book">
 <path d="M14 43 L30 46 L30 57 L14 54 Z" fill="#e8590c"/><path d="M46 43 L30 46 L30 57 L46 54 Z" fill="#c2410c"/>
 <path d="M15.5 43.2 L30 45.6 L30 55.6 L15.5 53 Z" fill="#fffaf0"/><path d="M44.5 43.2 L30 45.6 L30 55.6 L44.5 53 Z" fill="#fff3dc"/>
 <path d="M18 46.5 L27 48 M18 49 L27 50.5 M33 48 L42 46.5 M33 50.5 L42 49" stroke="#c9b48a" stroke-width=".9"/>
 <path class="rd-page" d="M30 45.6 L42.5 43.6 L42.5 53.4 L30 55.6 Z" fill="#fffdf6" stroke="#e6d6b0" stroke-width=".5"/>
 </g>
-<circle cx="16" cy="50" r="3.4" fill="#d9976a"/>
+<circle cx="16" cy="50" r="3.4" fill="${c.skin}"/>
 <g class="rd-head">
-<circle cx="30" cy="20" r="13" fill="#e0a676"/>
-<path d="M17.2 19 Q16 6 30 6 Q44 6 42.8 19 Q40 11 33 11.5 Q27 9 22 13 Q18.5 15 17.2 19Z" fill="#3b2a20"/>
-<circle cx="18" cy="22" r="2.2" fill="#d9976a"/><circle cx="42" cy="22" r="2.2" fill="#d9976a"/>
-<g class="rd-eyes"><g class="rd-lid"><circle cx="25.2" cy="21" r="1.7" fill="#1f2a2e"/></g><g class="rd-lid"><circle cx="34.8" cy="21" r="1.7" fill="#1f2a2e"/></g></g>
-<circle cx="25.2" cy="21" r="4.3" fill="none" stroke="#1f2a2e" stroke-width="1.3"/><circle cx="34.8" cy="21" r="4.3" fill="none" stroke="#1f2a2e" stroke-width="1.3"/><path d="M29.5 21 L30.5 21" stroke="#1f2a2e" stroke-width="1.3"/>
-<circle cx="21.5" cy="26" r="1.8" fill="#f08a8a" opacity=".55"/><circle cx="38.5" cy="26" r="1.8" fill="#f08a8a" opacity=".55"/>
-<path d="M26.5 27.5 Q30 30.5 33.5 27.5" stroke="#7a3b2a" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+${hairBack(c)}
+<circle cx="30" cy="${c.hair==='hijab'?21:20}" r="${face}" fill="${c.skin}"/>
+${c.hair==='hijab'?'':`<circle cx="17.5" cy="22" r="2.2" fill="${c.skin}"/><circle cx="42.5" cy="22" r="2.2" fill="${c.skin}"/>`}
+${hairFront(c)}
+${c.beard?`<path d="M19 24 Q20 36 30 37 Q40 36 41 24 Q37 30 30 30.5 Q23 30 19 24Z" fill="#f1f3f5"/>`:''}
+<g class="rd-eyes"><g class="rd-lid"><circle cx="25.2" cy="21" r="${kid?2:1.7}" fill="#1f2a2e"/>${kid?'<circle cx="25.8" cy="20.3" r=".6" fill="#fff"/>':''}</g><g class="rd-lid"><circle cx="34.8" cy="21" r="${kid?2:1.7}" fill="#1f2a2e"/>${kid?'<circle cx="35.4" cy="20.3" r=".6" fill="#fff"/>':''}</g></g>
+${c.gl?`<circle cx="25.2" cy="21" r="4.3" fill="none" stroke="#1f2a2e" stroke-width="1.3"/><circle cx="34.8" cy="21" r="4.3" fill="none" stroke="#1f2a2e" stroke-width="1.3"/><path d="M29.5 21 L30.5 21" stroke="#1f2a2e" stroke-width="1.3"/>`:''}
+${c.beard?'':`<circle cx="21.5" cy="26" r="1.8" fill="#f08a8a" opacity=".55"/><circle cx="38.5" cy="26" r="1.8" fill="#f08a8a" opacity=".55"/>`}
+${c.beard?`<path d="M25 27 Q30 25.5 35 27" stroke="#dee2e6" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M27.5 30 Q30 31.5 32.5 30" stroke="#7a3b2a" stroke-width="1.2" fill="none" stroke-linecap="round"/>`:`<path d="M26.5 27.5 Q30 30.5 33.5 27.5" stroke="#7a3b2a" stroke-width="1.4" fill="none" stroke-linecap="round"/>`}
+${c.hair==='oldwoman'||c.hair==='oldman'?'<path d="M21 16.5 q2-1 4 0 M35 16.5 q2-1 4 0" stroke="#adb5bd" stroke-width=".9" fill="none"/>':''}
 </g>
 ${mini?'':'<text class="rd-spark" x="47" y="40" font-size="8">✨</text>'}
-</g></svg>`;
+</g></g></svg>`};
+let curC=Math.floor(Math.random()*CHARS.length);
 const fab=document.createElement('button');
 fab.id='asst-fab';fab.type='button';fab.setAttribute('aria-label','افتح مساعد المعرض');fab.setAttribute('aria-haspopup','dialog');
-fab.innerHTML=READER(false)+'<span class="bub">عندك سؤال؟ 📚</span>';
+fab.innerHTML='<span class="rd-wrap">'+READER(false)+'</span><span class="bub">عندك سؤال؟ 📚</span>';
 document.body.appendChild(fab);
 
 const box=document.createElement('section');
 box.id='asst';box.setAttribute('role','dialog');box.setAttribute('aria-label','مساعد المعرض');
-box.innerHTML=`<header>${READER(true)}<b>مساعد المعرض</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
+box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b>مساعد المعرض</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
 <div id="asst-log" role="log" aria-live="polite"></div>
 <div class="asst-chips" id="asst-chips"></div>
 <form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اسألني: فين دار الشروق؟ سعر رواية كذا؟" aria-label="اكتب سؤالك"><button type="submit">ابعت</button></form>`;
@@ -106,14 +140,20 @@ function open(){document.body.classList.add('asst-open');if(!started){started=tr
 function close(){document.body.classList.remove('asst-open');fab.focus()}
 fab.onclick=open;
 /* العينين بتبص ناحية الصباع/الماوس، والفقاعة بتسلّم مرة في الزيارة */
-const eyes=fab.querySelector('.rd-eyes'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let raf=0,px=0,py=0;
-if(eyes&&!RM)addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(raf)return;raf=requestAnimationFrame(()=>{raf=0;if(document.body.classList.contains('asst-open'))return;
+if(!RM)addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(raf)return;raf=requestAnimationFrame(()=>{raf=0;if(document.body.classList.contains('asst-open'))return;
+  const eyes=fab.querySelector('.rd-eyes');if(!eyes)return;
   const r=fab.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height*.25,dx=px-cx,dy=py-cy,d=Math.hypot(dx,dy)||1,k=Math.min(1,d/160)*1.6;
   eyes.setAttribute('transform',`translate(${(dx/d*k).toFixed(2)} ${(dy/d*k).toFixed(2)})`)})},{passive:true});
-const HI=['عندك سؤال؟ 📚','اسألني على أي كتاب','تايه؟ قولي جناحك','أوصّلك لأي دار 🧭'];
 let hiN=0;
-function talk(){if(document.body.classList.contains('asst-open'))return;fab.querySelector('.bub').textContent=HI[hiN++%HI.length];fab.classList.add('talk');setTimeout(()=>fab.classList.remove('talk'),4200)}
+function talk(){if(document.body.classList.contains('asst-open'))return;const H=CHARS[curC].hi;fab.querySelector('.bub').textContent=H[hiN++%H.length];fab.classList.add('talk');clearTimeout(talk._);talk._=setTimeout(()=>fab.classList.remove('talk'),4200)}
+function setChar(n){curC=n;const w=fab.querySelector('.rd-wrap');w.innerHTML=READER(false);box.querySelector('.rd-mwrap').innerHTML=READER(true);
+  fab.dataset.char=CHARS[n].k;w.classList.remove('pop');void w.offsetWidth;w.classList.add('pop');hiN=0;talk()}
+fab.dataset.char=CHARS[curC].k;
+window.asstSetChar=k=>{const n=CHARS.findIndex(c=>c.k===k);if(n>=0)setChar(n)};
+/* كل 5 دقايق شخصية تانية عشوائي (مش نفس اللي قبلها) */
+setInterval(()=>{if(document.hidden)return;let n;do n=Math.floor(Math.random()*CHARS.length);while(n===curC);setChar(n)},5*60*1000);
 let seenHi=false;try{seenHi=!!sessionStorage.getItem('asst_hi')}catch(_){}
 if(!seenHi)setTimeout(()=>{talk();try{sessionStorage.setItem('asst_hi','1')}catch(_){}},2500);
 setInterval(()=>{if(!started&&!document.hidden)talk()},60000);
