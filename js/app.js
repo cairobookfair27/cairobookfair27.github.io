@@ -532,7 +532,14 @@ function recomputeOn(){
   if(priceHall&&!storeSel) ids=ids.filter(id=>storeStands(id).some(p=>p.hall===priceHall));
   storeOn=new Set(ids);
 }
-function setStoreSel(id){storeSel=id||null;recomputeOn()}
+// خيارات الترتيب «الأشهر/الأحدث» ما بتظهرش للدار اللي موقعها مش بينشر الترتيب ده
+function syncSortOptions(){
+  const sel=$('psort');if(!sel)return;
+  const has=k=>!storeSel||!BOOKS.length||BOOKS.some(b=>b.s===storeSel&&b[k]);
+  for(const k of ['pop','new']){const o=sel.querySelector(`option[value="${k}"]`);if(!o)continue;const on=has(k);o.hidden=!on;o.disabled=!on}
+  if(sel.selectedOptions[0]&&sel.selectedOptions[0].disabled){sel.value='az'}
+}
+function setStoreSel(id){storeSel=id||null;recomputeOn();syncSortOptions()}
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
 function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 جناح الدار في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
 const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
@@ -598,6 +605,7 @@ document.addEventListener('click',e=>{
 });
 let browseN=30;
 function renderBrowse(){
+  syncSortOptions();
   const sort=$('psort').value,max=+$('pmax').value||0,onlyOff=$('poffer').checked;
   let gs=[];
   for(const g0 of GROUPS.values()){
