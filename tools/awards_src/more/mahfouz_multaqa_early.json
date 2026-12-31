@@ -1,0 +1,251 @@
+{
+ "prizes": [
+  {
+   "prize_id": "mahfouz",
+   "prize": "جائزة نجيب محفوظ للأدب",
+   "url": "https://www.aucegypt.edu",
+   "country": "مصر",
+   "entries": [
+    {
+     "year": 2005,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "ليلة عرس",
+     "author": "يوسف أبو رية",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2006,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "صورة وأيقونة وعهد قديم",
+     "author": "سحر خليفة",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2007,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "نبيذ أحمر",
+     "author": "أمينة زيدان",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2008,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "الفاعل",
+     "author": "حمدي أبو جليل",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2009,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "ورق الحب",
+     "author": "خليل صويلح",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2010,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "بروكلين هايتس",
+     "author": "ميرال الطحاوي",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2012,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "بيت الديب",
+     "author": "عزت القمحاوي",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2013,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "لا سكاكين فى مطابخ هذه المدينة",
+     "author": "خالد خليفة",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2014,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "شوق الدرويش",
+     "author": "حمور زيادة",
+     "publisher": "",
+     "country": "السودان",
+     "source": "https://aawsat.com/node/242776"
+    },
+    {
+     "year": 2015,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "لا طريق إلى الجنة",
+     "author": "حسن داوود",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "حكايات يوسف تادرس",
+     "author": "عادل عصمت",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/12/11/هولاء-فازوا-بجائزة-نجيب-محفوظ-تعرف-عليهم/3550432"
+    }
+   ]
+  },
+  {
+   "prize_id": "multaqa",
+   "prize": "جائزة الملتقى للقصة القصيرة العربية",
+   "url": "https://auk.edu.kw/media-hub/news/almultaqa-arabic-short-story-prize-announces-the-2016-shortlist",
+   "country": "الكويت",
+   "entries": [
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "winner",
+     "title": "نكات للمسلحين",
+     "author": "مازن معروف",
+     "publisher": "الكوكب رياض الريس للكتب والنشر",
+     "country": "فلسطين",
+     "source": "https://gate.ahram.org.eg/News/2131620.aspx"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "عسل النون",
+     "author": "محمد رفيع",
+     "publisher": "روافد للنشر والتوزيع",
+     "country": "مصر",
+     "source": "https://arablit.org/2016/11/02/poetic-experimental-young-inaugural-almutaqa-prize-shortlist/"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "الرجاء عدم القصف",
+     "author": "لطف الصراري",
+     "publisher": "مؤسسة أروقة للدراسات والترجمة والنشر",
+     "country": "اليمن",
+     "source": "https://arablit.org/2016/11/02/poetic-experimental-young-inaugural-almutaqa-prize-shortlist/"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "مصحة الدُمى",
+     "author": "أنيس الرافعي",
+     "publisher": "دار العين",
+     "country": "المغرب",
+     "source": "https://arablit.org/2016/11/02/poetic-experimental-young-inaugural-almutaqa-prize-shortlist/"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "الأفكار السابحة بين الأرض والسماء",
+     "author": "خديجة النمر",
+     "publisher": "منشورات ضفاف",
+     "country": "السعودية",
+     "source": "https://arablit.org/2016/11/02/poetic-experimental-young-inaugural-almutaqa-prize-shortlist/"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "longlist",
+     "title": "هدهد في زجاجة",
+     "author": "أحمد عمر",
+     "publisher": "",
+     "country": "سوريا",
+     "source": "https://www.diwanalarab.com/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89.html"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "longlist",
+     "title": "قططٌ عارية",
+     "author": "حيدر عبد المحسن",
+     "publisher": "دار إمضاء",
+     "country": "العراق",
+     "source": "https://www.diwanalarab.com/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89.html"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "longlist",
+     "title": "أسباب رائعة للبكاء",
+     "author": "زياد خداش",
+     "publisher": "الأهلية",
+     "country": "فلسطين",
+     "source": "https://www.diwanalarab.com/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89.html"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "longlist",
+     "title": "السكابندو",
+     "author": "عبد السميع بنصابر",
+     "publisher": "دار الفراشة للنشر والتوزيع",
+     "country": "المغرب",
+     "source": "https://www.diwanalarab.com/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89.html"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "story",
+     "stage": "longlist",
+     "title": "كأن أمضي خلف جثتي",
+     "author": "عيسى جبايلي",
+     "publisher": "دار زينب للنشر",
+     "country": "تونس",
+     "source": "https://www.diwanalarab.com/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
-"""يجمّع قوايم الجوايز العربية (2017-2026) في data/awards.json ويربط دار نشر كل عمل بالدار في المعرض لو موجودة.
+"""يجمّع قوايم الجوايز العربية (2005-2026) في data/awards.json ويربط دار نشر كل عمل بالدار في المعرض لو موجودة.
 المدخل: ملفات البحث في tools/awards_src (أو فولدر تاني كأول باراميتر). كل عمل مكتوب بمصدره، ومفيش حاجة متألفة:
 بنشيل اللي من غير عنوان، واللي عنوانه اتكتب بالعربي من ترجمة إنجليزي (مش متأكدين منه)."""
-import json, re, sys, os
+import json, re, sys, os, glob
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "awards_src")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBS = json.load(open(os.path.join(ROOT, "data/publishers.json")))
@@ -47,19 +47,43 @@ def match(pub):
 
 # دور نشر ناقصة من القوايم الرسمية، متجمعة من الأخبار ومواقع الجوايز والدور، كل واحدة بمصدرها
 FILL = {(e["title"], e["author"]): e for e in json.load(open(os.path.join(SRC, "pub_fill.json")))["entries"]}
-prizes, items, dropped = [], [], {"no_title": 0, "approx_arabic": 0}
+prizes, items, dropped = [], [], {"no_title": 0, "approx_arabic": 0, "dup": 0}
 ORDER = {"winner": 0, "shortlist": 1, "longlist": 2}
-for f in ("ipaf", "katara", "zayed", "others"):
-    d = json.load(open(os.path.join(SRC, f + ".json")))
+GENRES = ("novel", "story", "poetry", "drama", "kids", "study", "translation", "memoir", "essay", "screenplay", "other")
+def genre(pid, e):
+    """النوع: من الملف لو مكتوب، وإلا من الجايزة والفرع (الملفات القديمة 2017+ مافيهاش النوع)."""
+    g = e.get("genre")
+    if g in GENRES: return g
+    c = e.get("category") or ""
+    if "طفل" in c or "ناشئ" in c or "فتيان" in c: return "kids"
+    if "قص" in c: return "story"
+    if "رواي" in c: return "novel"
+    if "سيناريو" in c: return "screenplay"
+    if "مسرح" in c: return "drama"
+    if "نقد" in c or "دراس" in c: return "study"
+    if "ترجم" in c: return "translation"
+    return {"ipaf": "novel", "katara": "novel", "mahfouz": "novel", "multaqa": "story"}.get(pid, "other")
+def approx(e):
+    """عنوان اتكتب بالعربي من ترجمة (مش من مصدر عربي): بيتشال. القديم كان بيعلّم ده بأي note، والجديد بـ"approx"."""
+    n = str(e.get("note") or "")
+    return "approx" in n or "مُعاد" in n or "معاد" in n or "غودريدز" in n
+FILES = [os.path.join(SRC, f + ".json") for f in ("ipaf", "katara", "zayed", "others")] + sorted(glob.glob(os.path.join(SRC, "more", "*.json")))
+PZ, seen = {}, {}
+for path in FILES:
+    d = json.load(open(path))
     for P in (d["prizes"] if "prizes" in d else [d]):
-        prizes.append({"id": P["prize_id"], "name": P["prize"], "url": P.get("url", "")})
+        if P["prize_id"] not in PZ:
+            PZ[P["prize_id"]] = {"id": P["prize_id"], "name": P["prize"], "url": P.get("url", ""), "cty": P.get("country", "")}
+            prizes.append(PZ[P["prize_id"]])
+        elif P.get("country") and not PZ[P["prize_id"]]["cty"]: PZ[P["prize_id"]]["cty"] = P["country"]
         for e in P["entries"]:
             if not (e.get("title") or "").strip(): dropped["no_title"] += 1; continue
-            if e.get("note"): dropped["approx_arabic"] += 1; continue
+            if approx(e): dropped["approx_arabic"] += 1; continue
             if e.get("stage") not in ORDER: continue
             pub = (e.get("publisher") or "").strip(); pub_en = (e.get("publisher_en") or "").strip()
-            it = {"p": P["prize_id"], "y": int(e["year"]), "st": e["stage"], "t": e["title"].strip(), "a": (e.get("author") or "").strip()}
+            it = {"p": P["prize_id"], "y": int(e["year"]), "st": e["stage"], "t": e["title"].strip(), "a": (e.get("author") or "").strip(), "g": genre(P["prize_id"], e)}
             if e.get("category"): it["cat"] = e["category"]
+            if (e.get("translator") or "").strip(): it["tr"] = e["translator"].strip()
             fill = FILL.get((it["t"], it["a"])) if not pub and not pub_en else None
             if fill: pub = fill["publisher"]; it["psrc"] = fill["source"]
             if pub: it["pub"] = pub
@@ -69,9 +93,21 @@ for f in ("ipaf", "katara", "zayed", "others"):
             ids = fill["pid"] if fill and "pid" in fill else match(pub)
             if ids: it["pid"] = ids
             if e.get("source"): it["src"] = e["source"]
-            items.append(it)
+            k = (it["p"], it["y"], norm(it["t"]))                   # نفس العمل في نفس الجايزة والسنة: مرة واحدة بأعلى مرحلة
+            if k in seen:
+                dropped["dup"] += 1; old = seen[k]
+                if ORDER[it["st"]] < ORDER[old["st"]]:
+                    for f2 in ("pub", "pid", "cty", "src", "psrc"):
+                        if f2 in old and f2 not in it: it[f2] = old[f2]
+                    items[items.index(old)] = it; seen[k] = it
+                else:
+                    for f2 in ("pub", "pid", "cty"):
+                        if f2 in it and f2 not in old: old[f2] = it[f2]
+                continue
+            seen[k] = it; items.append(it)
 items.sort(key=lambda x: (-x["y"], x["p"], x.get("cat", ""), ORDER[x["st"]], x.get("r", 9), x["t"]))
-out = {"note": "قوايم الجوايز من مواقعها الرسمية والصحافة، كل عمل بمصدره (src). stage: winner/shortlist/longlist، وكل عمل مكتوب مرة واحدة في السنة بأعلى مرحلة وصلها.",
-       "years": [2017, 2026], "prizes": prizes, "items": items}
+YEARS = [min(x["y"] for x in items), max(x["y"] for x in items)]
+out = {"note": "قوايم الجوايز العربية من مواقعها الرسمية والصحافة، كل عمل بمصدره (src). stage: winner/shortlist/longlist، وكل عمل مكتوب مرة واحدة في السنة بأعلى مرحلة وصلها. g = النوع.",
+       "years": YEARS, "prizes": prizes, "items": items}
 json.dump(out, open(os.path.join(ROOT, "data/awards.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(items), "عمل،", sum(1 for x in items if x.get("pid")), "مربوط بدار في المعرض؛ اتشال:", dropped)

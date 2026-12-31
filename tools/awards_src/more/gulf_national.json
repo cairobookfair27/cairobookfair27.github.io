@@ -1,0 +1,477 @@
+{
+ "prizes": [
+  {
+   "prize_id": "kw_state",
+   "prize": "جائزة الدولة التشجيعية",
+   "url": "https://www.nccal.gov.kw",
+   "country": "الكويت",
+   "entries": [
+    {
+     "year": 2008,
+     "category": "الشعر",
+     "genre": "poetry",
+     "title": "هو المطر",
+     "author": "محمد المغربي",
+     "source": "https://www.aljarida.com/articles/1461738662277477200/",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2015,
+     "category": "القصة القصيرة",
+     "genre": "story",
+     "title": "غايب وقصص أخرى",
+     "author": "مشاري محمد العبيد",
+     "source": "https://pdf.alanba.com.kw/pdf/2015/12/02-12-2015/28.pdf",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2015,
+     "category": "القصة القصيرة",
+     "genre": "story",
+     "title": "وهم الوقت",
+     "author": "عبدالعزيز سعد المطيري",
+     "source": "https://pdf.alanba.com.kw/pdf/2015/12/02-12-2015/28.pdf",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2015,
+     "category": "النص المسرحي",
+     "genre": "drama",
+     "title": "على المتضرر اللجوء للقضاء",
+     "author": "سامي إبراهيم بلال",
+     "source": "https://pdf.alanba.com.kw/pdf/2015/12/02-12-2015/28.pdf",
+     "note": "OCR PDF; heading variant «على المتضرر اللجوء.. للفضاء»",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2015,
+     "category": "أدب الأطفال",
+     "genre": "kids",
+     "title": "حدائق العسل",
+     "author": "أمل عبدالجبار الرندي",
+     "source": "https://pdf.alanba.com.kw/pdf/2015/12/02-12-2015/28.pdf",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2015,
+     "category": "العلوم السياسية",
+     "genre": "study",
+     "title": "العوامل المؤثرة في اتخاذ الكويت قرار تأييد الحرب الأميركية على العراق في عام 2003",
+     "author": "فيصل مخيط بوصليب",
+     "source": "https://pdf.alanba.com.kw/pdf/2015/12/02-12-2015/28.pdf",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الشعر",
+     "genre": "poetry",
+     "title": "منسية",
+     "author": "ميسون السويدان",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الرواية",
+     "genre": "novel",
+     "title": "لا موسيقى في الأحمدي",
+     "author": "منى الشمري",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الرواية",
+     "genre": "novel",
+     "title": "وادي الشمس: مذكرة العنقاء",
+     "author": "بسام المسلم",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الدراسات اللغوية والأدبية والنقدية",
+     "genre": "study",
+     "title": "المسرح والوسائط المتعددة",
+     "author": "سعداء الدعاس",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الدراسات التاريخية والآثارية والمأثورات الشعبية لدولة الكويت",
+     "genre": "study",
+     "title": "تاريخ الهندسة في الكويت",
+     "author": "صباح الريس",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الدراسات التاريخية والآثارية والمأثورات الشعبية لدولة الكويت",
+     "genre": "study",
+     "title": "مسجد العدساني",
+     "author": "عائشة العدساني",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2018,
+     "category": "الجغرافيا",
+     "genre": "study",
+     "title": "ظاهرة الغبار",
+     "author": "علي الدوسري",
+     "source": "https://www.aljarida.com/articles/1545564006248967500",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2020,
+     "category": "الشعر",
+     "genre": "poetry",
+     "title": "اذان من القلب",
+     "author": "عبدالله الفيلكاوي",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2020,
+     "category": "الرواية",
+     "genre": "novel",
+     "title": "طعم الذئب",
+     "author": "عبدالله البصيص",
+     "publisher": "المركز الثقافي العربي",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "note": "publisher from https://www.ajnet.me/culture/2021/2/4/بعد-منعها-4-سنوات-طعم-الذئب-تفوز-بجائزة",
+     "stage": "winner"
+    },
+    {
+     "year": 2020,
+     "category": "الرواية",
+     "genre": "novel",
+     "title": "ولا غالب",
+     "author": "عبدالوهاب الحمادي",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2020,
+     "category": "الدراسات اللغوية والأدبية والنقدية",
+     "genre": "study",
+     "title": "آثار على رمل ساخن/ المنسيون في الرواية الخليجية المعاصرة",
+     "author": "علي العنزي",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2020,
+     "category": "الدراسات التاريخية والآثارية والمأثورات الشعبية لدولة الكويت",
+     "genre": "study",
+     "title": "بيت الكويت في القاهرة",
+     "author": "مظفر راشد",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2020,
+     "category": "علم النفس",
+     "genre": "study",
+     "title": "هرمونات السعادة",
+     "author": "محمد الدغيم",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2020,
+     "category": "الجغرافيا",
+     "genre": "study",
+     "title": "علم المكان، مقدمة إلى نظم المعلومات الجغرافية",
+     "author": "جاسم البناي",
+     "source": "https://www.alraimedia.com/article/1519704/متفرقات/الإعلان-عن-الفائزين-بجوائز-الدولة-التقديرية-والتشجيعية-لعام-2020",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2021,
+     "category": "العلوم السياسية",
+     "genre": "study",
+     "title": "تطور مبادئ رؤساء الولايات المتحدة من جورج واشنطن الى جورج بوش 1789-1992",
+     "author": "عبدالله الشايجي",
+     "source": "https://www.aljarida.com/articles/1644935359358211700",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2021,
+     "category": "التاريخ",
+     "genre": "study",
+     "title": "تاريخ الكويت الإمارة والدولة: التأسيس- التطور- الهوية- المجتمع",
+     "author": "عبدالله الهاجري",
+     "source": "https://www.aljarida.com/articles/1644935359358211700",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2021,
+     "category": "العلوم الاجتماعية والإنسانية",
+     "genre": "study",
+     "title": "العلاقات الكويتية الأميركية 1868-1991",
+     "author": "نور الحبشي",
+     "source": "https://www.aljarida.com/articles/1644935359358211700",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2021,
+     "category": "الترجمة إلى اللغة العربية",
+     "genre": "translation",
+     "title": "نظرية كلشي: أصل ومصير الكون",
+     "author": "يوسف البناي",
+     "source": "https://www.aljarida.com/articles/1644935359358211700",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2022,
+     "category": "الشعر",
+     "genre": "poetry",
+     "title": "واقفة على قلبها كنخلة",
+     "author": "عائشة العبدالله",
+     "source": "https://www.aljarida.com/article/15465",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2022,
+     "category": "الرواية",
+     "genre": "novel",
+     "title": "آدم ينحت وجه العالم",
+     "author": "أحمد الزمام",
+     "source": "https://www.aljarida.com/article/15465",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    },
+    {
+     "year": 2022,
+     "category": "الدراسات اللغوية والأدبية والنقدية",
+     "genre": "study",
+     "title": "نساء في غرفة فرجينيا وولف",
+     "author": "سعاد العنزي",
+     "source": "https://www.aljarida.com/article/15465",
+     "country": "الكويت",
+     "stage": "winner",
+     "publisher": ""
+    }
+   ]
+  },
+  {
+   "prize_id": "ae_novel",
+   "prize": "جائزة الإمارات للرواية",
+   "url": "https://www.emiratesnovelaward.com",
+   "country": "الإمارات",
+   "entries": [
+    {
+     "year": 2016,
+     "category": "الرواية الطويلة",
+     "genre": "novel",
+     "rank": 1,
+     "title": "حارس الشمس",
+     "author": "إيمان اليوسف",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-04-11-1.2615502",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "الرواية الطويلة",
+     "genre": "novel",
+     "rank": 1,
+     "title": "نساء ومدن",
+     "author": "سعيد البادي",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-04-11-1.2615502",
+     "note": "sayidaty.net gives title as «مدن ونساء»",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "الرواية الطويلة",
+     "genre": "novel",
+     "rank": 2,
+     "title": "أيام من ذاكرة سنمار",
+     "author": "منصور العلوي",
+     "source": "https://www.sayidaty.net/node/417876",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "الرواية الطويلة (جائزة تشجيعية)",
+     "genre": "novel",
+     "title": "ماذا لو",
+     "author": "سارة العبادي",
+     "source": "https://www.sayidaty.net/node/417876",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "الرواية القصيرة",
+     "genre": "novel",
+     "rank": 1,
+     "title": "أرجوحة حديدية",
+     "author": "عائشة العليلي",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-04-11-1.2615502",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "الرواية القصيرة",
+     "genre": "novel",
+     "rank": 2,
+     "title": "جذور عارية",
+     "author": "حسنة السالمي",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-04-11-1.2615502",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "الرواية القصيرة (جائزة تشجيعية)",
+     "genre": "novel",
+     "title": "المواطن سيفول",
+     "author": "سالم الأغبري",
+     "source": "https://www.sayidaty.net/node/417876",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "prize_id": "ae_owais_creative",
+   "prize": "جائزة العويس للإبداع",
+   "url": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+   "country": "الإمارات",
+   "entries": [
+    {
+     "year": 2016,
+     "category": "أفضل ديوان شعر",
+     "genre": "poetry",
+     "title": "ديوان الباحث عن ارم",
+     "author": "عبد الله محمد الهديه",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "أفضل قصة قصيرة أو رواية",
+     "genre": "novel",
+     "title": "خصلة بيضاء بشكل ضمني",
+     "author": "صالحة عبيد حسن",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+     "note": "source calls it a novel; may be a story collection",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "أفضل نص مسرحي",
+     "genre": "drama",
+     "title": "شيطان البحر",
+     "author": "مرعي الحليان",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "أفضل كتاب عن الإمارات لمؤلف إماراتي",
+     "genre": "study",
+     "title": "دبي واللؤلؤ",
+     "author": "جمعة خليفة الحميري",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "أفضل كتاب لمؤلف مواطن",
+     "genre": "study",
+     "title": "الرياح والأهوية",
+     "author": "فهد علي المعمري",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    },
+    {
+     "year": 2016,
+     "category": "أفضل كتاب عن الإمارات لمؤلف غير مواطن",
+     "genre": "study",
+     "title": "أطلس السياحة الجيولوجية في الإمارات",
+     "author": "أشرف البارودي",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-05-25-1.2646911",
+     "stage": "winner",
+     "publisher": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}
