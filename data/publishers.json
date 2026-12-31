@@ -288,7 +288,7 @@
 {"id": 287, "name": "سمارت بوك شوب للكتب العلمية", "hall": 2, "stand": "E48", "area": 27, "country": "", "tags": ["acad", "foreign", "kids"], "links": {"fb": "https://www.facebook.com/SmartbookShop.co/"}},
 {"id": 288, "name": "مكتبة البحر الأحمر", "hall": 2, "stand": "E49", "area": 90, "country": "", "tags": ["foreign"], "links": {"web": "https://new.redseabookstores.com"}},
 {"id": 289, "name": "المعرفة اللا محدودة للنشر والتوزيع", "hall": 2, "stand": "E50", "area": 54, "country": "", "tags": ["foreign"], "links": {"web": "https://www.infinityknowledgebook.com"}},
-{"id": 290, "name": "مكتبة الأنجلو المصرية", "hall": 2, "stand": "E51", "area": 63, "country": "", "tags": ["foreign"], "links": {"web": "https://www.anglo-egyptian.com"}},
+{"id": 290, "name": "مكتبة الأنجلو المصرية", "hall": 2, "stand": "E51", "area": 63, "country": "", "tags": ["foreign"], "links": {"web": "https://www.anglo-egyptian.com", "fb": "https://www.facebook.com/angloebs/"}},
 {"id": 291, "name": "روابط للنشر وتقنية المعلومات", "hall": 2, "stand": "E52", "area": 27, "country": "", "tags": ["foreign"], "links": {"fb": "https://www.facebook.com/994129737292877/"}},
 {"id": 292, "name": "مؤسسة هشام العسقلاني للنشر والتوزيع", "hall": 2, "stand": "E53", "area": 18, "country": "", "tags": ["foreign"]},
 {"id": 293, "name": "الشركة المصرية للاستيراد والتسويق - إيمك", "hall": 2, "stand": "E54", "area": 36, "country": "", "tags": ["foreign"], "links": {"fb": "https://www.facebook.com/imecbooks/"}},
