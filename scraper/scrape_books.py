@@ -286,7 +286,7 @@ def parse_product(st, url, html):
     from_text = False
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
         price, old, box = text_price(h1); from_text = bool(price)
-        if price and OUT_TXT.search(" ".join(t.strip() for t in h1.find_all_next(string=True, limit=150))): return None   # الكتاب مش متوفر
+        if price and near_out(h1, box): return None                # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
     title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     x = rec(st["id"], title, url, price, old, cur=cur) if price else None
@@ -295,6 +295,22 @@ def parse_product(st, url, html):
 
 
 OUT_TXT = re.compile(r"غير متوفر|نفذت? الكمية|نفدت? الكمية|أخبرني عند التوفر|Out of stock|Sold out", re.I)
+
+
+def near_out(h1, box, after=12):
+    """«غير متوفر» قريب من السعر؟ بنقرا النص من الـh1 لحد السعر و12 نص بعده بس،
+    علشان كلمة زي دي في كتب مقترحة أو فروع تحت الصفحة ماتشيلش الكتاب كله."""
+    left = None; parts = []
+    for el in h1.find_all_next(string=True, limit=150):
+        par = el.parent
+        if par is None or par.name in ("script", "style", "option", "title"): continue
+        t = el.strip()
+        if t: parts.append(t)
+        if left is None and box is not None and (par is box or box in par.parents or el in box.descendants): left = after
+        elif left is not None:
+            left -= 1
+            if left <= 0: break
+    return bool(OUT_TXT.search(" ".join(parts)))
 FROM_TEXT = set()   # روابط الكتب اللي سعرها جه من النص المكتوب (مش من بيانات منظمة)
 PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,16}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
 CUR_TXT = re.compile("|".join(rx for _, rx in CUR) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر
