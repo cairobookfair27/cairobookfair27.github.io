@@ -476,10 +476,12 @@ function linkBtns(p,small){
 }
 
 /* ---------------- publisher page ---------------- */
+const PB_PAGE=30;
 function renderPub(p){
+  const pbLists=[];
   H=p.hall; const S=HALLS.stands[p.hall][p.stand]; const ss=pubStores(p); const inT=tour.includes(p.id);
   const mates=standPubs(p.hall,p.stand).filter(x=>x.id!==p.id);
-  let h=`<h2>${esc(p.name)}</h2><div class="badges"><span class="bd big">قاعة ${p.hall}</span><span class="bd big" dir="ltr">${p.stand}</span>${p.area?`<span class="bd">${p.area} م²</span>`:""}${p.note?`<span class="bd">⚠️ ${esc(p.note)}</span>`:""}${p.country?`<span class="bd">${esc(p.country)}</span>`:''}${p.tags.map(t=>`<span class="bd">${TAGI[t]} ${TAGS[t]}</span>`).join('')}</div>
+  let h=`<h2>${esc(p.name)}</h2><div class="badges"><span class="bd big">قاعة ${p.hall}</span><span class="bd big" dir="ltr">${p.stand}</span>${p.area?`<span class="bd">${p.area} م²</span>`:""}${p.note?`<span class="bd">⚠️ ${esc(p.note)}</span>`:""}${p.country?`<span class="bd">${esc(p.country)}</span>`:''}</div>
   <div class="btns"><button class="btn ok" data-add="${p.id}">${inT?'✓ في جولتي':'+ أضف لجولتي'}</button><button class="btn" data-go="hall-${p.hall}-${p.stand}">📍 وريني على الخريطة</button><button class="btn g" id="pub-share">🔗 شارك صفحة الدار</button></div>
   ${(p.links&&(p.links.web||p.links.fb))?`<div class="sec" style="margin-top:14px">على الإنترنت</div><div class="btns">${linkBtns(p,false)}</div>`:''}
   <div class="mini" data-go="hall-${p.hall}-${p.stand}"><div class="stage" id="mstage"><svg viewBox="${VB(p.hall).join(' ')}">${hallSVG(p.hall,{text:true,cls:c=>c===p.stand?'sel':'mute'})}</svg></div></div>
@@ -492,7 +494,14 @@ function renderPub(p){
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
     if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
-    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
+    else{
+      h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
+      // قائمة كل الكتب المعروضة على موقع الدار (بالترتيب الأبجدي، 30 كتاب في كل مرة)
+      const all=bs.slice().sort((a,b)=>String(a.t).localeCompare(String(b.t),'ar')),i=pbLists.push(all)-1,n0=Math.min(all.length,PB_PAGE);
+      h+=`<div class="sec" style="margin-top:14px">📖 كل الكتب المعروضة على موقع ${esc(s.name)} (${all.length.toLocaleString('ar-EG')})</div><div data-pball="${i}" data-n="${n0}">${all.slice(0,n0).map(b=>offerRow(b,true,true)).join('')}</div>`+
+        `<p class="sm" role="status" aria-live="polite" data-pbcnt="${i}">معروض ${n0.toLocaleString('ar-EG')} من ${all.length.toLocaleString('ar-EG')}</p>`+
+        (all.length>n0?`<button class="btn g" type="button" data-pbmore="${i}">⬇️ اعرض ${Math.min(PB_PAGE,all.length-n0).toLocaleString('ar-EG')} كتاب كمان</button>`:'');
+    }
   }
   // كتب الدار دي اللي بتتباع في مكتبات تانية (من اسم الناشر المكتوب جنب الكتاب في المتجر)
   const own=new Set(ss.map(s=>s.id)), sold=BOOKS.filter(b=>!own.has(b.s)&&b.pub&&(PUBMAP[b.pub]||[]).includes(p.id));
@@ -510,6 +519,14 @@ function renderPub(p){
     if(q.length<2){box.innerHTML='';return}
     const r=(inp.dataset.store==='__pub'?sold:BOOKS.filter(b=>b.s===inp.dataset.store)).filter(b=>b._n.includes(q)).slice(0,20);
     box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
+  });
+  document.querySelectorAll('[data-pbmore]').forEach(btn=>btn.onclick=()=>{
+    const i=+btn.dataset.pbmore,all=pbLists[i],box=document.querySelector(`[data-pball="${i}"]`),cnt=document.querySelector(`[data-pbcnt="${i}"]`);
+    if(!all||!box)return;
+    const cur=+box.dataset.n,nx=Math.min(all.length,cur+PB_PAGE);
+    box.insertAdjacentHTML('beforeend',all.slice(cur,nx).map(b=>offerRow(b,true,true)).join(''));box.dataset.n=nx;
+    cnt.textContent=`معروض ${nx.toLocaleString('ar-EG')} من ${all.length.toLocaleString('ar-EG')}`;
+    if(nx>=all.length){btn.remove();cnt.focus&&cnt.setAttribute('tabindex','-1');cnt.focus()}else btn.textContent=`⬇️ اعرض ${Math.min(PB_PAGE,all.length-nx).toLocaleString('ar-EG')} كتاب كمان`;
   });
   $('pub-share').onclick=async()=>{const u=location.origin+location.pathname.replace(/[^/]*$/,'')+'dar/'+p.id+'.html';if(navigator.share){try{await navigator.share({title:p.name,text:`${p.name} · قاعة ${p.hall} جناح ${p.stand} في معرض الكتاب 2027`,url:u});return}catch(_){}}try{await navigator.clipboard.writeText(u);toast('اتنسخ رابط صفحة الدار ✓')}catch(_){toast(u)}};
   requestAnimationFrame(()=>{const box=$('mstage').parentElement,W=box.clientWidth,Hh=box.clientHeight,[x0,y0,x1,y1]=bbox(S),[vx,vy,vw]=VB(p.hall),k=W/vw,sc=Math.min(5,Math.max(2.4,W*0.35/((x1-x0)*k)));$('mstage').style.width=W+'px';$('mstage').style.transform=`translate(${W/2-(((x0+x1)/2-vx)*k)*sc}px,${Hh/2-(((y0+y1)/2-vy)*k)*sc}px) scale(${sc})`});

@@ -204,6 +204,18 @@ try:
         pg.click("#a11y-open"); pg.click("#a-read"); pg.wait_for_timeout(300)
         check(not pg.evaluate("document.getElementById('a11y').open"), "«اقرأ الصفحة» شغّال مع صف الأزرار السريعة")
 
+        # بروفايل الدار: من غير تصنيف، وفيه قايمة كل كتب الدار على موقعها (30 كتاب في كل مرة)
+        pid = pg.evaluate("(()=>{const p=PUBS.find(p=>!p.zone&&pubStores(p).some(s=>BOOKS.filter(b=>b.s===s.id).length>70));return p?p.id:0})()")
+        check(bool(pid), "فيه دار ليها أكتر من 70 كتاب على موقعها")
+        if pid:
+            pg.evaluate("i=>location.hash='pub-'+i", pid); pg.wait_for_selector("[data-pball]", timeout=10000)
+            check(pg.locator("#pub-card .badges .bd").count() <= 4 and not pg.evaluate("/المجال|رواية|أدب|أكاديمي/.test(document.querySelector('#pub-card .badges').textContent)"), "بروفايل الدار: مفيش تصنيف")
+            n0 = pg.locator("[data-pball] .offer").count()
+            check(n0 == 30, "قايمة كتب الدار بتبدأ بـ30 كتاب")
+            pg.click("[data-pbmore]"); pg.wait_for_timeout(200)
+            check(pg.locator("[data-pball] .offer").count() == 60, "«اعرض كمان» بتضيف 30 كتاب")
+            check("معروض" in pg.inner_text("[data-pbcnt]"), "عدّاد الكتب المعروضة")
+            check(pg.locator("[data-pball] .offer [data-wish]").count() >= 60, "كل كتاب في القايمة ليه زرار قائمتي")
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")

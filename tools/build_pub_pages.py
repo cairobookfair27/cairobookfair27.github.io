@@ -21,10 +21,6 @@ for p in P:
     name, hall, stand = p["name"], p["hall"], p["stand"]
     mates = [q["name"] for q in P if q["hall"] == hall and q["stand"] == stand and q["id"] != pid]
     L = p.get("links") or {}
-    t0 = p.get("tags", []); nm = p.get("name", "")   # «أطفال» = قاعة 5 + اسم فيه طفل وما شابهها، زي KIDS_NAME في app.js
-    k = nm != "Kids Area" and (p.get("hall") == 5 or bool(re.search(r"طفل|أطفال|اطفال|الصغير|الصغار|صغار|براعم|ناشئ|النشء|حكاي|حدوت|حواديت|قصص", nm)))
-    tg = (t0 if "kids" in t0 else t0 + ["kids"]) if k else [t for t in t0 if t != "kids"]
-    tags = "، ".join(TAGS.get(t, t) for t in tg if t in TAGS)
     desc = f"{name} في معرض القاهرة الدولي للكتاب 2027: قاعة {hall}، جناح {stand}" + (f" ({p['area']} م²)" if p.get("area") else "") + "."
     links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك")) if safe(u))
     app = f"../#pub-{pid}"
@@ -48,7 +44,6 @@ html[data-theme=soft] body{{background:#e7e2d4}}</style>
 </head><body><div class="h"><a href="../">📚 دليلك لمعرض القاهرة للكتاب 2027</a></div><main class="w">
 <h1>{e(name)}</h1>
 <div><span class="bd">قاعة {hall}</span><span class="bd" dir="ltr">{e(stand)}</span>{f'<span class="bd">{p["area"]} م²</span>' if p.get("area") else ""}{f'<span class="bd">{e(p["country"])}</span>' if p.get("country") else ""}</div>
-{f'<p class="sm">المجالات: {e(tags)}</p>' if tags else ""}
 <a class="go" href="{e(app)}">🗺️ افتح الدار على خريطة القاعة</a>
 {f'<div>{links}</div>' if links else ""}
 {f'<p class="sm">معاها على نفس الجناح: {e("، ".join(mates[:8]))}</p>' if mates else ""}
