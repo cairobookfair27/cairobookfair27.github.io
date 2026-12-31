@@ -491,7 +491,7 @@ function renderPub(p){
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
     if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
     if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
-    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
+    else h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
   }
   // كتب الدار دي اللي بتتباع في مكتبات تانية (من اسم الناشر المكتوب جنب الكتاب في المتجر)
   const own=new Set(ss.map(s=>s.id)), sold=BOOKS.filter(b=>!own.has(b.s)&&b.pub&&(PUBMAP[b.pub]||[]).includes(p.id));
@@ -508,7 +508,7 @@ function renderPub(p){
     const q=norm(inp.value), box=document.querySelector(`[data-store-res="${inp.dataset.store}"]`);
     if(q.length<2){box.innerHTML='';return}
     const r=(inp.dataset.store==='__pub'?sold:BOOKS.filter(b=>b.s===inp.dataset.store)).filter(b=>b._n.includes(q)).slice(0,20);
-    box.innerHTML=r.length?r.map(b=>offerRow(b,true,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
+    box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
   });
   $('pub-share').onclick=async()=>{const u=location.origin+location.pathname.replace(/[^/]*$/,'')+'dar/'+p.id+'.html';if(navigator.share){try{await navigator.share({title:p.name,text:`${p.name} · قاعة ${p.hall} جناح ${p.stand} في معرض الكتاب 2027`,url:u});return}catch(_){}}try{await navigator.clipboard.writeText(u);toast('اتنسخ رابط صفحة الدار ✓')}catch(_){toast(u)}};
   requestAnimationFrame(()=>{const box=$('mstage').parentElement,W=box.clientWidth,Hh=box.clientHeight,[x0,y0,x1,y1]=bbox(S),[vx,vy,vw]=VB(p.hall),k=W/vw,sc=Math.min(5,Math.max(2.4,W*0.35/((x1-x0)*k)));$('mstage').style.width=W+'px';$('mstage').style.transform=`translate(${W/2-(((x0+x1)/2-vx)*k)*sc}px,${Hh/2-(((y0+y1)/2-vy)*k)*sc}px) scale(${sc})`});
@@ -545,23 +545,10 @@ function setStoreSel(id){storeSel=id||null;recomputeOn();syncSortOptions()}
 function utm(u){try{const x=new URL(u);x.searchParams.set('utm_source','cibf2027_hub');return x.toString()}catch(_){return u}}
 function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '';return (bare?'':' · ')+'📍 جناح الدار في المعرض: '+a.map(p=>`<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>`).join(' / ')}
 const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
-/* غلاف الكتاب (اختياري، بس في صفحة الدار): https وعلى دومين المتجر أو CDN معروف. لازم IMG_CDN تفضل زي scraper/scrape_books.py */
-const IMG_CDN=['cdn.shopify.com','cdn.shopifycdn.net','i0.wp.com','i1.wp.com','i2.wp.com'];
-function coverUrl(b){
-  if(!b||typeof b.i!=='string'||!b.i||b.i.length>300)return '';
-  try{
-    const base=new URL(storeOf(b.s).base||'https://x.invalid'),u=new URL(b.i,base);
-    const h=u.hostname.toLowerCase(),bh=base.hostname.toLowerCase().replace(/^www\./,'');
-    if(u.protocol!=='https:'||u.username||u.password)return '';
-    return IMG_CDN.includes(h)||(bh!=='x.invalid'&&(h===bh||h.endsWith('.'+bh)))?u.href:'';
-  }catch(_){return ''}
-}
-document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.classList.contains('cv'))t.setAttribute('data-bad','1')},true);
-function offerRow(b,showTitle,heart,cover){
-  const cu=cover?coverUrl(b):'';
+function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
   const age=b.d?Math.floor((Date.now()-Date.parse(b.d))/864e5):0,old=b.m?` <span class="sm">· حسب قائمة أسعار الدار بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}))}</span>`:age>=2?` <span class="sm">· السعر بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long'}))}</span>`:'';   // لو الموقع الرسمي ماتحدّثش من كام يوم نوضّح تاريخ آخر سعر عندنا
-  return `<div class="offer${cu?' hascv':''}">${cu?`<img class="cv" src="${esc(cu)}" loading="lazy" decoding="async" width="48" height="68" alt="" referrerpolicy="no-referrer">`:''}<div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
 const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,TRY:1.2,LYD:9.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
