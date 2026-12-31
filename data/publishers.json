@@ -5,7 +5,7 @@
 {"id": 4, "name": "دار العين للنشر والتوزيع", "hall": 1, "stand": "A4", "area": 99, "country": "", "tags": ["lit"], "links": {"web": "https://elainpublishinghouse.com", "fb": "https://www.facebook.com/elainpublishing"}},
 {"id": 5, "name": "ملاذ للنشر والتوزيع", "hall": 1, "stand": "A5", "area": 18, "country": "", "tags": ["lit"], "links": {"fb": "https://www.facebook.com/malazpublishing"}},
 {"id": 6, "name": "هاوس 101 للنشر والتوزيع (الإمارات)", "hall": 1, "stand": "A6", "area": 9, "country": "الإمارات", "tags": ["arab", "lit"]},
-{"id": 7, "name": "دار كلمات للنشر والتوزيع (الكويت)", "hall": 1, "stand": "A7", "area": 18, "country": "الكويت", "tags": ["arab", "lit"]},
+{"id": 7, "name": "دار كلمات للنشر والتوزيع (الكويت)", "hall": 1, "stand": "A7", "area": 18, "country": "الكويت", "tags": ["arab", "lit"], "links": {"fb": "https://www.facebook.com/people/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%AF%D8%A7%D8%B1-%D9%83%D9%84%D9%85%D8%A7%D8%AA-%D9%84%D9%84%D9%86%D8%B4%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B2%D9%8A%D8%B9/100064929060350/"}},
 {"id": 8, "name": "بتانة للطباعة والنشر", "hall": 1, "stand": "A8", "area": 90, "country": "", "tags": ["lit"], "links": {"web": "https://battana.org", "fb": "https://www.facebook.com/battana.org"}},
 {"id": 9, "name": "ديير للطباعة والنشر والتوزيع", "hall": 1, "stand": "A9", "area": 45, "country": "", "tags": ["lit"], "links": {"fb": "https://www.facebook.com/Deer.publishers", "web": "https://deer-books.com"}},
 {"id": 10, "name": "نوتة للنشر والتوزيع", "hall": 1, "stand": "A10", "area": 18, "country": "", "tags": ["lit"]},
