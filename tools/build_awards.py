@@ -45,6 +45,8 @@ def match(pub):
     ids = by_core.get(c) or pm_core.get(c) or set()
     return sorted(ids) if 0 < len(ids) <= 2 else []
 
+# دور نشر ناقصة من القوايم الرسمية، متجمعة من الأخبار ومواقع الجوايز والدور، كل واحدة بمصدرها
+FILL = {(e["title"], e["author"]): e for e in json.load(open(os.path.join(SRC, "pub_fill.json")))["entries"]}
 prizes, items, dropped = [], [], {"no_title": 0, "approx_arabic": 0}
 ORDER = {"winner": 0, "shortlist": 1, "longlist": 2}
 for f in ("ipaf", "katara", "zayed", "others"):
@@ -58,11 +60,13 @@ for f in ("ipaf", "katara", "zayed", "others"):
             pub = (e.get("publisher") or "").strip(); pub_en = (e.get("publisher_en") or "").strip()
             it = {"p": P["prize_id"], "y": int(e["year"]), "st": e["stage"], "t": e["title"].strip(), "a": (e.get("author") or "").strip()}
             if e.get("category"): it["cat"] = e["category"]
+            fill = FILL.get((it["t"], it["a"])) if not pub and not pub_en else None
+            if fill: pub = fill["publisher"]; it["psrc"] = fill["source"]
             if pub: it["pub"] = pub
             elif pub_en: it["pub"] = pub_en
             if e.get("country"): it["cty"] = e["country"]
             if e.get("rank"): it["r"] = e["rank"]
-            ids = match(pub)
+            ids = fill["pid"] if fill and "pid" in fill else match(pub)
             if ids: it["pid"] = ids
             if e.get("source"): it["src"] = e["source"]
             items.append(it)
