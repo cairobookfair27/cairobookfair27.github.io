@@ -1,0 +1,107 @@
+/* الصفحة المبسّطة (ميزة 7): كل القواعد هنا تحت .simple عشان مايأثرش على الصفحة الكاملة */
+.sh-only,.simple-only,.simple-tg{display:none}
+html.simple .simple-only{display:block}
+html.simple .sh-only{display:block}
+html.simple .simple-tg{display:flex}
+html.simple #simple-on{display:none!important}
+
+/* ألوان بتباين عالي (الصفحة الفاتحة). التباين العالي بتاع لوحة ♿ والمظهر الغامق ليهم الأولوية */
+html.simple:not(.hc){--bg:#fff;--card:#fff;--ink:#111;--mute:#26323a;--line:#5d6b72;--acc:#00596a;--accb:#00596a;--acc2:#dff0f3;--hot:#9a2a00;--ok:#1b6a34}
+html.simple[data-theme=soft]:not(.hc){--bg:#ece7d9;--card:#f7f4ec;--ink:#111;--mute:#26323a;--line:#5d6b72}
+html.simple[data-theme=dark]:not(.hc){--bg:#10171a;--card:#1b2428;--ink:#fff;--mute:#e6edef;--line:#8fa3aa;--acc:#8fe3f4;--accb:#0b6575;--acc2:#23414a;--hot:#ffb199;--ok:#8ee3a5}
+@media (prefers-color-scheme:dark){html.simple:not([data-theme]):not(.hc){--bg:#10171a;--card:#1b2428;--ink:#fff;--mute:#e6edef;--line:#8fa3aa;--acc:#8fe3f4;--accb:#0b6575;--acc2:#23414a;--hot:#ffb199;--ok:#8ee3a5}}
+html.simple body{font-size:18px;line-height:1.75}
+html.simple .btn.ok,html.simple .act .i{background-color:transparent}
+html.simple .btn.ok{background:#1b6a34;color:#fff}
+html.simple .preset{background:#9a3300}
+html.simple a{text-decoration:underline}
+
+/* خط ٢٠ للنصوص الأساسية و١٨ على الأقل لأي نص تاني */
+html.simple .sm,html.simple .note,html.simple .lead,html.simple .chip,html.simple .bd,html.simple .hint,html.simple .hl,html.simple .sub,
+html.simple .act span,html.simple .hbox .l,html.simple .hbox .k,html.simple .hbox .c,html.simple .ib p,html.simple .ib ul,html.simple .ib b,
+html.simple .tag,html.simple .btn,html.simple .ic,html.simple .tfield span,html.simple .pbox .s,html.simple .pbox .nm,html.simple .row,
+html.simple .row *,html.simple .stores button,html.simple .hbar button,html.simple .legend button,html.simple .itag button,html.simple .steps button,
+html.simple .infobar,html.simple .infobar *,html.simple .sec,html.simple .cdown,html.simple .cdown *,html.simple .filt,html.simple .filt *,
+html.simple .sortrow,html.simple .sortrow *,html.simple .drop button,html.simple .drop .sub,html.simple .toast,html.simple .tip,html.simple .tip *,
+html.simple .maphint,html.simple label,html.simple summary,html.simple li,html.simple .book,html.simple .book *,html.simple .offer,html.simple .offer *,
+html.simple .a11y-list *,html.simple #a11y p,html.simple .datainfo,html.simple .datainfo *,html.simple .wrow,html.simple .wrow *,html.simple .pcard p,html.simple .pcard li,
+html.simple .badges *,html.simple .bd.big,html.simple .cy,html.simple h4,html.simple .preset,html.simple .ctrl button,html.simple .pcard b,html.simple .pcard a,html.simple .pcard div,html.simple .brand small,html.simple .hbox .c,html.simple .mini6 button,html.simple .tournav *,html.simple .none{font-size:18px!important;line-height:1.7}
+html.simple .pcard h2,html.simple h2.t{font-size:26px!important}
+html.simple .hero h1{font-size:26px}
+html.simple .act b,html.simple .hbox .k{font-size:20px!important}
+html.simple .hbox .n{font-size:44px}
+html.simple .brand{font-size:20px}
+html.simple .brand small{opacity:1}
+html.simple .hbox .c{background:rgba(0,0,0,.35)}
+html.simple .nav button{font-size:18px!important;line-height:1.3;min-height:56px}
+html.simple .nav button .i{font-size:22px}
+
+html.simple .pbq,html.simple input,html.simple select,html.simple textarea{font-size:20px!important}
+
+/* أزرار كبيرة (٥٢ بكسل على الأقل) */
+html.simple button,html.simple .btn,html.simple .tag,html.simple .ic,html.simple .hbtn,html.simple .stores button,html.simple .hbar button,
+html.simple .legend button,html.simple .itag button,html.simple .steps button,html.simple .mini6 button,html.simple .drop button,html.simple .infobar,
+html.simple .heart,html.simple .ctrl button,html.simple .aulink,html.simple dialog button,html.simple [data-th]{min-height:52px!important;min-width:52px}
+html.simple dialog p,html.simple dialog li,html.simple dialog label,html.simple dialog span{font-size:18px!important}
+html.simple .btn,html.simple .tag,html.simple .ic{padding:10px 18px;border-radius:14px}
+html.simple input[type=search],html.simple input[type=number],html.simple input[type=text],html.simple select{min-height:52px;border:2px solid var(--line)}
+html.simple input[type=checkbox]{width:28px;height:28px}
+html.simple .mini6 button{width:52px;height:52px}
+html.simple .hbtn{font-size:24px}
+html.simple #theme-btn{display:none}
+html.simple .top .wrap{padding-top:8px;padding-bottom:8px}
+html.simple :focus-visible{outline:4px solid #ffb000;outline-offset:2px}
+html.simple .btns{gap:12px}
+html.simple .tagrow,html.simple .stores,html.simple .itag{gap:10px}
+
+/* ألوان القاعات أغمق عشان الكتابة البيضا تتقري بسهولة */
+html.simple [data-go=hall-1][style*=background]{background:#00596a!important}
+html.simple [data-go=hall-2][style*=background]{background:#6a3f9e!important}
+html.simple [data-go=hall-3][style*=background]{background:#8a5200!important}
+html.simple [data-go=hall-4][style*=background]{background:#1f6a39!important}
+html.simple [data-go=hall-5][style*=background]{background:#b01f5a!important}
+html.simple [data-go=hall-6][style*=background]{background:#2b4fa8!important}
+html.simple .hero{background:#00494f}
+
+/* الصفحة الرئيسية المبسّطة: ٤ أزرار كبيرة بس */
+html.simple #v-home>*:not(#sh){display:none!important}
+#sh .sh-t{font-size:28px;line-height:1.4;margin:0 0 6px}
+#sh .sh-d{margin:0 0 16px;font-size:20px}
+#sh .sh-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:700px){#sh .sh-grid{grid-template-columns:1fr 1fr}}
+#sh .sh-b{display:flex;align-items:center;gap:14px;min-height:96px;width:100%;text-align:right;border:3px solid var(--accb);background:var(--accb);color:#fff;border-radius:20px;padding:14px 18px;cursor:pointer;font-weight:800}
+#sh .sh-b .i{font-size:40px;flex:none}
+#sh .sh-b b{display:block;font-size:24px!important;line-height:1.3}
+#sh .sh-b span.s{display:block;font-size:18px!important;font-weight:600;line-height:1.5}
+html.simple.hc #sh .sh-b{background:#000;color:#ffd400;border-color:#ffd400}
+html.simple[data-theme=dark] #sh .sh-b,html.simple:not([data-theme]) #sh .sh-b{border-color:#8fe3f4}
+
+/* شريط الرجوع للصفحة الكاملة: ظاهر في أول كل صفحة */
+#simple-bar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 0;padding:10px 12px;border:2px solid var(--line);border-radius:16px;background:var(--card)}
+html.simple #simple-bar{display:flex}
+#simple-bar .sb-t{flex:1 1 140px;font-weight:700;font-size:18px}
+#simple-bar button{border:2px solid var(--accb);background:var(--card);color:var(--acc);border-radius:14px;padding:10px 16px;font-weight:800;cursor:pointer;font-size:18px;min-height:52px}
+html.hc #simple-bar button{background:#000;color:#ffd400;border-color:#ffd400}
+
+/* زرار الدخول للمبسّطة في الصفحة الكاملة */
+#simple-on{width:100%;margin:0 0 14px;border:2px solid var(--accb);background:var(--acc2);color:var(--ink);border-radius:14px;padding:12px 14px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-align:right}
+html.hc #simple-on{background:#000;color:#ffd400;border-color:#ffd400}
+
+/* خيارات أكتر: الفلاتر والترتيبات المتقدمة متداريّة لحد ما تدوس */
+.simple-tg{width:100%;align-items:center;justify-content:center;gap:8px;margin:12px 0;border:2px dashed var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 14px;font:inherit;font-weight:800;font-size:18px;cursor:pointer}
+html.simple:not(.simple-more) .adv{display:none!important}
+
+/* حاجات ثانوية متداريّة */
+html.simple #installbar,html.simple #feedback,html.simple #resume,html.simple [data-go=events],html.simple .maphint .hov,html.simple .tip{display:none!important}
+html.simple #v-info .ib:has([data-go=events]){display:none}
+html.simple #mb .ctrl{gap:10px}
+/* قواعد بتغلب أي تصغير في صفحات تانية (مثلاً أزرار القاعات في الجولة) */
+html.simple #tour-halls button{min-height:52px!important;font-size:18px!important;padding:10px 12px!important;flex:1 1 40%}
+/* توفير مساحة في الموبايل الصغير */
+html.simple .brand small{display:none}
+html.simple #simple-bar .sb-t{display:none}
+html.simple #simple-bar{padding:8px;margin-top:8px}
+html.simple #simple-bar button{width:100%}
+@media (max-width:420px){html.simple .nav button{font-size:17px!important;padding:4px 0}html.simple .nav button .i{font-size:20px}}
+html.simple:not(.hc) .hbtn{background:#fff;color:#111}
+@media (max-width:420px){html.simple .nav button{font-size:18px!important;letter-spacing:-.3px;padding:4px 0}html.simple .nav button .i{font-size:20px}}
