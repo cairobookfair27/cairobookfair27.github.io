@@ -261,6 +261,57 @@ function renderDrops(){
 const _rp=renderPrices;
 renderPrices=function(){_rp.apply(this,arguments);try{renderDrops()}catch(_){}};
 
+/* ---------- تنبيه أسعار (محلي على الجهاز، من غير حساب) ---------- */
+let AL=store.get('alerts',{});if(!AL||typeof AL!=='object'||Array.isArray(AL))AL={};
+const saveAL=()=>store.set('alerts',AL);
+const egp=p=>nf(Math.round(p))+' ج.م';
+function checkAlerts(){
+  if(!booksReady)return;
+  const hits=[];let ch=0;
+  for(const k of Object.keys(AL)){
+    if(!wish.some(w=>w.k===k)){delete AL[k];ch++;continue}      // الكتاب اتشال من «كتبي»
+    const g=GROUPS.get(k),a=AL[k];if(!g||!(a.target>0))continue;
+    const b=best(g);if(b&&b.p<=a.target)hits.push({k,t:a.t,target:a.target,p:b.p,s:b.s})
+  }
+  if(ch)saveAL();
+  document.querySelectorAll('.alert-bar').forEach(e=>e.remove());
+  if(!hits.length)return;
+  const mk=()=>{const d=document.createElement('div');d.className='alert-bar';d.setAttribute('role','status');
+    hits.forEach(h=>{const r=document.createElement('div');r.textContent=`🔔 ${h.t}: بقى ${egp(h.p)} في ${storeOf(h.s).name} (هدفك ${egp(h.target)})`;d.append(r)});
+    const b=btn('افتح كتبي','',()=>go('mybooks'));b.style.marginTop='6px';d.append(b);return d};
+  const q=$('quick'),mb=$('mb-list');
+  if(q)q.parentNode.insertBefore(mk(),q);
+  if(mb)mb.parentNode.insertBefore(mk(),mb);
+  if(!checkAlerts._t){checkAlerts._t=1;toast(`🔔 ${hits.length} كتاب وصل لسعرك المستهدف`)}
+}
+function openAlert(k,title){
+  const d=dlg('d-al','🔔 نبّهني لما السعر ينزل'),b=tb(d);b.textContent='';
+  const g=GROUPS.get(k),cur=g?best(g).p:0,a=AL[k];
+  const h=document.createElement('p');h.style.margin='0 0 6px';h.textContent=title;
+  const n=document.createElement('p');n.className='sm';n.textContent=cur?`أرخص سعر دلوقتي: ${egp(cur)}`:'مفيش سعر متاح دلوقتي';
+  const i=inp('number','السعر اللي عايزه (ج.م)',{inputMode:'decimal',min:'1',value:a?String(a.target):(cur?String(Math.floor(cur*0.9)):'')});i.setAttribute('aria-label','السعر المستهدف');
+  const info=document.createElement('p');info.className='sm';info.textContent='التنبيه بيظهر لك لما تفتح الموقع. الموقع مابيبعتش إشعارات، والبيانات بتفضل على جهازك.';
+  const save=btn('احفظ التنبيه','ok',()=>{const v=parseFloat(String(i.value).replace(',','.'));if(!(v>0&&v<200000)){toast('اكتب سعر صحيح');return}
+    AL[k]={t:String(title).slice(0,120),target:v};saveAL();d.close();renderWish();checkAlerts();toast('اتسجّل التنبيه ✓')});
+  b.append(h,n,field('عايزه بكام أو أقل؟',i),save);
+  if(a){const rm=btn('إلغاء التنبيه','g',()=>{delete AL[k];saveAL();d.close();renderWish()});rm.style.marginTop='6px';b.append(rm)}
+  b.append(info);open(d);
+}
+function decorateWish(){
+  document.querySelectorAll('#mb-list .wrow').forEach(r=>{
+    if(r.querySelector('.al-btn'))return;const u=r.querySelector('[data-unwish]');if(!u)return;
+    const k=u.dataset.unwish,tt=(r.querySelector('b')||{}).textContent||'';
+    const a=AL[k],bt=document.createElement('button');bt.type='button';bt.className='ic al-btn';
+    bt.textContent=a?'🔔':'🔕';bt.title=a?`تنبيه عند ${egp(a.target)} أو أقل`:'نبّهني لما السعر ينزل';
+    bt.setAttribute('aria-label',a?`تنبيه مفعّل عند ${egp(a.target)} أو أقل. اضغط للتعديل`:'اضبط تنبيه سعر لهذا الكتاب');
+    bt.onclick=()=>openAlert(k,tt);u.parentNode.insertBefore(bt,u);
+  });
+}
+const _rw2=renderWish;
+renderWish=function(){_rw2.apply(this,arguments);try{decorateWish();checkAlerts()}catch(_){}};
+// لو فيه تنبيهات، حمّل الأسعار في وقت فراغ المتصفح عشان نتأكد من الأسعار أول ما الزائر يفتح الموقع
+if(Object.keys(AL).length){const run=()=>ensureBooks().then(checkAlerts).catch(()=>{});setTimeout(()=>{try{window.requestIdleCallback?window.requestIdleCallback(run):run()}catch(_){run()}},3000)}
+
 /* ---------- أزرار سريعة في الرئيسية ---------- */
 (function(){
   const r=$('resume');if(!r)return;

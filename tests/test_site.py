@@ -29,6 +29,7 @@ try:
         if os.environ.get("CHROME_PATH"): kw["executable_path"] = os.environ["CHROME_PATH"]
         br = p.chromium.launch(**kw)
         ctx = br.new_context(viewport={"width": 390, "height": 800}, is_mobile=True, has_touch=True)
+        ctx.add_init_script("try{localStorage.setItem('cibf27_onb','1')}catch(e){}")   # الجولة التعريفية بتحجب الضغطات
         pg = ctx.new_page(); errs, dialogs = [], []
         pg.on("pageerror", lambda e: errs.append("JS: " + str(e)))
         pg.on("console", lambda m: errs.append("console: " + m.text) if m.type == "error" and not any(n in m.text for n in NOISE) else None)
@@ -92,6 +93,16 @@ try:
         check("بوابة 3" in pg.evaluate("localStorage.getItem('cibf27_park')||''"), "ركنتي: الملاحظة بتتحفظ")
         pg.evaluate("document.querySelectorAll(\"dialog[open]\").forEach(d=>d.close())")
         check(pg.evaluate("typeof shareSpot==='function'") and pg.evaluate("(()=>{const c=document.createElement('canvas');return !!c.getContext})()"), "مشاركة المكان جاهزة")
+
+        # تنبيه الأسعار: بيتحفظ محلي وبيظهر في الرئيسية بعد إعادة التحميل
+        pg.evaluate("ensureBooks()"); wait_until(pg, "booksReady", 60)
+        kk = pg.evaluate("(()=>{const g=[...GROUPS.values()][5];wish=[{k:g[0]._k,t:g[0].t,a:''}];saveWish();store.set('alerts',{[g[0]._k]:{t:g[0].t,target:best(g).p+50}});return g[0]._k})()")
+        pg.evaluate("location.hash='mybooks'"); pg.reload(); pg.wait_for_selector("#mb-list .al-btn", timeout=15000); pg.wait_for_timeout(1500)
+        check(pg.locator(".alert-bar").count() >= 1, "تنبيه الأسعار: ظهر في «كتبي» لما السعر وصل للهدف")
+        pg.evaluate("location.hash='home'"); pg.reload(); pg.wait_for_selector("#quick", timeout=15000)
+        wait_until(pg, "document.querySelector('.alert-bar')!==null", 40)
+        check(True, "تنبيه الأسعار: ظهر في الرئيسية بعد إعادة التحميل")
+        pg.evaluate("localStorage.removeItem('cibf27_alerts');localStorage.removeItem('cibf27_wish')")
 
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
