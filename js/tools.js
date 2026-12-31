@@ -314,14 +314,36 @@ if(Object.keys(AL).length){const run=()=>ensureBooks().then(checkAlerts).catch((
 
 /* ---------- رشّح لي كتاب ---------- */
 const PICKED=new Set();
+/* تصنيفات «رشّح لي كتاب». الكتب مالهاش حقل تصنيف، فبنعتمد على tags الدار (tags في publishers.json) كإشارة أساسية،
+   وكلمات مفتاحية متحفّظة في العنوان/المؤلف (بعد norm) كإشارة تانية. المطابقة بأول الكلمة (مش أي مكان جوّا الكلمة) عشان نتجنّب نتايج غلط.
+   tag: لو الدار عندها التاج ده يتقبل الكتاب. kw: كلمات/عبارات. الأصناف اللي من غير tag (تنمية/تاريخ/علوم) بتعتمد على الكلمات بس. */
+const PICK_CATS=[
+  {k:'all',l:'الكل'},
+  {k:'lit',l:'روايات وأدب',tag:'lit',kw:['رواية','روايات','ديوان','قصائد','الشعر','قصص','قصة','مسرحية','خواطر']},
+  {k:'kids',l:'أطفال',tag:'kids',kw:['للأطفال','أطفال','الأطفال','حكايات','الصغار','طفلي']},
+  {k:'rel',l:'دين وتراث',tag:'rel',kw:['الإسلام','الإسلامي','القرآن','تفسير','الفقه','فقه','أحاديث','السيرة','النبي','الصحابة','العقيدة','دعاء','الأذكار']},
+  {k:'dev',l:'تنمية بشرية',kw:['تنمية','تطوير الذات','النجاح','عادات','الثقة بالنفس','الذكاء العاطفي','السعادة','إدارة الوقت','التفكير الإيجابي','الإنتاجية','القيادة']},
+  {k:'hist',l:'تاريخ وسياسة',kw:['تاريخ','التاريخ','حضارة','حضارات','الحرب','ثورة','سياسة','السياسة','السياسي','الدولة','إمبراطورية','الاستعمار','الاحتلال','الفراعنة','الخلافة','الديمقراطية']},
+  {k:'sci',l:'علوم وفكر',kw:['علم النفس','علم الاجتماع','العلوم','علوم','الفلسفة','فلسفة','الفيزياء','الكيمياء','الرياضيات','الفلك','الكون','التطور','الذكاء الاصطناعي','الدماغ','المنطق']},
+  {k:'acad',l:'تعليمي وأكاديمي',tag:'acad',kw:['القانون','المحاسبة','الإحصاء','الهندسة','الثانوية','المنهج','مراجعة نهائية','دليل المعلم']},
+  {k:'foreign',l:'كتب أجنبية',tag:'foreign',kw:[]}
+].map(c=>Object.assign(c,{_kw:(c.kw||[]).map(norm).filter(Boolean)}));
+function pickCat(){const k=store.get('pickcat','all');return PICK_CATS.some(c=>c.k===k)?k:'all'}
+function catKw(c,text){const t=' '+text+' ';return c._kw.some(w=>t.includes(' '+w))}
 function pickBook(){
   const auth=new Set(wish.map(w=>{const g=GROUPS.get(w.k);return g&&g[0].a?norm(g[0].a):''}).filter(Boolean));
   const have=new Set(wish.map(w=>w.k)),pool=[];
   const all=[...GROUPS.entries()];
-  for(let n=0;n<600&&all.length;n++){                                  // عينة عشوائية: حساب مكان كل كتاب تقيل لو عملناه على الكل
+  const cat=PICK_CATS.find(c=>c.k===pickCat())||PICK_CATS[0],filt=cat.k!=='all';
+  const maxTry=filt?3000:600,want=filt?40:Infinity,t0=performance.now();
+  for(let n=0;n<maxTry&&all.length&&pool.length<want;n++){            // عينة عشوائية: حساب مكان كل كتاب تقيل لو عملناه على الكل
+    if((n&7)===0&&pool.length&&performance.now()-t0>220)break;       // ميزانية وقت لكل ترشيح (fairPubs تقيلة)
     const [k,g]=all[Math.floor(Math.random()*all.length)];
     if(have.has(k)||PICKED.has(k)||!g[0].t||g[0].t.length<3)continue;
+    const kwHit=filt&&cat._kw.length&&catKw(cat,norm(g[0].t+' '+(g[0].a||'')));
+    if(filt&&!kwHit&&!cat.tag)continue;                                // أصناف بالكلمات بس: رخيص، نستبعد قبل fairPubs التقيلة
     const fp=fairPubs(g);if(!fp.length)continue;                      // لازم يكون عند دار ليها جناح في المعرض
+    if(filt&&!kwHit&&!fp.some(p=>(p.tags||[]).includes(cat.tag)))continue;
     const b=best(g);if(!b||!(b.p>0))continue;
     let sc=Math.random()*3;
     if(g[0].a&&auth.has(norm(g[0].a)))sc+=4;                           // نفس مؤلفي قايمتك
@@ -332,9 +354,16 @@ function pickBook(){
 }
 function openPick(){
   const d=dlg('d-pick','🎲 رشّح لي كتاب'),b=tb(d);
+  b.textContent='';
+  const cg=document.createElement('div');cg.setAttribute('role','group');cg.setAttribute('aria-label','اختار نوع الكتب');
+  cg.style.cssText='display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px';
+  const rc=document.createElement('div');rc.setAttribute('aria-live','polite');b.append(cg,rc);
+  const chips=PICK_CATS.map(ct=>{const x=document.createElement('button');x.type='button';x.className='btn g';x.style.cssText='padding:4px 10px;min-height:36px';
+    x.textContent=ct.l;x.dataset.cat=ct.k;x.onclick=()=>{store.set('pickcat',ct.k);sync();show()};cg.append(x);return x});
+  const sync=()=>{const cur=pickCat();chips.forEach(x=>{const on=x.dataset.cat===cur;x.setAttribute('aria-pressed',on);x.classList.toggle('ok',on);x.classList.toggle('g',!on)})};
   const show=()=>{
-    b.textContent='';const r=pickBook()||pickBook()||pickBook();
-    if(!r){b.textContent='مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.';return}
+    const b=rc;b.textContent='';const r=pickBook()||(pickCat()==='all'?pickBook()||pickBook():null);
+    if(!r){b.textContent=pickCat()==='all'?'مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.':'مالقيتش كتب في التصنيف ده دلوقتي. جرّب «الكل» أو تصنيف تاني.';return}
     PICKED.add(r.g[0]._k);const g=r.g,bk=r.b;
     const c=document.createElement('div');
     const t=document.createElement('h4');t.style.margin='4px 0';t.textContent=g[0].t;c.append(t);
@@ -349,8 +378,8 @@ function openPick(){
     const add=btn('❤️ ضيفه لقايمتي','ok',()=>{if(!wish.some(x=>x.k===g[0]._k)){wish.push({k:g[0]._k,t:g[0].t,a:g[0].a||''});saveWish();renderWish();refreshHearts()}toast('اتضاف لقايمتك ✓');add.disabled=true});
     const nx=btn('🎲 رشّح تاني','g',show);act.append(add,nx);c.append(act);b.append(c);
   };
-  b.textContent='بدوّر على كتاب يعجبك…';open(d);
-  ensureBooks().then(show).catch(()=>{b.textContent='مقدرتش أحمّل الأسعار. جرّب تاني.'});
+  sync();rc.textContent='بدوّر على كتاب يعجبك…';open(d);
+  ensureBooks().then(show).catch(()=>{rc.textContent='مقدرتش أحمّل الأسعار. جرّب تاني.'});
 }
 window.openPick=openPick;
 
