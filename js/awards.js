@@ -25,7 +25,7 @@ html[data-theme=dark] .awb{background:#3a3020;color:#f6d77a}@media (prefers-colo
 .aw-q{width:100%;box-sizing:border-box;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--card);color:var(--ink);min-height:44px}`;
 document.head.appendChild(css);
 
-let AW=null,awP=null,f={p:'',st:'',y:0,fair:false,price:false,q:''},lim=60,PRICE=null,BYKEY=new Map(),BYPUB=new Map();
+let AW=null,awP=null,f={p:[],st:[],y:[],fair:false,price:false,q:''},lim=60,PRICE=null,BYKEY=new Map(),BYPUB=new Map();
 function load(){return awP||(awP=fetch('data/awards.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{AW=j;index()}).catch(()=>{AW={items:[],prizes:[]}}))}
 const key=s=>norm(String(s||'').replace(/\(.*?\)|\[.*?\]/g,''));
 const toks=s=>norm(s).split(' ').filter(w=>w.length>=3);
@@ -88,13 +88,15 @@ function renderAwards(){
   else if(!PRICE)computePrices();
   const all=(AW.items||[]).map((it,i)=>[it,i]);
   const years=[...new Set(all.map(([x])=>x.y))].sort((a,b)=>b-a);
-  const nq=norm(f.q),L=all.filter(([x,i])=>(!nq||norm(x.t+' '+x.a+' '+(x.pub||'')).includes(nq))&&(!f.p||x.p===f.p)&&(!f.st||x.st===f.st)&&(!f.y||x.y===f.y)&&(!f.fair||fairOf(x,i))&&(!f.price||(PRICE&&PRICE.has(i))));
+  const nq=norm(f.q),L=all.filter(([x,i])=>(!nq||norm(x.t+' '+x.a+' '+(x.pub||'')).includes(nq))&&(!f.p.length||f.p.includes(x.p))&&(!f.st.length||f.st.includes(x.st))&&(!f.y.length||f.y.includes(x.y))&&(!f.fair||fairOf(x,i))&&(!f.price||(PRICE&&PRICE.has(i))));
   const nf=all.filter(([x,i])=>fairOf(x,i)).length,np=PRICE?PRICE.size:0;
   let h=`<h2>🏆 روايات الجوايز</h2><p class="lead">الأعمال اللي وصلت القوايم الطويلة والقصيرة أو فازت في ${AW.prizes.length.toLocaleString('ar-EG')} جوايز عربية للأدب والرواية من ${years[years.length-1]||2017} لـ ${years[0]||2026}: ${all.length.toLocaleString('ar-EG')} عمل، منهم ${nf.toLocaleString('ar-EG')} موجودين في المعرض (عند الدار الأصلية أو دار أو مكتبة تانية)${booksReady?'':' (بنحسب المكتبات…)'}${PRICE?' و'+np.toLocaleString('ar-EG')+' ليهم سعر أونلاين':''}.</p>`;
   h+=`<input class="aw-q" id="aw-q" type="search" placeholder="دوّر باسم الرواية أو المؤلف أو الدار" autocomplete="off" aria-label="دوّر في روايات الجوايز" value="${esc(f.q)}">`;
-  h+=`<div class="aw-f" role="group" aria-label="الجايزة"><button class="tag" data-awp="" aria-pressed="${!f.p}">كل الجوايز</button>${AW.prizes.map(p=>`<button class="tag" data-awp="${esc(p.id)}" aria-pressed="${f.p===p.id}">${esc(SHORT[p.id]||p.name)}</button>`).join('')}</div>`;
-  h+=`<div class="aw-f" role="group" aria-label="المرحلة"><button class="tag" data-aws="" aria-pressed="${!f.st}">كل المراحل</button>${Object.entries(STG).map(([k,t])=>`<button class="tag" data-aws="${k}" aria-pressed="${f.st===k}">${t}</button>`).join('')}</div>`;
-  h+=`<div class="aw-f"><select id="aw-y" aria-label="السنة"><option value="0">كل السنين</option>${years.map(y=>`<option value="${y}"${f.y===y?' selected':''}>${y}</option>`).join('')}</select><button class="tag" data-awt="fair" aria-pressed="${f.fair}">📍 موجودة في المعرض</button><button class="tag" data-awt="price" aria-pressed="${f.price}"${booksReady?'':' disabled'}>💸 ليها سعر أونلاين${booksReady?'':' (بيحمّل…)'}</button></div>`;
+  h+=`<div class="aw-f" role="group" aria-label="الجايزة"><button class="tag" data-awp="" aria-pressed="${!f.p.length}">كل الجوايز</button>${AW.prizes.map(p=>`<button class="tag" data-awp="${esc(p.id)}" aria-pressed="${f.p.includes(p.id)}">${esc(SHORT[p.id]||p.name)}</button>`).join('')}</div>`;
+  h+=`<div class="aw-f" role="group" aria-label="المرحلة"><button class="tag" data-aws="" aria-pressed="${!f.st.length}">كل المراحل</button>${Object.entries(STG).map(([k,t])=>`<button class="tag" data-aws="${k}" aria-pressed="${f.st.includes(k)}">${t}</button>`).join('')}</div>`;
+  h+=`<div class="aw-f" role="group" aria-label="السنة"><button class="tag" data-awy="" aria-pressed="${!f.y.length}">كل السنين</button>${years.map(y=>`<button class="tag" data-awy="${y}" aria-pressed="${f.y.includes(y)}">${y}</button>`).join('')}</div>`;
+  h+=`<p class="sm" style="margin:2px 0 6px">تقدر تختار أكتر من جايزة أو مرحلة أو سنة مع بعض.</p>`;
+  h+=`<div class="aw-f"><button class="tag" data-awt="fair" aria-pressed="${f.fair}">📍 موجودة في المعرض</button><button class="tag" data-awt="price" aria-pressed="${f.price}"${booksReady?'':' disabled'}>💸 ليها سعر أونلاين${booksReady?'':' (بيحمّل…)'}</button></div>`;
   h+=`<p class="sm" style="margin:4px 0 10px">${cn(L.length,'book')} بالاختيارات دي.</p>`;
   h+=L.length?L.slice(0,lim).map(([x,i])=>card(x,i)).join(''):'<div class="empty">مفيش أعمال بالاختيارات دي. جرّب تشيل فلتر.</div>';
   if(L.length>lim)h+=`<button class="btn g" id="aw-more" style="width:100%">عرض ${Math.min(60,L.length-lim).toLocaleString('ar-EG')} كمان</button>`;
@@ -105,17 +107,18 @@ function renderAwards(){
 window.renderAwards=renderAwards;
 
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-awp],[data-aws],[data-awt],#aw-more');if(!t||curView!=='awards')return;
+  const t=e.target.closest('[data-awp],[data-aws],[data-awy],[data-awt],#aw-more');if(!t||curView!=='awards')return;
   if(t.id==='aw-more'){lim+=60;renderAwards();return}
-  if(t.dataset.awp!==undefined)f.p=t.dataset.awp;
-  else if(t.dataset.aws!==undefined)f.st=t.dataset.aws;
+  const tog=(k,v)=>{if(v==='')f[k]=[];else{const a=f[k],i=a.indexOf(v);if(i>=0)a.splice(i,1);else a.push(v)}};   // اختيار متعدد: الدوسة بتضيف أو بتشيل، و«كل…» بتمسح
+  if(t.dataset.awp!==undefined)tog('p',t.dataset.awp);
+  else if(t.dataset.aws!==undefined)tog('st',t.dataset.aws);
+  else if(t.dataset.awy!==undefined)tog('y',t.dataset.awy===''?'':+t.dataset.awy);
   else if(t.dataset.awt)f[t.dataset.awt]=!f[t.dataset.awt];
   lim=60;renderAwards();
 });
-document.addEventListener('change',e=>{if(e.target&&e.target.id==='aw-y'){f.y=+e.target.value||0;lim=60;renderAwards()}});
 let qt=0;document.addEventListener('input',e=>{if(e.target&&e.target.id==='aw-q'){clearTimeout(qt);qt=setTimeout(()=>{f.q=e.target.value;lim=60;renderAwards()},200)}});
 // شارة كتاب أو نتيجة بحث: افتح الصفحة على الكتاب ده بس
-document.addEventListener('click',e=>{const b=e.target.closest('[data-awq]');if(!b)return;f={p:'',st:'',y:0,fair:false,price:false,q:b.dataset.awq};lim=60;if(curView==='awards')renderAwards()},true);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-awq]');if(!b)return;f={p:[],st:[],y:[],fair:false,price:false,q:b.dataset.awq};lim=60;if(curView==='awards')renderAwards()},true);
 
 const sec=document.createElement('section');sec.className='view';sec.id='v-awards';
 (document.querySelector('main')||$('v-home').parentNode).appendChild(sec);
