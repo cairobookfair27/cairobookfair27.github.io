@@ -531,6 +531,15 @@ def scrape(st, mx):
     return res
 
 
+def full_day(sst):
+    """تاريخ آخر مرة لفّينا فيها المتجر كله (أو None لو لسه مالفّيناش)"""
+    return time.strftime("%Y-%m-%d", time.gmtime(sst["full"])) if sst.get("full") else None
+
+def keep_old(d, fullday, cutoff):
+    """الكتاب بيتشال بس لو عدّى عليه أكتر من keep-days وماظهرش، ولفّينا المتجر كله بعد آخر مرة اتشاف فيها
+    (يعني اتأكدنا إنه اتشال من موقع الدار). لو موقع الدار وقع أو قفل السحب ومالفّيناش، البيانات القديمة بتفضل زي ما هي."""
+    return d >= cutoff or not (fullday and d < fullday)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stores", default="stores.json")
@@ -577,7 +586,7 @@ def main():
                 if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
                 if st.get("url_param") and not x["u"].endswith("?" + st["url_param"]): continue   # النسخ التانية من نفس الكتاب (عملة تانية)
                 x.setdefault("d", today)
-                if x["d"] >= cutoff: uniq[(x["s"], x["u"])] = x
+                if keep_old(x["d"], full_day(STATE.get(st["id"], {})), cutoff): uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
                 x["d"] = today; uniq[(x["s"], x["u"])] = x
             for key, src in (("pop", POP), ("new", NEW)):            # الترتيب الجديد بيحل محل القديم
