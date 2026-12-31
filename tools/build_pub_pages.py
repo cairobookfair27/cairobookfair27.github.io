@@ -21,7 +21,9 @@ for p in P:
     name, hall, stand = p["name"], p["hall"], p["stand"]
     mates = [q["name"] for q in P if q["hall"] == hall and q["stand"] == stand and q["id"] != pid]
     L = p.get("links") or {}
-    tags = "، ".join(TAGS.get(t, t) for t in p.get("tags", []) if t in TAGS)
+    tg = [t for t in p.get("tags", []) if t != "kids" or p.get("hall") == 5]   # «أطفال» = قاعة 5 بس، زي الموقع
+    if p.get("hall") == 5 and p.get("name") != "Kids Area" and "kids" not in tg: tg.append("kids")
+    tags = "، ".join(TAGS.get(t, t) for t in tg if t in TAGS)
     desc = f"{name} في معرض القاهرة الدولي للكتاب 2027: قاعة {hall}، جناح {stand}" + (f" ({p['area']} م²)" if p.get("area") else "") + "."
     links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك")) if safe(u))
     app = f"../#pub-{pid}"

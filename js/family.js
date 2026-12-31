@@ -26,7 +26,7 @@ function renderFamily(){
   const v=$('v-family');if(!v)return;
   const L=kidsPubs(),off=L.filter(p=>p.name===OFFICIAL_KIDS),rest=L.filter(p=>p.name!==OFFICIAL_KIDS);
   const row=p=>`<div class="fam-row${p.name===OFFICIAL_KIDS?' fam-off':''}"><div class="grow"><button class="nm" data-pub="${p.id}"><b>${esc(p.name)}</b><span class="sm">قاعة ${p.hall} · جناح <bdi dir="ltr">${esc(p.stand)}</bdi>${p.country?' · '+esc(p.country):''}</span></button></div><button class="ic" data-go="hall-${p.hall}-${esc(p.stand)}" aria-label="مكان ${esc(p.name)} على خريطة قاعة ${p.hall}">📍 الخريطة</button></div>`;
-  let h=`<h2>👨‍👩‍👧 ركن الأسرة والأطفال</h2><p class="lead">دور النشر والأجنحة المسجّلة في الدليل تحت مجال «أطفال»، وكل واحدة بتفتح مكانها على خريطة القاعة. العدد: ${L.length.toLocaleString('ar-EG')}.</p>`;
+  let h=`<h2>👨‍👩‍👧 ركن الأسرة والأطفال</h2><p class="lead">دور النشر والأجنحة اللي في قاعة الطفل (قاعة 5)، وكل واحدة بتفتح مكانها على خريطة القاعة. العدد: ${L.length.toLocaleString('ar-EG')}.</p>`;
   h+=`<div class="fam-btns"><button data-fam-prices>💸 أسعار كتب الأطفال</button><button data-go="tag-kids">🏷️ كل دور مجال الأطفال</button></div>`;
   if(off.length)h+=`<div class="sec">الجناح الرسمي</div>`+off.map(row).join('');
   h+=[1,2,3,4,5,6].map(n=>{const g=rest.filter(p=>p.hall===n);return g.length?`<div class="sec">قاعة ${n} (${g.length.toLocaleString('ar-EG')})</div>`+g.map(row).join(''):''}).join('');
