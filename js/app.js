@@ -291,9 +291,11 @@ mb.addEventListener('pointerdown',()=>{if(tip.classList.contains('on'))tip.class
 /* pan / pinch / tap */
 const ptr=new Map();let lastD=0,down=null,moved=false;
 mb.addEventListener('pointerdown',e=>{if(e.target.closest('.ctrl'))return;mb.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);lastD=0;if(ptr.size===1){down=[e.clientX,e.clientY];moved=false}else moved=true});
+let scrollMode=false;
+$('zs').onclick=()=>{scrollMode=!scrollMode;mb.classList.toggle('scrollmode',scrollMode);$('zs').setAttribute('aria-pressed',scrollMode);toast(scrollMode?'وضع التمرير: اسحب لتنزّل الصفحة، واستخدم + و − للتكبير':'رجعنا لتحريك الخريطة بإصبع واحد')};
 mb.addEventListener('pointermove',e=>{
   if(!ptr.has(e.pointerId))return; const p=ptr.get(e.pointerId),n=[e.clientX,e.clientY];
-  if(ptr.size===1){ if(down&&Math.hypot(n[0]-down[0],n[1]-down[1])>6) moved=true; st.x+=n[0]-p[0];st.y+=n[1]-p[1];ptr.set(e.pointerId,n);apply(); }
+  if(ptr.size===1){ if(scrollMode&&e.pointerType==='touch')return; if(down&&Math.hypot(n[0]-down[0],n[1]-down[1])>6) moved=true; st.x+=n[0]-p[0];st.y+=n[1]-p[1];ptr.set(e.pointerId,n);apply(); }
   else if(ptr.size===2){ptr.set(e.pointerId,n);const [a,b]=[...ptr.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(lastD){const r=mb.getBoundingClientRect();zoomAt(d/lastD,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top)}lastD=d}
 });
 const up=e=>{

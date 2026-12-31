@@ -234,7 +234,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
   <div class="tournav" id="tournav"></div>
   <div class="legend" id="legend"></div>
   <div class="mapbox" id="mb">
-    <div class="ctrl"><button id="zi" aria-label="تكبير">+</button><button id="zo" aria-label="تصغير">−</button><button id="zr" aria-label="إعادة ضبط" style="font-size:15px">⟲</button></div>
+    <div class="ctrl"><button id="zi" aria-label="تكبير">+</button><button id="zo" aria-label="تصغير">−</button><button id="zr" aria-label="إعادة ضبط" style="font-size:15px">⟲</button><button id="zs" aria-pressed="false" aria-label="وضع التمرير: السحب بإصبع واحد ينزّل الصفحة بدل ما يحرّك الخريطة" title="وضع التمرير" style="font-size:16px">☝️</button></div>
     <div class="stage" id="stage"><svg id="msvg" role="img" aria-label="خريطة القاعة (رسم بصري). نفس معلومات الأجنحة موجودة في القايمة اللي تحتها"></svg></div><div class="tip" id="tip"></div>
     <div class="maphint" id="maphint">قف على أي جناح أو اضغط عليه · كبّر علشان تشوف الأسماء</div>
   </div>
@@ -458,7 +458,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <p class="sm" style="margin:0 0 6px">اختار واحد على الأقل من: الدار أو القاعة أو المجال، وتقدر تجمّع بينهم (مثلاً دار + مجال، أو قاعة + مجال). لو اخترت الدار كتبها بتظهر فوراً والقاعة بتتحط لوحدها، وغير كده دوس «اعرض الكتب» والكتب بتظهر من الموقع الرسمي بأسعارها.</p>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏪 الدار</div>
   <input id="pstq" type="search" class="stq" placeholder="اكتب اسم الدار أو المكتبة" autocomplete="off" aria-label="ابحث باسم الدار" style="width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)">
-  <select id="pstsel" aria-label="اختار الدار من القايمة" style="width:100%;margin-top:8px;font:inherit;font-size:15px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)"></select>
+  <select id="pstsel" aria-label="اختار الدار من القايمة" style="width:100%;margin-top:8px;font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)"></select>
   <div class="stores" id="pstores" style="margin-top:8px"></div>
   <div class="sec" style="margin:10px 0 6px;font-size:14px">🏛️ القاعة</div>
   <div class="stores" id="phalls"></div>
@@ -487,6 +487,12 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
 .toast{position:fixed;top:74px;left:50%;transform:translateX(-50%);background:#1f2a2e;color:#fff;border-radius:12px;padding:8px 16px;font-size:14px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 .foot{max-width:960px;margin:24px auto 0;padding:0 14px;font-size:12px;color:var(--mute)}
+.filt select,.filt input[type=number],.sortrow select,#pstsel,#pmax,#psort{font-size:16px}
+.filt input[type=checkbox]{width:22px;height:22px;vertical-align:middle;margin-inline-end:6px}
+.filt label{min-height:36px;display:inline-flex;align-items:center;gap:4px}
+.note a,.foot a{display:inline-block;padding:9px 4px;min-height:36px;line-height:1.6}
+.mapbox.scrollmode{touch-action:pan-y}
+.ctrl button[aria-pressed=true]{background:var(--acc2);border-color:var(--acc)}
 dialog{border:0;border-radius:18px;padding:18px;max-width:360px;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(0,0,0,.35)}
 </style>
