@@ -312,11 +312,56 @@ renderWish=function(){_rw2.apply(this,arguments);try{decorateWish();checkAlerts(
 // لو فيه تنبيهات، حمّل الأسعار في وقت فراغ المتصفح عشان نتأكد من الأسعار أول ما الزائر يفتح الموقع
 if(Object.keys(AL).length){const run=()=>ensureBooks().then(checkAlerts).catch(()=>{});setTimeout(()=>{try{window.requestIdleCallback?window.requestIdleCallback(run):run()}catch(_){run()}},3000)}
 
+/* ---------- رشّح لي كتاب ---------- */
+const PICKED=new Set();
+function pickBook(){
+  const auth=new Set(wish.map(w=>{const g=GROUPS.get(w.k);return g&&g[0].a?norm(g[0].a):''}).filter(Boolean));
+  const have=new Set(wish.map(w=>w.k)),pool=[];
+  const all=[...GROUPS.entries()];
+  for(let n=0;n<600&&all.length;n++){                                  // عينة عشوائية: حساب مكان كل كتاب تقيل لو عملناه على الكل
+    const [k,g]=all[Math.floor(Math.random()*all.length)];
+    if(have.has(k)||PICKED.has(k)||!g[0].t||g[0].t.length<3)continue;
+    const fp=fairPubs(g);if(!fp.length)continue;                      // لازم يكون عند دار ليها جناح في المعرض
+    const b=best(g);if(!b||!(b.p>0))continue;
+    let sc=Math.random()*3;
+    if(g[0].a&&auth.has(norm(g[0].a)))sc+=4;                           // نفس مؤلفي قايمتك
+    if(interests.length&&fp.some(p=>interests.some(t=>(p.tags||[]).includes(t))))sc+=2.5;   // اهتماماتك في «جولتي»
+    if(b.o&&b.o>b.p&&(b.o-b.p)/b.o>=0.2)sc+=1.5;
+    if(g.length>1)sc+=0.7;
+    pool.push({g,fp,b,sc});
+  }
+  pool.sort((a,b)=>b.sc-a.sc);return pool[0]||null;
+}
+function openPick(){
+  const d=dlg('d-pick','🎲 رشّح لي كتاب'),b=tb(d);
+  const show=()=>{
+    b.textContent='';const r=pickBook()||pickBook()||pickBook();
+    if(!r){b.textContent='مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.';return}
+    PICKED.add(r.g[0]._k);const g=r.g,bk=r.b;
+    const c=document.createElement('div');
+    const t=document.createElement('h4');t.style.margin='4px 0';t.textContent=g[0].t;c.append(t);
+    if(g[0].a){const a=document.createElement('div');a.className='sm';a.textContent=g[0].a;c.append(a)}
+    const w=[];if(g[0].a&&wish.some(x=>{const h=GROUPS.get(x.k);return h&&h[0].a&&norm(h[0].a)===norm(g[0].a)}))w.push('من نفس مؤلفي قايمتك');
+    if(bk.o&&bk.o>bk.p)w.push(`عليه خصم ${nf(Math.round((bk.o-bk.p)/bk.o*100))}٪`);
+    if(w.length){const x=document.createElement('div');x.className='sm';x.textContent='✨ '+w.join(' · ');c.append(x)}
+    const pr=document.createElement('p');pr.innerHTML=`أرخص سعر: <b>${nf(Math.round(bk.p))} ج.م</b> في ${esc(storeOf(bk.s).name)}`;c.append(pr);
+    const lo=document.createElement('div');lo.className='sm';lo.textContent='📍 هتلاقيه عند:';c.append(lo);
+    r.fp.slice(0,3).forEach(p=>{const row=document.createElement('div');row.className='row';
+      row.innerHTML=`<div class="grow"><b>${esc(shortName(p.name))}</b><span class="sm">قاعة ${esc(p.hall)} · جناح <bdi dir="ltr">${esc(p.stand)}</bdi></span></div><button class="ic" data-go="hall-${esc(p.hall)}-${esc(p.stand)}" aria-label="وريني الجناح">📍</button>`;c.append(row)});
+    const act=document.createElement('div');act.style.cssText='display:flex;gap:6px;flex-wrap:wrap;margin-top:10px';
+    const add=btn('❤️ ضيفه لقايمتي','ok',()=>{if(!wish.some(x=>x.k===g[0]._k)){wish.push({k:g[0]._k,t:g[0].t,a:g[0].a||''});saveWish();renderWish();refreshHearts()}toast('اتضاف لقايمتك ✓');add.disabled=true});
+    const nx=btn('🎲 رشّح تاني','g',show);act.append(add,nx);c.append(act);b.append(c);
+  };
+  b.textContent='بدوّر على كتاب يعجبك…';open(d);
+  ensureBooks().then(show).catch(()=>{b.textContent='مقدرتش أحمّل الأسعار. جرّب تاني.'});
+}
+window.openPick=openPick;
+
 /* ---------- أزرار سريعة في الرئيسية ---------- */
 (function(){
   const r=$('resume');if(!r)return;
   const q=document.createElement('div');q.id='quick';q.className='qa';
-  [['📍','أنا واقف عند جناح',openHere],['💸','قارن سعر الجناح',openPriceCheck],['🚗','ركنتي',openParking]].forEach(([i,t,f])=>{
+  [['📍','أنا واقف عند جناح',openHere],['💸','قارن سعر الجناح',openPriceCheck],['🎲','رشّح لي كتاب',openPick],['🚗','ركنتي',openParking]].forEach(([i,t,f])=>{
     const b=document.createElement('button');b.type='button';b.className='qbtn';const a=document.createElement('span');a.className='qi';a.textContent=i;const s=document.createElement('span');s.textContent=t;b.append(a,s);b.onclick=f;q.append(b)});
   r.parentNode.insertBefore(q,r);
 })();
