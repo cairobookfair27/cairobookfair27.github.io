@@ -112,6 +112,25 @@ def cur_of(text):
     return None
 
 
+IMG_CDN = ("cdn.shopify.com", "cdn.shopifycdn.net", "i0.wp.com", "i1.wp.com", "i2.wp.com")   # لازم تفضل مطابقة لـIMG_CDN في js/app.js
+
+
+def clean_img(store, img):
+    """صورة الغلاف (اختيارية): https بس، على دومين المتجر أو CDN معروف، وبحد أقصى 300 حرف. أي حاجة تانية بتتشال."""
+    try:
+        if isinstance(img, dict): img = img.get("url") or img.get("src") or img.get("contentUrl")
+        if isinstance(img, list): img = img[0] if img else ""
+        img = str(img or "").strip()
+        if img.startswith("//"): img = "https:" + img
+        if not img or len(img) > 300 or re.search(r"[\s<>\"'\\]", img): return None
+        u = urlparse(img); host = (u.hostname or "").lower()
+        if u.scheme != "https" or not host: return None
+        base = STORE_HOST.get(store)
+        if host in IMG_CDN or (base and (host == base or host.endswith("." + base) or base.endswith("." + host))): return img
+    except (ValueError, TypeError): pass
+    return None
+
+
 def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img="", cur=None):
     if not title or price is None or not url: return None
     if stock is False: return None          # مبنسحبش غير الكتب المتوفرة في المخزون
@@ -129,9 +148,12 @@ def rec(store, title, url, price, old=None, author="", publisher="", stock=None,
     if not title: return None
     price = float(price)
     old = float(old) if old and float(old) > price else None
-    return {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),
-            "s": store, "p": round(price, 2), "o": round(old, 2) if old else None,
-            "st": stock, "u": url, "c": (STORE_CUR.get(store) if store in FORCE_CUR else None) or cur or STORE_CUR.get(store)}
+    r = {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),
+         "s": store, "p": round(price, 2), "o": round(old, 2) if old else None,
+         "st": stock, "u": url, "c": (STORE_CUR.get(store) if store in FORCE_CUR else None) or cur or STORE_CUR.get(store)}
+    im = clean_img(store, img) if img else None
+    if im: r["i"] = im
+    return r
 
 
 # ---------- 1) Shopify ----------
@@ -160,7 +182,8 @@ def shopify(st, http, mx):
         for p in items:
             v = (p.get("variants") or [{}])[0]
             x = rec(st["id"], p.get("title"), urljoin(st["base"], "/products/" + p.get("handle", "")),
-                    num(v.get("price")), num(v.get("compare_at_price")), "", p.get("vendor", ""), v.get("available"))
+                    num(v.get("price")), num(v.get("compare_at_price")), "", p.get("vendor", ""), v.get("available"),
+                    img=((p.get("images") or [{}])[0] or {}).get("src") if isinstance(p.get("images"), list) else (p.get("image") or {}).get("src") if isinstance(p.get("image"), dict) else "")
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
         log(f"   Shopify صفحة {page}: {len(out)}")
@@ -229,7 +252,8 @@ def woo(st, http, mx):
                 if not ({c.get("id") for c in (p.get("categories") or [])} & keep): skipped += 1; continue
             elif st.get("mixed") and NONBOOK.search(name) and not re.search(r"\b(books?|novel|stories|story|cookbook|handbook)\b", name, re.I): skipped += 1; continue
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
-                    "", "", p.get("is_in_stock"), cur=pr.get("currency_code"))
+                    "", "", p.get("is_in_stock"), cur=pr.get("currency_code"),
+                    img=((p.get("images") or [{}])[0] or {}).get("src") if isinstance(p.get("images"), list) else "")
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x)
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
         log(f"   WooCommerce صفحة {page}: {len(out)} كتاب" + (f" (اتخطّى {skipped} منتج مش كتاب)" if skipped else ""))
@@ -266,7 +290,7 @@ def parse_product(st, url, html):
                     if isinstance(br, dict): br = br.get("name", "")
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
-                    if price: return rec(st["id"], d.get("name"), url, price, None, au, br, stock, cur=off.get("priceCurrency"))
+                    if price: return rec(st["id"], d.get("name"), url, price, None, au, br, stock, img=d.get("image"), cur=off.get("priceCurrency"))
                     if stock is False: return None
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
@@ -296,7 +320,7 @@ def parse_product(st, url, html):
         if price and near_out(h1, box): return None                # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
-    x = rec(st["id"], title, url, price, old, *(ld[1:] if ld else ()), cur=cur) if price else None
+    x = rec(st["id"], title, url, price, old, *(ld[1:] if ld else ()), img=g("og:image") or g("og:image:secure_url"), cur=cur) if price else None
     if x and from_text: FROM_TEXT.add(url)
     return x
 

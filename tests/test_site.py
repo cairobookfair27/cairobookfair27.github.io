@@ -121,6 +121,29 @@ try:
         pg.click("#pl-img"); pg.wait_for_timeout(1200)
         check("الخطة" in pg.inner_text("#toast"), "صورة الخطة: إعلان بالتوست بعد الضغط")
 
+        # أغلفة الكتب في صفحة الدار: ماركب الصورة، تحقق الدومين، والـfallback عند الفشل (من غير إنترنت: الصور هتفشل فعلاً)
+        pg.evaluate("ensureBooks()"); wait_until(pg, "booksReady", 60)
+        cv = pg.evaluate("""(()=>{
+          const p=PUBS.find(x=>!x.zone&&pubStores(x).length&&BOOKS.some(b=>b.s===pubStores(x)[0].id)); if(!p) return null;
+          const s=pubStores(p)[0], host=new URL(s.base).hostname;
+          const mk=(t,i)=>({t,a:'',pub:'',s:s.id,p:50,o:100,st:true,u:s.base+'/p/'+t,c:'EGP',i,_n:'غلافتست'+t,_k:'غلافتست'+t});
+          BOOKS.unshift(mk('good','/uploads/good.jpg'),mk('cdn','https://cdn.shopify.com/s/c.jpg'),mk('evil','https://evil.example/a.jpg'),mk('js','javascript:alert(1)'),mk('http','http://'+host+'/a.jpg'),mk('quote','/a.jpg"onerror="alert(1)'));
+          return {id:p.id,host:host,u:coverUrl(BOOKS[0]),e:coverUrl(BOOKS[2]),j:coverUrl(BOOKS[3]),h:coverUrl(BOOKS[4])};
+        })()""")
+        if cv:
+            check(cv["u"].startswith("https://" + cv["host"] + "/uploads/good.jpg") and cv["e"] == "" and cv["j"] == "" and cv["h"] == "", "غلاف: بيقبل دومين المتجر وCDN معروف بس، ويرفض غيرهم و javascript: و http")
+            pg.evaluate("location.hash='home'"); pg.wait_for_timeout(200)
+            imgs0 = pg.evaluate("document.querySelectorAll('img.cv').length")
+            check(imgs0 == 0, "غلاف: مفيش صور غلاف في الرئيسية")
+            pg.evaluate("id=>location.hash='pub-'+id", cv["id"]); pg.wait_for_selector("#pub-card .offer", timeout=15000); pg.wait_for_timeout(800)
+            m = pg.evaluate("[...document.querySelectorAll('#pub-card img.cv')].map(i=>({l:i.loading,d:i.decoding,w:i.width,h:i.height,a:i.getAttribute('alt'),r:i.referrerPolicy,s:i.getAttribute('src'),bad:i.hasAttribute('data-bad')}))")
+            check(len(m) >= 1 and all(x["l"] == "lazy" and x["d"] == "async" and x["w"] == 48 and x["h"] == 68 and x["a"] == "" and x["r"] == "no-referrer" and x["s"].startswith("https://") for x in m), "غلاف: وسوم lazy/async/width/height/alt فاضي/no-referrer وروابط https بس")
+            check(not any("evil.example" in (x["s"] or "") or "javascript" in (x["s"] or "") for x in m), "غلاف: الروابط الغريبة ماتعرضتش")
+            check(any(x["bad"] for x in m), "غلاف: الصورة اللي فشلت اتخبّت (fallback) من غير handler جوه الـHTML")
+            check(pg.evaluate("document.querySelectorAll('#pub-card img.cv[onerror]').length") == 0 and not dialogs, "غلاف: مفيش inline handler ولا تنفيذ كود")
+        else:
+            check(False, "غلاف: ماقدرناش نلاقي دار ليها متجر للاختبار")
+
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")
