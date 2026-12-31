@@ -608,6 +608,7 @@ function renderBrowse(){
   const rk=(g,k)=>Math.min(...g.map(b=>b[k]||1e9));
   gs.sort(sort==='pop'?(a,b)=>rk(a.g,'pop')-rk(b.g,'pop')||b.g.length-a.g.length||b.d-a.d:sort==='new'?(a,b)=>rk(a.g,'new')-rk(b.g,'new')||b.g.length-a.g.length:sort==='low'?(a,b)=>b.e-a.e||a.p-b.p:sort==='high'?(a,b)=>b.e-a.e||b.p-a.p:sort==='az'?(a,b)=>a.t.localeCompare(b.t,'ar'):(a,b)=>b.d-a.d||a.p-b.p);
   $('poffers').innerHTML=!BOOKS.length?'<div class="empty">الكتب هتظهر هنا أول ما الأسعار تتحمّل من المتاجر.</div>':!gs.length&&sort!=='disc'?`<div class="empty">${storeSel&&fieldSel.size?'لا توجد معلومات متوفرة لدينا عن وجود هذا المجال ('+[...fieldSel].map(t=>esc(TAGS[t])).join(' أو ')+') في هذه الدار.':'مفيش كتب بالاختيارات دي. جرّب تشيل مجال أو تغيّر الاختيار.'}</div>`:
+    ((sort==='pop'||sort==='new')&&gs.length&&!gs.some(x=>x.g.some(b=>b[sort]))?`<p class="note" role="status">${sort==='pop'?'الأشهر':'الأحدث إصدارًا'}: موقع الدار/المتجر ده مش بينشر الترتيب ده، فمقدرناش نرتّب بيه. النتايج دي مرتّبة حسب الأكتر تواجدًا في المواقع ثم الأكبر خصمًا. جرّب «أبجدي» أو «الأرخص».</p>`:'')+
     (sort==='disc'&&!gs.length?'<div class="empty">مفيش كتب عليها خصم في اختيارك ده على المواقع الرسمية.</div>':'')+`<p class="sm">${cn(gs.length,'book')}${sort==='disc'?' بخصم':''}</p>`+gs.slice(0,browseN).map(x=>groupCard(x.g)).join('')+(gs.length>browseN?`<button class="btn g" id="pmore" style="width:100%">عرض المزيد</button>`:'');
   const m=$('pmore'); if(m) m.onclick=()=>{browseN+=30;renderBrowse()};
 }
