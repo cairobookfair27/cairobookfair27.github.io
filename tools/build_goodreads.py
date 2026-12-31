@@ -1,5 +1,5 @@
 """يبني data/goodreads.json من نتايج بحث جودريدز في tools/goodreads_src/candidates.jsonl.
-كل سطر هناك: عمل من روايات الجوايز (t, a) وأول نتايج بحث الويب على goodreads.com (books, authors) زي ما رجعت.
+كل سطر هناك: عمل من كتب الجوايز أو من أشهر كتب المتاجر (موجود في أكتر من متجر أو من أول 5 في «الأكثر مبيعًا») (t, a) وأول نتايج بحث الويب على goodreads.com (books, authors) زي ما رجعت.
 بناخد لينك الكتاب بس لو العنوان مطابق والمؤلف مطابق (بالعربي أو بالحروف اللاتيني)، ولينك الكاتب بس لو الاسم كله مطابق.
 مابنفتحش صفحات جودريدز نفسها. تشغيل: python tools/build_goodreads.py"""
 import json,re,os
@@ -69,6 +69,10 @@ for r in rows:
     if 'au' in g: stat['auth']+=1
     res[t+'\t'+a]=g
 B=sorted({(k.split('	')[0],k.split('	')[1],v['b'].rsplit('/',1)[1]) for k,v in res.items() if 'b' in v})
-A=sorted({(k.split('	')[1],v['au'].rsplit('/',1)[1]) for k,v in res.items() if 'au' in v})
-json.dump({"note":"لينكات جودريدز المباشرة لروايات الجوايز. بيتولد من tools/build_goodreads.py، ماتعدّلهوش بإيدك.","b":[list(x) for x in B],"a":[list(x) for x in A]},open(os.path.join(ROOT,'data/goodreads.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+from collections import Counter
+_ac=Counter((k.split('	')[1],v['au'].rsplit('/',1)[1]) for k,v in res.items() if 'au' in v)
+_best={}
+for (n,i),c in sorted(_ac.items(),key=lambda x:(-x[1],x[0])): _best.setdefault(n,i)   # الكاتب اللي ليه أكتر من صفحة: ناخد اللي ظهر أكتر
+A=sorted(_best.items())
+json.dump({"note":"لينكات جودريدز المباشرة لكتب الجوايز وأشهر كتب المتاجر. بيتولد من tools/build_goodreads.py، ماتعدّلهوش بإيدك.","b":[list(x) for x in B],"a":[list(x) for x in A]},open(os.path.join(ROOT,'data/goodreads.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 print(len(rows),'عمل ←',len(B),'لينك كتاب،',len(A),'لينك كاتب')
