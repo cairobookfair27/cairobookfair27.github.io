@@ -319,7 +319,7 @@ function openStand(code){
   const ps=standPubs(H,code);
   let h=`<h3>جناح <bdi dir="ltr">${esc(code)}</bdi> · قاعة ${H}</h3>`;
   if(!ps.length) h+=`<p class="sm">مفيش دار نشر مسجلة على الجناح ده في البيانات اللي عندنا.</p>`;
-  else h+=ps.map(p=>`<div class="row"><div class="grow"><b>${esc(p.name)}</b><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${pubStores(p).length?' · 🛒 ليها متجر أونلاين':''}${p.note?'<br>⚠️ '+esc(p.note):''}</span></div><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">تفاصيل</button></div><div class="btns" style="margin:-4px 0 8px">${linkBtns(p,true)}</div>`).join('');
+  else h+=ps.map(p=>`<div class="row"><div class="grow"><b>${esc(p.name)}</b><span class="sm">${ar(p)}${p.country?' · '+esc(p.country):''}${pubStores(p).length?' · 🛒 ليها متجر أونلاين':''}${p.note?'<br>⚠️ '+esc(p.note):''}</span></div><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">تفاصيل</button></div>${(p.links&&(p.links.web||p.links.fb))?`<div class="btns" style="margin:-4px 0 8px">${linkBtns(p,true)}</div>`:''}`).join('');
   h+=nearbyHTML(H,code);
   $('sheetc').innerHTML=h; $('sheet').classList.add('on'); $('scrim').classList.add('on');
 }
@@ -468,10 +468,10 @@ function renderTourNav(){
 
 /* ---------------- publisher links ---------------- */
 function linkBtns(p,small){
-  const L=p.links||{},q=encodeURIComponent(p.name.replace(/\s*\((?:[^()]*)\)\s*$/,'')),cls=small?'ic':'btn g';
+  const L=p.links||{},cls=small?'ic':'btn g';
   let h='';
-  h+=L.web?`<button class="${cls}" data-leave="${esc(L.web)}">🌐 الموقع</button>`:`<button class="${cls}" data-leave="https://www.google.com/search?q=${q}+%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" title="بحث">🔎 الموقع</button>`;
-  h+=L.fb?`<button class="${cls}" data-leave="${esc(L.fb)}">📘 فيسبوك</button>`:`<button class="${cls}" data-leave="https://www.facebook.com/search/pages/?q=${q}" title="بحث">🔎 فيسبوك</button>`;
+  if(L.web) h+=`<button class="${cls}" data-leave="${esc(L.web)}">🌐 الموقع</button>`;
+  if(L.fb) h+=`<button class="${cls}" data-leave="${esc(L.fb)}">📘 فيسبوك</button>`;
   return h;
 }
 
@@ -481,7 +481,7 @@ function renderPub(p){
   const mates=standPubs(p.hall,p.stand).filter(x=>x.id!==p.id);
   let h=`<h2>${esc(p.name)}</h2><div class="badges"><span class="bd big">قاعة ${p.hall}</span><span class="bd big" dir="ltr">${p.stand}</span>${p.area?`<span class="bd">${p.area} م²</span>`:""}${p.note?`<span class="bd">⚠️ ${esc(p.note)}</span>`:""}${p.country?`<span class="bd">${esc(p.country)}</span>`:''}${p.tags.map(t=>`<span class="bd">${TAGI[t]} ${TAGS[t]}</span>`).join('')}</div>
   <div class="btns"><button class="btn ok" data-add="${p.id}">${inT?'✓ في جولتي':'+ أضف لجولتي'}</button><button class="btn" data-go="hall-${p.hall}-${p.stand}">📍 وريني على الخريطة</button><button class="btn g" id="pub-share">🔗 شارك صفحة الدار</button></div>
-  <div class="sec" style="margin-top:14px">على الإنترنت</div><div class="btns">${linkBtns(p,false)}</div>${p.links?'':'<p class="sm">مفيش رابط متأكد منه للدار دي لسه. الزراير بتفتح بحث جاهز باسمها.</p>'}
+  ${(p.links&&(p.links.web||p.links.fb))?`<div class="sec" style="margin-top:14px">على الإنترنت</div><div class="btns">${linkBtns(p,false)}</div>`:''}
   <div class="mini" data-go="hall-${p.hall}-${p.stand}"><div class="stage" id="mstage"><svg viewBox="${VB(p.hall).join(' ')}">${hallSVG(p.hall,{text:true,cls:c=>c===p.stand?'sel':'mute'})}</svg></div></div>
   ${mates.length?`<p class="sm">معاها على نفس الجناح: ${mates.map(m=>`<a href="#pub-${m.id}">${esc(m.name)}</a>`).join('، ')}</p>`:''}
   <div class="shop">`;
