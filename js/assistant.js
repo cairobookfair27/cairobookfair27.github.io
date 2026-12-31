@@ -154,6 +154,8 @@ function talk(){if(document.body.classList.contains('asst-open'))return;const H=
 function setChar(n){curC=n;const w=fab.querySelector('.rd-wrap');w.innerHTML=READER(false);box.querySelector('.rd-mwrap').innerHTML=READER(true);
   fab.dataset.char=CHARS[n].k;const t=TITLE();box.querySelector('#asst-title').textContent=t;box.setAttribute('aria-label',t);fab.setAttribute('aria-label','افتح '+t);w.classList.remove('pop');void w.offsetWidth;w.classList.add('pop');hiN=0;talk()}
 fab.dataset.char=CHARS[curC].k;
+/* فقاعة كلام من بره (زي تنبيه مواعيد القفل في hours.js) */
+window.asstSay=(txt,ms)=>{const b=fab.querySelector('.bub');b.textContent=txt;fab.classList.add('talk');clearTimeout(talk._);talk._=setTimeout(()=>fab.classList.remove('talk'),ms||9000)};
 window.asstSetChar=k=>{const n=CHARS.findIndex(c=>c.k===k);if(n>=0)setChar(n)};
 /* كل 5 دقايق شخصية تانية عشوائي (مش نفس اللي قبلها) */
 setInterval(()=>{if(document.hidden)return;let n;do n=Math.floor(Math.random()*CHARS.length);while(n===curC);setChar(n)},5*60*1000);
@@ -220,7 +222,7 @@ function answerHall(n){
 function infoBlock(title){const el=[...document.querySelectorAll('#v-info .ib')].find(x=>{const b=x.querySelector(':scope > b');return b&&b.textContent.includes(title)});const p=el&&el.querySelector('p');return p?esc(p.textContent.trim()):''}
 function answerInfo(t){
   const parts=[];
-  if(/امتي|امتى|مواعيد|ميعاد|يفتح|بيفتح|يقفل|بيقفل|الساعه|ساعات|تاريخ|يبدا|يبتدي|يخلص|اخر يوم|اول يوم/.test(t)){const a=infoBlock('المواعيد'),b=infoBlock('ساعات');if(a)parts.push('📅 '+a);if(b)parts.push('🕙 '+b)}
+  if(/امتي|امتى|مواعيد|ميعاد|يفتح|بيفتح|يقفل|بيقفل|الساعه|ساعات|تاريخ|يبدا|يبتدي|يخلص|اخر يوم|اول يوم/.test(t)){if(window.fairHoursText){const h=window.fairHoursText();if(h)parts.push('⏰ '+esc(h))}const a=infoBlock('المواعيد'),b=infoBlock('ساعات');if(a)parts.push('📅 '+a);if(b)parts.push('🕙 '+b)}
   if(/تذكر|تذاكر|حجز|احجز|دخول|بكام الدخول/.test(t)){const a=infoBlock('التذاكر');if(a)parts.push('🎟️ '+a)}
   if(/عنوان|مكان المعرض|المعرض فين|فين المعرض|اروح المعرض|اوصل المعرض|مواصلات|اتوبيس|مترو|عربيه|ركن|باركينج|التجمع/.test(t)){const a=infoBlock('المكان'),b=infoBlock('إزاي أروح');if(a)parts.push('📍 '+a);if(b)parts.push('🚌 '+b)}
   if(/ضيف الشرف|شعار|شخصيه المعرض|الدوره/.test(t)){const a=infoBlock('الدورة');if(a)parts.push('⭐ '+a)}

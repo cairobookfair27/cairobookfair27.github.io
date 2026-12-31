@@ -120,6 +120,11 @@ try:
         check(pg.locator("#asst img").count() == 0, "المساعد: الكلام اللي بيتكتب مابيتحوّلش HTML")
         pg.keyboard.press("Escape"); pg.wait_for_timeout(200)
         check(not pg.evaluate("document.body.classList.contains('asst-open')"), "المساعد: Escape بيقفله")
+        # تنبيه مواعيد القفل (js/hours.js) — مسودة لحد ما المواعيد الرسمية تتأكد
+        check(pg.locator("#hrs-bar.on").count() == 0, "مواعيد القفل: مفيش تنبيه طول ما المواعيد مش مؤكدة")
+        r = pg.evaluate("""async()=>{const c=await fetch('data/fair-hours.json').then(r=>r.json());const S=__fairHours.status;
+          return [S(new Date('2027-01-21T13:00:00Z'),c)?.text, S(new Date('2027-01-20T17:00:00Z'),c)?.text, S(new Date('2027-02-03T12:00:00Z'),c)]}""")
+        check(bool(r[0]) and "باقي" in r[0] and bool(r[1]) and "ساعة" in r[1] and r[2] is None, "مواعيد القفل: حساب الوقت الباقي بتوقيت القاهرة وأيام المعرض بس")
         # فرفشة (js/fun.js)
         check(pg.locator("#fun .qbtn").count() == 4, "فرفشة: عجلة / بنجو / ملخص / اختبار في الرئيسية")
         pg.locator("#fun .qbtn").nth(0).click(); pg.wait_for_selector("#d-wheel[open]", timeout=5000)
