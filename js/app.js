@@ -82,6 +82,7 @@ function route(){
   if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]]) {show('pub');renderPub(BYID[m[1]]);return}
   if((m=h.match(/^tag-([a-z]+)$/))) {show('list');renderList(m[1]);return}
   if((m=h.match(/^t-([\d.]+)$/))){importTour(m[1]);return}
+  if(h==='family'&&typeof renderFamily==='function'){show('family');renderFamily();return}
   if(h==='events'){show('events');renderEvents();return}
   if(['home','halls','tour','prices','list','info','mybooks'].includes(h)){show(h); if(h==='mybooks')renderWish(); if(h==='tour')renderTour(); if(h==='prices')renderPrices(); if(h==='list')renderList(''); return}
   show('home');
