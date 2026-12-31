@@ -250,7 +250,10 @@
   {
     "id": "darlayan",
     "name": "ليان للنشر والتوزيع",
-    "base": "https://www.dar-layan.com",
+    "base": "https://layanpub.com",
+    "start": [
+      "https://layanpub.com/%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d8%aa%d9%86%d8%a7/"
+    ],
     "publishers": [
       "ليان للنشر والتوزيع"
     ]
@@ -505,7 +508,7 @@
   {
     "id": "darannor",
     "name": "دار النور المبين للدراسات والنشر (الأردن)",
-    "base": "https://www.darannor.com",
+    "base": "https://darannor.com",
     "publishers": [
       "دار النور المبين للدراسات والنشر (الأردن)"
     ],
