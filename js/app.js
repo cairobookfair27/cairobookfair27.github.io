@@ -597,7 +597,7 @@ function renderWish(){
   $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),fp=g?fairPubs(g):[],b=g?best(g):null;   // لكل كتاب: الاسم، وبعدين الدار والقاعة والجناح، وبعدين السعر على الموقع
     t+=`\n${i+1}. ${w.t}`;fp.forEach(p=>{t+=`\n   🏢 ${p.name} · قاعة ${p.hall} · جناح ${p.stand}`});
     if(b)t+=`\n   💸 السعر على الموقع الإلكتروني: ${fmt(b.p,b.c)}`;t+='\n'});
-    t+='\nالأسعار حسب المنشور على المواقع الرسمية وقت آخر تحديث، وممكن تختلف في المعرض.';$('leave-c').innerHTML='<b>إرسال القايمة إلى واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
+    t+='\nالأسعار مأخوذة من المواقع الرسمية لدور النشر والمكتبات وقت آخر تحديث، وممكن تختلف في المعرض.';$('leave-c').innerHTML='<b>إرسال القايمة إلى واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
 }
 function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من قائمتي: ':'أضف إلى قائمتي: ')+(g?g[0].t:''))}})}
 document.addEventListener('click',e=>{
