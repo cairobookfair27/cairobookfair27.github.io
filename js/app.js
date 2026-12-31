@@ -663,14 +663,30 @@ $('phalls').addEventListener('click',e=>{const b=e.target.closest('[data-ph]');i
 $('pfields').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;const t=b.dataset.fld;
   fieldSel.has(t)?fieldSel.delete(t):fieldSel.add(t);recomputeOn();renderChips();
   if(storeSel){shown=true;$('pstale').hidden=true;browseN=30;renderBrowse()}else markStale()});   // مع الدار: النتايج بتتحدّث فوراً
+// بحث متسامح مع الأخطاء الإملائية: الكلمة تتطابق لو بتبدأ بيها، أو بينها وبين كلمة في العنوان فرق حرف (أو 2 للكلمات الطويلة)
+function lev(a,b,max){
+  if(Math.abs(a.length-b.length)>max)return max+1;
+  let prev=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){const cur=[i];let mn=i;
+    for(let j=1;j<=b.length;j++){const v=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));cur[j]=v;if(v<mn)mn=v}
+    if(mn>max)return max+1;prev=cur}
+  return prev[b.length];
+}
+const stemAl=w=>w.replace(/^ال/,'');
+function fuzzyHit(ks,b){
+  const w=b._w||(b._w=b._n.split(' ').map(stemAl));
+  return ks.every(k=>{k=stemAl(k);const t=k.length<4?0:k.length<8?1:2;return w.some(x=>x.startsWith(k)||(t&&lev(x,k,t)<=t))});
+}
 function searchBooks(q){
   const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
   if(!ks.length){out.innerHTML='';return}
-  const hits=BOOKS.filter(b=>storeOn.has(b.s)&&ks.every(k=>b._n.includes(k)));
+  let hits=BOOKS.filter(b=>storeOn.has(b.s)&&ks.every(k=>b._n.includes(k))),fuzzy=false;
+  if(!hits.length){hits=BOOKS.filter(b=>storeOn.has(b.s)&&fuzzyHit(ks,b));fuzzy=hits.length>0}
   const groups=new Map(); hits.forEach(b=>{if(!groups.has(b._k))groups.set(b._k,[]);groups.get(b._k).push(b)});
-  const gs=[...groups.values()].sort((a,b)=>b.length-a.length||Math.min(...a.map(x=>x.p))-Math.min(...b.map(x=>x.p))).slice(0,30);
+  const nq=norm(q),rank=g=>g[0]._n.startsWith(nq)?2:g[0]._n.includes(nq)?1:0;       // العنوان اللي بيبدأ بالبحث الأول، بعدين اللي فيه العبارة كلها
+  const gs=[...groups.values()].sort((a,b)=>rank(b)-rank(a)||b.length-a.length||Math.min(...a.map(x=>x.p))-Math.min(...b.map(x=>x.p))).slice(0,30);
   const links=STORES.filter(s=>storeOn.has(s.id)&&s.base).map(s=>{let host='';try{host=new URL(s.base).host}catch(_){}return `<button class="ic" data-leave="https://www.google.com/search?q=${encodeURIComponent(q+' site:'+host)}">🔎 ${esc(s.name)}</button>`}).join('');
-  out.innerHTML=(gs.length?gs.map(groupCard).join(''):`<div class="empty">${BOOKS.length?'مفيش نتيجة في الأسعار المتحمّلة.':'لسه مفيش أسعار متحمّلة.'} تقدر تدوّر على الكتاب ده في مواقع المتاجر:</div>`)+
+  out.innerHTML=(fuzzy?'<p class="sm" role="status">مفيش نتيجة بالكتابة دي بالظبط. دي نتايج قريبة منها:</p>':'')+(gs.length?gs.map(groupCard).join(''):`<div class="empty">${BOOKS.length?'مفيش نتيجة في الأسعار المتحمّلة.':'لسه مفيش أسعار متحمّلة.'} تقدر تدوّر على الكتاب ده في مواقع المتاجر:</div>`)+
     `<div class="qlinks">${links}</div>`;
 }
 $('pf').addEventListener('submit',e=>{e.preventDefault();searchBooks($('pq').value)});
