@@ -1,6 +1,6 @@
 {
- "books_generated": "2026-12-31T10:20:53+0000",
- "total": 89528,
+ "books_generated": "2026-12-31T12:56:00+0000",
+ "total": 92769,
  "priceless": 1163,
  "stores": {
   "abcacademic": {
@@ -16,10 +16,10 @@
    "peak": 0
   },
   "adabbook": {
-   "count": 1415,
+   "count": 2113,
    "last_seen": "2026-12-31",
    "name": "مركز الأدب العربي للنشر والتوزيع",
-   "peak": 1415
+   "peak": 2113
   },
   "adambookshop": {
    "count": 0,
@@ -106,10 +106,10 @@
    "peak": 4016
   },
   "almasryalloloum": {
-   "count": 0,
-   "last_seen": "",
+   "count": 1,
+   "last_seen": "2026-12-31",
    "name": "الدار المصرية للعلوم",
-   "peak": 0
+   "peak": 1
   },
   "alminhaj": {
    "count": 0,
@@ -214,10 +214,10 @@
    "peak": 442
   },
   "bibliomaniapublishin": {
-   "count": 0,
-   "last_seen": "",
+   "count": 655,
+   "last_seen": "2026-12-31",
    "name": "دار ببلومانيا للنشر والتوزيع",
-   "peak": 0
+   "peak": 655
   },
   "caus": {
    "count": 1194,
@@ -328,10 +328,10 @@
    "peak": 0
   },
   "darannor": {
-   "count": 0,
-   "last_seen": "",
+   "count": 678,
+   "last_seen": "2026-12-31",
    "name": "دار النور المبين للدراسات والنشر (الأردن)",
-   "peak": 0
+   "peak": 678
   },
   "darathar": {
    "count": 0,
@@ -346,10 +346,10 @@
    "peak": 287
   },
   "dardawen": {
-   "count": 0,
-   "last_seen": "",
+   "count": 3,
+   "last_seen": "2026-12-31",
    "name": "دار دوّن للنشر والتوزيع",
-   "peak": 0
+   "peak": 3
   },
   "darelahram": {
    "count": 16,
@@ -376,10 +376,10 @@
    "peak": 0
   },
   "darlayan": {
-   "count": 0,
-   "last_seen": "",
+   "count": 114,
+   "last_seen": "2026-12-31",
    "name": "ليان للنشر والتوزيع",
-   "peak": 0
+   "peak": 114
   },
   "darmasar": {
    "count": 35,
@@ -424,10 +424,10 @@
    "peak": 2122
   },
   "dreambook": {
-   "count": 638,
+   "count": 1077,
    "last_seen": "2026-12-31",
    "name": "دريم بوك للنشر والتوزيع (الكويت)",
-   "peak": 638
+   "peak": 1077
   },
   "eabcbooks": {
    "count": 8597,
@@ -478,10 +478,10 @@
    "peak": 0
   },
   "farouk-haditha": {
-   "count": 0,
-   "last_seen": "",
+   "count": 11,
+   "last_seen": "2026-12-31",
    "name": "الفاروق الحديثة للطباعة والنشر",
-   "peak": 0
+   "peak": 11
   },
   "faslapub": {
    "count": 490,
@@ -574,10 +574,10 @@
    "peak": 9
   },
   "islamibook": {
-   "count": 0,
-   "last_seen": "",
+   "count": 500,
+   "last_seen": "2026-12-31",
    "name": "المكتبة الإسلامية",
-   "peak": 0
+   "peak": 500
   },
   "ithraa": {
    "count": 0,
@@ -604,10 +604,10 @@
    "peak": 314
   },
   "keshbelia": {
-   "count": 0,
-   "last_seen": "",
+   "count": 2,
+   "last_seen": "2026-12-31",
    "name": "دار كنوز إشبيليا",
-   "peak": 0
+   "peak": 2
   },
   "ketapstore": {
    "count": 336,
@@ -694,10 +694,10 @@
    "peak": 1271
   },
   "rushd": {
-   "count": 795,
+   "count": 843,
    "last_seen": "2026-12-31",
    "name": "مكتبة الرشد - ناشرون",
-   "peak": 795
+   "peak": 843
   },
   "rwaeaelkotb": {
    "count": 939,
@@ -730,10 +730,10 @@
    "peak": 12
   },
   "shorouk": {
-   "count": 779,
+   "count": 863,
    "last_seen": "2026-12-31",
    "name": "مكتبات الشروق",
-   "peak": 779
+   "peak": 863
   },
   "shorouk-com": {
    "count": 0,
@@ -754,10 +754,10 @@
    "peak": 13
   },
   "suotuor": {
-   "count": 0,
-   "last_seen": "",
+   "count": 8,
+   "last_seen": "2026-12-31",
    "name": "مكتبة سطور البحث العلمي",
-   "peak": 0
+   "peak": 8
   },
   "tabsier": {
    "count": 321,
@@ -809,5 +809,5 @@
   }
  },
  "problems": [],
- "generated": "2026-12-31T10:45:58Z"
+ "generated": "2026-12-31T13:29:54Z"
 }
