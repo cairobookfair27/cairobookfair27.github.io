@@ -469,7 +469,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div id="mb-list"></div>
 </section>
 <section class="view" id="v-prices">
-  <h2 class="t">💸 قارن أسعار الكتب</h2>
+  <h2 class="t">💸 الكتب وأسعارها</h2>
   <p class="note" role="note" style="margin:0 0 10px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:13.5px;line-height:1.8">ℹ️ كل الأسعار المعروضة على الموقع مأخوذة من المواقع الرسمية لدور النشر والمكتبات وقت آخر تحديث، والأسعار بعملات غير الجنيه متحوّلة بسعر صرف تقريبي. «الأرخص» معناها الأقل سعراً بين الأسعار المأخوذة من هذه المواقع. الأسعار داخل المعرض قابلة للتغيير، فبرجاء التأكد من السعر الحالي من الجناح نفسه.</p>
   <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off" aria-label="اسم الكتاب أو المؤلف"><button class="btn g" type="button" id="mic-pq" aria-label="ابحث بالصوت">🎤</button><button class="btn" type="submit">بحث</button></form>
   <div id="pres"></div>
@@ -521,7 +521,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   <button data-go="halls"><span class="i">🗺️</span>القاعات</button>
   <button data-go="tour"><span class="i">🧭</span>جولتي <span id="nav-tc"></span></button>
   <button data-go="mybooks"><span class="i">📒</span>قائمتي <span id="nav-wc"></span></button>
-  <button data-go="prices"><span class="i">💸</span>أسعار الكتب</button>
+  <button data-go="prices"><span class="i">💸</span>الكتب وأسعارها</button>
 </nav>
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div id="bload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span> بحمّل الأسعار…</div>

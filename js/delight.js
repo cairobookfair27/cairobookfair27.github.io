@@ -61,7 +61,7 @@ function lastInfo(){
     if(m[2]){const ps=(typeof standPubs==='function'?standPubs(+m[1],m[2]):[]);return{h,stand:1,label:'جناح '+m[2]+' في قاعة '+m[1]+(ps[0]?' ('+ps[0].name+')':'')}}
     return{h,label:'قاعة '+m[1]}}
   if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]])return{h,label:BYID[m[1]].name};
-  if(h==='tour')return{h,label:'جولتي'};if(h==='prices')return{h,label:'أسعار الكتب'};if(h==='mybooks')return{h,label:'قائمتي'};
+  if(h==='tour')return{h,label:'جولتي'};if(h==='prices')return{h,label:'الكتب وأسعارها'};if(h==='mybooks')return{h,label:'قائمتي'};
   return null;
 }
 function tourProg(){

@@ -159,7 +159,7 @@ function renderResume(){
   if(typeof h!=='string')return;
   if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/)))label='قاعة '+m[1]+(m[2]?' · جناح '+m[2]:'');
   else if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]])label=BYID[m[1]].name;
-  else if(h==='tour')label='جولتي';else if(h==='prices')label='أسعار الكتب';else if(h==='mybooks')label='قائمتي';
+  else if(h==='tour')label='جولتي';else if(h==='prices')label='الكتب وأسعارها';else if(h==='mybooks')label='قائمتي';
   if(!label)return;
   const b=document.createElement('button');b.className='btn g';b.style.cssText='width:100%;margin:0 0 12px';b.textContent='↩ كمّل من حيث وقفت: '+label;b.onclick=()=>go(h);el.appendChild(b);
 }

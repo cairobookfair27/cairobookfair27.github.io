@@ -15,7 +15,7 @@ const sh=document.createElement('div');sh.id='sh';sh.className='sh-only';
 sh.innerHTML='<h1 class="sh-t">أهلاً بيك في معرض القاهرة للكتاب</h1><p class="sh-d">من 20 يناير لـ 2 فبراير 2027. اختار اللي عايزه:</p><div class="sh-grid">'
  +'<button type="button" class="sh-b" id="sh-search"><span class="i" aria-hidden="true">🔎</span><span><b>ابحث عن دار</b><span class="s">اكتب اسم الدار ونقولك هي فين</span></span></button>'
  +'<button type="button" class="sh-b" data-go="halls"><span class="i" aria-hidden="true">🗺️</span><span><b>خريطة القاعات</b><span class="s">شوف القاعات الست وأماكن الدور</span></span></button>'
- +'<button type="button" class="sh-b" data-go="prices"><span class="i" aria-hidden="true">💸</span><span><b>أسعار الكتب</b><span class="s">قارن سعر الكتاب في المتاجر</span></span></button>'
+ +'<button type="button" class="sh-b" data-go="prices"><span class="i" aria-hidden="true">💸</span><span><b>الكتب وأسعارها</b><span class="s">قارن سعر الكتاب في المتاجر</span></span></button>'
  +'<button type="button" class="sh-b" data-go="tour"><span class="i" aria-hidden="true">🧭</span><span><b>جولتي</b><span class="s">رتّب الدور اللي هتزورها</span></span></button></div>';
 home.insertBefore(sh,home.firstChild);
 const sOn=document.createElement('button');sOn.type='button';sOn.id='simple-on';
