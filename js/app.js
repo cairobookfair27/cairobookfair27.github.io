@@ -52,7 +52,7 @@ function setBooks(d,persist){
   GEN=d.generated||null;
   // كل الأسعار بالجنيه: أي سعر بعملة تانية بيتحوّل بسعر الصرف (من آخر تحديث، أو تقريبي لو مش موجود)
   const R=Object.assign({},FX0,d.rates||{});
-  BOOKS=BOOKS.filter(x=>{const c=(x.c||'EGP').toUpperCase();if(c==='EGP'){x.c='EGP';return true}const r=R[c];if(!r)return false;
+  BOOKS=BOOKS.filter(x=>{let c=(x.c||'EGP').toUpperCase().replace(/[^A-Z]/g,'');if(c==='LE'||c==='EGP'||c==='EGYPT')c='EGP';if(c==='EGP'){x.c='EGP';return true}const r=R[c];if(!r)return false;
     x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true});
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
@@ -540,7 +540,7 @@ function offerRow(b,showTitle,heart){
   const age=b.d?Math.floor((Date.now()-Date.parse(b.d))/864e5):0,old=b.m?` <span class="sm">· حسب قائمة أسعار الدار بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}))}</span>`:age>=2?` <span class="sm">· السعر بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long'}))}</span>`:'';   // لو الموقع الرسمي ماتحدّثش من كام يوم نوضّح تاريخ آخر سعر عندنا
   return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b><div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
-const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
+const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,TRY:1.2,LYD:9.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
 const egp=b=>true;   // كله بقى بالجنيه

@@ -668,7 +668,7 @@ def main():
     global RATES                                                  # أسعار الصرف بالجنيه، عشان الموقع يعرض كل الأسعار بالجنيه
     try:
         j = requests.get("https://open.er-api.com/v6/latest/EGP", timeout=20).json()
-        RATES = {k: round(1 / v, 4) for k, v in (j.get("rates") or {}).items() if v and k in ("USD", "SAR", "AED", "QAR", "KWD", "JOD", "OMR", "BHD", "GBP", "EUR", "INR")}
+        RATES = {k: round(1 / v, 4) for k, v in (j.get("rates") or {}).items() if v and k in ("USD", "SAR", "AED", "QAR", "KWD", "JOD", "OMR", "BHD", "TRY", "LYD", "GBP", "EUR", "INR")}
         log("أسعار الصرف:", RATES)
     except Exception as e:
         log("مقدرتش أجيب أسعار الصرف:", e)
