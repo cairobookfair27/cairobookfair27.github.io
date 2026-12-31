@@ -2,7 +2,7 @@
 """يعمل صفحة مستقلة لكل دار نشر في dar/<id>.html (ليها عنوان ووصف وصورة معاينة للواتساب)،
 وsitemap.xml. الصفحة بتعرض بيانات الدار، وفيها زرار يفتحها جوه الدليل. شغّله بعد أي تعديل في data/publishers.json:
     python tools/build_pub_pages.py"""
-import json, os, html
+import json, os, html, re
 from urllib.parse import urlparse
 BASE = "https://cairobookfair27.github.io/"
 P = json.load(open("data/publishers.json", encoding="utf-8"))
@@ -21,8 +21,9 @@ for p in P:
     name, hall, stand = p["name"], p["hall"], p["stand"]
     mates = [q["name"] for q in P if q["hall"] == hall and q["stand"] == stand and q["id"] != pid]
     L = p.get("links") or {}
-    tg = [t for t in p.get("tags", []) if t != "kids" or p.get("hall") == 5]   # «أطفال» = قاعة 5 بس، زي الموقع
-    if p.get("hall") == 5 and p.get("name") != "Kids Area" and "kids" not in tg: tg.append("kids")
+    t0 = p.get("tags", []); nm = p.get("name", "")   # «أطفال» = قاعة 5 + اسم فيه طفل وما شابهها، زي KIDS_NAME/KIDS_SOFT في app.js
+    k = nm != "Kids Area" and (p.get("hall") == 5 or bool(re.search(r"طفل|أطفال|اطفال|الصغير|الصغار|صغار|براعم|ناشئ|النشء", nm)) or ("kids" in t0 and bool(re.search(r"حكاي|حدوت|قصص", nm))))
+    tg = (t0 if "kids" in t0 else t0 + ["kids"]) if k else [t for t in t0 if t != "kids"]
     tags = "، ".join(TAGS.get(t, t) for t in tg if t in TAGS)
     desc = f"{name} في معرض القاهرة الدولي للكتاب 2027: قاعة {hall}، جناح {stand}" + (f" ({p['area']} م²)" if p.get("area") else "") + "."
     links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك")) if safe(u))

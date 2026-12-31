@@ -2,6 +2,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const HC=['','#0d7a8c','#7a4fb0','#c27a12','#2f8a4a','#d6457a','#3b64c4'];
 const HALLNOTE={1:'دور مصرية كبرى وأكاديمي',2:'دور مصرية وعربية وكتب أجنبية',3:'ناشرين عرب (لبنان، سوريا، الخليج…) وجناح ضيف الشرف',4:'الأزهر ودور التراث والكتب الدينية',5:'كتب الأطفال والنشء',6:'دور نشر مصرية جديدة'};
+const KIDS_NAME=/طفل|أطفال|اطفال|الصغير|الصغار|صغار|براعم|ناشئ|النشء/, KIDS_SOFT=/حكاي|حدوت|قصص/;   // «وما شابهها»: الكلمات اللي في KIDS_SOFT بتتحسب بس لو الدار متسجلة «أطفال» أصلاً
 const TAGI={lit:'📖',kids:'🧸',rel:'🕌',acad:'🎓',foreign:'🌍',trans:'🔁',arab:'🏙️',gov:'🏛️'};
 const store={get(k,d){try{const v=localStorage.getItem('cibf27_'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('cibf27_'+k,JSON.stringify(v))}catch(_){}}};
 const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
@@ -24,7 +25,7 @@ let interests=store.get('interests',[]).filter(t=>TOUR_TAGS.includes(t));
 /* ---------------- data ---------------- */
 async function load(){
   const [p,h,b]=await Promise.all([fetch('data/publishers.json').then(r=>r.json()),fetch('data/halls.json').then(r=>r.json()),fetch('data/books-index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null)]);
-  PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{x.tags=(x.tags||[]).filter(t=>t!=='kids'||x.hall===5);if(x.hall===5&&x.name!=='Kids Area'&&!x.tags.includes('kids'))x.tags.push('kids')});   // مجال «أطفال» = دور قاعة الطفل (5) بس (قرار عمر)
+  PUBS=p; HALLS=h; TAGS=h.tags; PUBS.forEach(x=>{const t0=x.tags||[],k=x.name!=='Kids Area'&&(x.hall===5||KIDS_NAME.test(x.name)||(t0.includes('kids')&&KIDS_SOFT.test(x.name)));x.tags=k?(t0.includes('kids')?t0:[...t0,'kids']):t0.filter(t=>t!=='kids')});   // مجال «أطفال» = قاعة الطفل (5) + الدور اللي اسمها فيه طفل وما شابهها (قرار عمر)
   PUBS.forEach(x=>{BYID[x.id]=x;x._n=norm(x.name+' '+(x.alt||''))});   // alt = الصيغة الصحيحة لو اسم الهيئة فيه خطأ إملائي، عشان البحث يلاقي الاتنين
   if(b){BIDX=b;setBooks({stores:b.stores,generated:b.generated,rates:b.rates,books:[]},false)}else{BIDX=null;setBooks({books:[],stores:[]},false)}
   try{localStorage.removeItem('cibf27_books')}catch(_){}
