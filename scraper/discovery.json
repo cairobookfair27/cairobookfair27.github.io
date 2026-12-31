@@ -1379,6 +1379,174 @@
       "url": "",
       "note": "مالقيتش موقع رسمي ولا متجر في البحث",
       "date": "2026-12-31"
+    },
+    "دار فاروس للطباعة والنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار مصر العربية للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/masrelarabiapublishers",
+      "note": "فيسبوك وتويتر بس (frankfurtrights)",
+      "date": "2026-12-31"
+    },
+    "المؤسسة الدولية للكتاب": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "دار محمود للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/Dar.Mahmoud.specialoffers",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار القيروان للنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "لجنة خلاص النفوس": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش متجر",
+      "date": "2026-12-31"
+    },
+    "الجدول الحي للترجمة والنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "تدوين بوك أند جو للنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "نور المعارف للترجمة والنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/nour.elmaaref.official",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "جامعة مصر للعلوم والتكنولوجيا": {
+      "status": "no_store",
+      "url": "https://www.must.edu.eg",
+      "note": "موقع جامعة، مفيهوش متجر كتب",
+      "date": "2026-12-31"
+    },
+    "دار العادل للنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "دار دوائر للنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "دار صفحات كتاب للنشر والتوزيع (السعودية)": {
+      "status": "retailer_only",
+      "url": "",
+      "note": "كتبها على جرير ونيل وفرات بس",
+      "date": "2026-12-31"
+    },
+    "دار العلا للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار فاروس العلمية للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/darpharos",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار مصر للنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "المركز الأكاديمي العربي للنشر": {
+      "status": "facebook_only",
+      "url": "",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار العدالة للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار السحاب للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/dar.elsahab",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار الفكر الجامعي": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/DarElfkerEgamie",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار النابغة للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "مركز الكتاب للنشر": {
+      "status": "facebook_only",
+      "url": "",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "دار الجديد للنشر والتوزيع": {
+      "status": "unclear",
+      "url": "",
+      "note": "البحث بيطلع دار الجديد (بيروت) ومش متأكد إنها نفس الدار، ومفيش متجر",
+      "date": "2026-12-31"
+    },
+    "كينغدوم للنشر والتوزيع": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
+    },
+    "مكتبة رسالتنا للنشر والتوزيع": {
+      "status": "facebook_only",
+      "url": "https://www.facebook.com/resaletnapublishing/",
+      "note": "فيسبوك بس",
+      "date": "2026-12-31"
+    },
+    "زحمة كتاب للثقافة والنشر": {
+      "status": "retailer_only",
+      "url": "",
+      "note": "كتبها على أبجد وجرير بس، وفيسبوك",
+      "date": "2026-12-31"
+    },
+    "خطوط للنشر": {
+      "status": "retailer_only",
+      "url": "",
+      "note": "كتبها على arabworldbooks وأبجد بس",
+      "date": "2026-12-31"
+    },
+    "مؤسسة الضحى للطباعة والنشر (بيروت)": {
+      "status": "no_store",
+      "url": "",
+      "note": "مالقيتش موقع",
+      "date": "2026-12-31"
     }
   }
 }
