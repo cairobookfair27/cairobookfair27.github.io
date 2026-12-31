@@ -54,6 +54,16 @@ for sid, n in idx["counts"].items():
         check(bad == 0, f"{sid}: {bad} كتاب برابط غريب أو سعر مش منطقي")
 check(sum(idx["counts"].values()) > 1000, "عدد الكتب قليل جدًا")
 
+# إصدارات 2027: اسم الدار لازم يكون مطابق للجداول الرسمية، وكل كتاب ليه عنوان
+try:
+    NR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "new-releases.json"), encoding="utf-8")).get("pubs", {})
+except FileNotFoundError:
+    NR = {}
+names = {p.get("name") for p in pubs}
+for nm, v in NR.items():
+    check(nm in names, f"إصدارات 2027: الدار «{nm}» موجودة في publishers.json بنفس الاسم")
+    check(all(isinstance(it.get("t"), str) and it["t"].strip() for it in v.get("items", [])), f"إصدارات 2027: كل كتب «{nm}» ليها عنوان")
+
 if fails:
     print("❌ فشل", len(fails), "فحص:"); [print(" -", f) for f in fails[:40]]; sys.exit(1)
 print(f"✅ البيانات سليمة: {len(pubs)} دار، {len(idx['counts'])} متجر، {sum(idx['counts'].values())} كتاب")

@@ -76,6 +76,7 @@ function render(){
       if(bs.length)h+='<div class="grp">كتب</div>'+bs.slice(0,6).map(({x})=>`<button data-book="${esc(x.t)}">📚 <b>${esc(x.t)}</b><div class="sub">قارن الأسعار</div></button>`).join('');
     }else h+='<div class="grp">كتب</div><div class="sub" style="padding:6px 12px">⏳ بيحمّل الكتب…</div>';
   }
+  if(qt.length&&window.releaseSearch)h+=releaseSearch(q);
   if(qt.length&&window.awardSearch)h+=awardSearch(q);
   h+=`<div class="grp">أسعار</div><button data-book="${esc(q)}">💸 دوّر على «${esc(q)}» في كل المتاجر</button>`;
   ngd.innerHTML=h;ngd.classList.add('on');

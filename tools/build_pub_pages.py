@@ -8,6 +8,8 @@ BASE = "https://cairobookfair27.github.io/"
 P = json.load(open("data/publishers.json", encoding="utf-8"))
 H = json.load(open("data/halls.json", encoding="utf-8"))
 TAGS = H.get("tags", {})
+try: NR = json.load(open("data/new-releases.json", encoding="utf-8")).get("pubs", {})
+except FileNotFoundError: NR = {}
 os.makedirs("dar", exist_ok=True)
 e = lambda s: html.escape(str(s or ""), quote=True)
 def safe(u):
@@ -24,6 +26,9 @@ for p in P:
     desc = f"{name} في معرض القاهرة الدولي للكتاب 2027: قاعة {hall}، جناح {stand}" + (f" ({p['area']} م²)" if p.get("area") else "") + "."
     links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك")) if safe(u))
     app = f"../#pub-{pid}"
+    nr = (NR.get(name) or {}).get("items", [])
+    nrh = (f'<h2 style="font-size:18px;margin:18px 0 6px">🆕 إصدارات 2027 ({len(nr)})</h2><p class="sm">حسب {e((NR.get(name) or {}).get("src") or "إعلان الدار")}.</p>' + "".join(
+        f'<div class="nr"><b>{e(it["t"])}</b>' + (f'<div class="sm">{e(it["sub"])}</div>' if it.get("sub") else "") + (f'<div class="sm">{e(it["cr"])}</div>' if it.get("cr") else "") + (f'<div class="sm">{e(it["ed"])}</div>' if it.get("ed") else "") + '</div>' for it in nr)) if nr else ""
     page = f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
@@ -37,6 +42,7 @@ for p in P:
 .h{{background:#0d7a8c;color:#fff;padding:14px 18px}}.h a{{color:#fff;text-decoration:none;font-weight:700}}h1{{font-size:24px;margin:16px 0 8px}}
 .bd{{display:inline-block;background:#fff;border:1px solid #ddd5c4;border-radius:10px;padding:4px 10px;margin:3px 0 3px 6px;font-weight:700}}
 .b{{display:inline-block;background:#fff;border:1px solid #b7dcc2;color:#0d5c6a;border-radius:12px;padding:10px 14px;margin:6px 0 0 6px;text-decoration:none;font-weight:700}}
+.nr{{background:#fff;border:1px solid #ddd5c4;border-radius:12px;padding:10px 12px;margin:6px 0}}html[data-theme=dark] .nr{{background:#283237;border-color:#3a484e}}@media (prefers-color-scheme:dark){{html:not([data-theme]) .nr{{background:#283237;border-color:#3a484e}}}}
 .go{{display:block;text-align:center;background:#0d7a8c;color:#fff;border-radius:14px;padding:14px;margin:18px 0;text-decoration:none;font-weight:800;font-size:17px}}.sm{{color:#5d6b70;font-size:13px}}
 @media (prefers-color-scheme:dark){{html:not([data-theme]) body{{background:#1d2528;color:#e3e9eb}}html:not([data-theme]) .bd,html:not([data-theme]) .b{{background:#283237;border-color:#3a484e;color:#e3e9eb}}html:not([data-theme]) .sm{{color:#a2b0b5}}html:not([data-theme]) .h{{background:#116b7a}}}}
 html[data-theme=dark] body{{background:#1d2528;color:#e3e9eb}}html[data-theme=dark] .bd,html[data-theme=dark] .b{{background:#283237;border-color:#3a484e;color:#e3e9eb}}html[data-theme=dark] .sm{{color:#a2b0b5}}html[data-theme=dark] .h{{background:#116b7a}}
@@ -46,6 +52,7 @@ html[data-theme=soft] body{{background:#e7e2d4}}</style>
 <div><span class="bd">قاعة {hall}</span><span class="bd" dir="ltr">{e(stand)}</span>{f'<span class="bd">{p["area"]} م²</span>' if p.get("area") else ""}{f'<span class="bd">{e(p["country"])}</span>' if p.get("country") else ""}</div>
 <a class="go" href="{e(app)}">🗺️ افتح الدار على خريطة القاعة</a>
 {f'<div>{links}</div>' if links else ""}
+{nrh}
 {f'<p class="sm">معاها على نفس الجناح: {e("، ".join(mates[:8]))}</p>' if mates else ""}
 <p class="sm">من 20 يناير لحد 2 فبراير 2027 · مركز مصر للمعارض الدولية، التجمع الخامس.</p>
 <p class="sm">هذا الموقع غير رسمي وغير حكومي، وهو مجرد دليل لمعرض الكتاب. أماكن الأجنحة مأخوذة من خرائط وجداول الهيئة المصرية العامة للكتاب الرسمية.</p>

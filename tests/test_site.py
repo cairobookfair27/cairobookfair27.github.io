@@ -248,6 +248,25 @@ try:
         pg.click(f"#srch-sugg [data-sv]"); pg.wait_for_timeout(300)
         check(pg.evaluate("!!storeSel"), "اختيار دار من البحث القديم بيختارها")
         pg.evaluate("pickStore(storeSel)")
+        # إصدارات 2027 (js/releases.js): قسم في صفحة الدار + صفحة #new + البحث العام + قائمتي
+        pg.evaluate("location.hash='pub-87'"); pg.wait_for_selector(".nr-box .nr-it", timeout=15000)
+        check(pg.locator(".nr-box .nr-it").count() == 8, "صفحة الدار: 8 إصدارات 2027 عند تبصير")
+        check(pg.locator(".nr-box").evaluate("e=>!!e.nextElementSibling") , "قسم الإصدارات قبل كتب المتجر")
+        pg.evaluate("location.hash='pub-649'"); pg.wait_for_selector(".nr-box .nr-it", timeout=15000)
+        check(pg.locator(".nr-box .nr-it").count() == 8, "الإصدارات بتظهر في الجناح التاني للدار كمان")
+        k = pg.locator(".nr-box [data-wish^='nr:']").first
+        if k.count():
+            t = k.get_attribute("data-wish"); k.click(); pg.wait_for_timeout(200)
+            pg.evaluate("location.hash='mybooks'"); pg.wait_for_timeout(400)
+            check("إصدار 2027" in pg.inner_text("#mb-list") and "B40" in pg.inner_text("#mb-list"), "قائمتي: إصدار من غير سعر بيعرض مكان الدار")
+            pg.evaluate("k=>{wish=wish.filter(w=>w.k!==k);saveWish();renderWish()}", t)
+        pg.evaluate("location.hash='new'"); pg.wait_for_selector("#v-new .nr-it", timeout=10000)
+        check(pg.locator("#v-new .nr-it").count() >= 8, "صفحة #new بتعرض الإصدارات")
+        check(pg.locator("#v-home .nr-card").count() == 1, "كارت إصدارات 2027 في الرئيسية")
+        pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300)
+        pg.fill(".gs input", "مناعة إيمانية"); pg.wait_for_timeout(500)
+        check("إصدارات 2027" in pg.inner_text("#gdrop"), "البحث العام بيلاقي إصدارات 2027")
+        pg.fill(".gs input", ""); pg.keyboard.press("Escape")
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")
