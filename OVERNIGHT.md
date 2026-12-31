@@ -100,3 +100,20 @@
   - seraj: الـsitemap بايظ. norelelm: الصفحة بتتقري ومفيهاش JSON-LD ولا سعر قريب من العنوان.
   - aseer: `skip` زي الاتفاق.
 - **اللي صلّحته (commit 1da2ecd):** الربيع — سطر «شكل أول صفحة» وضّح إن الصفحة فيها JSON-LD `Book/Product` من غير `offers`، والسعر مكتوب في النص («السعر الحالي 425 ج.م.»). الكود كان بيرجع فاضي أول ما يلاقي Product في JSON-LD حتى لو مفيش سعر. دلوقتي لو JSON-LD من غير سعر بنكمّل للبدائل (og / itemprop / النص) وناخد الاسم والمؤلف من JSON-LD، ولو `OutOfStock` بنشيل الكتاب. ولو العرض جوه `workExample` بنقراه. اتجرب على صفحات وهمية (سعر في النص ← اتاخد 425 ج.م؛ «غير متوفر» جنب السعر ← اتشال؛ JSON-LD عادي بسعر ← زي ما هو). أثره هيبان في تشغيلة الساعة الجاية (الربيع 312 رابط).
+
+## 2026-12-31 ‏14:43 بتوقيت القاهرة
+- **آخر تشغيل خلص:** 52961480209 (بدأ 12:05 UTC، السحب 11 دقيقة، نجح). تشغيلة 52966543616 بدأت 12:41 UTC قبل ما أرفع التعديلات، فأثرها هيبان في اللي بعدها.
+- **إجمالي الكتب:** 93848 (كانت 93052 في التشغيلة اللي قبلها). الـJSON سليم وفيه `books`.
+- **المتاجر اللي فيها كتب (أكبرها):** albalsam 14870، eabcbooks 8600، new 7909، abcacademic 7401، diamondpub 4439، almasriah 4016، daralfarouk 3174، fikr 2592، nilepublishing 2513، daralmaaly 2193، diwan 2122، adabbook 2113، alkarmabooks 1932، darelollaa 1414، rewayatmasreya 1271، dreambook 1077، austinmacauley 1068 … وجديد: darannor 678 (WooCommerce)، darlayan 114، dardawen 3. إجمالي 96 متجر فيه كتب.
+- **لسه صفر والسبب:**
+  - robots.txt: daralsalam، aucpress، darmolhimon، sonocairo، sefsafa.
+  - 403 (حماية/رفض): yasminpub، daralkhan، ahramstore، qudsbook، ataat، وبنمط 403+410: dartaybaa، zadbooks، ibnaljawzi، alminhaj، darathar.
+  - مش بيرد/DNS/5xx: darkhotot، daralhilal، daralmada (503)، daralathar (410/500).
+  - TLS بايظة: battana، يتخيلون.
+  - 404 / مفيش صفحات كتب: arabpa، samapub، elrayyesbooks، daraladab، almutawassit، adambookshop، daralrafidain، jarir، daralyamama، afaqpub، elzahby، ithraa، fekra80، academiaint (صفحة DEMO).
+  - الـsitemap بايظ ومفيش روابط: seraj، alasryaa، alshamiya (الـsitemap فيه /login و/yazilar بس).
+  - alrabie وnorelelm: صفحات الكتب بتتقري ومفيهاش سعر نعرف نلقطه. arabgroup: `cards_only`. aseer: `skip` زي الاتفاق.
+- **اللي صلّحته:**
+  - fe2eb8c — shorouk-com (دار الشروق للنشر): كان بيحسب صفحات الأقسام `/books/category.aspx` ككتب (58 «كتاب» من غير سعر). دلوقتي بيمشي في صفحات الأقسام (`follow_rx`) وياخد `/books/view.aspx?id=` بس كروابط كتب. اتجرب على متجر وهمي (أقسام + صفحة تانية ← 5 روابط كتب صح).
+  - 0ced01a — `CUR_TXT` كان `re.I` فـ«rs» في «Authors» و«Years 2020» كانت بتتحسب روبية (ده اللي كان بيبوّظ سطر تشخيص الربيع: «Home Store Categories Authors»). الرموز اللاتيني لازم تبقى كلمة لوحدها، وسطر «شكل أول صفحة» بقى يعرض أول عملة جنبها رقم. اتجرب على 17 حالة (220EGP، US$25، 40 LE، Rs. 300، 25 جنية … شغالة؛ Authors وTreasure وCaesar لأ).
+- مقدرتش أفتح مواقع المتاجر من هنا (الشبكة مقفولة غير GitHub)، فالتشخيص من السجل بس.
