@@ -358,7 +358,10 @@
   "base": "https://www.anglo-egyptian.com",
   "publishers": [
    "مكتبة الأنجلو المصرية"
-  ]
+  ],
+  "product_rx": "/ar/book/\\d+-",
+  "url_param": "currency=egp",
+  "currency": "EGP"
  },
  {
   "id": "takweenkw",
@@ -385,7 +388,8 @@
    "أوستن ماكولي للنشر (الإمارات)"
   ],
   "currency": "AED",
-  "reset": "2026-12-31"
+  "reset": "2026-12-31",
+  "force_currency": true
  },
  {
   "id": "daralkaf",

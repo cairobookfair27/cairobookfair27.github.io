@@ -519,6 +519,8 @@ def scrape(st, mx):
         if len(found) >= 5:
             log(f"   تم من صفحات القوايم: {len(found)} كتاب"); return found
         urls = urls or lu
+    if st.get("url_param"):                                       # نسخة واحدة من كل كتاب بعملة ثابتة (زي ?currency=egp)
+        urls = list(dict.fromkeys(u.split("?")[0] + "?" + st["url_param"] for u in urls))
     log(f"   روابط منتجات: {len(urls)}")
     if not urls and http.diag:                                     # علشان نعرف ليه مالقيناش صفحات كتب
         d = http.diag
@@ -573,6 +575,7 @@ def main():
                 prev[st["id"]] = []; STATE[st["id"]]["reset"] = st["reset"]   # مسح كتب المتجر القديمة مرة واحدة (بيانات غلط اتسحبت قبل كده)
             for x in prev.get(st["id"], []):
                 if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
+                if st.get("url_param") and not x["u"].endswith("?" + st["url_param"]): continue   # النسخ التانية من نفس الكتاب (عملة تانية)
                 x.setdefault("d", today)
                 if x["d"] >= cutoff: uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
