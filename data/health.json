@@ -1,6 +1,6 @@
 {
- "books_generated": "2026-12-31T16:15:42+0000",
- "total": 94797,
+ "books_generated": "2026-12-31T22:50:08+0000",
+ "total": 98258,
  "priceless": 1163,
  "stores": {
   "abcacademic": {
@@ -16,10 +16,10 @@
    "peak": 0
   },
   "adabbook": {
-   "count": 2113,
+   "count": 2222,
    "last_seen": "2026-12-31",
    "name": "مركز الأدب العربي للنشر والتوزيع",
-   "peak": 2113
+   "peak": 2222
   },
   "adambookshop": {
    "count": 0,
@@ -148,10 +148,10 @@
    "peak": 375
   },
   "angloegyptian": {
-   "count": 1308,
+   "count": 1688,
    "last_seen": "2026-12-31",
    "name": "مكتبة الأنجلو المصرية",
-   "peak": 1450
+   "peak": 1688
   },
   "arabgroup": {
    "count": 0,
@@ -166,10 +166,10 @@
    "peak": 0
   },
   "asala": {
-   "count": 1068,
+   "count": 1231,
    "last_seen": "2026-12-31",
    "name": "دار أصالة (بيروت)",
-   "peak": 1068
+   "peak": 1231
   },
   "aseer": {
    "count": 0,
@@ -340,10 +340,10 @@
    "peak": 0
   },
   "daratlas": {
-   "count": 287,
+   "count": 587,
    "last_seen": "2026-12-31",
    "name": "دار أطلس الخضراء",
-   "peak": 287
+   "peak": 587
   },
   "dardawen": {
    "count": 3,
@@ -376,10 +376,10 @@
    "peak": 0
   },
   "darlayan": {
-   "count": 114,
+   "count": 115,
    "last_seen": "2026-12-31",
    "name": "ليان للنشر والتوزيع",
-   "peak": 114
+   "peak": 115
   },
   "darmasar": {
    "count": 35,
@@ -412,10 +412,10 @@
    "peak": 246
   },
   "diamondpub": {
-   "count": 4439,
+   "count": 4440,
    "last_seen": "2026-12-31",
    "name": "دايموند للنشر والتوزيع",
-   "peak": 4439
+   "peak": 4440
   },
   "diwan": {
    "count": 2122,
@@ -424,10 +424,10 @@
    "peak": 2122
   },
   "dreambook": {
-   "count": 1077,
+   "count": 1686,
    "last_seen": "2026-12-31",
    "name": "دريم بوك للنشر والتوزيع (الكويت)",
-   "peak": 1077
+   "peak": 1686
   },
   "eabcbooks": {
    "count": 8597,
@@ -496,10 +496,10 @@
    "peak": 0
   },
   "fikr": {
-   "count": 2592,
+   "count": 2833,
    "last_seen": "2026-12-31",
    "name": "دار الفكر (سوريا)",
-   "peak": 2592
+   "peak": 2833
   },
   "fluffybear": {
    "count": 497,
@@ -544,10 +544,10 @@
    "peak": 0
   },
   "ibnkatheer": {
-   "count": 100,
+   "count": 112,
    "last_seen": "2026-12-31",
    "name": "دار ابن كثير",
-   "peak": 100
+   "peak": 112
   },
   "ibnragb": {
    "count": 174,
@@ -562,10 +562,10 @@
    "peak": 345
   },
   "imamupress": {
-   "count": 564,
+   "count": 812,
    "last_seen": "2026-12-31",
    "name": "جامعة الإمام محمد بن سعود",
-   "peak": 564
+   "peak": 812
   },
   "infinityknowledge": {
    "count": 9,
@@ -574,10 +574,10 @@
    "peak": 9
   },
   "islamibook": {
-   "count": 500,
+   "count": 501,
    "last_seen": "2026-12-31",
    "name": "المكتبة الإسلامية",
-   "peak": 500
+   "peak": 501
   },
   "ithraa": {
    "count": 0,
@@ -599,7 +599,7 @@
   },
   "kayanpublishing": {
    "count": 314,
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "name": "كيان للنشر والتوزيع",
    "peak": 314
   },
@@ -658,10 +658,10 @@
    "peak": 7909
   },
   "nilepublishing": {
-   "count": 2926,
+   "count": 3626,
    "last_seen": "2026-12-31",
    "name": "شركة النيل للنشر",
-   "peak": 2926
+   "peak": 3626
   },
   "noonpublishing": {
    "count": 453,
@@ -730,10 +730,10 @@
    "peak": 12
   },
   "shorouk": {
-   "count": 863,
+   "count": 865,
    "last_seen": "2026-12-31",
    "name": "مكتبات الشروق",
-   "peak": 863
+   "peak": 865
   },
   "shorouk-com": {
    "count": 0,
@@ -766,10 +766,10 @@
    "peak": 321
   },
   "takweenkw": {
-   "count": 272,
+   "count": 330,
    "last_seen": "2026-12-31",
    "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
-   "peak": 272
+   "peak": 330
   },
   "tashkeel": {
    "count": 346,
@@ -778,10 +778,10 @@
    "peak": 346
   },
   "thebookhome": {
-   "count": 785,
+   "count": 1421,
    "last_seen": "2026-12-31",
    "name": "بيت الكتب للنشر والتوزيع",
-   "peak": 785
+   "peak": 1421
   },
   "wahetalkotob": {
    "count": 268,
@@ -809,5 +809,5 @@
   }
  },
  "problems": [],
- "generated": "2026-12-31T16:41:21Z"
+ "generated": "2026-12-31T23:15:40Z"
 }
