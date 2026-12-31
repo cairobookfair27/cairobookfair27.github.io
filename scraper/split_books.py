@@ -35,3 +35,14 @@ idx["counts"] = {s: len(l) for s, l in by.items()}
 with open(os.path.join(OUT, "books-index.json"), "w", encoding="utf-8") as f:
     json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
 print(f"split: {len(books)} books ({len(books_all) - len(books)} من غير سعر اتشالوا) -> {len(by)} stores")
+
+# فهرس خفيف للبحث التلقائي (عناوين ومؤلفين فقط) عشان الاقتراحات تشتغل من غير تحميل كل الأسعار
+seen, au = {}, {}
+for b in books:
+    t = re.sub(r"\(.*?\)|\[.*?\]", "", str(b["t"])).strip()
+    if t and t.lower() not in seen: seen[t.lower()] = t[:90]
+    a = str(b.get("a") or "").strip()
+    if a: au[a] = au.get(a, 0) + 1
+with open(os.path.join(OUT, "search-titles.json"), "w", encoding="utf-8") as f:
+    json.dump({"t": list(seen.values()), "a": [[a, n] for a, n in au.items() if len(a) <= 60]}, f, ensure_ascii=False, separators=(",", ":"))
+print(f"search-titles: {len(seen)} عنوان، {len(au)} مؤلف")

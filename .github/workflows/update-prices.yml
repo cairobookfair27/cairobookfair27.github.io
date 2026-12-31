@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add -A data/books.json data/books-index.json data/pubmap.json data/books data/highlights.json data/price-history.json data/price-drops.json scraper/state.json 2>/dev/null || git add data/books.json data/books-index.json data/books
+          git add -A data/books.json data/books-index.json data/search-titles.json data/pubmap.json data/books data/highlights.json data/price-history.json data/price-drops.json scraper/state.json 2>/dev/null || git add data/books.json data/books-index.json data/books
           git diff --cached --quiet && exit 0
           git commit -m "تحديث الأسعار $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

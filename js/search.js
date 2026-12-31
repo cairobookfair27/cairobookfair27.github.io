@@ -30,7 +30,11 @@ function score(qt,T,fuzzy){
 const prep=s=>{const t=toks(s);return{t,n:t.join(' '),k:t.map(skAr).join(' ')}};
 let PI=null,AI=null,BI=null,bLen=-1;
 function pubIndex(){if(!PI)PI=PUBS.filter(p=>!p.zone||p.name).map(p=>({p,T:prep(p.name)}));return PI}
+let TT=null,TTp=null;
+function loadTitles(){if(TT||TTp)return TTp;TTp=fetch('data/search-titles.json').then(r=>r.ok?r.json():null).then(d=>{TT=d;TTp=null;return d}).catch(()=>{TTp=null});return TTp}
 function bookIndex(){
+  if(!BOOKS.length&&TT){if(BI&&bLen===-1)return;bLen=-1;
+    BI=TT.t.map(t=>({t,T:{t:toks(t),n:''}}));BI.forEach(v=>v.T.n=v.T.t.join(' '));AI=TT.a.map(([a,n])=>({a,n,T:prep(a)}));return}
   if(BI&&bLen===BOOKS.length)return;
   bLen=BOOKS.length;const seen=new Map(),au=new Map();
   for(const b of BOOKS){if(!seen.has(b._k))seen.set(b._k,{t:b.t,T:{t:toks(b.t),n:''}});if(b.a){const k=norm(b.a);if(k&&!au.has(k))au.set(k,{a:b.a,n:0,T:prep(b.a)});if(k)au.get(k).n++}}
@@ -57,7 +61,7 @@ function render(){
   if(qt.length){
     const ps=pubIndex().map(x=>({x,s:score(qt,x.T,true)})).filter(r=>r.s>0).sort((a,b)=>b.s-a.s||b.x.p.area-a.x.p.area).slice(0,6);
     if(ps.length)h+='<div class="grp">دور نشر</div>'+ps.map(({x})=>`<button data-go="pub-${x.p.id}"><b>${esc(x.p.name)}</b><div class="sub">قاعة ${x.p.hall} · جناح <bdi dir="ltr">${esc(x.p.stand)}</bdi></div></button>`).join('');
-    if(BOOKS.length){
+    if(BOOKS.length||TT){
       bookIndex();
       const as=AI.map(x=>({x,s:score(qt,x.T,true)})).filter(r=>r.s>=1.4).sort((a,b)=>b.s-a.s||b.x.n-a.x.n).slice(0,4);
       if(as.length)h+='<div class="grp">مؤلفين</div>'+as.map(({x})=>`<button data-book="${esc(x.a)}">✍️ <b>${esc(x.a)}</b><div class="sub">${x.n.toLocaleString('ar-EG')} كتاب · قارن الأسعار</div></button>`).join('');
@@ -71,7 +75,7 @@ function render(){
 }
 nq.addEventListener('focus',render);   // مابنحمّلش الأسعار بمجرد الضغط على البحث، بس لما الزائر يكتب حرفين
 let ldq=0;
-nq.addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,120);if(!booksReady&&!ldq&&nq.value.trim().length>=2){ldq=1;ensureBooks().then(()=>{ldq=0;if(document.activeElement===nq)render()})}});
+nq.addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,120);if(!booksReady&&!TT&&!ldq&&nq.value.trim().length>=2){ldq=1;loadTitles().then(()=>{ldq=0;if(document.activeElement===nq)render()})}});
 nq.addEventListener('blur',()=>setTimeout(()=>ngd.classList.remove('on'),200));
 ngd.addEventListener('mousedown',e=>e.preventDefault());
 ngd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
