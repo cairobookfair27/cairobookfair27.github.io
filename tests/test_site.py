@@ -119,7 +119,7 @@ try:
         check(pg.locator("#d-wrap .fbadge").count() >= 5, "ملخص زيارتي: الملخص والألقاب")
         pg.evaluate("document.querySelectorAll(\"dialog[open]\").forEach(d=>d.close())")
         pg.fill("#gq", "جعان"); pg.dispatch_event("#gq", "input"); pg.wait_for_timeout(600)
-        check(pg.locator("#gdrop .fegg").count() == 1, "البحث: بيض مخفي («جعان»)")
+        check(pg.locator("#gdrop .fegg").count() == 1, "البحث: مفاجأة مستخبية («جعان»)")
         pg.fill("#gq", ""); pg.dispatch_event("#gq", "input")
         check(pg.evaluate("typeof shareSpot==='function'") and pg.evaluate("(()=>{const c=document.createElement('canvas');return !!c.getContext})()"), "مشاركة المكان جاهزة")
 

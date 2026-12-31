@@ -1,5 +1,5 @@
 /* فرفشة 🎉: عجلة «اختارلي كتاب»، بنجو المعرض، «ملخص زيارتي» (صورة تتشارك)، ألقاب المشي، اختبار «إنت قارئ إيه؟»،
-   وبيض مخفي في البحث («عايز أروّح» / «جعان» / «تُهت»).
+   ومفاجآت مستخبية في البحث («عايز أروّح» / «جعان» / «تُهت»).
    كله على موبايل الزائر بس (localStorage بمفاتيح fun_*). العجلة بتختار المتجر الأول بالتساوي وبعدين كتاب منه، عشان مفيش دار تتقدم على دار.
    بيتحمّل بعد tools.js وبيستخدم دوال app.js. أي نص جاي من البيانات بيعدّي على esc() أو textContent. */
 (function(){
@@ -318,7 +318,7 @@ function openQuiz(){
   step();openD(d);
 }
 
-/* ---------- ٦) بيض مخفي في البحث ---------- */
+/* ---------- ٦) مفاجآت مستخبية في البحث ---------- */
 const EGGS=[
   {rx:/^(عايز|عاوز|عايزه|عاوزه|نفسي)\s*(ا|أ)?روح$|^(ا|أ)?روح$|^(عايز|عاوز)\s*(امشي|أمشي)$|^مروح$/,t:'🏠 عايز تروّح؟ وريني أقرب باب',fn:()=>goHome()},
   {rx:/^(جعان|جعانه|جوعان|جوعانه|ميت من الجوع|عايز (اكل|آكل)|اكل|أكل)$/,t:'🍔 جعان؟ أنا كمان (مجازًا)',fn:()=>hungry()},
@@ -351,7 +351,7 @@ function hungry(){
     const old=gd.querySelector('.fegg');
     if(!e){if(old)old.remove();return}
     if(old&&old.dataset.t===e.t)return;if(old)old.remove();
-    const b=document.createElement('button');b.type='button';b.className='fegg';b.dataset.t=e.t;b.innerHTML=`<b>${esc(e.t)}</b><div class="sub">🥚 لقيت حاجة مخفية!</div>`;
+    const b=document.createElement('button');b.type='button';b.className='fegg';b.dataset.t=e.t;b.innerHTML=`<b>${esc(e.t)}</b><div class="sub">🎁 لقيت مفاجأة مستخبية!</div>`;
     b.addEventListener('click',()=>{setTimeout(e.fn,50)});
     gd.prepend(b);gd.classList.add('on');
   };
