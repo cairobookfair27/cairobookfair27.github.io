@@ -107,6 +107,15 @@ try:
         check(True, "تنبيه الأسعار: ظهر في الرئيسية بعد إعادة التحميل")
         pg.evaluate("localStorage.removeItem('cibf27_alerts');localStorage.removeItem('cibf27_wish')")
 
+        # صورة خطة الجولة
+        pg.evaluate("location.hash='tour'"); pg.wait_for_timeout(500)
+        check(pg.locator("#pl-img").count() == 1 and pg.locator("#pl-print").count() == 1, "الجولة: زرار صورة الخطة وزرار الطباعة موجودين")
+        dim = pg.evaluate("(()=>{const c=planCanvas();return [c.width,c.height]})()")
+        check(dim[0] == 1080 and dim[1] > 500, "صورة الخطة: عرض 1080 وطول معقول")
+        pg.evaluate("document.getElementById('toast').textContent=''")
+        pg.click("#pl-img"); pg.wait_for_timeout(1200)
+        check("الخطة" in pg.inner_text("#toast"), "صورة الخطة: إعلان بالتوست بعد الضغط")
+
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")

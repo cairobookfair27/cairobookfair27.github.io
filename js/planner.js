@@ -93,7 +93,7 @@ window.renderPlan=function(){
   <label>وقتي المتاح <select id="pl-budget">${opt(0,PL.budget,'مفتوح')}${[1,2,3,4,6].map(v=>opt(v,PL.budget,nf(v)+(v<3?' ساعة':' ساعات'))).join('')}</select></label>
   ${hallsIn.length>1?`<label>أبدأ من قاعة <select id="pl-start">${opt(0,PL.startHall,'تلقائي')}${hallsIn.map(h=>opt(h,PL.startHall,nf(h))).join('')}</select></label>`:''}</div>
   ${over?`<div class="pwarn" role="alert">⚠️ جولتك أطول من وقتك بحوالي ${fmtMin(s.total-PL.budget*60)}. <button class="ic" id="pl-trim">✂️ قصّها على وقتي</button></div>`:''}
-  <div class="btns" style="margin-top:8px"><button class="btn g" id="pl-print">🖨️ اطبع الخطة / PDF</button></div></div>`;
+  <div class="btns" style="margin-top:8px"><button class="btn g" id="pl-print">🖨️ اطبع الخطة / PDF</button> <button class="btn g" id="pl-img" aria-label="احفظ خطة الجولة كصورة أو شاركها">📤 احفظ كصورة / شارك</button></div></div>`;
 };
 document.addEventListener('change',e=>{
   const t=e.target;if(!t.closest||!t.closest('#plan-card'))return;
@@ -109,6 +109,7 @@ document.addEventListener('click',e=>{
     saveTour();renderTour();toast('الجولة اتقصّت ✓');
   }
   if(e.target.closest('#pl-print'))printPlan();
+  if(e.target.closest('#pl-img'))sharePlanImage();
 });
 
 // نسخة للطباعة أو حفظ PDF من المتصفح (Ctrl+P أو «مشاركة > طباعة» في الموبايل)
@@ -125,6 +126,62 @@ function printPlan(){
   box.innerHTML=h+'</ol><p class="pd">الدليل غير رسمي: cairobookfair27.github.io</p>';
   setTimeout(()=>window.print(),50);
 }
+
+// صورة الخطة (PNG عمودي) للحفظ أو المشاركة، بنفس أسلوب shareSpot
+const PLAN_IMG_MAX=25;
+function planCanvas(){
+  const pl=plan(),s=pl.st,all=tourOrdered(),o=all.slice(0,PLAN_IMG_MAX),omitted=all.length-o.length;
+  const W=1080,M=50,F='Cairo,Tahoma,sans-serif',url=tourLink();
+  const c=document.createElement('canvas');c.width=W;
+  const wrap=(x,t,mw)=>{const ws=String(t).split(/\s+/),ls=[];let cur='';for(const w of ws){const n=cur?cur+' '+w:w;if(cur&&x.measureText(n).width>mw){ls.push(cur);cur=w}else cur=n}if(cur)ls.push(cur);return ls};
+  // قياس الارتفاع ثم الرسم
+  const m=c.getContext('2d');m.direction='rtl';
+  const rows=[];let lh=0;
+  m.font='700 34px '+F;
+  o.forEach(({p,i,eta},idx)=>{
+    if(p.hall!==lh){lh=p.hall;rows.push({t:'h',txt:'قاعة '+nf(p.hall)})}
+    const nm=wrap(m,p.name,W-2*M-190).slice(0,2);
+    rows.push({t:'s',i,nm,sub:'جناح '+p.stand+' · بعد '+fmtMin(eta)+(p.area?' · '+nf(p.area)+' م²':'')});
+  });
+  const note=omitted>0?`＋ ${nf(omitted)} محطة كمان مش ظاهرة في الصورة (الحد ${nf(PLAN_IMG_MAX)} محطة)`:'';
+  let H=330;rows.forEach(r=>H+=r.t==='h'?80:60+r.nm.length*44);H+=(note?90:0)+190;
+  c.height=H;
+  const x=c.getContext('2d');x.direction='rtl';x.textAlign='right';x.textBaseline='alphabetic';
+  x.fillStyle='#fff';x.fillRect(0,0,W,H);
+  x.fillStyle='#0f6b5c';x.fillRect(0,0,W,210);
+  x.fillStyle='#fff';x.font='800 54px '+F;x.fillText('🧭 خطة زيارتي',W-M,95);
+  x.font='600 34px '+F;x.fillText('معرض القاهرة الدولي للكتاب 2027',W-M,150);
+  x.fillStyle='#1f2a2e';x.font='700 34px '+F;
+  x.fillText(`${nf(s.n)} محطة · ${nf(s.nh)} قاعة · مشي ${nf(s.meters)} متر`,W-M,265);
+  x.fillStyle='#5d6a6f';x.font='600 32px '+F;x.fillText('الوقت المتوقع '+fmtMin(s.total)+' (تقريبي)',W-M,310);
+  let y=345;
+  for(const r of rows){
+    if(r.t==='h'){x.fillStyle='#e6f2ef';x.fillRect(M,y,W-2*M,56);x.fillStyle='#0f6b5c';x.font='800 36px '+F;x.fillText(r.txt,W-M-14,y+40);y+=80;continue}
+    x.fillStyle='#0f6b5c';x.beginPath();x.arc(W-M-30,y+28,26,0,7);x.fill();
+    x.fillStyle='#fff';x.font='800 28px '+F;x.textAlign='center';x.fillText(nf(r.i),W-M-30,y+39);x.textAlign='right';
+    x.fillStyle='#1f2a2e';x.font='700 34px '+F;let yy=y+38;
+    for(const l of r.nm){x.fillText(l,W-M-80,yy);yy+=44}
+    x.fillStyle='#5d6a6f';x.font='600 28px '+F;x.fillText(r.sub,W-M-80,yy-2);
+    y+=60+r.nm.length*44;
+  }
+  if(note){x.fillStyle='#b45309';x.font='700 32px '+F;x.fillText(note,W-M,y+40);y+=90}
+  x.fillStyle='#5d6a6f';x.font='600 28px '+F;x.textAlign='center';
+  x.fillText('الدليل غير رسمي · cairobookfair27.github.io',W/2,H-95);
+  let u=url;while(x.measureText(u).width>W-100&&u.length>20)u=u.slice(0,-2);if(u!==url)u+='…';
+  x.font='600 24px '+F;x.direction='ltr';x.fillText(u,W/2,H-45);
+  return c;
+}
+async function sharePlanImage(){
+  if(!tourOrdered().length){toast('الجولة فاضية');return}
+  let c;try{c=planCanvas()}catch(_){toast('مقدرتش أعمل الصورة');return}
+  const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+  if(!blob){toast('مقدرتش أعمل الصورة');return}
+  const url=tourLink(),text='خطة زيارتي في معرض القاهرة الدولي للكتاب 2027 🧭',file=new File([blob],'خطة-زيارتي.png',{type:'image/png'});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:text+'\n'+url});toast('اتشاركت الخطة ✓');return}}catch(e){if(e&&e.name==='AbortError')return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='خطة-زيارتي.png';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  try{await navigator.clipboard.writeText(text+'\n'+url);toast('اتحفظت صورة الخطة واتنسخ الرابط ✓')}catch(_){toast('اتحفظت صورة الخطة ✓')}
+}
+window.planCanvas=planCanvas;window.sharePlanImage=sharePlanImage;
 // لو البيانات وصلت وصفحة الجولة اتعرضت قبل ما الملف ده يخلّص تحميل، نعيد رسمها عشان الخطة تظهر
 try{if(typeof HALLS!=='undefined'&&HALLS&&curView==='tour')renderTour()}catch(_){}
 })();
