@@ -129,17 +129,37 @@ box.id='asst';box.setAttribute('role','dialog');box.setAttribute('aria-label',TI
 box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b id="asst-title">${TITLE()}</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
 <div id="asst-log" role="log" aria-live="polite"></div>
 <div class="asst-chips" id="asst-chips"></div>
-<form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اسألني: فين دار الشروق؟ سعر رواية كذا؟" aria-label="اكتب سؤالك"><button type="submit">ابعت</button></form>`;
+<form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اكتب اسم دار، أو كتاب، أو رقم جناح…" aria-label="اكتب سؤالك"><button type="submit">ابعت</button></form>`;
 document.body.appendChild(box);
 
 const log=box.querySelector('#asst-log'),q=box.querySelector('#asst-q'),chips=box.querySelector('#asst-chips');
-const CHIPS=['فين دار الشروق؟','سعر رواية أولاد حارتنا','كتب نجيب محفوظ','جناح A1 فيه مين؟','قاعة 5 فيها إيه؟','المعرض بيفتح امتى؟','التذكرة بكام؟','إزاي أروح المعرض؟'];
-chips.innerHTML=CHIPS.map(c=>`<button type="button" data-asq="${esc(c)}">${esc(c)}</button>`).join('');
+/* الأسئلة المقترحة بتتغيّر عشوائي كل ما المساعد يتفتح (قرار عمر: مفيش دار أو كتاب ثابت يتقدم على غيره).
+   الدار بتتختار بالتساوي من كل دور المعرض، والكتاب: متجر عشوائي بالتساوي الأول وبعدين كتاب منه (زي عجلة «اختارلي كتاب»). */
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function randPub(){const ps=PUBS.filter(p=>!p.zone&&p.name&&p.name!=='Kids Area'&&!(p.tags||[]).includes('gov')&&p.name.length<=45);return ps.length?pick(ps):null}
+function randStand(){for(let k=0;k<10;k++){const h=1+Math.floor(Math.random()*6),codes=Object.keys((HALLS.stands||{})[h]||{}).filter(c=>standPubs(h,c).length);if(codes.length)return pick(codes)}return null}
+function randBook(){if(!BOOKS.length)return null;const st=[...new Set(BOOKS.map(b=>b.s))];
+  for(let k=0;k<8;k++){const sid=pick(st),bs=BOOKS.filter(b=>b.s===sid&&b.t&&b.t.length<=38);if(bs.length)return pick(bs)}return null}
+const INFO_Q=['المعرض بيفتح امتى؟','التذكرة بكام؟','إزاي أروح المعرض؟','مين ضيف الشرف؟','فين جدول الندوات؟','المعرض بيقفل الساعة كام؟'];
+const TOOL_Q=['رشحلي كتاب','عندي 300 جنيه أشتري إيه؟','تهت، أعمل إيه؟','جولتي فيها إيه؟','عايز أقارن سعر الجناح بالأونلاين'];
+function chipList(){
+  const out=[],p=randPub(),c=randStand(),b=randBook();
+  if(p)out.push(`فين ${p.name}؟`);
+  if(c)out.push(`جناح ${c} فيه مين؟`);
+  out.push(`قاعة ${1+Math.floor(Math.random()*6)} فيها إيه؟`);
+  if(b){out.push(Math.random()<.5||!b.a?`سعر كتاب ${b.t}`:`كتب ${b.a}`)}else out.push(pick(TOOL_Q));
+  const p2=randPub();if(p2&&p2!==p)out.push(`ضيف ${p2.name} لجولتي`);
+  out.push(pick(INFO_Q));out.push(pick(TOOL_Q.filter(x=>!out.includes(x))));
+  return shuffle([...new Set(out)]).slice(0,6);
+}
+function renderChips(){chips.innerHTML=chipList().map(c=>`<button type="button" data-asq="${esc(c)}">${esc(c)}</button>`).join('');chips.scrollLeft=0}
+
 
 function add(cls,html){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;log.appendChild(d);log.scrollTop=cls==='b'&&d.offsetHeight>log.clientHeight?d.offsetTop-log.offsetTop-8:log.scrollHeight;return d}
-function hello(){log.innerHTML='';add('b',`أهلاً بيك 👋 أنا ${TITLE()}. أقدر أقولك:<ul><li>📍 الدار أو الجناح فين، وتروحله إزاي من أقرب باب</li><li>💸 سعر كتاب أونلاين، وتلاقيه عند أنهي جناح</li><li>🏛️ كل قاعة فيها إيه</li><li>🧭 أضيف دار لجولتك</li><li>ℹ️ المواعيد والتذاكر وإزاي تروح المعرض</li></ul><span class="sub">بردّ من بيانات الدليل بس، والأسئلة مابتخرجش من موبايلك.</span>`)}
+function hello(){log.innerHTML='';renderChips();add('b',`أهلاً بيك 👋 أنا ${TITLE()}. أقدر أقولك:<ul><li>📍 الدار أو الجناح فين، وتروحله إزاي من أقرب باب</li><li>💸 سعر كتاب أونلاين، وتلاقيه عند أنهي جناح</li><li>🏛️ كل قاعة فيها إيه</li><li>🧭 أضيف دار لجولتك</li><li>ℹ️ المواعيد والتذاكر وإزاي تروح المعرض</li></ul><span class="sub">بردّ من بيانات الدليل بس، والأسئلة مابتخرجش من موبايلك.</span>`)}
 let started=false;
-function open(){document.body.classList.add('asst-open');if(!started){started=true;hello()}setTimeout(()=>q.focus(),50)}
+function open(){document.body.classList.add('asst-open');if(!started){started=true;hello()}else renderChips();setTimeout(()=>q.focus(),50)}
 function close(){document.body.classList.remove('asst-open');fab.focus()}
 fab.onclick=open;
 /* العينين بتبص ناحية الصباع/الماوس، والفقاعة بتسلّم مرة في الزيارة */
@@ -253,11 +273,11 @@ function answerBooks(text){
     `<div class="btns"><button class="ic" data-asb="${esc(text)}">💸 قارن كل الأسعار</button></div><span class="sub">الأسعار من المواقع الرسمية للدور والمكتبات، واتأكد من السعر في الجناح نفسه.</span>`;
 }
 function answerTour(){
-  if(!tour.length)return 'جولتك لسه فاضية. قولي مثلاً «ضيف دار الشروق لجولتي».<div class="btns"><button class="ic" data-go="tour">🧭 افتح جولتي</button></div>';
+  if(!tour.length){const rp=randPub();return `جولتك لسه فاضية. قولي مثلاً «ضيف ${esc(rp?rp.name:'اسم الدار')} لجولتي».<div class="btns"><button class="ic" data-go="tour">🧭 افتح جولتي</button></div>`}
   const ps=tour.map(id=>BYID[id]).filter(Boolean);
   return `في جولتك ${cn(ps.length,'dar')}:<ul>${ps.slice(0,8).map(p=>`<li>${esc(p.name)} · ${p.hall}/${esc(p.stand)}</li>`).join('')}</ul>${ps.length>8?'…':''}<div class="btns"><button class="ic" data-go="tour">🧭 افتح جولتي ورتّبها</button></div>`;
 }
-const HELP='أقدر أساعدك في: مكان أي دار أو جناح، والطريق ليه، وأسعار الكتب أونلاين، والقاعات، وجولتك، والمواعيد والتذاكر. جرّب تسأل: «فين دار الشروق؟» أو «سعر رواية أولاد حارتنا».';
+const HELP='أقدر أساعدك في: مكان أي دار أو جناح، والطريق ليه، وأسعار الكتب أونلاين، والقاعات، وجولتك، والمواعيد والتذاكر. جرّب تكتب اسم دار، أو اسم كتاب أو مؤلف، أو رقم جناح، أو اختار سؤال من الاقتراحات اللي تحت.';
 
 async function reply(raw){
   const t=N(raw),ent=entity(raw);
@@ -278,7 +298,7 @@ async function reply(raw){
   const wantPlace=/فين|وين|مكان|اروح|اوصل|ازاي|ازاى|طريق|امشي|الاقي|القي/.test(t),wantDar=/دار|مكتبه|مؤسسه|شركه|مركز|منشورات|ناشر/.test(t);
 
   // معلومات الزيارة (مواعيد، تذاكر، مواصلات)
-  if(!wantBook||/تذكر|تذاكر|الدخول/.test(t)){const inf=answerInfo(t);if(inf&&(!ent||ent.split(' ').length<=3||/المعرض/.test(t)))return inf}
+  if(!wantBook||/تذكر|تذاكر|الدخول|المعرض/.test(t)){const inf=answerInfo(t);if(inf&&(!ent||ent.split(' ').length<=3||/المعرض/.test(t)))return inf}
 
   // الجولة
   if(wantTour){

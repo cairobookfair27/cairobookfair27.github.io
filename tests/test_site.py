@@ -120,6 +120,13 @@ try:
         check(pg.locator("#asst img").count() == 0, "المساعد: الكلام اللي بيتكتب مابيتحوّلش HTML")
         pg.keyboard.press("Escape"); pg.wait_for_timeout(200)
         check(not pg.evaluate("document.body.classList.contains('asst-open')"), "المساعد: Escape بيقفله")
+        c1 = pg.eval_on_selector_all("#asst-chips button", "e=>e.map(x=>x.textContent).join('|')")
+        seen = {c1}
+        for _ in range(4):
+            pg.click("#asst-fab"); pg.wait_for_timeout(150)
+            seen.add(pg.eval_on_selector_all("#asst-chips button", "e=>e.map(x=>x.textContent).join('|')"))
+            pg.keyboard.press("Escape"); pg.wait_for_timeout(100)
+        check(len(seen) > 1, "المساعد: الأسئلة المقترحة بتتغيّر كل ما يتفتح")
         # تنبيه مواعيد القفل (js/hours.js) — مسودة لحد ما المواعيد الرسمية تتأكد
         check(pg.locator("#hrs-bar.on").count() == 0, "مواعيد القفل: مفيش تنبيه طول ما المواعيد مش مؤكدة")
         r = pg.evaluate("""async()=>{const c=await fetch('data/fair-hours.json').then(r=>r.json());const S=__fairHours.status;
