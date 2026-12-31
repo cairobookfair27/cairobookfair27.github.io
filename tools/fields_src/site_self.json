@@ -1,0 +1,1582 @@
+{
+ "note": "تعريف كل دار لنفسها من موقعها الرسمي (الصفحة الرئيسية أو «من نحن»). fields من الجملة دي بس؛ [] = الدار بتقول إنها عامة أو التعريف مش محدد؛ null = الموقع مافتحش أو مفيهوش تعريف.",
+ "entries": [
+  {
+   "id": 4,
+   "name": "دار العين للنشر والتوزيع",
+   "url": "https://elainpublishinghouse.com/en/about-us/",
+   "quote": "A cultural institution established in 2000, dedicated to engaging with reality and its issues.",
+   "fields": [],
+   "why": "general cultural self-description; Arabic homepage only says «ناشر حائز على جوائز»; quote is from English about page"
+  },
+  {
+   "id": 8,
+   "name": "بتانة للطباعة والنشر",
+   "url": "https://battana.org",
+   "quote": null,
+   "fields": null,
+   "why": "site did not load (robots.txt unreachable) for homepage and about page"
+  },
+  {
+   "id": 9,
+   "name": "ديير للطباعة والنشر والتوزيع",
+   "url": "https://deer-books.com/",
+   "quote": "منذ 2017، ننتج كتبًا ثقافية ومعرفية للشباب والقراء العرب",
+   "fields": [],
+   "why": "site footer; 'cultural and knowledge books for young readers' is general, not kids-specific; homepage not directly fetchable, footer read from a product page on same site"
+  },
+  {
+   "id": 16,
+   "name": "سما للنشر والتوزيع",
+   "url": "https://samapublishing.com/",
+   "quote": "SAMA FOR PUBLISHING – Your Gateway to Publishing World",
+   "fields": [],
+   "why": "only a vague tagline; about page could not be fetched"
+  },
+  {
+   "id": 17,
+   "name": "دار جامعة الملك سعود للنشر (السعودية)",
+   "url": "https://ksupress.ksu.edu.sa/ar/aboutus",
+   "quote": "كأول دار نشر جامعية في المملكة العربية السعودية",
+   "fields": [
+    "acad"
+   ],
+   "why": "about page says it publishes university textbooks, academic references and scientific/cultural encyclopedias (paraphrased by fetch tool)"
+  },
+  {
+   "id": 20,
+   "name": "شركة مدارات للأبحاث والنشر",
+   "url": "https://madarat-rp.com/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has only title «مدارات», no body text (likely JS-rendered); no about link"
+  },
+  {
+   "id": 23,
+   "name": "مركز الأدب العربي للنشر والتوزيع",
+   "url": "https://adab-book.com/categories",
+   "quote": "دار طباعة ونشر وتوزيع سعودية. تجمع بين الأصالة والمعاصرة والتميز",
+   "fields": [],
+   "why": "site footer 'من نحن' text; vague, no specialisation; homepage itself not directly fetchable"
+  },
+  {
+   "id": 26,
+   "name": "دار كتوبيا لطباعة ونشر وتوزيع الكتب",
+   "url": "https://www.kotopia.org/en",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has only title «كتوبيا للنشر والتوزيع», no self-description and no about link"
+  },
+  {
+   "id": 30,
+   "name": "عالم الكتب",
+   "url": "https://www.alamalkotob.com/ar/نبذة-عن-عالم-الكتب",
+   "quote": "القـانون بجميع فروعه – الهـندسة والفـنون – التربية وعلم النفس – الأدب واللغة والقصة لكبار الكتاب.",
+   "fields": [
+    "acad",
+    "sci",
+    "art",
+    "thought",
+    "lit"
+   ],
+   "why": "about page lists specialisms: law, engineering, arts, education & psychology, literature/language"
+  },
+  {
+   "id": 38,
+   "name": "الكتب خان للنشر والتوزيع",
+   "url": "https://kotobkhan.com/about/",
+   "quote": "Al Kotob Khan is a real Khan for books, that shows books, provide a place to read, and research; it publishes first debuts for young authors and also some of the very talented writers in Egypt and the Arab world.",
+   "fields": [],
+   "why": "unsure: says it publishes debut and talented writers (implicitly literary) but does not name a field explicitly"
+  },
+  {
+   "id": 44,
+   "name": "دار الكنزي للنشر والتوزيع",
+   "url": "https://alkanzy.com/en/about-us/",
+   "quote": "نحتضن الإبداع ونقدّم أدبًا يصنع أثرًا منذ عام 2016.",
+   "fields": [
+    "lit",
+    "trans"
+   ],
+   "why": "Arabic meta says literature; English about text says it publishes novels, translations, studies and literary anthologies"
+  },
+  {
+   "id": 47,
+   "name": "الهيئة المصرية العامة للكتاب",
+   "url": "https://gebo.gov.eg/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has only the title (JS-rendered), no self-description, no about link visible"
+  },
+  {
+   "id": 48,
+   "name": "دار الكتب والوثائق القومية",
+   "url": "https://www.darelkotob.gov.eg",
+   "quote": null,
+   "fields": null,
+   "why": "site did not load (robots.txt unreachable)"
+  },
+  {
+   "id": 51,
+   "name": "دار الشروق للنشر",
+   "url": "https://www.shorouk.com/about/default.aspx",
+   "quote": "وهي ناشر عام للكتب الأدبية السياسية والسير والمذكرات وكتب التاريخ والفلسفة والعلوم الاجتماعية",
+   "fields": [
+    "lit",
+    "thought"
+   ],
+   "why": "calls itself a general publisher but explicitly lists literary, political, biography, history, philosophy, social sciences"
+  },
+  {
+   "id": 52,
+   "name": "الدار المصرية اللبنانية",
+   "url": "https://www.almasriah.com",
+   "quote": null,
+   "fields": null,
+   "why": "homepage redirects (302) to a different domain almasriahbookstores.com (bookstore site), which could not be fetched"
+  },
+  {
+   "id": 53,
+   "name": "دار دوّن للنشر والتوزيع",
+   "url": "https://dardawen.com/about-us/",
+   "quote": "تأسست عام ٢٠٠٨ كأول دار نشر شابة مستقلة بالكامل ... تعمل في إنتاج الكتب الثقافية والمعرفية المهتمة بالشباب والقراء العرب",
+   "fields": [],
+   "why": "general cultural/knowledge books; says it values diversity"
+  },
+  {
+   "id": 54,
+   "name": "أقلام عربية للنشر والتوزيع",
+   "url": "https://www.daraqlam.com/",
+   "quote": "أقلام عربية للنشر والتوزيع, دار نشر متخصصة تهدف لنشر الثقافة بالشرق الاوسط",
+   "fields": [],
+   "why": "vague: 'specialised' but no field named"
+  },
+  {
+   "id": 56,
+   "name": "آفاق للنشر والتوزيع",
+   "url": "https://afaqpublishinghouse.com/about-us/",
+   "quote": "الفلسفة، وعلم النفس، والتراث العربي، والتصوف بمدارسه المختلفة، والأدب الكلاسيكي بكل لغاته، وفلسفة العلوم وتاريخها",
+   "fields": [
+    "thought",
+    "lit",
+    "rel"
+   ],
+   "why": "rel from Sufism (التصوف)"
+  },
+  {
+   "id": 57,
+   "name": "دارك للنشر والتوزيع",
+   "url": "https://darak-egy.com/en/about-us/",
+   "quote": "Founded in 2016, the company aims to contribute to the cultural movement in Egypt and the Arab world.",
+   "fields": [],
+   "why": "English about page; also says it works in novels, short story collections, general books, and translated novels and books (paraphrased by fetch tool) | راجعه Claude: المجال لازم يكون في جملة الدار نفسها"
+  },
+  {
+   "id": 59,
+   "name": "مكتبات عصير الكتب",
+   "url": "https://www.aseeralkotb.com/ar/pages/عن-عصير-الكتب",
+   "quote": "كل ما يحبه القراء",
+   "fields": [],
+   "why": "says it publishes 'everything readers love' (general); quote is a fragment, full sentence not returned"
+  },
+  {
+   "id": 60,
+   "name": "الكرمة للنشر والتوزيع",
+   "url": "https://alkarmabooks.com/عن-الكرمة",
+   "quote": "تتخصص الدار في نشر الأدب، والكتب الفكرية والثقافية، والتاريخ، والسير والتراجم، وعلم النفس، والتنمية الذاتية، وأدب واليافعين.",
+   "fields": [
+    "lit",
+    "thought",
+    "selfdev",
+    "kids"
+   ],
+   "why": "kids from أدب اليافعين (young adult)"
+  },
+  {
+   "id": 61,
+   "name": "كيان للنشر والتوزيع",
+   "url": "https://kayanpublishing.com",
+   "quote": null,
+   "fields": null,
+   "why": "site did not load (server error / robots.txt unreachable)"
+  },
+  {
+   "id": 62,
+   "name": "دار نهضة مصر للنشر",
+   "url": "https://www.nahdetmisr.com/ar/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage and group-overview page are JS-only placeholders ('Default Description'), no self-description readable"
+  },
+  {
+   "id": 63,
+   "name": "مجموعة بيت الحكمة للصناعات الثقافية",
+   "url": "https://baytelhekma.com/pages/من",
+   "quote": "وتتنوع إصدارات بيت الحكمة، بين نشر المترجمات عن اللغة الصينية، وكذلك المؤلفات العربية في الفكر والأدب",
+   "fields": [
+    "trans",
+    "thought",
+    "lit"
+   ],
+   "why": "also says translation and publishing are its core; Chinese-Arab cultural platform"
+  },
+  {
+   "id": 64,
+   "name": "الرواق للنشر والتوزيع",
+   "url": "https://alrewaqpublishing.com/who-are-we/",
+   "quote": "قامت الرواق للنشر والتوزيع بإصدار أكثر من 300 عنوان، ما بين الرواية والقصة والتاريخ والفنون والتنمية البشرية",
+   "fields": [
+    "lit",
+    "thought",
+    "art",
+    "selfdev"
+   ],
+   "why": ""
+  },
+  {
+   "id": 65,
+   "name": "دار السلام للطباعة والنشر والتوزيع والترجمة",
+   "url": "https://www.daralsalam.com",
+   "quote": null,
+   "fields": null,
+   "why": "URL could not be fetched (not reachable via allowed fetch path; site search returned no pages)"
+  },
+  {
+   "id": 67,
+   "name": "المحروسة للنشر والمعلومات الصحفية والبحوث",
+   "url": "https://www.mahrousaeg.com/about",
+   "quote": "تُعنى بنشر الأعمال الفكرية والأدبية القيمة ... تهتم المحروسة بترجمة الأعمال الأدبية العالمية المتميزة",
+   "fields": [
+    "thought",
+    "lit",
+    "trans"
+   ],
+   "why": ""
+  },
+  {
+   "id": 68,
+   "name": "شركة ديوان الشرق لإدارة المكتبات",
+   "url": "https://diwanegypt.com/",
+   "quote": "Diwan Bookstore is the leading book seller in Egypt. English books and Arabic books. Lifestyle brands, events, and cafe.",
+   "fields": [],
+   "why": "bookstore chain selling general books (Arabic and English)"
+  },
+  {
+   "id": 75,
+   "name": "منشورات الربيع",
+   "url": "https://alrabiepublication.cloud",
+   "quote": null,
+   "fields": null,
+   "why": "URL could not be fetched (not reachable via allowed fetch path; site search returned no pages)"
+  },
+  {
+   "id": 77,
+   "name": "شركة صوت القاهرة للصوتيات والمرئيات",
+   "url": "https://sonocairo.com/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage fetch failed at site (client_error)"
+  },
+  {
+   "id": 97,
+   "name": "السراج للنشر والتوزيع",
+   "url": "https://serajpublishing.com/ar/books/978-977-6578-98-2",
+   "quote": "السراج للنشر والتوزيع. إصدارات، كتّاب، وطلب الكتب من القاهرة منذ 2015.",
+   "fields": [],
+   "why": "homepage not fetchable; quote is site-wide meta description from a book page; vague"
+  },
+  {
+   "id": 105,
+   "name": "مؤسسة إبداع للترجمة والنشر",
+   "url": "https://ibda3eg.com/about-us/?lang=en",
+   "quote": "Ibda3 Foundation for Translation, Training, Publishing and Distribution is an Egyptian foundation founded in 2013",
+   "fields": [
+    "trans"
+   ],
+   "why": "English version of the site's about page"
+  },
+  {
+   "id": 106,
+   "name": "اتحاد الناشرين العرب",
+   "url": "https://arab-pa.org/Ar/StaticPages/AboutAPAAr.aspx",
+   "quote": "هو اتحاد عربي مهني تخصصي غير ربحى، يتمتع باستقلالية مالية وإدارية",
+   "fields": [],
+   "why": "publishers' association, not a publisher; no subject specialisation"
+  },
+  {
+   "id": 110,
+   "name": "شركة يتخيلون المحدودة للنشر (السعودية)",
+   "url": "http://xn--pgbi0eijic.com/AR/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage redirects https->http loop; could not load"
+  },
+  {
+   "id": 111,
+   "name": "منشورات إبييدي",
+   "url": "https://ibiidipublishing.com/en/",
+   "quote": null,
+   "fields": null,
+   "why": "page is JS-rendered; no title/meta/self-description retrieved"
+  },
+  {
+   "id": 114,
+   "name": "جامعة مصر للعلوم والتكنولوجيا",
+   "url": "https://must.edu.eg/",
+   "quote": "Misr University for Science and Technology A Leading University in Egypt.",
+   "fields": [
+    "acad"
+   ],
+   "why": "a university; acad based on self-identification as university"
+  },
+  {
+   "id": 117,
+   "name": "دار الأهرامات للإصدارات القانونية",
+   "url": "https://www.darelahram.com/",
+   "quote": "دار نشر متخصصة في الكتب والمراجع القانونية: شروح التشريعات، وموسوعات الفقه والقضاء",
+   "fields": [
+    "acad"
+   ],
+   "why": "site name is دار الأهرام للإصدارات القانونية"
+  },
+  {
+   "id": 121,
+   "name": "دار العربي للنشر والتوزيع",
+   "url": "https://alarabipublishing.com.eg/en/about-the-house/",
+   "quote": "Al Arabi Publishing and Distributing was founded in 1975, mainly publishing Political, Mass-Media, and Fiction.",
+   "fields": [
+    "thought",
+    "lit"
+   ],
+   "why": ""
+  },
+  {
+   "id": 130,
+   "name": "قنديل للطباعة والنشر (الإمارات)",
+   "url": "https://qindeel.ae/about-us/",
+   "quote": "تأسست قنديل للطباعة والنشر والتوزيع (إحدى شركات إم بي آر إف القابضة) عام 2014",
+   "fields": [],
+   "why": "no subject specialisation stated"
+  },
+  {
+   "id": 139,
+   "name": "المنظمة العربية للتربية والثقافة والعلوم (جامعة الدول العربية)",
+   "url": "https://n.alecso.org/about-us",
+   "quote": "المنظمة العربية للتربية والثقافة والعلوم (الألكسو) هي منظمة متخصصة، مقرها تونس",
+   "fields": [],
+   "why": "intergovernmental organisation, not a publisher; homepage www.alecso.org not fetchable, used n.alecso.org"
+  },
+  {
+   "id": 171,
+   "name": "دار الشروق للنشر والتوزيع (الأردن)",
+   "url": "https://shorok.com/about-us",
+   "quote": "تأسست الدار في أيار 1979 ، بدأت نشاطها بالتركيز على توزيع الكتب العربية ذات المستوى المتميز في كافة حقول المعرفة",
+   "fields": [],
+   "why": "all fields of knowledge"
+  },
+  {
+   "id": 173,
+   "name": "دار خطوط وظلال للنشر والتوزيع (الأردن)",
+   "url": "https://darkhotot.com",
+   "quote": null,
+   "fields": null,
+   "why": "site not fetchable (not on allowlist, not found by search)"
+  },
+  {
+   "id": 181,
+   "name": "دار أثر للنشر والتوزيع (السعودية)",
+   "url": "https://darathar.net/p/xAgpP",
+   "quote": "دار أثر للنشر والتوزيع، مؤسسة سعودية ثقافية مستقلة تأسست في الدمام عام 2010، على يد عبدالله الغبين",
+   "fields": [],
+   "why": "unsure: same about page says (exact wording not captured) it is among the first Saudi publishers focused on world and Arabic literature | راجعه Claude: المجال لازم يكون في جملة الدار نفسها"
+  },
+  {
+   "id": 187,
+   "name": "مجموعة كلمات (الإمارات)",
+   "url": "https://kalimatgroup.ae/en",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has no self-description; about page could not be fetched"
+  },
+  {
+   "id": 194,
+   "name": "دار مسار للنشر والتوزيع (الكويت)",
+   "url": "https://darmasar.com.kw/",
+   "quote": "دار نشر كويتية متخصصة في أدب الرعب والخيال والفانتازيا والجريمة.",
+   "fields": [
+    "lit"
+   ],
+   "why": ""
+  },
+  {
+   "id": 195,
+   "name": "دار الخان للنشر والتوزيع (الكويت)",
+   "url": "https://daralkhan.com/about/?lang=en",
+   "quote": "We have established Dar Al-Khan, a publishing house from Kuwait specialized in translating books",
+   "fields": [
+    "trans"
+   ],
+   "why": ""
+  },
+  {
+   "id": 196,
+   "name": "دريم بوك للنشر والتوزيع (الكويت)",
+   "url": "https://dardreambookstore.com/about-us",
+   "quote": "نحن مكتبة ودار نشر في الوقت نفسه؛ نبيع آلاف العناوين من دور النشر العربية والعالمية، وننشر أعمالًا لكتّاب عرب نؤمن بأصواتهم.",
+   "fields": [],
+   "why": "bookstore + publisher, general"
+  },
+  {
+   "id": 205,
+   "name": "منشورات المتوسط (ميلانو)",
+   "url": "https://almutawassit.it/blog",
+   "quote": null,
+   "fields": null,
+   "why": "/home and about (chi-siamo) not fetchable; only meta found describes Italian imprint Muta: 'Il catalogo italiano di Muta, progetto editoriale di Almutawassit Books.'"
+  },
+  {
+   "id": 207,
+   "name": "دار صفصافة للنشر والتوزيع",
+   "url": "https://sefsafa.almatjar.store/ar",
+   "quote": null,
+   "fields": null,
+   "why": "store page has no self-description and no about link"
+  },
+  {
+   "id": 209,
+   "name": "الدار المصرية للعلوم",
+   "url": "https://www.almasryalloloum.com",
+   "quote": null,
+   "fields": null,
+   "why": "site not fetchable (not on allowlist, not found by search)"
+  },
+  {
+   "id": 214,
+   "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
+   "url": "https://easyt.online/en/about",
+   "quote": "easyT is an Arabic learning platform built on 23+ years of educational work as the digital arm of the Egyptian Center for Science Simplification.",
+   "fields": [
+    "acad"
+   ],
+   "why": "educational platform"
+  },
+  {
+   "id": 217,
+   "name": "ليان للنشر والتوزيع",
+   "url": "https://www.dar-layan.com",
+   "quote": null,
+   "fields": null,
+   "why": "site not fetchable (not on allowlist, not found by search)"
+  },
+  {
+   "id": 227,
+   "name": "جامعة القاهرة - شئون خدمة المجتمع وتنمية البيئة",
+   "url": "https://cu.edu.eg/old/Home",
+   "quote": "Excellence in providing higher education services to meet the needs of the national, regional and international communities",
+   "fields": [
+    "acad"
+   ],
+   "why": "university; old portal"
+  },
+  {
+   "id": 235,
+   "name": "المركز المصري الأمريكي للكتاب",
+   "url": "https://eabcbooks.com/about-us/",
+   "quote": "We are Egypt's leading book retailing chain, offering a wide selection of books and exceptional service nationwide.",
+   "fields": [],
+   "why": "bookstore chain"
+  },
+  {
+   "id": 240,
+   "name": "مركز أبوظبي للغة العربية (الإمارات)",
+   "url": "https://library.alc.ae/",
+   "quote": null,
+   "fields": null,
+   "why": "alc.ae homepage not fetchable; only library subsite found, no description of the centre's publishing"
+  },
+  {
+   "id": 241,
+   "name": "مكتبة الإسكندرية",
+   "url": "https://www.bibalex.org/",
+   "quote": "The BA Libraries, the heart and hub of the BA, provide a space for knowledge seekers.",
+   "fields": [],
+   "why": "library/cultural institution, vague"
+  },
+  {
+   "id": 243,
+   "name": "مؤسسة المدى للإعلام والثقافة والفنون (العراق)",
+   "url": "https://daralmada.com/",
+   "quote": null,
+   "fields": null,
+   "why": "site returned server error"
+  },
+  {
+   "id": 244,
+   "name": "دار التدوين العربي للنشر والتوزيع",
+   "url": "https://altadwenalaraby.com/en",
+   "quote": null,
+   "fields": null,
+   "why": "site fetch failed (client_error)"
+  },
+  {
+   "id": 245,
+   "name": "دار الفاروق للاستثمارات الثقافية",
+   "url": "https://daralfarouk.com",
+   "quote": null,
+   "fields": null,
+   "why": "homepage not fetchable (not on fetch allowlist); product pages have no meta description and no about link/self-description"
+  },
+  {
+   "id": 246,
+   "name": "الشروق للمكتبات",
+   "url": "https://www.shorouk.com/about/default.aspx",
+   "quote": "دار الشروق هي واحدة من أهم دور النشر العربية التي ارتبط اسمها بحرية الفكر والإبداع ... وهي ناشر عام للكتب الأدبية السياسية والسير والمذكرات وكتب التاريخ والفلسفة",
+   "fields": [
+    "lit",
+    "thought"
+   ],
+   "why": "homepage has no self-description; quoted from about page. Says 'ناشر عام' but lists literary/political/biography/history/philosophy"
+  },
+  {
+   "id": 250,
+   "name": "دار الثقافة - الهيئة القبطية الإنجيلية",
+   "url": "https://ceoss-eg.org/1048/",
+   "quote": "دار الثقافة هي إحدى وحدات الهيئة القبطية الإنجيلية للخدمات الاجتماعية. ... منذ تأسيس دار الثقافة وهي تدرك تمامًا مدى المسئولية التي تحملها على عاتقها من أجل نشر وعي ثقافي وديني",
+   "fields": [
+    "rel"
+   ],
+   "why": "homepage not fetchable; quoted from Dar El Thaqafa page on ceoss-eg.org. 'وعي ثقافي وديني' -> rel (cultural part general)"
+  },
+  {
+   "id": 256,
+   "name": "عصير الكتب للترجمة والنشر",
+   "url": "https://www.aseeralkotb.com/en/publishers/%D8%B9%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D9%84%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D8%B4%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B2%D9%8A%D8%B9",
+   "quote": "دار عصير الكتب للترجمة والنشر والتوزيع، هي دار نشر مصرية تأسست عام 2014 ... حيث تهتم بنشر الروايات العربية والعالمية المترجمة، إلى جانب كتب الفكر والفلسفة، والتاريخ، والتنمية البشرية ... وكتب الأطفال واليافعين",
+   "fields": [
+    "lit",
+    "trans",
+    "thought",
+    "selfdev",
+    "kids"
+   ],
+   "why": "homepage not fetchable; quoted from the publisher's own page on its site (no about link)"
+  },
+  {
+   "id": 257,
+   "name": "مكتبة جرير (السعودية)",
+   "url": "https://www.jarir.com/about-jarir/company-profile",
+   "quote": "تعتبر شركة جرير رائدة في الشرق الأوسط في مجال منتجات تكنولوجيا المعلومات الاستهلاكية والإلكترونيات ... تشمل أنشطة الشركة التداول في الأدوات المكتبية واللوازم المدرسية، لعب الأطفال والوسائل التعليمية",
+   "fields": [],
+   "why": "general retailer (books, electronics, office supplies) -> general"
+  },
+  {
+   "id": 258,
+   "name": "مكتبة نور العلم",
+   "url": "https://norelelm.com/about-us",
+   "quote": "مكتبة نور العلم الموزع المعتمد لمكتبة جرير في مصر",
+   "fields": [],
+   "why": "general bookstore/distributor; no specialisation stated"
+  },
+  {
+   "id": 259,
+   "name": "المكتبة الأكاديمية",
+   "url": "https://www.abcacademic.com",
+   "quote": null,
+   "fields": null,
+   "why": "homepage not fetchable (allowlist); about page /pages/our-story failed to load (client error)"
+  },
+  {
+   "id": 260,
+   "name": "دار ملهمون للنشر والتوزيع",
+   "url": "https://darmolhimon.com/about-us/",
+   "quote": null,
+   "fields": null,
+   "why": "site robots.txt unreachable; not fetched"
+  },
+  {
+   "id": 263,
+   "name": "دار كتاب للنشر والتوزيع",
+   "url": "https://ketapstore.com/",
+   "quote": "نحن في دار كتاب نؤمن أن القارئ هو الأساس، ولذلك نسعى دائمًا إلى تقديم محتوى يلامس فكر القارئ ويحفز عقله",
+   "fields": [],
+   "why": "vague self-description"
+  },
+  {
+   "id": 270,
+   "name": "ن للنشر والتوزيع",
+   "url": "https://www.noonpublishing.com/",
+   "quote": "دار ن للنشر والتوزيع | روايات رعب وجريمة وتاريخ ومترجمات — دار نشر مصرية تقدّم أدب الجريمة والرعب والتاريخ والرومانسية بأقلام عربية شابة",
+   "fields": [
+    "lit",
+    "trans"
+   ],
+   "why": "title + hero text; 'تاريخ' read as historical fiction; 'مترجمات' -> trans"
+  },
+  {
+   "id": 273,
+   "name": "دار المصري للنشر والتوزيع",
+   "url": "https://elmasrypublishing.com/aboutus/",
+   "quote": "تأسست دار المصري للنشر والتوزيع عام 2009 على رؤية طموحة تهدف إلى الارتقاء بصناعة النشر العربي ... أصبحت الدار واحدة من أبرز دور النشر المستقلة في العالم العربي",
+   "fields": [],
+   "why": "vague; genres only in navigation"
+  },
+  {
+   "id": 279,
+   "name": "The American University In Cairo Press",
+   "url": "https://aucpress.com/about-us/",
+   "quote": "The American University in Cairo Press is the Middle East’s leading English-language academic book publisher. ... the AUC Press publishes—in both digital and print formats—reviewed scholarly books, fiction",
+   "fields": [
+    "acad",
+    "foreign",
+    "lit"
+   ],
+   "why": "homepage not fetchable; quoted from about page"
+  },
+  {
+   "id": 281,
+   "name": "مكتبة آدم Adam Bookshop",
+   "url": "https://adambookshop.com/",
+   "quote": "Adam Bookshop is a passionate team of book lovers dedicated to promoting the joy of reading.",
+   "fields": [],
+   "why": "vague"
+  },
+  {
+   "id": 282,
+   "name": "شركة النيل للنشر",
+   "url": "https://www.nilepublishing.net/about-us",
+   "quote": "Nile Publishing was established in 2007 as a leading partner in the fields of education and publishing in Egypt. Nile Publishing offers a diverse selection of books, including comprehensive curricula, children's books, stories, activity books, and novels for all ages.",
+   "fields": [
+    "acad",
+    "kids",
+    "lit"
+   ],
+   "why": "homepage not fetchable; quoted from about page (English)"
+  },
+  {
+   "id": 285,
+   "name": "المجموعة العربية للتدريب والنشر",
+   "url": "https://arabgroup.net.eg/fronts/about-us",
+   "quote": "المجموعة العربية للتدريب والنشر تتشرف ان تقدم لكم انتاجها الضخم من الكتب فى جميع المجالات",
+   "fields": [],
+   "why": "'جميع المجالات' -> general"
+  },
+  {
+   "id": 288,
+   "name": "مكتبة البحر الأحمر",
+   "url": "https://new.redseabookstores.com/about",
+   "quote": "The bookstore was established in 2007, as the only bookstore to include all topics in the region of the Red Sea.",
+   "fields": [],
+   "why": "bookstore, all topics -> general"
+  },
+  {
+   "id": 289,
+   "name": "المعرفة اللا محدودة للنشر والتوزيع",
+   "url": "https://www.infinityknowledgebook.com/about-us",
+   "quote": "Infinity Knowledge for Publishing & Distribution is a privately owned Company Established in 2017. We are an official Distributor to over 60 of the main International Publishers all over the world providing Books, Journals & Electronic Databases published by them covering the whole MENA Region.",
+   "fields": [],
+   "why": "distributor of international publishers; no subject specialisation stated (homepage had no self-description)"
+  },
+  {
+   "id": 290,
+   "name": "مكتبة الأنجلو المصرية",
+   "url": "https://www.anglo-egyptian.com/ar/",
+   "quote": "مكتبة الأنجلو المصرية منذ عام 1928، ناشر وموزع للكتب العربية والأجنبية والاختبارات والمقاييس النفسية.",
+   "fields": [
+    "foreign",
+    "acad"
+   ],
+   "why": "foreign = 'الكتب الأجنبية'; acad = psychological tests/scales (specialised); unsure on acad"
+  },
+  {
+   "id": 295,
+   "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
+   "url": "https://www.takweenkw.com/ecommerce",
+   "quote": "مكتبة تكوين: متجر كتب، منصة ثقافية، دار نشر مقرها الكويت — متجر كتب، دار نشر، محترف للكتابة الإبداعية، ومنصة ثقافية.",
+   "fields": [],
+   "why": "homepage not fetchable; quoted from site's store page (title + meta); no publishing specialisation stated; about page not fetchable"
+  },
+  {
+   "id": 298,
+   "name": "دار ببلومانيا للنشر والتوزيع",
+   "url": "https://bibliomaniapublishing.com/?lang=en",
+   "quote": "Bibliomania Publishing and Distribution is an Egyptian publishing house and printing institution",
+   "fields": [],
+   "why": "vague; genres only in shop categories"
+  },
+  {
+   "id": 308,
+   "name": "بيت الكتب للنشر والتوزيع",
+   "url": "https://www.thebookhome.com/Home/Branches",
+   "quote": "بيت الكتب هي أكبر مكتبة إلكترونية لشراء الكتب أون لاين لتصلك أحدث الكتب حتي عنوان منزلك",
+   "fields": [],
+   "why": "online bookstore selling everything; homepage not fetchable, quoted from site footer text on branches page"
+  },
+  {
+   "id": 309,
+   "name": "دار فاصلة للنشر والتوزيع",
+   "url": "https://publish.faslapub.com/about.html",
+   "quote": "دار نشر مصرية تأسست عام 2015، تنشر الكتب العربية في الأدب والعلوم والفكر.",
+   "fields": [
+    "lit",
+    "sci",
+    "thought"
+   ],
+   "why": "homepage not fetchable; about page (faslapub.com/about-us redirects here)"
+  },
+  {
+   "id": 315,
+   "name": "تشكيل للنشر والتوزيع",
+   "url": "https://tashkeel-eg.com/%D8%B9%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/",
+   "quote": "لم تمضِ سنوات قليلة حتى أصبحت تشكيل واحدة من أهم منصات نشر الشعر في مصر والعالم العربي",
+   "fields": [
+    "lit"
+   ],
+   "why": "homepage not fetchable; quoted from about page"
+  },
+  {
+   "id": 320,
+   "name": "بيت الياسمين للنشر والتوزيع",
+   "url": "https://yasmin-pub.com/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B9%D9%86%D8%A7/",
+   "quote": "وهي مؤسسة متميزة تسعى إلى نشر الأدب الجاد والمتنوع. كانت بيت الياسمين منارة للأدب العالمي المترجم ورفدت المكتبة العربية بالعديد من الكتب التاريخية التي تتناول موضوعات شائكة",
+   "fields": [
+    "lit",
+    "trans",
+    "thought"
+   ],
+   "why": "homepage not fetchable; quoted from about page"
+  },
+  {
+   "id": 322,
+   "name": "أوستن ماكولي للنشر (الإمارات)",
+   "url": "https://austinmacauley.ae/about-us",
+   "quote": "our publications are available in English and Arabic language spanning across genres in Fiction, Non-Fiction ... We are open to submissions across all topics",
+   "fields": [],
+   "why": "all genres/topics -> general (publishes in English and Arabic)"
+  },
+  {
+   "id": 326,
+   "name": "نماء للبحوث والدراسات",
+   "url": "https://www.nama-center.com/",
+   "quote": "مركز بحثي غير ربحي، يعمل في مجال البحث الشرعي والإنساني، والفكر العربي والإسلامي، تأسس عام 1431هـ.",
+   "fields": [
+    "rel",
+    "thought"
+   ],
+   "why": "meta description"
+  },
+  {
+   "id": 327,
+   "name": "دار الرسم بالكلمات",
+   "url": "https://elrasm-blkalemat.com/",
+   "quote": "في دار الرسم بالكلمات نؤمن أن كل فكرة تستحق أن تُسمع،",
+   "fields": [],
+   "why": "vague"
+  },
+  {
+   "id": 329,
+   "name": "شركة الشرق للمكتبات (ديوان)",
+   "url": "https://diwanegypt.com/",
+   "quote": "Diwan Bookstore is the leading book seller in Egypt. English books and Arabic books. Lifestyle brands, events, and cafe.",
+   "fields": [],
+   "why": "general bookstore"
+  },
+  {
+   "id": 330,
+   "name": "الكاف للنشر والترجمة",
+   "url": "https://www.daralkaf.com/home",
+   "quote": "الكاف هي دار نشر مصرية تأسست في 2023، وعضو إتحاد الناشرين المصريين, تهتم بنشر موضوعات مختلفة بين الأدب والتاريخ وتبسيط العلوم",
+   "fields": [
+    "lit",
+    "thought",
+    "sci"
+   ],
+   "why": ""
+  },
+  {
+   "id": 331,
+   "name": "واحة الكتب للنشر والتوزيع",
+   "url": "https://wahetalkotob.com/publishers/%D9%88%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D9%84%D9%84%D9%86%D8%B4%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B2%D9%8A%D8%B9",
+   "quote": "واحة الكتب دار نشر مصرية تُعنى بإثراء المحتوى الثقافي والمعرفي، وتسعى إلى أن تكون جسرًا يربط القارئ العربي ... تحرص الدار على تقديم مختارات متنوعة من الكتب المؤلَّفة والمترجمة، بدءًا من الأدب والرواية",
+   "fields": [],
+   "why": "homepage not fetchable (allowlist); quoted the publisher's own profile page on its site. The same paragraph goes on to list psychology/self-development and philosophy/history (paraphrased by the fetch tool, not quoted verbatim). | راجعه Claude: المجال لازم يكون في جملة الدار نفسها"
+  },
+  {
+   "id": 336,
+   "name": "دايموند للنشر والتوزيع",
+   "url": "https://diamond-pub.com/pages/about-us",
+   "quote": "We launched as a modern publishing house. ... We offer you a diverse collection of cultural and educational books in English.",
+   "fields": [
+    "foreign"
+   ],
+   "why": "kids: the about page says the books target Arab children and youth (paraphrased by the fetch tool). Homepage taglines are generic. | راجعه Claude: المجال لازم يكون في جملة الدار نفسها"
+  },
+  {
+   "id": 338,
+   "name": "الهيئة المصرية العامة للكتاب (الكتاب الأجنبي)",
+   "url": "https://gebo.gov.eg/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has only the title, no self-description; the history page could not be fetched (robots.txt unreachable)"
+  },
+  {
+   "id": 352,
+   "name": "الدار الشامية للنشر والتوزيع (سوريا)",
+   "url": "https://www.alshamiya.com.tr/about",
+   "quote": null,
+   "fields": null,
+   "why": "homepage not fetchable (allowlist); the about page has a title only and no self-description text"
+  },
+  {
+   "id": 353,
+   "name": "دار اليمامة للطباعة والنشر والتوزيع (سوريا)",
+   "url": "https://www.dar-alymama.com",
+   "quote": null,
+   "fields": null,
+   "why": "site could not be fetched: homepage not allowlisted and category pages redirect https->http in a loop"
+  },
+  {
+   "id": 362,
+   "name": "مجموعة زاد للنشر (السعودية)",
+   "url": "https://zadgroup.net/",
+   "quote": "مجموعة زاد شركة متخصصة في مجال التقنية والإعلام والنشر وخدمات التعليم الرقمي",
+   "fields": [],
+   "why": "says it is a content and technology company and publishes 'الكتب بجميع أنواعها' (publishing page); no book field named"
+  },
+  {
+   "id": 365,
+   "name": "دار الفكر للطباعة والتوزيع والنشر (سوريا)",
+   "url": "https://fikr.com/pages/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1",
+   "quote": "ثلاثٌ وستون عاماً في خدمة الثقافة والفكر والكتاب؛ عمر دار الفكر منذ تأسيسها عام 1957",
+   "fields": [],
+   "why": "general culture ('الثقافة والفكر'); the page also mentions both adult and children's culture (paraphrased). The site now calls itself دار الفكر المعاصر. The homepage copy had no self-description."
+  },
+  {
+   "id": 383,
+   "name": "مؤسسة عبد العزيز سعود البابطين الثقافية (الكويت)",
+   "url": "https://www.worldfcp.org",
+   "quote": null,
+   "fields": null,
+   "why": "site could not be fetched (not allowlisted, and no search results on the domain)"
+  },
+  {
+   "id": 384,
+   "name": "دار جامعة حمد بن خليفة للنشر (قطر)",
+   "url": "https://hbkupress.com/pages/about-hbku-press",
+   "quote": "A local publishing house with a global perspective ... a dedicated platform for academic and trade publishing",
+   "fields": [
+    "acad"
+   ],
+   "why": "lit/trans: the page also mentions Arab literary voices and translations of world literature (paraphrased by the fetch tool) | راجعه Claude: المجال لازم يكون في جملة الدار نفسها"
+  },
+  {
+   "id": 387,
+   "name": "دار الساقي (بيروت)",
+   "url": "https://www.daralsaqi.com/ar/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has no self-description (title/meta just 'دار الساقي'); the about page (عن الدار) could not be fetched (allowlist)"
+  },
+  {
+   "id": 401,
+   "name": "مركز دراسات الوحدة العربية (بيروت)",
+   "url": "https://caus.org.lb/centre-for-arab-unity-studies/",
+   "quote": "مشروع فكري وبحثي متخصص في قضايا الوحدة العربية",
+   "fields": [
+    "thought"
+   ],
+   "why": "homepage not fetchable; quoted the Centre's own about page"
+  },
+  {
+   "id": 402,
+   "name": "الدار العربية للعلوم ناشرون (بيروت)",
+   "url": "https://www.aspbooks.com/collec/aboutus.aspx",
+   "quote": "تُصدر الدار العربية للعلوم ناشرون كتباً راقية ... وتشمل منشوراتها أُفقاً واسعاً يخاطب الأطفال والناشئة والطلاب والمهنيين والمثقفين.",
+   "fields": [],
+   "why": "broad general readership; no specialism named"
+  },
+  {
+   "id": 404,
+   "name": "دار ابن كثير للطباعة والنشر والتوزيع (بيروت)",
+   "url": "https://ibn-katheer.com/category/2/%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1",
+   "quote": "اهتمت الدار منذ بدايتها بطباعة المصحف الشريف وبعدة قراءات منها حفص وورش وقالون والدوري",
+   "fields": [
+    "rel"
+   ],
+   "why": "homepage not fetchable; reached the about page (تعريف بالدار) through a link on one of the site's own book pages"
+  },
+  {
+   "id": 415,
+   "name": "المركز العربي للأبحاث ودراسة السياسات (بيروت)",
+   "url": "https://www.dohainstitute.org/ar/aboutus",
+   "quote": "المركز العربيّ للأبحاث ودراسة السياسات هو مؤسّسة بحثيّة فكريّة مستقلّة للعلوم الاجتماعية والإنسانية؛ النظرية والتطبيقية.",
+   "fields": [
+    "thought"
+   ],
+   "why": "homepage not fetchable; quoted the about page"
+  },
+  {
+   "id": 420,
+   "name": "شركة دار مكتبة المعارف - ناشرون (بيروت)",
+   "url": "https://daralmaarefpublisher.com/pages/about-us-1",
+   "quote": "Our bookstore and publishing house was founded in 1948 and initially focused on publishing literary books. ... In 1999, we expanded our offerings to include children's stories, both original works and translations.",
+   "fields": [
+    "lit",
+    "kids",
+    "trans"
+   ],
+   "why": "homepage failed to load; quoted the 'Our Story' page"
+  },
+  {
+   "id": 431,
+   "name": "مؤمنون بلا حدود للنشر والتوزيع (بيروت)",
+   "url": "https://www.mominoun.com/",
+   "quote": "مؤمنون بلا حدود — دراسات وأبحاث وترجمات في الدين والفلسفة والعلوم الإنسانية",
+   "fields": [
+    "thought",
+    "trans",
+    "rel"
+   ],
+   "why": "rel: these are studies of religion (research), not devotional books"
+  },
+  {
+   "id": 437,
+   "name": "كلية القانون الكويتية العالمية (الكويت)",
+   "url": "https://kilaw.edu.kw/about-us/",
+   "quote": null,
+   "fields": null,
+   "why": "no self-description text, only the name 'Kuwait International Law School'. The about sections are empty; acad would follow only from the name."
+  },
+  {
+   "id": 452,
+   "name": "دار الرافدين للطباعة والنشر والتوزيع (بيروت)",
+   "url": "https://www.daralrafidain.com/contact-us",
+   "quote": null,
+   "fields": null,
+   "why": "meta description is just the name; the about-us page redirects https->http in a loop and could not be fetched"
+  },
+  {
+   "id": 454,
+   "name": "دار الآداب للطباعة والنشر والتوزيع (بيروت)",
+   "url": "https://daraladab.net/text.php?id=69",
+   "quote": "Our mission is to allow Arab authors to express themselves without any censorship ... we provide the Arab reader with a collection of high-end literature from around the world",
+   "fields": [
+    "lit"
+   ],
+   "why": ""
+  },
+  {
+   "id": 471,
+   "name": "شركة أكاديميا إنترناشيونال (بيروت)",
+   "url": "https://academiaint.com/",
+   "quote": "هي إحدى دور النشر الرائدة في الوطن العربي ... مهمتها نشر المعرفة من خلال صناعة الكتاب الجيد والمتقن",
+   "fields": [],
+   "why": "vague; the tagline 'إصدارات علمية ترتقي بالفكر والمعرفة' uses 'scholarly' in a general sense"
+  },
+  {
+   "id": 474,
+   "name": "دار الروافد الثقافية (بيروت)",
+   "url": "https://www.dar-rawafed.com/%D9%84%D9%84%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%8A%D9%86%D8%A7/",
+   "quote": "تهتم بالدراسات الجادة والموضوعية الهادفة ... العلوم الإنسانية والفلسفية والاجتماعية والاقتصادية",
+   "fields": [
+    "thought"
+   ],
+   "why": ""
+  },
+  {
+   "id": 482,
+   "name": "شركة رياض الريس للكتب والنشر (بيروت)",
+   "url": "https://www.elrayyesbooks.com/index.php?route=information/information&information_id=4",
+   "quote": "حيث لا يجرؤ الآخرون ... وكانت أغلب الكتب الصادرة مثيرة للجدل ومحفزةً على النقد.",
+   "fields": [],
+   "why": "no specialism named; the homepage was not fetchable, so the about page was used"
+  },
+  {
+   "id": 487,
+   "name": "دار أصالة للنشر والتوزيع (بيروت)",
+   "url": "https://asalapublishers.com/ar",
+   "quote": "أصالة مكرّسة لتوفير موادّ القراءة بجودةٍ عاليةٍ لمساعدة القرّاء الصّغار والنّاشئة على النّموّ والازدهار",
+   "fields": [
+    "kids"
+   ],
+   "why": ""
+  },
+  {
+   "id": 498,
+   "name": "مؤسسة دار طيبة للنشر والتوزيع (السعودية)",
+   "url": "https://dartaybaa.com/",
+   "quote": "دار نشر وطباعة الكتب المتميزة",
+   "fields": [],
+   "why": "vague. Note: the site names itself 'دار طيبة الخضراء', so check that it is the same publisher."
+  },
+  {
+   "id": 504,
+   "name": "دار كنوز إشبيليا للنشر والتوزيع (السعودية)",
+   "url": "https://keshbelia.com/en",
+   "quote": "Kunooz Ishbilia | Islamic and Arabic Books Online Store",
+   "fields": [
+    "rel"
+   ],
+   "why": "from the page title; the body only says 'Specialized book publishing and distribution'"
+  },
+  {
+   "id": 509,
+   "name": "شركة آفاق المعرفة للنشر والتوزيع (السعودية)",
+   "url": "https://afaqpub.com/",
+   "quote": "دار نشر سعودية ومركز بحثي يُعنى بالدراسات الشرعية والفكرية والأدبية",
+   "fields": [
+    "rel",
+    "thought",
+    "lit"
+   ],
+   "why": "lit = literary studies"
+  },
+  {
+   "id": 511,
+   "name": "دار غار حراء",
+   "url": "https://www.gharhira.com/en",
+   "quote": "Dar Ghar Hira – Creativity and excellence in the service of the Quran",
+   "fields": [
+    "rel"
+   ],
+   "why": "prints Mushafs (Qurans)"
+  },
+  {
+   "id": 518,
+   "name": "دار روائع الكتب - ناشرون وموزعون (سوريا)",
+   "url": "https://rwaeaelkotb.com/",
+   "quote": "أكثر من مجرد دار نشر ... محتوى ثقافي وعلمي عالي الجودة",
+   "fields": [],
+   "why": "general 'cultural and scientific content for all segments of society'"
+  },
+  {
+   "id": 520,
+   "name": "دار البيان للنشر والتوزيع",
+   "url": "https://www.daralbayan.com.lb",
+   "quote": null,
+   "fields": null,
+   "why": "site could not be fetched (not allowlisted, and no search results on the domain)"
+  },
+  {
+   "id": 531,
+   "name": "شركة القدس للنشر والتوزيع",
+   "url": "https://qudsbook.com/about-us/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage not fetchable (not on allowlist); about page returned client error"
+  },
+  {
+   "id": 532,
+   "name": "مجلس حكماء المسلمين - أبوظبي",
+   "url": "https://www.muslim-elders.com/ar",
+   "quote": null,
+   "fields": null,
+   "why": "homepage returns a 404/error page (admin template meta); no about link on it"
+  },
+  {
+   "id": 535,
+   "name": "دار الإفتاء المصرية",
+   "url": "https://www.dar-alifta.org/ar",
+   "quote": "دار الإفتاء المصرية هي منظمة حكومية غير ربحية تعمل بشكل مستقل على المستوى الإقليمي",
+   "fields": [],
+   "why": "meta description names no publishing field (fatwa authority); no about link"
+  },
+  {
+   "id": 536,
+   "name": "جمعية سفراء الهداية",
+   "url": "https://sufaraalhedaya.com/about-us/",
+   "quote": "جمعية سفراء الهداية لرعاية طلاب الأزهر الوافدين جمعية أهلية مشهرة بوزارة التضامن الاجتماعي بالقاهرة",
+   "fields": [
+    "rel"
+   ],
+   "why": "charity supporting Al-Azhar foreign students (preachers/scholars); no mention of publishing; rel is a loose fit"
+  },
+  {
+   "id": 538,
+   "name": "مؤسسة الفرقان للتراث الإسلامي",
+   "url": "https://al-furqan.com/ar/about-us/",
+   "quote": "نشر دراسات ومراجع بيبليوغرافية وموسوعية في مجال التراث الإسلامي",
+   "fields": [
+    "rel"
+   ],
+   "why": "also lists تحقيق المخطوطات الإسلامية ذات الأهمية الخاصة، ونشرها"
+  },
+  {
+   "id": 542,
+   "name": "المكتبة العصرية للنشر والتوزيع",
+   "url": "https://www.alasryaa.com/ar/publishers",
+   "quote": null,
+   "fields": null,
+   "why": "homepage not on allowlist; publishers page has only title 'العصرية للنشر والتوزيع', empty description, no about link"
+  },
+  {
+   "id": 545,
+   "name": "المكتبة الإسلامية للنشر والتوزيع",
+   "url": "https://islamibook.org/",
+   "quote": "المكتبة الإسلامية - 40 عاماً من الخبرة",
+   "fields": [],
+   "why": "only og:site_name slogan, vague; about page linked from homepage was not fetchable"
+  },
+  {
+   "id": 547,
+   "name": "مؤسسة الأهرام - مركز الأهرام للترجمة",
+   "url": "https://store.ahram.org.eg/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage and /ar/Books return client error; inner page only shows title 'موقع الأهرام ستور' and a description of the newspaper, not the translation centre"
+  },
+  {
+   "id": 550,
+   "name": "مؤسسة دار المعارف",
+   "url": "https://daralmaref.com/UI/Front/aboutus.aspx",
+   "quote": "إثراء المحتوى الرقمي العربي",
+   "fields": [],
+   "why": "site is the Dar al-Maaref news portal; about page describes news content only, no book-publishing field"
+  },
+  {
+   "id": 554,
+   "name": "مؤسسة دار الهلال",
+   "url": "https://www.daralhilal.com.eg",
+   "quote": null,
+   "fields": null,
+   "why": "site not fetchable (not on allowlist) and not found by search"
+  },
+  {
+   "id": 559,
+   "name": "دار روائع الكتب للنشر والتوزيع",
+   "url": "https://rwaeaelkotb.com/",
+   "quote": "دار روائع الكتب هي أكثر من مجرد دار نشر، هي وجهة لعشاق القراءة والمعرفة.",
+   "fields": [],
+   "why": "vague self-description"
+  },
+  {
+   "id": 576,
+   "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
+   "url": "https://ataat-alalm.com/en",
+   "quote": "A store offers you heritage books with high-quality research.",
+   "fields": [],
+   "why": "meta description says heritage (تراث) books without saying religious; probably rel but not explicit"
+  },
+  {
+   "id": 582,
+   "name": "مكتبة الرشد - ناشرون",
+   "url": "https://rushd.sa/",
+   "quote": "متجر مختص في عالم الكتب ونشر المعرفة، يُدار بشغف وكفاءة ثقافية وإدارية مميزة.",
+   "fields": [],
+   "why": "vague self-description"
+  },
+  {
+   "id": 584,
+   "name": "دار الحضارة للنشر والتوزيع (السعودية)",
+   "url": "https://daralhadarah.net/",
+   "quote": "مؤسسة سعودية رائدة، تعنى بنشر المعرفة وصناعة الكتاب الثقافي والشرعي والتربوي",
+   "fields": [
+    "rel",
+    "acad"
+   ],
+   "why": "meta description also says: مجموعة واسعة من الكتب الإسلامية وكتب القانون وكتب الأطفال والروايات (store range)"
+  },
+  {
+   "id": 585,
+   "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
+   "url": "https://alminhaj.com/",
+   "quote": "دار تسعى وفق منهاج مدروس و غاية مقصودة متميزة بمنهجها الوسطي و نشرها للتراث الإسلامي",
+   "fields": [
+    "rel"
+   ],
+   "why": ""
+  },
+  {
+   "id": 587,
+   "name": "الدار العالمية للكتاب الإسلامي (السعودية)",
+   "url": "https://iiph.com/",
+   "quote": "Publisher & Distributor of Authentic Books & eBooks on Islam.",
+   "fields": [
+    "rel"
+   ],
+   "why": ""
+  },
+  {
+   "id": 590,
+   "name": "مكتبة دار ابن الجوزي للنشر والتوزيع (السعودية)",
+   "url": "https://ibnaljawzi.com/",
+   "quote": "مكتبة دار ابن الجوزي للنشر والتوزيع تشتهر ببيع الكتب الشرعية والعلمية والرسائل والبحوث العلمية",
+   "fields": [
+    "rel",
+    "acad"
+   ],
+   "why": "meta description"
+  },
+  {
+   "id": 591,
+   "name": "دار النور المبين للدراسات والنشر (الأردن)",
+   "url": "https://darannor.com/",
+   "quote": "موقع متخصص في بيع الكتب الإسلامية ونشرها.",
+   "fields": [
+    "rel"
+   ],
+   "why": "meta also: كتب العلم الشرعي وتراثه ... إصدارات في العقيدة والفقه والحديث"
+  },
+  {
+   "id": 594,
+   "name": "دار الضياء للنشر والتوزيع (الكويت)",
+   "url": "https://daraldeyaa.net/",
+   "quote": "موقع دار الضياء للنشر و التوزيع بالكويت تفاصيل كل اصدار - كل ما هو جديد من الاصدارات قائمة الإصدارات",
+   "fields": [],
+   "why": "meta description names no field"
+  },
+  {
+   "id": 600,
+   "name": "دار أطلس الخضراء (السعودية)",
+   "url": "https://daratlas.sa/",
+   "quote": "دار أطلس الخضراء متجر كتب شرعية وعلمية ومقررات جامعية، يوفّر إصدارات مختارة في الفقه والعقيدة والحديث والتفسير",
+   "fields": [
+    "rel",
+    "acad"
+   ],
+   "why": "meta description"
+  },
+  {
+   "id": 604,
+   "name": "مكتبة الإمام الذهبي (الكويت)",
+   "url": "https://elzahby.com/",
+   "quote": "مكتبــة الإمـام الذهبـي تخدمكم في فروعها المنتشرة في الكويت وخارج دولة الكويت وعبر موقعها الالكتروني",
+   "fields": [],
+   "why": "vague; names no field"
+  },
+  {
+   "id": 606,
+   "name": "دار الفاروق - المنصورة",
+   "url": "https://www.dar-alfarouk.com/home/",
+   "quote": "دار نشر مصرية تخدم التراث الإسلامي طباعةً وتحقيقًا ونشرًا",
+   "fields": [
+    "rel"
+   ],
+   "why": "site name is 'الفاروق الحديثة للطباعة والنشر'; no city given, so link to Mansoura not confirmed"
+  },
+  {
+   "id": 608,
+   "name": "مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية)",
+   "url": "https://foundation.binothaimeen.net/static/about_us",
+   "quote": null,
+   "fields": null,
+   "why": "binothaimeen.net homepage not fetchable; foundation about page is empty (name only)"
+  },
+  {
+   "id": 610,
+   "name": "المكتبة الهاشمية (تركيا)",
+   "url": "https://www.hasimiyayinevi.com",
+   "quote": null,
+   "fields": null,
+   "why": "site not fetchable (not on allowlist) and not found by search"
+  },
+  {
+   "id": 611,
+   "name": "مكتبة المعالي للنشر والتوزيع",
+   "url": "https://daralma3aly.com/ar",
+   "quote": "مكتبة دار المعالي للنشر والتوزيع: أكتر من 2,000 كتاب إسلامي ومصحف في التفسير والحديث والفقه والسيرة وكتب الأطفال.",
+   "fields": [
+    "rel",
+    "kids"
+   ],
+   "why": "meta description; slogan: حيث تُروى الحروف وتُصنع العقول"
+  },
+  {
+   "id": 619,
+   "name": "شركة نهضة مصر للصحافة والإعلام",
+   "url": "https://www.nahdetmisr.com/ar/about/group-overview",
+   "quote": null,
+   "fields": null,
+   "why": "JavaScript-only app; homepage and about page return no text (placeholder meta)"
+  },
+  {
+   "id": 620,
+   "name": "دار النشر بجامعة الإمام محمد بن سعود الإسلامية (السعودية)",
+   "url": "https://imampublishing.imamu.edu.sa/en/",
+   "quote": "University Publishing House",
+   "fields": [
+    "acad"
+   ],
+   "why": "About-us label; title: Publishing House of Imam Muhammad Ibn Saud Islamic University"
+  },
+  {
+   "id": 621,
+   "name": "دار المعرفة للنشر والتوزيع",
+   "url": "https://almarefapublishing-eg.com/en/about-us/",
+   "quote": "Dar Al-Ma’rifa for Publishing and Distribution is one of the largest Egyptian and Arab publishing houses. ... a variety of books on heritage, human development, philosophy, literature, translated works",
+   "fields": [
+    "selfdev",
+    "thought",
+    "lit",
+    "trans"
+   ],
+   "why": "homepage not on allowlist, used about page from search; 'heritage' not mapped to rel"
+  },
+  {
+   "id": 623,
+   "name": "دار ابن كثير للنشر والتوزيع",
+   "url": "https://www.ibn-katheer.com/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has only title/welcome line, meta N/A; 'تعريف بالدار' page not fetchable"
+  },
+  {
+   "id": 626,
+   "name": "شركة إثراء المتون المحدودة (السعودية)",
+   "url": "https://ithraa.sa/",
+   "quote": "نرتقي بالمحتوى التعليمي الشرعي ... شركة غير ربحية تهتم بتطوير التعليم الأكاديمي الشرعي، وتركز على جانبين: تطوير المحتوى، وتطوير المهارات.",
+   "fields": [
+    "rel",
+    "acad"
+   ],
+   "why": ""
+  },
+  {
+   "id": 627,
+   "name": "دار ابن رجب للنشر والتوزيع",
+   "url": "https://ibnragb.com/",
+   "quote": "دار ابن رجب للنشر والتوزيع – دار نشر مصرية لكتب التراث واللغة العربية",
+   "fields": [
+    "rel"
+   ],
+   "why": "page title; footer also states aim of تحقيق التراث الإسلامي; 'اللغة العربية' has no matching code"
+  },
+  {
+   "id": 630,
+   "name": "دار العلا للبرمجيات ونشر وتوزيع الكتب",
+   "url": "https://darelollaa.com/",
+   "quote": "مكتبة دار اللؤلؤة | شراء كتب إسلامية وشرعية أونلاين في مصر",
+   "fields": null,
+   "why": "site presents itself as دار اللؤلؤة (not دار العلا); likely different organisation/name mismatch; if same, would be rel"
+  },
+  {
+   "id": 631,
+   "name": "دار الآثار للنشر والتوزيع",
+   "url": "https://www.daralathar.com/",
+   "quote": "منبعُ التراث ومأوى الكتاب — تأسست الدار عام 2001 ميلادي 1421 هجريا ... العمل على نشر التراث الاسلامي من خلال أكثر من 750 إصدار للدار.",
+   "fields": [
+    "rel"
+   ],
+   "why": ""
+  },
+  {
+   "id": 632,
+   "name": "مكتبة سطور البحث العلمي للنشر (السعودية)",
+   "url": "https://suotuor.com/",
+   "quote": "مكتبة متخصصة في طباعة وبيع الكتب على اختلاف تخصصاتها من علوم شرعية وفكرية ولغوية وكل ما هو مفيد",
+   "fields": [],
+   "why": "says all specialisations (examples: شرعية، فكرية، لغوية); could arguably be [rel, thought]"
+  },
+  {
+   "id": 649,
+   "name": "مركز تبصير للنشر والتوزيع",
+   "url": "https://tabsier.center/",
+   "quote": "للأبحاث العلمية والتراث والترجمة — نحن إذ نشرع في تقريب التراث والرد على الشبهات نضع نصب أعيننا أن يكون العمل وفق القواعد الأثرية الشرعية",
+   "fields": [
+    "rel",
+    "trans"
+   ],
+   "why": ""
+  },
+  {
+   "id": 656,
+   "name": "دار البيان العربي",
+   "url": "https://albayan-ph.com/",
+   "quote": "اكبر مكتبة كتب اسلامية في الوطن العربي",
+   "fields": [
+    "rel"
+   ],
+   "why": "page title/meta description"
+  },
+  {
+   "id": 658,
+   "name": "مكتبة البحر الأحمر",
+   "url": "https://redseabookstores.com/",
+   "quote": "Redsea Bookstore | Arabic, English, German, French & Spanish Books in Egypt — Thousands of Arabic, English, German, French & Spanish books in Egypt",
+   "fields": [
+    "foreign"
+   ],
+   "why": "title + start of meta description; rest of meta (paraphrased by fetcher) mentions kids' books, language learning, exam prep, general reading — essentially a general multilingual bookstore; about page not fetchable"
+  },
+  {
+   "id": 678,
+   "name": "دار الوليد للنشر والتوزيع",
+   "url": "https://daralwalid.com/",
+   "quote": "دار الوليد – دار نشر ومكتبة ثقافية وعلمية — دار الوليد مؤسسة ليبية ثقافية تُعنى بنشر الكتب والدراسات والبحوث الفكرية والتاريخية",
+   "fields": [
+    "thought"
+   ],
+   "why": "site footer says 'دار الوليد للنشر' (Libyan); likely same publisher"
+  },
+  {
+   "id": 679,
+   "name": "دار نهضة مصر للنشر",
+   "url": "https://www.nahdetmisr.com/ar/about/group-overview",
+   "quote": null,
+   "fields": null,
+   "why": "site is a JavaScript app; homepage and about page return only placeholder meta ('Default Description') to the fetcher — no readable self-description"
+  },
+  {
+   "id": 682,
+   "name": "المركز المصري الأمريكي للكتاب",
+   "url": "https://eabcbooks.com/about-us/",
+   "quote": "We are Egypt's leading book retailing chain, offering a wide selection of books and exceptional service nationwide. We also supply educational materials to schools and universities. ... We specialize in bulk orders for schools and universities",
+   "fields": [
+    "acad"
+   ],
+   "why": "general retailer that explicitly specialises in supplying schools/universities; could be [] if retail is weighted"
+  },
+  {
+   "id": 687,
+   "name": "شركة فلافي بيير للتوزيع",
+   "url": "https://fluffy-bear.com/about-us/",
+   "quote": "Fluffy Bear Company established in early 2016 as an Egyptian company, based in Cairo, ... Where Education is an interesting game.",
+   "fields": [
+    "kids"
+   ],
+   "why": "focuses on kids' educational toys/games production and distribution (part paraphrased by fetcher)"
+  },
+  {
+   "id": 698,
+   "name": "NAGWA LIMITED (UNITED KINGDOM)",
+   "url": "https://www.nagwa.com/en/eg/",
+   "quote": "Nagwa is an educational technology startup aiming to help teachers teach and students learn.",
+   "fields": [
+    "acad"
+   ],
+   "why": "given /en/about URL not reachable directly; quoted from homepage"
+  },
+  {
+   "id": 711,
+   "name": "دار الراوي للنشر والتوزيع",
+   "url": "https://dar-elrawy.com/en/",
+   "quote": "دار الراوي للنشر والتوزيع هي دار نشر مصرية تأسست عام 2016",
+   "fields": [],
+   "why": "vague; no specialty stated; about page not fetchable"
+  },
+  {
+   "id": 714,
+   "name": "شارع العلوم للتكنولوجيا والخدمات التعليمية",
+   "url": "https://sciencestreetlab.com/en/about/",
+   "quote": "Science Street Lab: a real microscope and a full Arabic course for your child.",
+   "fields": [
+    "kids",
+    "sci"
+   ],
+   "why": "children's science-education product (microscope + course), not primarily a book publisher"
+  },
+  {
+   "id": 726,
+   "name": "دار الشروق للنشر",
+   "url": "https://www.shorouk.com/about/default.aspx",
+   "quote": "دار الشروق هي واحدة من أهم دور النشر العربية التي ارتبط اسمها بحرية الفكر والإبداع ... وهي ناشر عام للكتب الأدبية السياسية والسير والمذكرات وكتب التاريخ والفلسفة والعلوم الاجتماعية",
+   "fields": [
+    "lit",
+    "thought"
+   ],
+   "why": "calls itself ناشر عام but lists literary, political, biography, history, philosophy, social sciences"
+  },
+  {
+   "id": 728,
+   "name": "80 فكرة",
+   "url": "https://www.80fekra.com/#/home",
+   "quote": "منظومة تعليمية تعمل على تربية أطفال عباقرة وموهوبين من خلال مجموعة من المنتجات المبتكرة من الولادة وحتى 15عام.",
+   "fields": [
+    "kids"
+   ],
+   "why": "meta description"
+  },
+  {
+   "id": 736,
+   "name": "الهيئة المصرية العامة للكتاب",
+   "url": "https://gebo.gov.eg/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has only title, no self-description; history/about page blocked (robots.txt unreachable)"
+  },
+  {
+   "id": 737,
+   "name": "مؤسسة الأهرام - وكالة الأهرام للتوزيع",
+   "url": "https://store.ahram.org.eg/",
+   "quote": null,
+   "fields": null,
+   "why": "site did not load (client error on fetch)"
+  },
+  {
+   "id": 739,
+   "name": "Goodword Books",
+   "url": "https://www.goodword.net/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage has no self-description (only 'Best Of Goodword Books' and product list, mostly Islamic children's books); no about link found"
+  },
+  {
+   "id": 743,
+   "name": "دار نهضة مصر للنشر",
+   "url": "https://www.nahdetmisr.com/ar/about/group-overview",
+   "quote": null,
+   "fields": null,
+   "why": "duplicate of id 679; JavaScript app returns only placeholder meta — no readable self-description"
+  },
+  {
+   "id": 748,
+   "name": "مؤسسة دار المعارف",
+   "url": "https://daralmaref.com/UI/Front/aboutus.aspx",
+   "quote": "بوابة إلكترونية تهدف إلى إثراء المحتوى الرقمي العربي ... فهي بوابة إخبارية إلكترونية شاملة، تصدر عن واحدة من أقدم وأعرق المؤسسات الصحفية القومية",
+   "fields": null,
+   "why": "domain is the institution's news portal; describes itself as news site, no book-publishing self-description"
+  },
+  {
+   "id": 753,
+   "name": "شركة دار البلسم للنشر والتوزيع",
+   "url": "https://al-balsam.com/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage is a product catalogue (title per search: 'Al Balsam Publishing House and Bookstore دار ومكتبة البلسم'); no self-description or about link found"
+  },
+  {
+   "id": 758,
+   "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
+   "url": "https://rewayatmasreya.com/",
+   "quote": "روايات مصرية للجيب منذ 1984 ... إحدى علامات الشركة العربية الحديثة للطبع والنشر والتوزيع",
+   "fields": [
+    "lit"
+   ],
+   "why": "tagline 'Egyptian pocket novels'; site is one brand (روايات مصرية للجيب) of the company; about page not fetchable"
+  },
+  {
+   "id": 773,
+   "name": "دار كتاب للنشر والتوزيع",
+   "url": "https://ketapstore.com/",
+   "quote": "دار كتاب للنشر والتوزيع - Dar Kitab for Publishing & Distribution — نحن في دار كتاب نؤمن أن القارئ هو الأساس",
+   "fields": [],
+   "why": "vague; no specialty stated; about page not fetchable"
+  },
+  {
+   "id": 780,
+   "name": "جي بي إس GPS للطبع والنشر والتوزيع",
+   "url": "https://gpseducation.com/",
+   "quote": null,
+   "fields": null,
+   "why": "homepage title/meta only repeat the name 'جى بى إس للطبع والنشر والتوزيع'; no self-description or about link"
+  },
+  {
+   "id": 783,
+   "name": "شركة النيل للنشر",
+   "url": "https://www.nilepublishing.net/",
+   "quote": "Nile Publishing is a leading publishing house offering a wide range of educational, cultural, and entertaining books for all ages, with a strong focus on quality and meeting the needs of readers across the Arab world.",
+   "fields": [],
+   "why": "wide range for all ages = general"
+  },
+  {
+   "id": 868,
+   "name": "دار النشر الأسقفية",
+   "url": "https://dioceseofegypt.org/ministries/media-culture-sector/publishing-house-bookstore/",
+   "quote": "The Episcopal Publishing House was founded in 1900 and has since published hundreds of Christian books translated into Arabic as well as authored books, totaling over 120 publications.",
+   "fields": [
+    "rel",
+    "trans"
+   ],
+   "why": ""
+  }
+ ]
+}

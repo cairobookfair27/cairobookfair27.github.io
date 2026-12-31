@@ -3,7 +3,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const HC=['','#0d7a8c','#7a4fb0','#c27a12','#2f8a4a','#d6457a','#3b64c4'];
 const HALLNOTE={1:'دور مصرية كبرى وأكاديمي',2:'دور مصرية وعربية وكتب أجنبية',3:'ناشرين عرب (لبنان، سوريا، الخليج…) وجناح ضيف الشرف',4:'الأزهر ودور التراث والكتب الدينية',5:'كتب الأطفال والنشء',6:'دور نشر مصرية جديدة'};
 const KIDS_NAME=/طفل|أطفال|اطفال|الصغير|الصغار|صغار|براعم|ناشئ|النشء|حكاي|حدوت|حواديت|قصص/;   // «وما شابهها» (قرار عمر)
-const TAGI={lit:'📖',kids:'🧸',rel:'🕌',acad:'🎓',foreign:'🌍',trans:'🔁',arab:'🏙️',gov:'🏛️'};
+const TAGI={lit:'📖',kids:'🧸',rel:'🕌',acad:'🎓',thought:'💭',trans:'🔁',foreign:'🌍',selfdev:'🌱',sci:'🔬',art:'🎨',gen:'📚',arab:'🏙️',gov:'🏛️'};   // المجالات: الدار بتعرّف نفسها بيها (tools/build_fields.py)، والباقي «مجالات عامة»
 const store={get(k,d){try{const v=localStorage.getItem('cibf27_'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('cibf27_'+k,JSON.stringify(v))}catch(_){}}};
 const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
 // عدد + معدود بالقواعد الصحيحة: 1 مفرد، 2 مثنى، 3–10 جمع، 11–99 تمييز منصوب، 100+ مفرد مجرور
