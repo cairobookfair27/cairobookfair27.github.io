@@ -43,7 +43,12 @@ function bookIndex(){
 }
 const REC='recent_q';
 function recent(){return store.get(REC,[])}
-function remember(q){q=q.trim();if(q.length<2)return;store.set(REC,[q,...recent().filter(x=>x!==q)].slice(0,6))}
+// سجل البحث على الموبايل بس (localStorage)، مشترك بين خانات البحث، ومابيتبعتش لأي مكان
+function remember(q){q=String(q||'').trim();if(q.length<2)return;const n=norm(q);store.set(REC,[q,...recent().filter(x=>norm(x)!==n)].slice(0,30))}
+window.rememberSearch=remember;
+// البحث القديم اللي فيه الحروف اللي اتكتبت (أول كلمة بتبدأ بيها أو جوه الكلام)
+function recentMatch(q,n){const k=norm(q);if(!k)return recent().slice(0,n);return recent().filter(x=>{const v=norm(x);return v!==k&&(v.startsWith(k)||v.includes(' '+k)||(k.length>=2&&v.includes(k)))}).slice(0,n)}
+window.recentMatch=recentMatch;
 const gq=$('gq'),gd=$('gdrop');
 if(!gq||!gd)return;
 // شيل الـ listeners القديمة: بنستبدل العنصر بنسخة منه
@@ -53,8 +58,9 @@ nq.placeholder='دوّر على دار، كتاب، مؤلف، أو جناح (B1
 let tmr=0,sel=-1;
 function render(){
   const q=nq.value.trim();sel=-1;
-  if(!q){const r=recent();if(r.length){ngd.innerHTML='<div class="grp">آخر بحث</div>'+r.map(x=>`<button data-q="${esc(x)}">🕘 ${esc(x)}</button>`).join('');ngd.classList.add('on')}else ngd.classList.remove('on');return}
+  if(!q){const r=recent().slice(0,6);if(r.length){ngd.innerHTML='<div class="grp">آخر بحث</div>'+r.map(x=>`<button data-q="${esc(x)}">🕘 ${esc(x)}</button>`).join('')+'<button data-clr="1" class="sub">🗑️ امسح سجل البحث</button>';ngd.classList.add('on')}else ngd.classList.remove('on');return}
   let h='';
+  const old=recentMatch(q,4);if(old.length)h+='<div class="grp">بحثت عنها قبل كده</div>'+old.map(x=>`<button data-q="${esc(x)}">🕘 ${esc(x)}</button>`).join('');
   const m=q.toUpperCase().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).match(/^([A-Z])\s*-?\s*(\d{1,3})$/);
   if(m){const code=m[1]+(+m[2]);for(let hh=1;hh<=6;hh++)if(HALLS.stands[hh][code]){const ps=standPubs(hh,code);h+=`<div class="grp">جناح</div><button data-go="hall-${hh}-${esc(code)}"><b dir="ltr">${esc(code)}</b> · قاعة ${hh}<div class="sub">${ps.map(p=>esc(p.name)).join('، ')||'بدون دار مسجلة'}</div></button>`}}
   const qt=toks(q); if(!qt.length&&!h){ngd.classList.remove('on');return}
@@ -80,6 +86,7 @@ nq.addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,120);if
 nq.addEventListener('blur',()=>setTimeout(()=>ngd.classList.remove('on'),200));
 ngd.addEventListener('mousedown',e=>e.preventDefault());
 ngd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.clr){store.set(REC,[]);ngd.classList.remove('on');toast('اتمسح سجل البحث ✓');return}
   if(b.dataset.q){nq.value=b.dataset.q;render();return}
   remember(nq.value);ngd.classList.remove('on');nq.blur();
   if(b.dataset.book){const v=b.dataset.book;const run=()=>{$('pq').value=v;searchBooks(v)};if(curView==='prices')run();else{go('prices');setTimeout(run,400)}}
@@ -88,5 +95,15 @@ nq.addEventListener('keydown',e=>{const bs=[...ngd.querySelectorAll('button')];
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!bs.length)return;sel=(sel+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('kb',i===sel));bs[sel].scrollIntoView({block:'nearest'})}
   if(e.key==='Enter'){e.preventDefault();(bs[sel]||bs.find(b=>!b.dataset.q)||bs[0])?.click()}
   if(e.key==='Escape'){ngd.classList.remove('on');nq.blur()}});
-window.__smartSearch={toks,score,prep,skLa,skAr};
+// اقتراحات الكتب والمؤلفين حسب الحروف (لخانة «قارن أسعار الكتب» وغيرها). بترجع null لو الكتب لسه بتتحمّل
+function suggest(q,n,ok){const qt=toks(q);if(!qt.length)return [];
+  if(!BOOKS.length&&!TT){loadTitles();return null}
+  bookIndex();const out=[];
+  const as=AI.map(x=>({x,s:score(qt,x.T,true)})).filter(r=>r.s>=1.4).sort((a,b)=>b.s-a.s||b.x.n-a.x.n);
+  for(const {x} of as){if(out.length>=3)break;if(!ok||ok(x.a,true))out.push({v:x.a,k:'a',n:x.n})}
+  const bs=[];for(const x of BI){const s=score(qt,x.T,false);if(s>0&&(!ok||ok(x.t,false))){bs.push({x,s});if(bs.length>400)break}}
+  bs.sort((a,b)=>b.s-a.s||a.x.t.length-b.x.t.length);
+  const seen=new Set(out.map(o=>norm(o.v)));for(const {x} of bs){if(out.length>=n)break;const k=norm(x.t);if(seen.has(k))continue;seen.add(k);out.push({v:x.t,k:'b'})}
+  return out}
+window.__smartSearch={toks,score,prep,skLa,skAr,suggest,loadTitles};
 })();
