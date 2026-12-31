@@ -90,6 +90,7 @@ function openPriceCheck(){
     const price=parseFloat(String(p.value).replace(',','.'));
     if(!(price>0)){return '<p class="sm">اكتب السعر اللي على الجناح عشان أقارنه.</p>'}
     const bst=best(g),o=bst.p,diff=(price-o)/o*100,sName=esc(storeOf(bst.s).name);
+    try{window.funLogPC&&window.funLogPC(g[0]._k,price,o)}catch(_){}   // لـ«ملخص زيارتي» في fun.js
     let cls,txt;
     if(diff<=-5){cls='🟢';txt=`سعر الجناح <b>أرخص</b> من أرخص سعر أونلاين (${nf(Math.round(o))} ج.م في ${sName}) بحوالي ${nf(Math.round(-diff))}٪`}
     else if(diff<5){cls='🟡';txt=`سعر الجناح <b>تقريبًا زي</b> الأونلاين (${nf(Math.round(o))} ج.م في ${sName})`}
