@@ -320,7 +320,8 @@ def near_out(h1, box, after=12):
     return bool(OUT_TXT.search(" ".join(parts)))
 FROM_TEXT = set()   # روابط الكتب اللي سعرها جه من النص المكتوب (مش من بيانات منظمة)
 PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,16}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
-CUR_TXT = re.compile("|".join(rx for _, rx in CUR) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر
+_lat = lambda a: (r"(?<![A-Za-z])" if a[:1].isascii() and a[:1].isalpha() else "") + a + (r"(?![A-Za-z])" if a.rstrip("?.\\b")[-1:].isascii() and a.rstrip("?.\\b")[-1:].isalpha() else "")
+CUR_TXT = re.compile("|".join(_lat(a) for _, rx in CUR for a in rx.split("|")) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر؛ الرموز اللاتيني لازم تبقى كلمة لوحدها (عشان rs في Authors ماتتحسبش روبية)
 
 
 def text_price(h1):
@@ -495,7 +496,7 @@ def page_hint(u, html):
         for y in (d if isinstance(d, list) else d.get("@graph", [d]) if isinstance(d, dict) else []):
             if isinstance(y, dict): lds.append(str(y.get("@type")))
     h1 = soup.find("h1"); txt = soup.get_text(" ", strip=True)
-    m = CUR_TXT.search(txt)
+    m = next((x for x in CUR_TXT.finditer(txt) if re.search(r"[\d٠-٩]", txt[max(0, x.start() - 12):x.end() + 12])), None) or CUR_TXT.search(txt)   # أول عملة جنبها رقم
     near = re.sub(r"\s+", " ", txt[max(0, m.start() - 40):m.end() + 15]) if m else "-"
     og = (soup.find("meta", attrs={"property": "og:type"}) or {}).get("content", "-")
     return (f"{u} | {len(html)} حرف | h1: {(h1.get_text(' ', strip=True)[:40] if h1 else 'مفيش')} | JSON-LD: {','.join(lds[:5]) or 'مفيش'}"
