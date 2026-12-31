@@ -84,3 +84,19 @@
   - `listing_urls`: لو القوايم مفيهاش أسعار ولقينا روابط كتب، بنقف عند نص وقت المتجر ونسيب الباقي لصفحات الكتب. اتجرب على متجر وهمي فيه 60 صفحة قوايم: قبل كده 0، بعد كده 15 كتاب في 30 ثانية.
   - سطر «شكل أول صفحة» في السجل لما متجر مايطلعش ولا سعر (حجم الصفحة، الـh1، أنواع JSON-LD، og:type، أول عملة في النص، و«غير متوفر») — عشان نشخّص الربيع ونور العلم وإيزي توتريالز من السجل من غير ما نحفظ صفحات في الريبو.
   - خيار `skip` في `stores.json`: المتجر يفضل في القايمة (عشان ربط الدار) بس من غير ولا طلب.
+
+## 2026-12-31 ‏12:08 بتوقيت القاهرة
+- **آخر تشغيل خلص:** 52940919892 (بدأ 09:36 UTC، نجح). اللي قبله 52935338368 (08:57 UTC) نجح برضه.
+- **إجمالي الكتب:** 83010 (زي الـcommit اللي قبله، وكانت 82706 قبلها). الـJSON سليم وفيه `books` و`rates`.
+- **المتاجر اللي فيها كتب:** albalsam 14870، eabcbooks 8600، new 7909، abcacademic 7401، diamondpub 4439، almasriah 4016، daralfarouk 3174، fikr 2592 (جديدة)، nilepublishing 2513، diwan 2122، alkarmabooks 1932، adabbook 1415، rewayatmasreya 1271، caus 1194، alarabipublishing 1125، austinmacauley 1068، kalimatgroup 956، rushd 795، shorouk 779، angloegyptian 768، darrawafed 717، asala 703 (اشتغلت بعد إصلاح fdad77f)، hbkupress 689، ebdaa 668، goodword 664، easyt 656، dreambook 638، elainpublishinghouse 601، darelrawy 535، faslapub 490، noonpublishing 453، kotopia 447، baytelhekma 442، afaq 439، altadwen 375، alrewaq 372، qindeel 366، tashkeel 346، iiph 345، elrasm 339، ketapstore 336، tabsier 321، kayanpublishing 315، kotobkhan 301، wahetalkotob 268، thebookhome 262، alfurqan 251، elmasrypublishing 247، deerbooks 246، takweenkw 243، alkanzy 192، darak 149، madaratrp 113، ibiidipublishing 91، nahdetmisr 81، daralkaf 72، daralsaqi 64، mahrousaeg 46، albayanph 36، darmasar 35، aspbooks 32، sufaraalhedaya 18، darelahram 16، shorok 12، alamalkotob 12، daralhadarah 11، infinityknowledge 9، daralwalid 7.
+- **لسه صفر والسبب:**
+  - robots.txt: darmolhimon، sonocairo، daralsalam، aucpress، sefsafa.
+  - 403: yasminpub، daralkhan، bibliomania، dardawen، darathar، alminhaj، ataat.
+  - مش بيرد/DNS/5xx: dar-layan، darkhotot، darannor، daralhilal، daralmada (503)، almasryalloloum (410/500).
+  - TLS بايظة: battana، يتخيلون.
+  - 404 / مفيش صفحات كتب: arab-pa، samapub، elrayyesbooks، daraladab، almutawassit، adambookshop، daralrafidain، jarir.
+  - academiaint: الموقع بيرجّع صفحة «DEMO version» (659 حرف) — مفيش كتب أصلاً.
+  - arabgroup: `cards_only` والقوايم مفيهاش أسعار.
+  - seraj: الـsitemap بايظ. norelelm: الصفحة بتتقري ومفيهاش JSON-LD ولا سعر قريب من العنوان.
+  - aseer: `skip` زي الاتفاق.
+- **اللي صلّحته (commit 1da2ecd):** الربيع — سطر «شكل أول صفحة» وضّح إن الصفحة فيها JSON-LD `Book/Product` من غير `offers`، والسعر مكتوب في النص («السعر الحالي 425 ج.م.»). الكود كان بيرجع فاضي أول ما يلاقي Product في JSON-LD حتى لو مفيش سعر. دلوقتي لو JSON-LD من غير سعر بنكمّل للبدائل (og / itemprop / النص) وناخد الاسم والمؤلف من JSON-LD، ولو `OutOfStock` بنشيل الكتاب. ولو العرض جوه `workExample` بنقراه. اتجرب على صفحات وهمية (سعر في النص ← اتاخد 425 ج.م؛ «غير متوفر» جنب السعر ← اتشال؛ JSON-LD عادي بسعر ← زي ما هو). أثره هيبان في تشغيلة الساعة الجاية (الربيع 312 رابط).
