@@ -66,3 +66,21 @@
 - **اللي صلّحته (commit 69bc4dd):**
   - الأنجلو: كل كتاب كان متسجل 4 مرات (`/ar` و`/en`، وكل واحدة بالدولار ومرة `?currency=egp` بالجنيه)، وكمان صفحات قوايم زي «وصلنا حديثاً» كانت داخلة ككتب. خيار جديد في `stores.json` اسمه `url_param`: بيخلّي رابط كل كتاب نسخة واحدة بالباراميتر ده، وبيشيل النسخ القديمة اللي من غيره. الأنجلو بقت `/ar/book/` بس و`currency=egp`. اتجرب على متجر وهمي محليًا (اتشال `/en` والدولار وصفحة القايمة، وفضل الجنيه). متوقع عدد الأنجلو ينزل من 2101 لحوالي 500 في التشغيلة الجاية، وده مقصود (تكرار مش نقص).
   - أوستن ماكولي: 798 كتاب كانوا متسجلين بالريال القطري مع إن المتجر إماراتي، فخليت العملة ثابتة AED (`force_currency`). هيتصلحوا لما المتجر يخلص راحته.
+
+## 2026-12-31 ‏08:55 بتوقيت القاهرة
+- **آخر تشغيل خلص:** 52914478612 (السحب بدأ 06:16 UTC وخلص في 14 دقيقة، والـjob التاني `next` مستني يشغّل اللي بعده).
+- **إجمالي الكتب:** 78615 (كانت 78556 في التحديث اللي قبله). الـJSON سليم وفيه `books` و`rates`.
+- **المتاجر اللي فيها كتب:** albalsam 14870، eabcbooks 8600، new 7909، abcacademic 7401، diamondpub 4439، almasriah 4016، daralfarouk 3174، diwan 2122، alkarmabooks 1932، nilepublishing 1927، adabbook 1415، rewayatmasreya 1271، caus 1194، alarabipublishing 1125، kalimatgroup 956، austinmacauley 800، rushd 795، shorouk 779 (رجعت تجيب أسعار: 217 جديدة في التشغيلة دي)، darrawafed 717، hbkupress 689، ebdaa 668، goodword 664، easyt 656 (قديمة محفوظة؛ التشغيلة دي أول 30 صفحة من غير سعر + 403 مرة)، dreambook 638، elainpublishinghouse 601، darelrawy 535، angloegyptian 522 (نزلت من 2101 زي ما كان متوقع بعد شيل التكرار)، faslapub 490، noonpublishing 453، kotopia 447، baytelhekma 442، afaq 439، altadwen 375، alrewaq 372، qindeel 366، tashkeel 346، iiph 345، elrasm 339، ketapstore 336، tabsier 321، kayanpublishing 315، kotobkhan 301، wahetalkotob 268، thebookhome 262، alfurqan 251، elmasrypublishing 247، deerbooks 246، takweenkw 243، alkanzy 192، darak 149، madaratrp 113، ibiidipublishing 91، nahdetmisr 81، daralkaf 72، daralsaqi 64، mahrousaeg 46، albayanph 36، darmasar 35، aspbooks 32، sufaraalhedaya 18، darelahram 16، shorok 12، alamalkotob 12، daralhadarah 11، infinityknowledge 9، daralwalid 7.
+- **لسه صفر والسبب:**
+  - robots.txt: darmolhimon، sonocairo، daralsalam، aucpress، sefsafa.
+  - 403: yasminpub، daralkhan، bibliomania، dardawen، darathar، alminhaj، ataat.
+  - مش بيرد/DNS/5xx: dar-layan، darkhotot، darannor، daralhilal، daralmada (503)، almasryalloloum (410/500).
+  - TLS بايظة: battana، يتخيلون.
+  - 404 / مفيش صفحات كتب: arab-pa، samapub، elrayyesbooks، daraladab، almutawassit، adambookshop، daralrafidain، jarir.
+  - seraj: الـsitemap بايظ. alrabie وnorelelm: الصفحات بتتقري ومفيهاش سعر.
+  - aseer (عصير الكتب): بقى `skip` ومابنبعتلوش طلبات خالص (كان لسه بيتسحب منه 25 صفحة كل مرة رغم الاتفاق).
+  - asala (جديدة): كانت بتصرف وقتها كله في صفحات القوايم وماتوصلش لصفحات الكتب — اتصلحت (تحت).
+- **اللي صلّحته (commit fdad77f):**
+  - `listing_urls`: لو القوايم مفيهاش أسعار ولقينا روابط كتب، بنقف عند نص وقت المتجر ونسيب الباقي لصفحات الكتب. اتجرب على متجر وهمي فيه 60 صفحة قوايم: قبل كده 0، بعد كده 15 كتاب في 30 ثانية.
+  - سطر «شكل أول صفحة» في السجل لما متجر مايطلعش ولا سعر (حجم الصفحة، الـh1، أنواع JSON-LD، og:type، أول عملة في النص، و«غير متوفر») — عشان نشخّص الربيع ونور العلم وإيزي توتريالز من السجل من غير ما نحفظ صفحات في الريبو.
+  - خيار `skip` في `stores.json`: المتجر يفضل في القايمة (عشان ربط الدار) بس من غير ولا طلب.
