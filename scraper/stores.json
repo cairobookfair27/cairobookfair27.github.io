@@ -1293,5 +1293,25 @@
     ],
     "shop": true,
     "currency": "EGP"
+  },
+  {
+    "id": "suotuor",
+    "name": "مكتبة سطور البحث العلمي",
+    "base": "https://suotuor.com",
+    "publishers": [
+      "مكتبة سطور البحث العلمي للنشر (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR"
+  },
+  {
+    "id": "keshbelia",
+    "name": "دار كنوز إشبيليا",
+    "base": "https://keshbelia.com",
+    "publishers": [
+      "دار كنوز إشبيليا للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR"
   }
 ]
