@@ -51,6 +51,16 @@ a{color:var(--acc)}
 .tdlg .grow>b,#pdrops .grow>b,#mb-sim .grow>b{display:block}
 .tdlg .grow .sm,#pdrops .grow .sm,#mb-sim .grow .sm{display:block;margin-top:2px}
 .tdlg .row .ic,#pdrops .row .ic,#mb-sim .row .ic{flex:none}
+/* إمكانية الوصول للأدوات: تباين ٤٫٥:١ على الخلفيات الملوّنة، وأهداف لمس ٤٤px، وفوكس واضح */
+.tn-dir .sm,.alert-bar .sm,.pwarn .sm{color:var(--ink)}
+.tdlg .btn.g,#ev-ics,#spot-share{color:var(--ink)}
+.tdlg .btn.ok{background:#256f3a}
+.tdlg .btn,#ev-ics,#spot-share,.alert-bar .btn,.qbtn{min-height:44px}
+#pdrops summary{min-height:44px;padding:10px 0;box-sizing:border-box;cursor:pointer}
+.tdlg h3:focus,.tdlg h4:focus,.tdlg .sec:focus{outline:none}
+.tdlg :focus-visible,.qbtn:focus-visible,#pdrops summary:focus-visible,.alert-bar :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.qbtn:active{background:var(--acc2)}
+.hc .tdlg .btn.ok{background:#ffd400;color:#000}
 </style>
 <link rel="stylesheet" href="css/simple.css">
 </head>
