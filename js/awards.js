@@ -72,7 +72,8 @@ const fairOf=(it,i)=>(it.pid&&it.pid.length)||(SELL&&SELL.get(i)&&SELL.get(i).le
 function card(it,i){
   const pubs=(it.pid||[]).map(id=>BYID[id]).filter(Boolean),b=PRICE&&PRICE.get(i),s=b&&STORES.find(x=>x.id===b.s),sel=(SELL&&SELL.get(i))||[];
   const st=p=>`<button class="ic" data-go="hall-${p.hall}-${esc(p.stand)}" aria-label="مكان ${esc(p.name)} على خريطة قاعة ${p.hall}">📍 قاعة ${p.hall} · <bdi dir="ltr">${esc(p.stand)}</bdi></button>`;
-  let h=`<div class="aw-it"><h4>${esc(it.t)}</h4><div class="sm">${it.a?'✍️ '+esc(it.a):''}${it.cty?' · '+esc(it.cty):''}</div>`;
+  const gb=window.grBook||(()=>''),ga=window.grAuthor||(()=>'');
+  let h=`<div class="aw-it"><h4>${esc(it.t)} ${gb(it.t,it.a)}</h4><div class="sm">${it.a?'✍️ '+esc(it.a)+' '+ga(it.a):''}${it.cty?' · '+esc(it.cty):''}</div>`;
   h+=`<div class="row"><span class="aw-st${it.st==='winner'?' w':''}">${STG[it.st]||''}</span><span class="sm">${esc(SHORT[it.p]||it.p)} ${it.y}${it.cat?' · '+esc(it.cat):''}</span></div>`;
   h+=`<div class="row"><span class="sm">🏢 الناشر الأصلي: <b>${it.pub?esc(it.pub):'مش مكتوب في قايمة الجايزة'}</b>${it.pub&&!pubs.length?' (مش في المعرض أو مالقيناهاش)':''}</span>${pubs.map(st).join('')}</div>`;
   if(sel.length)h+=`<div class="row"><span class="sm">🛍️ متاح كمان في المعرض عند:</span>${sel.slice(0,6).map(({p})=>`<button class="ic" data-go="hall-${p.hall}-${esc(p.stand)}" aria-label="${esc(p.name)}، قاعة ${p.hall} جناح ${esc(p.stand)}">${esc(shortName(p.name))} · ق${p.hall} <bdi dir="ltr">${esc(p.stand)}</bdi></button>`).join('')}${sel.length>6?`<span class="sm">و${(sel.length-6).toLocaleString('ar-EG')} كمان</span>`:''}</div>`;

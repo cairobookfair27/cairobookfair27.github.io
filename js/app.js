@@ -549,7 +549,7 @@ const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
   const age=b.d?Math.floor((Date.now()-Date.parse(b.d))/864e5):0,old=b.m?` <span class="sm">· حسب قائمة أسعار الدار بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}))}</span>`:age>=2?` <span class="sm">· السعر بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long'}))}</span>`:'';   // لو الموقع الرسمي ماتحدّثش من كام يوم نوضّح تاريخ آخر سعر عندنا
-  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b>'+(window.awardTag?awardTag(b.t,b.a):'')+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b> '+grBook(b.t,b.a)+(window.awardTag?awardTag(b.t,b.a):'')+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
 const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,TRY:1.2,LYD:9.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
@@ -557,6 +557,10 @@ const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximu
 const egp=b=>true;   // كله بقى بالجنيه
 const best=g=>{let a=g.filter(x=>x.st!==false);a=a.length?a:g;const e=a.filter(egp);a=e.length?e:a;return a.reduce((m,x)=>x.p<m.p?x:m)};
 const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
+// جودريدز: مفيش API مفتوح نجيب منه رقم كل كتاب، فاللينك بيفتح بحث جودريدز بالعنوان والكاتب (أول نتيجة غالبًا هي الكتاب)، وللكاتب بحث بالاسم في خانة المؤلف
+const GR='https://www.goodreads.com/search?q=',grA=a=>String(a||'').split(/[،,؛;&]| و /)[0].trim();
+function grBook(t,a){if(!t)return '';const q=(t+' '+grA(a)).trim();return `<button class="gr" type="button" data-leave="${esc(GR+encodeURIComponent(q))}" aria-label="${esc(t)} على جودريدز" title="الكتاب على جودريدز">📗<span>جودريدز</span></button>`}
+function grAuthor(a){a=grA(a);if(!a)return '';return `<button class="gr" type="button" data-leave="${esc(GR+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author')}" aria-label="${esc(a)} على جودريدز" title="الكاتب على جودريدز">📗<span>جودريدز</span></button>`}
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)${b.u?'\n'+b.u:''}`)}
 function groupCard(g){
   g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
@@ -564,7 +568,7 @@ function groupCard(g){
   const row=b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">');
   const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt');
   const more=rest.length?`<button class="moreb" type="button" aria-expanded="false" data-more data-lbl="${lbl}"><span class="ar">▾</span> <span class="ml">${lbl}</span></button><div class="restoffers" hidden>${rest.map(row).join('')}</div>`:'';
-  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)}</h4>${window.awardTag?awardTag(g[0].t,g[0].a):''}${g[0].a?`<button class="au aulink" data-author="${esc(g[0].a)}" title="كل كتب ${esc(g[0].a)}">✍️ ${esc(g[0].a)}</button>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(min)}${more}</div>`;
+  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)} ${grBook(g[0].t,g[0].a)}</h4>${window.awardTag?awardTag(g[0].t,g[0].a):''}${g[0].a?`<div class="au"><button class="aulink" data-author="${esc(g[0].a)}" title="كل كتب ${esc(g[0].a)}">✍️ ${esc(g[0].a)}</button> ${grAuthor(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(min)}${more}</div>`;
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;
   const r=b.nextElementSibling,open=r.hidden;r.hidden=!open;b.setAttribute('aria-expanded',open);
@@ -717,7 +721,7 @@ $('preset').onclick=()=>{                          // زرار «ابدأ من �
 
 /* safe link */
 /* بنفتح بس مواقع المتاجر ودور النشر المسجّلة عندنا + بحث جوجل وفيسبوك وواتساب، وأي رابط تاني بيتتجاهل */
-const FIXED_HOSTS=['google.com','facebook.com','wa.me','instagram.com','x.com','twitter.com','youtube.com','tiktok.com','linkedin.com','github.com'];
+const FIXED_HOSTS=['goodreads.com','google.com','facebook.com','wa.me','instagram.com','x.com','twitter.com','youtube.com','tiktok.com','linkedin.com','github.com'];
 let _okh=null;
 function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(_){return ''}}
 function hostOK(u){
