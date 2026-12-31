@@ -240,6 +240,7 @@ def woo(st, http, mx):
 # ---------- 3/4) صفحات المنتجات (JSON-LD / og) ----------
 def parse_product(st, url, html):
     soup = BeautifulSoup(html, "html.parser")
+    ld = None
     for tag in soup.find_all("script", type="application/ld+json"):
         try: data = json.loads(tag.string or "")
         except Exception: continue
@@ -251,7 +252,11 @@ def parse_product(st, url, html):
                 typ = d.get("@type"); typ = typ if isinstance(typ, list) else [typ]
                 if "Product" in typ or "Book" in typ:
                     off = d.get("offers") or {}
+                    if not off:                                    # Book أحيانًا بيحط العرض جوه workExample
+                        we = d.get("workExample"); we = we[0] if isinstance(we, list) and we else we
+                        if isinstance(we, dict): off = we.get("offers") or {}
                     if isinstance(off, list): off = off[0] if off else {}
+                    if not isinstance(off, dict): off = {}
                     if off.get("@type") == "AggregateOffer": price = num(off.get("lowPrice"))
                     else: price = num(off.get("price"))
                     au = d.get("author") or ""
@@ -261,7 +266,9 @@ def parse_product(st, url, html):
                     if isinstance(br, dict): br = br.get("name", "")
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
-                    return rec(st["id"], d.get("name"), url, price, None, au, br, stock, cur=off.get("priceCurrency"))
+                    if price: return rec(st["id"], d.get("name"), url, price, None, au, br, stock, cur=off.get("priceCurrency"))
+                    if stock is False: return None
+                    ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
     x = json_in_scripts(st, url, soup)
     if x: return x
@@ -287,9 +294,9 @@ def parse_product(st, url, html):
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
         price, old, box = text_price(h1); from_text = bool(price)
         if price and near_out(h1, box): return None                # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
-    title = g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
+    title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
-    x = rec(st["id"], title, url, price, old, cur=cur) if price else None
+    x = rec(st["id"], title, url, price, old, *(ld[1:] if ld else ()), cur=cur) if price else None
     if x and from_text: FROM_TEXT.add(url)
     return x
 
