@@ -106,7 +106,7 @@ function renderCountdown(){
   el.innerHTML=`${t} <button class="ic" data-go="info">🚌 إزاي أروح</button>`;
 }
 // مشاركة الجولة كرابط: #t-51.52.60
-function tourLink(){return location.origin+location.pathname+'#t-'+tourOrdered().map(t=>t.p.id).join('.')}
+function tourLink(){return location.origin+location.pathname.replace(/[^/]*$/,'')+'tour.html?t='+tourOrdered().map(t=>t.p.id).join('.')}
 function importTour(str){
   const ids=[...new Set(str.split('.').map(Number).filter(id=>BYID[id]))];
   history.replaceState(null,'','#tour');
