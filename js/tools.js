@@ -326,8 +326,6 @@ function pickBook(){
     let sc=Math.random()*3;
     if(g[0].a&&auth.has(norm(g[0].a)))sc+=4;                           // نفس مؤلفي قايمتك
     if(interests.length&&fp.some(p=>interests.some(t=>(p.tags||[]).includes(t))))sc+=2.5;   // اهتماماتك في «جولتي»
-    if(b.o&&b.o>b.p&&(b.o-b.p)/b.o>=0.2)sc+=1.5;
-    if(g.length>1)sc+=0.7;
     pool.push({g,fp,b,sc});
   }
   pool.sort((a,b)=>b.sc-a.sc);return pool[0]||null;
@@ -342,7 +340,6 @@ function openPick(){
     const t=document.createElement('h4');t.style.margin='4px 0';t.textContent=g[0].t;c.append(t);
     if(g[0].a){const a=document.createElement('div');a.className='sm';a.textContent=g[0].a;c.append(a)}
     const w=[];if(g[0].a&&wish.some(x=>{const h=GROUPS.get(x.k);return h&&h[0].a&&norm(h[0].a)===norm(g[0].a)}))w.push('من نفس مؤلفي قايمتك');
-    if(bk.o&&bk.o>bk.p)w.push(`عليه خصم ${nf(Math.round((bk.o-bk.p)/bk.o*100))}٪`);
     if(w.length){const x=document.createElement('div');x.className='sm';x.textContent='✨ '+w.join(' · ');c.append(x)}
     const pr=document.createElement('p');pr.innerHTML=`أرخص سعر: <b>${nf(Math.round(bk.p))} ج.م</b> في ${esc(storeOf(bk.s).name)}`;c.append(pr);
     const lo=document.createElement('div');lo.className='sm';lo.textContent='📍 هتلاقيه عند:';c.append(lo);
