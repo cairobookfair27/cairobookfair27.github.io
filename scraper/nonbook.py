@@ -26,7 +26,7 @@ BOOK_WORD = re.compile(r"\b(?:books?|bks|storybooks?|board\s+book|workbook|skill
 
 # تبرعات وإعلانات المتجر نفسه (ساعات بتيجي منتجات بسعر صفر): من الرابط أو العنوان
 DONATE_URL = re.compile(r"donat|تبرع|%d8%aa%d8%a8%d8%b1%d8%b9", re.I)
-NOTICE = re.compile(r"^\s*(?:تبرع|تبرّع)(?:\s|$)|متواجدون\s+في\s+الجناح|^\s*معرض\s+\S+.*\bللكتاب\b.*\d{4}", re.I)
+NOTICE = re.compile(r"^\s*(?:تبرع|تبرّع)(?:\s|$)|^\s*رابط\s+دفع|^\s*كفالة\s+شاملة|^\s*ال?تسجيل\s+.{0,25}\bدورة\b|^\s*ONYX\b|متواجدون\s+في\s+الجناح|^\s*معرض\s+\S+.*\bللكتاب\b.*\d{4}", re.I)
 
 
 def not_book(title, url=""):

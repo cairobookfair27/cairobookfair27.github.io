@@ -55,7 +55,8 @@ except Exception as e:                                     # لو حصل أي خ
     print("authors: fill skipped:", e)
 # أسعار غلط واضحة (طلب عمر بعد «أنا يوسف» عند ديير): السعر بيتشال والموقع بيكتب «السعر غير متاح، اتأكد من الجناح»
 #  (أ) نفس العنوان عند متاجر تانية، والسعر هنا (بالجنيه) 8 أضعاف متوسطهم أو أكتر وفوق 2000 جنيه
-#  (ب) السعر فوق 10 آلاف جنيه و50 ضعف متوسط أسعار المتجر نفسه، والعنوان مش مجموعة مجلدات أو أجزاء
+#  (ب) السعر فوق 5000 جنيه و20 ضعف متوسط أسعار المتجر نفسه، والعنوان مش مكتوب فيه صراحةً إنه مجموعة
+#      (عدد مجلدات/أجزاء/كتب، أو 1-12، أو Box/Set/Collection). «الجزء الثاني» أو «موسوعة» لوحدهم مش مجموعة.
 try:
     import statistics
     _FX = {"USD": 54.2, "SAR": 14.45, "AED": 14.76, "QAR": 14.89, "KWD": 176.5, "JOD": 76.4, "OMR": 140.8, "BHD": 143.8, "TRY": 1.2, "LYD": 9.8, "GBP": 68.5, "EUR": 58.5, "INR": 0.63}
@@ -64,7 +65,9 @@ try:
     def _k(t):
         t = re.sub(r"\(.*?\)|\[.*?\]", "", str(t)); t = re.sub("[إأآا]", "ا", t); t = t.replace("ى", "ي").replace("ة", "ه")
         return " ".join(re.sub(r"[^\w\s]", " ", t).split())
-    _SET = re.compile(r"مجلد|مجلدات|أجزاء|اجزاء|جزء|\d+\s*[-/]\s*\d+|collection|box|set|pack|volumes?", re.I)
+    _SET = re.compile(r"\d+\s*[-–]?\s*(?:مجلد|مجلدات|جزء|أجزاء|اجزاء|كتب|كتاب|قصة|قصص|عدد|books?|book\s+pack|stories|volumes?|vols?)|\d+\s*[-–/:]\s*\d+|الأعداد|الاعداد|"
+                      r"(?:ثلاث|أربع|اربع|خمس|ست|سبع|ثماني|ثمان|تسع|عشر)[ةه]?\s+(?:مجلدات|أجزاء|اجزاء|كتب)|مجلدين|جزئين|جزأين|"
+                      r"\bbox\b|box-?set|\bset\b|collection|\bpack\b|volumes|طقم|مجموعة كاملة|الأعمال الكاملة|الاعمال الكاملة|كامل[اةه]?\b", re.I)
     _byk, _bys = {}, {}
     for b in books:
         if isinstance(b.get("p"), (int, float)) and b["p"] > 0:
@@ -75,8 +78,9 @@ try:
         if not (isinstance(b.get("p"), (int, float)) and b["p"] > 0): continue
         e, kk = _egp(b), _k(b["t"])
         oth = [_egp(x) for x in _byk.get(kk, []) if x.get("s") != b.get("s")]
-        a = len(kk) >= 6 and oth and e > 2000 and e >= 8 * statistics.median(oth)
-        bb = e > 10000 and e > 50 * _med.get(b.get("s"), e) and not _SET.search(str(b["t"]))
+        _set = bool(_SET.search(str(b["t"])))
+        a = len(kk) >= 6 and oth and e > 2000 and e >= 8 * statistics.median(oth) and not _set
+        bb = e > 5000 and e > 20 * _med.get(b.get("s"), e) and not _set
         if a or bb:
             books[i] = dict(b, p=None); books[i].pop("o", None); _bad += 1
     print(f"prices: شلنا {_bad} سعر غلط واضح")
