@@ -134,6 +134,13 @@ try:
         pg.evaluate("location.hash='prices'"); pg.wait_for_timeout(400)
         check(pg.evaluate("getComputedStyle(document.getElementById('preset')).position") != "fixed", "الأسعار: «ابدأ من جديد» مش عايم")
         check(pg.locator("#v-prices details.pnote summary").count() == 1, "الأسعار: الملاحظة بتتفتح وعنوانها فيه إن السعر ممكن يختلف")
+        # شاشة البداية: بتظهر في التطبيق المتثبّت بس (هنا ?splash=preview)، ومش في المتصفح العادي، وبتختفي لوحدها
+        check(pg.evaluate("getComputedStyle(document.getElementById('splash')||document.body).display")=="none" or not pg.evaluate("!!document.getElementById('splash')"), "شاشة البداية مش بتظهر في المتصفح العادي")
+        sp = ctx.new_page(); sp.goto(BASE + "?splash=preview", wait_until="domcontentloaded"); sp.wait_for_timeout(150)
+        check("بوصلة المعرض" in sp.inner_text("#splash") and "٢٠٢٧" in sp.inner_text("#splash"), "شاشة البداية: الاسم والجملة تحت اللوجو")
+        wait_until(sp, "!document.getElementById('splash')", 8)
+        check(not sp.evaluate("!!document.getElementById('splash')"), "شاشة البداية بتختفي بعد ما الموقع يحمّل")
+        sp.close()
         pg.evaluate("location.hash='new'"); pg.wait_for_timeout(600)
         check(pg.evaluate("!/[٠-٩]\\s*·|·\\s*[٠-٩]/.test(document.querySelector('.view.on').innerText)"), "مفيش نقطة «·» جنب رقم عربي (بتتقري صفر)")
         check(pg.locator(".nr-d1 summary .nr-cnt").count() > 0, "إصدارات 2027: عدد الكتب في شارة لوحده")

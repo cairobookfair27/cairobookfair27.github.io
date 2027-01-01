@@ -25,6 +25,13 @@ css.textContent=`
 `;
 document.head.appendChild(css);
 
+/* ---------- 0) شاشة البداية: بتختفي أول ما القاعات تترسم (وتفضل على الأقل ثانية عشان الاسم يتقري) ---------- */
+(()=>{const sp=$('splash');if(!sp||!document.documentElement.classList.contains('app-sa'))return;
+  const t0=performance.now(),MIN=1100;
+  const done=()=>{const w=Math.max(0,MIN-(performance.now()-t0));setTimeout(()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),450)},w)};
+  const ready=()=>document.querySelector('#home-halls button')||location.hash&&location.hash!=='#home';
+  if(ready())done();else{const iv=setInterval(()=>{if(ready()||performance.now()-t0>4000){clearInterval(iv);done()}},80)}})();
+
 /* ---------- 1) ترتيب الرئيسية ---------- */
 const home=$('v-home');
 function tagSecs(){
