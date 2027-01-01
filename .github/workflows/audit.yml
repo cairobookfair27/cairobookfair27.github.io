@@ -1,0 +1,51 @@
+name: مراجعة الأسعار (عينة من كل متجر)
+
+# يدوي بس: بياخد عينة كتب من كل متجر في data/books.json ويفتح صفحة كل كتاب ويقارن السعر المتسجل بسعر المتجر نفسه.
+# مابيغيّرش أي بيانات في main: التقرير والصفحات اللي فيها مشكلة بتتحفظ في فرع جديد audit-<رقم التشغيلة>.
+on:
+  workflow_dispatch:
+    inputs:
+      per:
+        description: "عدد الكتب من كل متجر"
+        required: false
+        default: "6"
+      ids:
+        description: "متاجر بعينها (مفصولة بفاصلة)، فاضي = كلها"
+        required: false
+        default: ""
+      seed:
+        description: "رقم العينة العشوائية"
+        required: false
+        default: "2027"
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r scraper/requirements.txt
+      - name: المراجعة
+        env:
+          PER: ${{ inputs.per }}
+          IDS: ${{ inputs.ids }}
+          SEED: ${{ inputs.seed }}
+        run: |
+          case "$PER$SEED" in *[!0-9]*) echo "رقم غلط"; exit 1;; esac
+          timeout 40m python scraper/audit_prices.py --per "$PER" --ids "$IDS" --seed "$SEED" --out audit || true
+      - name: حفظ في فرع منفصل
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          b="audit-${{ github.run_id }}"
+          git checkout -b "$b"
+          git add -f audit
+          git commit -qm "مراجعة الأسعار" || exit 0
+          git push -q origin "$b"
+          echo "الفرع: $b"
