@@ -1593,5 +1593,16 @@
         1267130385
       ]
     }
+  },
+  {
+    "id": "tuctuc",
+    "name": "تك تك ناشرون (إسبانيا)",
+    "base": "https://www.tuctuceditions.com",
+    "publishers": [
+      "تك تك ناشرون Tuc Tuc Editions Spain"
+    ],
+    "shop": true,
+    "currency": "EUR",
+    "product_rx": "tuctuceditions\\.com/product/[^/?#]+/?$"
   }
 ]
