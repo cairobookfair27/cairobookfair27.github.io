@@ -69,7 +69,6 @@ function workRow(w,showC){
   else if(others.length||(ps.length&&!pset.size))h+=`<div class="sm wl-where">📍 ${pset.size?'ومتاح كمان عند':'موجود في المعرض عند'}: ${(pset.size?others:ps).slice(0,4).map(st).join('، ')}${(pset.size?others:ps).length>4?` و${num((pset.size?others:ps).length-4)} كمان`:''}</div>`+
     (b?`<div class="sm">💸 أرخص سعر أونلاين: <b>${fmt(b.p,b.c)}</b></div>`:'<div class="sm">السعر غير متاح أونلاين، اتأكد من الجناح</div>');
   else if(b)h+=`<div class="sm">💸 أرخص سعر أونلاين: <b>${fmt(b.p,b.c)}</b></div>`;
-  else if(!pset.size)h+='<div class="sm wl-where">مش لاقيينه على مواقع دور المعرض دلوقتي، اسأل عليه في أجنحة الترجمة والأدب.</div>';
   h+=`<div>${wishBtn(k,w.t,on)} <button class="act" data-leave="${esc(w.src)}" aria-label="مصدر المعلومة عن ${esc(w.t)}">📰 المصدر</button></div></div>`;
   return h;
 }
