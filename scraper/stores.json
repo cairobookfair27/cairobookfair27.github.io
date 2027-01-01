@@ -777,6 +777,12 @@
     "id": "norelelm",
     "name": "مكتبة نور العلم",
     "base": "https://norelelm.com",
+    "start": [
+      "https://norelelm.com/products?data_from=latest&page=1"
+    ],
+    "page_rx": "^(?=.*[?&]data_from=latest).*[?&]page=\\d+",
+    "cards_only": true,
+    "currency": "EGP",
     "publishers": [
       "مكتبة نور العلم"
     ],

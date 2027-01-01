@@ -661,7 +661,7 @@ def sitemap_urls(st, http, mx):
     return urls[:mx]
 
 
-CARD = "li.product, div.product, .product-item, .product-card, .grid-product, .product-grid-item, .card-product, .book-item"
+CARD = "li.product, div.product, .product-item, .product-card, .grid-product, .product-grid-item, .card-product, .book-item, .product-single-hover"   # product-single-hover: متاجر 6valley (زي نور العلم)
 
 
 def cards(st, base_url, soup):
@@ -671,7 +671,7 @@ def cards(st, base_url, soup):
         a = next((a for a in c.find_all("a", href=True) if PRODUCT_HINT.search(urlparse(urljoin(base_url, a["href"])).path)
                   or (st.get("link_full") and is_link(st, clean_url(st, urljoin(base_url, a["href"]))))), None)
         if not a: continue
-        t = c.select_one("h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name")
+        t = c.select_one("h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name, .single-product-details a[href]")
         title = (t.get_text(" ", strip=True) if t else "") or a.get("title") or a.get_text(" ", strip=True)
         if not title and st.get("card"):                           # أول رابط صورة من غير نص: العنوان في رابط تاني لنفس الكتاب أو في alt الصورة
             title = next((y.get_text(" ", strip=True) for y in c.find_all("a", href=True) if y["href"] == a["href"] and y.get_text(strip=True)), "")
@@ -680,6 +680,9 @@ def cards(st, base_url, soup):
         if not pb: continue
         ins, dl = pb.find("ins") or pb.select_one(".price-new"), pb.find("del") or pb.select_one(".price-old")   # price-new/price-old: OpenCart
         price = num((ins or pb).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
+        if ins is None and dl is not None:                         # <del>350</del><span>315</span> من غير <ins> (زي 6valley): السعر هو اللي برا الـdel
+            rest = num(" ".join(x for x in pb.find_all(string=True) if x.find_parent("del") is None))
+            if rest: price = rest
         if ins is None and dl is None:
             ps = [num(x) for x in re.findall(r"\d[\d,٠-٩]*(?:[.٫]\d+)?", pb.get_text(" "))]
             ps = [x for x in ps if x]
@@ -711,7 +714,7 @@ def listing_urls(st, http, mx):
         for a in soup.find_all("a", href=True):
             u = clean_url(st, urljoin(pg, a["href"]))
             if urlparse(u).netloc != host: continue
-            if re.search(r"[?&]page=\d+|/page/\d+", u) or (st.get("follow_rx") and re.search(st["follow_rx"], u)):
+            if re.search(st.get("page_rx") or r"[?&]page=\d+|/page/\d+", u) or (st.get("follow_rx") and re.search(st["follow_rx"], u)):   # page_rx: صفحات الترقيم اللي نمشي وراها بس (من غير فلاتر الأقسام)
                 if u not in seen and u not in pages: pages.append(u)
             elif (is_link(st, u) if (st.get("link_rx") or not is_salla(st)) else SALLA_PROD.search(urlparse(u).path)) and u not in urls and u not in first_pages: urls.append(u)
         if is_salla(st):                                           # سلة: روابط المنتجات اللي في JSON-LD/scripts كمان، ومنتج واحد لكل رقم (الرابط بالعربي وبالـ%XX نفس المنتج)
