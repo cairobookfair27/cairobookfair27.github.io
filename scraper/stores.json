@@ -95,7 +95,9 @@
     "publishers": [
       "دار دوّن للنشر والتوزيع"
     ],
-    "shop": true
+    "shop": true,
+    "ld_only": true,
+    "reset": "2027-01-01"
   },
   {
     "id": "alkarmabooks",
