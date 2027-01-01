@@ -23,6 +23,7 @@ OUT = re.compile(r"غير متوفر|غير متاحة?|نفذت? الكمية|�
 NUM = re.compile(r"\d[\d,\.٬٫]*")
 AR_DIG = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬", "0123456789.,")
 LOCK = threading.Lock()
+FX = {"EGP": 1, "USD": 54.2, "SAR": 14.45, "AED": 14.76, "QAR": 14.89, "KWD": 176.5, "JOD": 76.4, "OMR": 140.8, "BHD": 143.8, "TRY": 1.2, "LYD": 9.8, "GBP": 68.5, "EUR": 58.5}
 
 
 def nums(text):
@@ -67,9 +68,9 @@ def structured(html, soup):
     return out
 
 
-def main_text(soup):
-    """نص الجزء بتاع الكتاب: من الـh1 لحد أول عنوان «كتب مشابهة/ذات صلة» (أو 80 نص)."""
-    h1 = soup.find("h1")
+def main_text(soup, tsel=None):
+    """نص الجزء بتاع الكتاب: من الـh1 (أو title_sel) لحد أول عنوان «كتب مشابهة/ذات صلة» (أو 80 نص)."""
+    h1 = (soup.select_one(tsel) if tsel else None) or soup.find("h1")
     if not h1: return "", False
     parts = [h1.get_text(" ", strip=True)]
     cut = False
@@ -111,7 +112,10 @@ def check(st, books, per, rnd, out_dir):
                     v = next((v for v in jd["variants"] if v.get("available")), jd["variants"][0])
                     s.append(("shopify.js", (v.get("price") or 0) / 100, None, bool(v.get("available"))))
             except Exception: pass
-        mt, cut = main_text(soup)
+        mt, cut = main_text(soup, st.get("title_sel"))
+        try: now = SB.parse_product(st, x["u"], html)                                         # السحب بالكود الحالي على نفس الصفحة
+        except Exception: now = None
+        e["parser"] = [now.get("p"), now.get("st")] if now else None
         mn = nums(mt)
         e["struct"] = s
         e["in_main"] = any(close(x["p"], v) for v in mn)
@@ -120,24 +124,29 @@ def check(st, books, per, rnd, out_dir):
         e["related_cut"] = cut
         e["page_out"] = bool(OUT.search(mt))
         sp = [v for (_, v, _, _) in s if v]
-        zero = bool(s) and all((v is None or v == 0) for (_, v, _, _) in s)
+        zero = bool(s) and all(v == 0 for (_, v, _, _) in s)                              # المتجر كاتب صراحةً إن السعر 0
         avail = [a for (_, _, _, a) in s if a is not None]
+        fx = lambda c: FX.get((c or "EGP").upper().replace("LE", "EGP"))
         if sp and any(close(x["p"], v) for v in sp): e["v"] = "ok_struct"
+        elif sp and any(fx(c) and fx(x.get("c")) and abs(x["p"] * fx(x.get("c")) / (v * fx(c)) - 1) < 0.08 for (_, v, c, _) in s if v and c and c != x.get("c")):
+            e["v"] = "ok_fx"                                                                   # نفس السعر بعملة تانية (المتجر بيعرض دولار لزوار برا مصر)
         elif sp and x.get("o") and any(close(x["o"], v) for v in sp): e["v"] = "ok_old"      # المتسجل قبل الخصم؟ بيتراجع
         elif sp: e["v"] = "mismatch"
         elif zero: e["v"] = "no_price_on_page"                                              # زي بيت الكتب: المتجر بيقول صراحةً مفيش سعر
         elif e["in_main"]: e["v"] = "ok_text"
         else: e["v"] = "not_found"
         if x.get("st") is not False and ((avail and not any(avail)) or (e["page_out"] and not avail)): e["out_flag"] = True
-        if e["v"] not in ("ok_struct", "ok_text"):
+        if now is not None and not close(x["p"], now.get("p")): e["parser_differs"] = True         # السحب دلوقتي هيطلّع سعر تاني (أو من غير سعر)
+        if e["v"] not in ("ok_struct", "ok_text", "ok_fx") or e.get("parser_differs"):
             d = os.path.join(out_dir, "pages", st["id"]); os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, f"{len(os.listdir(d))}.html"), "w", encoding="utf-8") as f: f.write(f"<!-- {x['u']} -->\n" + html[:300000])
         res["books"].append(e)
     c = Counter(b["v"] for b in res["books"])
     res["summary"] = dict(c)
     res["out_flags"] = sum(1 for b in res["books"] if b.get("out_flag"))
+    res["parser_differs"] = sum(1 for b in res["books"] if b.get("parser_differs"))
     fails = {k: v for k, v in http.bad.items()}
-    with LOCK: print(f"== {st['id']}: {dict(c)} | متاح عندنا ونافد عندهم: {res['out_flags']} | {fails or ''}", flush=True)
+    with LOCK: print(f"== {st['id']}: {dict(c)} | متاح عندنا ونافد عندهم: {res['out_flags']} | السحب الحالي مختلف: {res['parser_differs']} | {fails or ''}", flush=True)
     os.makedirs(os.path.join(out_dir, "stores"), exist_ok=True)
     json.dump(res, open(os.path.join(out_dir, "stores", st["id"] + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return res
@@ -165,7 +174,7 @@ def main():
         rs = list(ex.map(safe, jobs))
     json.dump(rs, open(os.path.join(a.out, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     lines = ["| المتجر | النتيجة | متاح عندنا ونافد عندهم |", "|---|---|---|"]
-    for r in sorted(rs, key=lambda r: -sum(v for k, v in r.get("summary", {}).items() if k not in ("ok_struct", "ok_text"))):
+    for r in sorted(rs, key=lambda r: -sum(v for k, v in r.get("summary", {}).items() if k not in ("ok_struct", "ok_text", "ok_fx"))):
         lines.append(f"| {r['id']} | {r.get('summary', r.get('note'))} | {r.get('out_flags', 0)} |")
     open(os.path.join(a.out, "report.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
