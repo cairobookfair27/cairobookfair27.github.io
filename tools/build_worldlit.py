@@ -82,11 +82,14 @@ def pub_matcher():
 
 def main():
     pmatch = pub_matcher()
+    global ABJ
+    ap = os.path.join(SRC, "abjjad_pubs.jsonl")
+    ABJ = {(r["t"], r["a"]): r for r in (json.loads(l) for l in open(ap, encoding="utf-8") if l.strip())} if os.path.exists(ap) else {}
     where = {}
     for rid, _, _, cc in REGIONS:
         for c in cc: where[c] = rid
     countries, problems = {}, []
-    for f in sorted(glob.glob(os.path.join(SRC, "*.json"))):
+    for f in sorted(g for g in glob.glob(os.path.join(SRC, "*.json")) if not g.endswith("_state.json")):
         try:
             d = json.load(open(f, encoding="utf-8"))
         except Exception as e:
@@ -120,6 +123,8 @@ def main():
                 if aw: it["aw"] = aw
                 if (w.get("tr") or "").strip(): it["tr"] = w["tr"].strip()
                 pubs = w.get("pub") or []
+                if not pubs and (t, a) in ABJ:                       # الدار من صفحة الكتاب على أبجد (scraper/abjjad_pubs.py)
+                    pubs = [ABJ[(t, a)]["pub"]]; w = dict(w, psrc=ABJ[(t, a)]["url"], pcty="")
                 pubs = [pubs] if isinstance(pubs, str) else pubs
                 ctys = w.get("pcty") or []
                 ctys = [ctys] if isinstance(ctys, str) else ctys
