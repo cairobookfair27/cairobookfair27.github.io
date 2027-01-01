@@ -31,6 +31,13 @@ jobs:
           done; done
           cp /tmp/f/package/LICENSE fonts/LICENSE-OFL.txt
           node -e "console.log(require('/tmp/f/package/package.json').version)" > fonts/VERSION
+          # خط عنوان شاشة البداية «بوصلة المعرض»: Reem Kufi (SIL OFL 1.1)، عربي 700 بس
+          mkdir -p /tmp/rk && cd /tmp/rk
+          npm pack @fontsource/reem-kufi@5 --silent > name.txt
+          tar xzf "$(cat name.txt)"
+          cd "$GITHUB_WORKSPACE"
+          cp /tmp/rk/package/files/reem-kufi-arabic-700-normal.woff2 fonts/reemkufi-arabic-700.woff2
+          cp /tmp/rk/package/LICENSE fonts/LICENSE-OFL-reemkufi.txt
           ls -la fonts
       - name: حفظ الخط في الموقع
         run: |
@@ -38,5 +45,5 @@ jobs:
           git config user.email "fonts-bot@users.noreply.github.com"
           git add fonts
           if git diff --cached --quiet; then echo "مفيش تغيير"; exit 0; fi
-          git commit -m "الخط: ملفات Cairo جوه الموقع (@fontsource/cairo $(cat fonts/VERSION))"
+          git commit -m "الخط: ملفات Cairo وReem Kufi جوه الموقع (@fontsource/cairo $(cat fonts/VERSION))"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
