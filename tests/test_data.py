@@ -64,6 +64,16 @@ for (nm, _), L in _by.items():
         have = [p for p in L if (p.get("links") or {}).get(k)]
         check(not have or len(have) == len(L), f"«{nm}»: لينك {k} ناقص في جناح من أجنحتها (شغّل tools/sync_links.py)")
 
+# كتب الدور من غير أسعار: اسم الدار مطابق للجداول، وكل كتاب ليه عنوان ومايتكررش
+try:
+    PBK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "pub-books.json"), encoding="utf-8")).get("pubs", {})
+except FileNotFoundError:
+    PBK = {}
+for nm, v in PBK.items():
+    check(nm in {p.get("name") for p in pubs}, f"كتب الدور: «{nm}» موجودة في publishers.json بنفس الاسم")
+    ts = [it.get("t", "").strip() for it in v.get("items", [])]
+    check(all(ts) and len(ts) == len(set(ts)), f"كتب الدور: كل كتب «{nm}» ليها عنوان ومفيش تكرار")
+
 # إصدارات 2027: اسم الدار لازم يكون مطابق للجداول الرسمية، وكل كتاب ليه عنوان
 try:
     NR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "new-releases.json"), encoding="utf-8")).get("pubs", {})

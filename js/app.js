@@ -616,6 +616,8 @@ function fairPubs(g){
   return [...out.values()].slice(0,3);
 }
 function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textContent=wish.length?`(${wish.length})`:''}
+// كتب من غير سعر أونلاين (إصدارات 2027 من releases.js، وقوايم كتب الدور من pubbooks.js)
+window.extInfo=k=>(window.nrInfo&&window.nrInfo(k))||(window.pbInfo&&window.pbInfo(k))||null;
 function renderWish(){
   const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
   const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 قائمتي (${wish.length})</b> · افتح القايمة</a></div>`:'';
@@ -624,8 +626,8 @@ function renderWish(){
   let miss=0,rows='';const pubIds=new Set();
   for(const w of wish){
     const g=GROUPS.get(w.k);
-    const ni=!g&&window.nrInfo?nrInfo(w.k):null;   // إصدار 2027 لسه سعره مش منشور: نعرض مكان الدار
-    if(ni&&ni.pubs.length){ni.pubs.forEach(p=>pubIds.add(p.id));rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${ni.it.a?`<div class="sm">${esc(ni.it.a)}</div>`:''}<div class="sm">🆕 إصدار 2027 · 📍 ${ni.pubs.map(p=>`<a href="#pub-${p.id}">${esc(p.name)}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')} · السعر في الجناح</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل من قائمتي: ${esc(w.t)}">✕</button></div>`;continue}
+    const ni=!g&&window.extInfo?extInfo(w.k):null;   // إصدار 2027 لسه سعره مش منشور: نعرض مكان الدار
+    if(ni&&ni.pubs.length){ni.pubs.forEach(p=>pubIds.add(p.id));rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${ni.it.a?`<div class="sm">${esc(ni.it.a)}</div>`:''}<div class="sm">${ni.label||'🆕 إصدار 2027'} · 📍 ${ni.pubs.map(p=>`<a href="#pub-${p.id}">${esc(p.name)}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')} · ${ni.price||'السعر في الجناح'}</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل من قائمتي: ${esc(w.t)}">✕</button></div>`;continue}
     if(!g){miss++;rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b><div class="sm">مش لاقيه في الأسعار دلوقتي</div></div><button class="ic" data-unwish="${esc(w.k)}">✕</button></div>`;continue}
     const b=best(g), fp=fairPubs(g); fp.forEach(p=>pubIds.add(p.id));
     rows+=`<div class="wrow"><div class="grow"><b>${esc(w.t)}</b>${window.awardTag?awardTag(w.t,g[0].a):''}${g[0].a?`<div class="sm">${esc(g[0].a)}</div>`:''}<div class="sm">${fp.length?'📍 '+fp.map(p=>`<a href="#pub-${p.id}">${esc(p.name)}</a> (<a href="#hall-${p.hall}-${p.stand}">ق${p.hall} ${p.stand}</a>)`).join(' / ')+' · ':''}بحوالي ${fmt(b.p,b.c)} أونلاين</div></div><button class="ic" data-unwish="${esc(w.k)}" aria-label="شيل">✕</button></div>`;
@@ -634,7 +636,7 @@ function renderWish(){
   <div class="btns" style="margin-top:8px">${pubIds.size?`<button class="btn ok" id="wish2tour">🧭 ضيف دور النشر لجولتي (${pubIds.size})</button>`:''}<button class="btn g" id="wishshare" aria-label="إرسال القايمة إلى واتساب">💬 إرسال إلى واتساب</button><button class="btn g" id="wishclear">مسح القايمة</button></div></div>`;
   const wt=$('wish2tour'); if(wt) wt.onclick=()=>{pubIds.forEach(id=>{if(!tour.includes(id))tour.push(id)});saveTour();toast('اتضافت لجولتك ✓')};
   $('wishclear').onclick=()=>{if(!confirm('تمسح القايمة كلها؟'))return;wish=[];saveWish();renderWish();refreshHearts()};
-  $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),ni=!g&&window.nrInfo?nrInfo(w.k):null,fp=g?fairPubs(g):ni?ni.pubs:[],b=g?best(g):null;   // لكل كتاب: الاسم، وبعدين الدار والقاعة والجناح، وبعدين السعر على الموقع
+  $('wishshare').onclick=()=>{let t='📒 كتب عايز أدوّر عليها في معرض القاهرة للكتاب 2027\n';wish.forEach((w,i)=>{const g=GROUPS.get(w.k),ni=!g&&window.extInfo?extInfo(w.k):null,fp=g?fairPubs(g):ni?ni.pubs:[],b=g?best(g):null;   // لكل كتاب: الاسم، وبعدين الدار والقاعة والجناح، وبعدين السعر على الموقع
     t+=`\n${i+1}. ${w.t}`;fp.forEach(p=>{t+=`\n   🏢 ${p.name} · قاعة ${p.hall} · جناح ${p.stand}`});
     if(b)t+=`\n   💸 السعر على الموقع الإلكتروني: ${fmt(b.p,b.c)}`;t+='\n'});
     t+='\nالأسعار مأخوذة من المواقع الرسمية لدور النشر والمكتبات وقت آخر تحديث، وممكن تختلف في المعرض.';$('leave-c').innerHTML='<b>إرسال القايمة إلى واتساب</b>';$('leave-go').href='https://wa.me/?text='+encodeURIComponent(t);try{$('leave').showModal()}catch(_){}};
@@ -642,7 +644,7 @@ function renderWish(){
 function refreshHearts(){document.querySelectorAll('[data-wish]').forEach(b=>{const on=wish.some(w=>w.k===b.dataset.wish);b.classList.toggle('on',on);b.textContent=on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي';b.setAttribute('aria-pressed',on);{const g=GROUPS.get(b.dataset.wish);b.setAttribute('aria-label',(on?'شيل من قائمتي: ':'أضف إلى قائمتي: ')+(g?g[0].t:''))}})}
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-wish]'),u=e.target.closest('[data-unwish]');
-  if(b){const k=b.dataset.wish,i=wish.findIndex(w=>w.k===k);if(i>=0){wish.splice(i,1);toast('اتشال من قايمتك')}else{const g=GROUPS.get(k),ni=!g&&window.nrInfo?nrInfo(k):null;wish.push({k,t:g?g[0].t:ni?ni.it.t:k,a:g?g[0].a:ni?ni.it.a||'':''});toast('اتضاف لقايمتك ❤️')}saveWish();refreshHearts();renderWish()}
+  if(b){const k=b.dataset.wish,i=wish.findIndex(w=>w.k===k);if(i>=0){wish.splice(i,1);toast('اتشال من قايمتك')}else{const g=GROUPS.get(k),ni=!g&&window.extInfo?extInfo(k):null;wish.push({k,t:g?g[0].t:ni?ni.it.t:k,a:g?g[0].a:ni?ni.it.a||'':''});toast('اتضاف لقايمتك ❤️')}saveWish();refreshHearts();renderWish()}
   if(u){wish=wish.filter(w=>w.k!==u.dataset.unwish);saveWish();refreshHearts();renderWish()}
 });
 let browseN=30;

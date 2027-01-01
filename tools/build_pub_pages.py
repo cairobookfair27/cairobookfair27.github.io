@@ -10,6 +10,8 @@ H = json.load(open("data/halls.json", encoding="utf-8"))
 TAGS = H.get("tags", {})
 try: NR = json.load(open("data/new-releases.json", encoding="utf-8")).get("pubs", {})
 except FileNotFoundError: NR = {}
+try: PBK = json.load(open("data/pub-books.json", encoding="utf-8")).get("pubs", {})
+except FileNotFoundError: PBK = {}
 os.makedirs("dar", exist_ok=True)
 e = lambda s: html.escape(str(s or ""), quote=True)
 def safe(u):
@@ -29,6 +31,9 @@ for p in P:
     nr = (NR.get(name) or {}).get("items", [])
     nrh = (f'<h2 style="font-size:18px;margin:18px 0 6px">🆕 إصدارات 2027 ({len(nr)})</h2><p class="sm">حسب {e((NR.get(name) or {}).get("src") or "إعلان الدار")}.</p>' + "".join(
         f'<div class="nr"><b>{e(it["t"])}</b>' + (f'<div class="sm">{e(it["sub"])}</div>' if it.get("sub") else "") + (f'<div class="sm">{e(it["cr"])}</div>' if it.get("cr") else "") + (f'<div class="sm">{e(it["ed"])}</div>' if it.get("ed") else "") + '</div>' for it in nr)) if nr else ""
+    pbk = (PBK.get(name) or {}).get("items", [])
+    nrh += (f'<h2 style="font-size:18px;margin:18px 0 6px">📚 كتب الدار ({len(pbk)})</h2><p class="sm">الأسعار مش منشورة، فاتأكد من سعر أي كتاب مع الدار في الجناح.</p><ul class="pbk">' + "".join(
+        f'<li><b>{e(it["t"])}</b>' + (f'<span class="sm"> · {e(it["cr"])}</span>' if it.get("cr") else "") + '</li>' for it in sorted(pbk, key=lambda x: x["t"])) + '</ul>') if pbk else ""
     page = f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
