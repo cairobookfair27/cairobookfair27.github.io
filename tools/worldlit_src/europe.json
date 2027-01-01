@@ -102,11 +102,17 @@
       "classic"
      ],
      "aw": "",
-     "tr": "خليل مطران",
+     "tr": "جبرا إبراهيم جبرا",
      "src": "https://www.abjjad.com/book/2688679936/%D9%87%D8%A7%D9%85%D9%84%D8%AA/2688974848",
-     "pub": "دار سامح للنشر",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار المأمون للترجمة والنشر",
+      "دار سامح للنشر"
+     ],
+     "pcty": [
+      "العراق",
+      ""
+     ],
+     "psrc": "https://research.kwaretech.com/Record/in00000516891?print=1"
     },
     {
      "t": "فرانكنشتاين",
@@ -202,11 +208,11 @@
       "award"
      ],
      "aw": "نوبل 1983 (للكاتب)",
-     "tr": "",
+     "tr": "عبد الحميد فهمي الجمال",
      "src": "https://areq.net/m/أمير_الذباب.html",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "الدار المصرية اللبنانية",
+     "pcty": "مصر",
+     "psrc": "https://research.kwaretech.com/Record/in00000363031/UserComments?print=1"
     },
     {
      "t": "بقايا اليوم",
@@ -243,11 +249,17 @@
       "classic"
      ],
      "aw": "",
-     "tr": "إميل خليل بيدس",
+     "tr": "منير البعلبكي",
      "src": "https://www.abjjad.com/book/2613051465/%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D8%A7%D8%A1/2715910148",
-     "pub": "دار الرافدين للطباعة والنشر والتوزيع",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار العلم للملايين",
+      "دار الرافدين للطباعة والنشر والتوزيع"
+     ],
+     "pcty": [
+      "لبنان",
+      ""
+     ],
+     "psrc": "https://research.kwaretech.com/Record/in00000522971?print=1"
     },
     {
      "t": "مدام بوفاري",
@@ -408,9 +420,9 @@
      "aw": "نوبل 1964 (للكاتب، ورفضها)",
      "tr": "",
      "src": "https://arabicpost.net/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/2020/07/18/%d9%82%d9%84%d9%82-%d9%88%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%88%d8%aa%d8%ad%d8%b7%d9%8a%d9%85-%d9%84%d9%84%d9%85%d8%a7%d8%b6%d9%8a-%d9%87%d9%84-%d9%82%d8%b1%d8%a3%d8%aa-%d8%a7%d9%84/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار الآداب",
+     "pcty": "لبنان",
+     "psrc": "https://www.jarir.com/kw-ar/arabic-books-555874.html"
     },
     {
      "t": "عشب الليالي",
@@ -468,11 +480,17 @@
       "classic"
      ],
      "aw": "",
-     "tr": "حسن محمود",
+     "tr": "سامي الدروبي",
      "src": "https://www.abjjad.com/book/2470379610/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A7%D9%88%D9%84/2470608986",
-     "pub": "آفاق للنشر والتوزيع",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار التنوير للطباعة والنشر والتوزيع",
+      "آفاق للنشر والتوزيع"
+     ],
+     "pcty": [
+      "لبنان",
+      ""
+     ],
+     "psrc": "https://discovery.spaa.ae/Record/5685/UserComments?lng=en"
     },
     {
      "t": "الإخوة كارامازوف",
@@ -585,9 +603,9 @@
      "aw": "",
      "tr": "",
      "src": "https://www.aljazeera.net/blogs/2019/8/27/النفوس-الميتة-الرواية-التي-دمرت",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار رادوغا",
+     "pcty": "روسيا",
+     "psrc": "https://www.abjjad.com/book/1974992896/%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D9%85%D9%8A%D8%AA%D8%A9/1974992896"
     },
     {
      "t": "الآباء والبنون",
@@ -822,10 +840,10 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "باهر الجوهري",
      "src": "https://arabicpost.net/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/2016/10/23/%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b7%d9%81%d9%88%d9%84%d8%a9-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d9%84%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%85%d9%88%d9%85%d9%88-%d9%84%d9%85%d9%8a%d8%b4%d9%8a/",
-     "pub": "",
-     "pcty": "",
+     "pub": "المجلس الأعلى للثقافة",
+     "pcty": "مصر",
      "psrc": ""
     },
     {
@@ -910,11 +928,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "عبد الرحمن بدوي",
      "src": "https://www.abjjad.com/book/2170555320/%D8%AF%D9%88%D9%86-%D9%83%D9%8A%D8%AE%D9%88%D8%AA%D9%87/2170751929",
      "pub": "دار المدى",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.albayan.ae/books/eternal-books/2013-02-15-1.1823107"
     },
     {
      "t": "ضباب",
@@ -959,11 +977,11 @@
       "classic"
      ],
      "aw": "نوبل 1989 (للكاتب)",
-     "tr": "",
+     "tr": "بسام البزاز",
      "src": "https://abjjad.com/author/2774204416/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D9%88-%D8%AE%D9%88%D8%B3%D9%8A%D9%87-%D8%AB%D9%8A%D9%84%D8%A7",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار ممدوح عدوان للنشر والتوزيع",
+     "pcty": "سوريا",
+     "psrc": "https://www.abjjad.com/book/15449588/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A8%D8%A7%D8%B3%D9%83%D9%88%D8%A7%D9%84-%D8%AF%D9%88%D8%A7%D8%B1%D8%AA%D9%87/2605678637"
     },
     {
      "t": "خلية النحل",
@@ -976,11 +994,11 @@
       "classic"
      ],
      "aw": "نوبل 1989 (للكاتب)",
-     "tr": "",
+     "tr": "مارك جمال",
      "src": "https://abjjad.com/author/2774204416/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D9%88-%D8%AE%D9%88%D8%B3%D9%8A%D9%87-%D8%AB%D9%8A%D9%84%D8%A7",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "منشورات تكوين",
+     "pcty": "الكويت",
+     "psrc": "https://www.abjjad.com/book/2771157000/%D8%AE%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%86%D8%AD%D9%84/2772205576"
     },
     {
      "t": "مدينة الأعاجيب",
@@ -1113,11 +1131,17 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "حسن عثمان",
      "src": "https://areq.net/m/الكوميديا_الإلهية.html",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار المعارف",
+      "دار المدى"
+     ],
+     "pcty": [
+      "مصر",
+      ""
+     ],
+     "psrc": "https://library.arce.org/portal/Record/27592/Details"
     },
     {
      "t": "الديكاميرون",
@@ -1195,10 +1219,10 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "كاصد محمد",
      "src": "https://www.alquds.co.uk/%d9%85%d8%a7-%d8%a5%d8%b0%d8%a7-%d9%83%d8%a7%d9%86-%d9%87%d8%b0%d8%a7-%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d8%a7%d9%8b-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a%d8%b7%d8%a7%d9%84/",
-     "pub": "",
-     "pcty": "",
+     "pub": "منشورات المتوسط",
+     "pcty": "إيطاليا",
      "psrc": ""
     },
     {
@@ -1261,11 +1285,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "ياسين طه حافظ",
      "src": "https://www.alquds.co.uk/معلّم-الجغرافيا-يجوب-المدن-اللامرئية/",
-     "pub": "",
+     "pub": "دار المدى",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.omandaily.om/ampArticle/1122981"
     },
     {
      "t": "اسم الوردة",
@@ -1277,11 +1301,11 @@
       "famous"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "أحمد الصمعي",
      "src": "https://www.abjjad.com/book/2021818368/%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D8%A9/quotes",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار الكتاب الجديد",
+     "pcty": "لبنان",
+     "psrc": "https://www.jarir.com/bh-en/arabic-books-261539.html"
     },
     {
      "t": "صديقتي المذهلة",
@@ -1335,9 +1359,9 @@
      "aw": "نوبل 1998 (للكاتب)",
      "tr": "عبد الجليل العربي",
      "src": "https://www.aljazeera.net/culture/2020/10/31/%d9%85%d8%aa%d8%b1%d8%ac%d9%85-%d8%a7%d9%84%d8%a3%d8%af%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d8%aa%d8%ba%d8%a7%d9%84%d9%8a-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%ac%d9%84%d9%8a%d9%84",
-     "pub": "",
+     "pub": "منشورات الجمل",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/2781708298/%D9%86%D8%B5%D8%A8-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B0%D9%83%D8%A7%D8%B1%D9%8A/2782756874"
     },
     {
      "t": "العمى",
@@ -1384,9 +1408,9 @@
      "aw": "نوبل 1998 (للكاتب)",
      "tr": "صالح علماني",
      "src": "https://www.arageek.com/the-best-of-jose-saramago",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "الهيئة المصرية العامة للكتاب",
+     "pcty": "مصر",
+     "psrc": "https://www.abjjad.com/book/2141749248/%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%AA/2141913088"
     },
     {
      "t": "مقبرة البيانو",
@@ -1535,11 +1559,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "إبراهيم عبد القادر المازني",
      "src": "https://www.safahat.org/contributors/47419369/",
-     "pub": "",
+     "pub": "مؤسسة هنداوي",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.safahat.org/books/37175297/"
     },
     {
      "t": "دراكولا",
@@ -1602,11 +1626,17 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "طه محمود طه",
      "src": "https://www.marefa.org/%D8%B9%D9%88%D9%84%D9%8A%D8%B3_(%D8%B1%D9%88%D8%A7%D9%8A%D8%A9)",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "المركز العربي للبحث والنشر",
+      "الدار العربية للطباعة والنشر"
+     ],
+     "pcty": [
+      "",
+      "مصر"
+     ],
+     "psrc": "https://www.majalla.com/node/328864"
     },
     {
      "t": "في انتظار جودو",
@@ -1651,11 +1681,11 @@
       "famous"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "مصطفى بنعمي",
      "src": "https://enterpriseam.com/egypt-ar/2025/11/05/أناس-عاديون-عندما-تكون-أكثر-القصص-تأثي/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "المركز الثقافي العربي",
+     "pcty": "لبنان",
+     "psrc": "https://jarirbooksusa.com/84630.html"
     }
    ]
   },
@@ -1740,11 +1770,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "محمود محمود",
      "src": "https://usul.ai/t/masrahiyyat-yuribidiz",
-     "pub": "",
+     "pub": "مؤسسة هنداوي",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.safahat.org/books/61851316/"
     },
     {
      "t": "الأعمال الشعرية الكاملة",
@@ -1845,11 +1875,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "نبيل الحفار",
      "src": "https://www.aljarida.com/articles/1462310017711172000",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار ممدوح عدوان للنشر والتوزيع",
+     "pcty": "سوريا",
+     "psrc": "https://www.abjjad.com/book/2021720064/%D8%A7%D9%84%D9%85%D8%B3%D8%AE/2734096384"
     },
     {
      "t": "المحاكمة",
@@ -1896,9 +1926,9 @@
      "aw": "",
      "tr": "",
      "src": "https://www.goodreads.com/work/editions/46899391",
-     "pub": "",
+     "pub": "دار الساقي",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://jarirbooksusa.com/84244.html"
     },
     {
      "t": "المزحة",
@@ -1912,9 +1942,9 @@
      "aw": "",
      "tr": "",
      "src": "https://www.enabbaladi.net/39191",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "المركز الثقافي العربي",
+     "pcty": "لبنان",
+     "psrc": "https://jarirbooksusa.com/20754.html"
     },
     {
      "t": "كائن لا تحتمل خفته",
@@ -1976,7 +2006,7 @@
      "aw": "",
      "tr": "",
      "src": "https://www.aljarida.com/articles/1462352696638185000",
-     "pub": "",
+     "pub": "دار التنوير للطباعة والنشر والتوزيع",
      "pcty": "",
      "psrc": ""
     },
@@ -2183,9 +2213,9 @@
      "aw": "",
      "tr": "إبراهيم عبد الملك",
      "src": "https://aawsat.com/node/5207386",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "منشورات تكوين",
+     "pcty": "الكويت",
+     "psrc": "https://www.abjjad.com/book/2819883026/%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A9-%D8%AC%D9%88%D9%84%D9%8A/2820931602"
     },
     {
      "t": "مغامرات نيلز العجيبة",
@@ -2280,11 +2310,11 @@
       "famous"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "محمد فؤاد",
      "src": "https://abjjad.com/author/2817327267/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D8%A7-%D9%84%D8%A7%D9%83%D8%A8%D9%8A%D8%B1%D8%BA",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "العربي للنشر والتوزيع",
+     "pcty": "مصر",
+     "psrc": "https://www.abjjad.com/book/1034103914496/%D8%A7%D9%84%D8%B7%D9%81%D9%84-%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF/1033803268096"
     },
     {
      "t": "رجل يدعى أوف",
@@ -2488,11 +2518,11 @@
       "famous"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "معن الكشك",
      "src": "https://abjjad.com/author/2684583936/%D8%AC%D9%88-%D9%86%D9%8A%D8%B3%D8%A8%D9%88",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "الدار العربية للعلوم ناشرون",
+     "pcty": "لبنان",
+     "psrc": "https://abjjad.com/book/2777743414/%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D8%AB%D9%84%D8%AC/2778791990"
     },
     {
      "t": "كفاحي",
@@ -2609,11 +2639,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "حسن الحديدي",
      "src": "https://www.safahat.org/contributors/74039407/",
-     "pub": "",
+     "pub": "مؤسسة هنداوي",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.safahat.org/books/46360806/"
     },
     {
      "t": "رسالة قصيرة للوداع الطويل",
@@ -2827,6 +2857,22 @@
      "pub": "دار ممدوح عدوان للنشر والتوزيع",
      "pcty": "سوريا",
      "psrc": ""
+    },
+    {
+     "t": "التطهير",
+     "a": "صوفي أوكسانين",
+     "ot": "Puhdistus",
+     "y": 2008,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "ريم داوود",
+     "src": "https://www.abjjad.com/book/2772992029/التطهير/2774040605",
+     "pub": "العربي للنشر والتوزيع",
+     "pcty": "مصر",
+     "psrc": ""
     }
    ]
   },
@@ -2982,9 +3028,9 @@
      "aw": "نوبل 1961 (للكاتب)",
      "tr": "",
      "src": "https://arabicpost.net/opinions/2020/11/19/%d8%aa%d9%82%d8%af%d9%85-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d9%81%d9%86%d8%aa%d8%a7%d8%b2%d9%8a-%d9%84%d9%84%d8%a5%d9%85%d8%a8%d8%b1%d8%a7%d8%b7%d9%88%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار نينوى",
+     "pcty": "سوريا",
+     "psrc": "https://www.jarirbooksusa.com/72185.html"
     }
    ]
   },
@@ -3070,6 +3116,76 @@
      "src": "https://www.abjjad.com/book/2706767872/ليس-للحرب-وجه-انثوي/2707095552",
      "pub": "دار ممدوح عدوان للنشر والتوزيع",
      "pcty": "سوريا",
+     "psrc": ""
+    }
+   ]
+  },
+  {
+   "id": "ro",
+   "name": "رومانيا",
+   "adj": "روماني",
+   "works": [
+    {
+     "t": "اعترافات روح مزيفة",
+     "a": "إيلاري فورونكا",
+     "ot": "",
+     "y": 1942,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "زياد عبد الله",
+     "src": "https://www.majalla.com/node/332437",
+     "pub": "محترف أوكسجين للنشر",
+     "pcty": "كندا",
+     "psrc": "https://www.almodon.com/culture/2026/05/20/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81%D8%A7%D8%AA-%D8%B1%D9%88%D8%AD-%D9%85%D8%B2%D9%8A%D9%81%D8%A9-%D9%84%D9%81%D9%88%D8%B1%D9%88%D9%86%D9%83%D8%A7%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%AD%D9%83-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9"
+    }
+   ]
+  },
+  {
+   "id": "ba",
+   "name": "البوسنة والهرسك",
+   "adj": "بوسني",
+   "works": [
+    {
+     "t": "الدرويش والموت",
+     "a": "ميشا سليموفيتش",
+     "ot": "Derviš i smrt",
+     "y": 1966,
+     "g": "novel",
+     "why": [
+      "classic",
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.jarir.com/ae-ar/arabic-books-595066.html",
+     "pub": "منشورات وسم",
+     "pcty": "",
+     "psrc": ""
+    }
+   ]
+  },
+  {
+   "id": "sk",
+   "name": "سلوفاكيا",
+   "adj": "سلوفاكي",
+   "works": [
+    {
+     "t": "كشكول باللون الأبيض",
+     "a": "يانا بودناروفا",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "خالد البلتاجي",
+     "src": "https://www.abjjad.com/book/2814574597/%D9%83%D8%B4%D9%83%D9%88%D9%84-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%A8%D9%8A%D8%B6/2815623173",
+     "pub": "دار صفصافة للنشر",
+     "pcty": "مصر",
      "psrc": ""
     }
    ]

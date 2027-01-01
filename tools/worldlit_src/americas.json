@@ -17,11 +17,17 @@
       "classic"
      ],
      "aw": "",
-     "tr": "فريق ببلومانيا",
+     "tr": "غالب هلسا",
      "src": "https://www.abjjad.com/book/1034088415312/الحارس-في-حقل-الشوفان-the-catcher-in-the-rye/1033787768912",
-     "pub": "ببلومانيا للنشر والتوزيع",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار المدى للطباعة والنشر والتوزيع",
+      "ببلومانيا للنشر والتوزيع"
+     ],
+     "pcty": [
+      "",
+      ""
+     ],
+     "psrc": "https://www.goodreads.com/work/editions/3036731"
     },
     {
      "t": "غاتسبي العظيم",
@@ -34,14 +40,20 @@
       "classic"
      ],
      "aw": "",
-     "tr": "إسحاق البدوي",
+     "tr": "أسامة منزلجي",
      "src": "https://www.abjjad.com/book/2207843071/غاتسبي-العظيم/2208072447",
-     "pub": "منشورات بوكتينو",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار المدى",
+      "منشورات بوكتينو"
+     ],
+     "pcty": [
+      "لبنان",
+      ""
+     ],
+     "psrc": "https://www.omandaily.om/ampArticle/138774"
     },
     {
-     "t": "العجوز والبحر",
+     "t": "الشيخ والبحر",
      "a": "إرنست همنغواي",
      "ot": "The Old Man and the Sea",
      "y": 1952,
@@ -52,11 +64,17 @@
       "award"
      ],
      "aw": "بوليتزر 1953، ونوبل 1954 (للكاتب)",
-     "tr": "محمود حسني",
+     "tr": "منير البعلبكي",
      "src": "https://www.abjjad.com/book/2776301584/%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2-%D9%88%D8%A7%D9%84%D8%A8%D8%AD%D8%B1/2777350160",
-     "pub": "آفاق للنشر والتوزيع",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار العلم للملايين",
+      "آفاق للنشر والتوزيع"
+     ],
+     "pcty": [
+      "لبنان",
+      ""
+     ],
+     "psrc": "https://areq.net/m/الشيخ_والبحر.html"
     },
     {
      "t": "وداعا للسلاح",
@@ -101,14 +119,20 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "إحسان عباس",
      "src": "https://www.abjjad.com/book/15455915/%D9%85%D9%88%D8%A8%D9%8A-%D8%AF%D9%8A%D9%83/2173960243",
-     "pub": "دار سامح للنشر",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "دار المدى",
+      "دار سامح للنشر"
+     ],
+     "pcty": [
+      "العراق",
+      ""
+     ],
+     "psrc": "https://jarirbooksusa.com/73000.html"
     },
     {
-     "t": "أن تقتل طائراً بريئاً",
+     "t": "لا تقتل عصفوراً ساخراً",
      "a": "هاربر لي",
      "ot": "To Kill a Mockingbird",
      "y": 1960,
@@ -119,11 +143,17 @@
       "award"
      ],
      "aw": "بوليتزر 1961",
-     "tr": "",
+     "tr": "توفيق الأسدي",
      "src": "https://abjjad.com/book/1994555392/%D8%A7%D9%86-%D8%AA%D9%82%D8%AA%D9%84-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7-%D8%A8%D8%B1%D9%8A%D8%A6%D8%A7",
-     "pub": "ببلومانيا للنشر والتوزيع",
-     "pcty": "",
-     "psrc": ""
+     "pub": [
+      "الدار العربية للعلوم ناشرون",
+      "ببلومانيا للنشر والتوزيع"
+     ],
+     "pcty": [
+      "لبنان",
+      ""
+     ],
+     "psrc": "https://catalog.spokanelibrary.org/catalog/Record/c9cb2bf7-2093-45c5-b550-857e1024b675"
     },
     {
      "t": "الصخب والعنف",
@@ -159,11 +189,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "سعيد العظم",
      "src": "https://www.abjjad.com/book/2046787584/%D9%81%D9%87%D8%B1%D9%86%D9%87%D8%A7%D9%8A%D8%AA-451/quotes",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار الساقي للطباعة والنشر",
+     "pcty": "لبنان",
+     "psrc": "https://www.abjjad.com/book/2046787584/%D9%81%D9%87%D8%B1%D9%86%D9%87%D8%A7%D9%8A%D8%AA-451/2171176761"
     },
     {
      "t": "اللون أرجواني",
@@ -212,8 +242,8 @@
      "aw": "بوليتزر 1948",
      "tr": "",
      "src": "https://discovery.spaa.ae/Record/5206/Similar",
-     "pub": "",
-     "pcty": "",
+     "pub": "الباسل للنشر والتوزيع",
+     "pcty": "مصر",
      "psrc": ""
     },
     {
@@ -298,11 +328,11 @@
       "award"
      ],
      "aw": "البوكر 2019",
-     "tr": "",
+     "tr": "إيمان أسعد",
      "src": "https://abjjad.com/author/3300655104/%D9%85%D8%A7%D8%B1%D8%BA%D8%B1%D9%8A%D8%AA-%D8%A7%D8%AA%D9%88%D9%88%D8%AF",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "روايات (مجموعة كلمات)",
+     "pcty": "الإمارات",
+     "psrc": "https://www.abjjad.com/book/2790326281/%D8%A7%D9%84%D8%B9%D9%87%D9%88%D8%AF/2791374857"
     },
     {
      "t": "السفاح الأعمى",
@@ -314,11 +344,11 @@
       "award"
      ],
      "aw": "البوكر 2000",
-     "tr": "",
+     "tr": "إيمان أسعد",
      "src": "https://abjjad.com/author/3300655104/%D9%85%D8%A7%D8%B1%D8%BA%D8%B1%D9%8A%D8%AA-%D8%A7%D8%AA%D9%88%D9%88%D8%AF",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "روايات (مجموعة كلمات)",
+     "pcty": "الإمارات",
+     "psrc": "https://abjjad.com/book/2790883337/%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%AD-%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D9%89/2791931913"
     },
     {
      "t": "حب امرأة طيبة",
@@ -379,11 +409,11 @@
       "award"
      ],
      "aw": "البوكر 2002",
-     "tr": "",
+     "tr": "سامر أبو هواش",
      "src": "https://www.abjjad.com/book/2065334272/%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A8%D8%A7%D9%8A-life-of-pi/2065367040/quotes/1",
-     "pub": "",
+     "pub": "منشورات الجمل",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://areq.net/m/حياة_باي.html"
     },
     {
      "t": "المريض الإنجليزي",
@@ -455,9 +485,9 @@
      "aw": "",
      "tr": "صالح علماني",
      "src": "https://www.omandaily.om/ampArticle/1141598",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "وزارة الثقافة",
+     "pcty": "سوريا",
+     "psrc": "https://gate.ahram.org.eg/News/2333150.aspx"
     },
     {
      "t": "السهل المحترق",
@@ -501,11 +531,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "أسامة إسبر",
      "src": "https://abjjad.com/author/2801107108/%D9%83%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%D9%81%D9%88%D9%8A%D9%86%D8%AA%D9%8A%D8%B3",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار خطوط وظلال",
+     "pcty": "الأردن",
+     "psrc": "https://www.abjjad.com/book/2796814342/الحملة/2797862918"
     },
     {
      "t": "كالماء للشوكولاتة",
@@ -565,11 +595,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "مارك جمال",
      "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673",
-     "pub": "",
+     "pub": "منشورات تكوين",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/2788229132/%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1/2789277708"
     },
     {
      "t": "الابنة الفريدة",
@@ -581,11 +611,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "عبد الحليم جمال",
      "src": "https://abjjad.com/author/3708059661/%D8%AC%D9%88%D8%A7%D8%AF%D8%A7%D9%84%D9%88%D8%A8%D9%8A-%D9%86%D8%AA%D9%84",
-     "pub": "",
+     "pub": "دار لغة للنشر والتوزيع",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://abjjad.com/book/1034081959959/%D8%A7%D9%84%D8%A7%D8%A8%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF%D8%A9/1033781313559"
     },
     {
      "t": "معارك الصحراء",
@@ -624,9 +654,9 @@
      "aw": "نوبل 1982 (للكاتب)",
      "tr": "صالح علماني",
      "src": "https://www.enabbaladi.net/347800/صالح-علماني-ما-تَرجمَ-وما-قال/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار المدى",
+     "pcty": "سوريا",
+     "psrc": "https://gate.ahram.org.eg/News/2333150.aspx"
     },
     {
      "t": "الحب في زمن الكوليرا",
@@ -641,9 +671,9 @@
      "aw": "",
      "tr": "صالح علماني",
      "src": "https://www.enabbaladi.net/347800/صالح-علماني-ما-تَرجمَ-وما-قال/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار منارات",
+     "pcty": "الأردن",
+     "psrc": "https://gate.ahram.org.eg/News/2333150.aspx"
     },
     {
      "t": "قصة موت معلن",
@@ -711,7 +741,7 @@
      "psrc": ""
     },
     {
-     "t": "روساريو تيجيراس",
+     "t": "روساريو",
      "a": "خورخي فرانكو",
      "ot": "Rosario Tijeras",
      "y": 1999,
@@ -720,11 +750,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "مارك جمال",
      "src": "https://aawsat.com/node/2192421",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار ممدوح عدوان للنشر والتوزيع",
+     "pcty": "سوريا",
+     "psrc": "https://www.abjjad.com/book/2750480386/%D8%B1%D9%88%D8%B3%D8%A7%D8%B1%D9%8A%D9%88/2751365122"
     },
     {
      "t": "الكلبة",
@@ -841,11 +871,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "محمد أبو العطا",
      "src": "https://abjjad.com/author/3349118977/%D8%AE%D9%88%D9%84%D9%8A%D9%88-%D9%83%D9%88%D8%B1%D8%AA%D8%A7%D8%AB%D8%A7%D8%B1",
-     "pub": "",
+     "pub": "دار هن",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/2807758854/%D9%83%D9%84-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86/2808807430"
     },
     {
      "t": "النفق",
@@ -860,9 +890,9 @@
      "aw": "",
      "tr": "عبد السلام عقيل",
      "src": "https://abjjad.com/book/2492400636/%D8%A7%D9%84%D9%86%D9%81%D9%82/2492630012/reviews",
-     "pub": "",
+     "pub": "الدار الوطنية الجديدة",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.goodreads.com/work/editions/5793"
     },
     {
      "t": "اختراع موريل",
@@ -956,9 +986,9 @@
      "aw": "",
      "tr": "",
      "src": "https://abjjad.com/author/3324674074/%D9%83%D9%84%D8%A7%D9%88%D8%AF%D9%8A%D8%A7-%D8%A8%D9%8A%D9%86%D9%8A%D8%B1%D9%88",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "العربي للنشر والتوزيع",
+     "pcty": "مصر",
+     "psrc": "https://gate.ahram.org.eg/News/1823556.aspx"
     },
     {
      "t": "سالباتييرَّا",
@@ -1027,9 +1057,9 @@
      "aw": "",
      "tr": "خليل كلفت",
      "src": "https://al-ain.com/article/language-modernity-novels",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "الهيئة العامة لقصور الثقافة",
+     "pcty": "مصر",
+     "psrc": "https://areq.net/m/ماشادو_ده_أسيس.html"
     },
     {
      "t": "كونكاس بوربا",
@@ -1059,9 +1089,9 @@
      "aw": "",
      "tr": "",
      "src": "https://www.ajnet.me/culture/2024/8/15/اعتقل-وأحرقت-كتبه-وعاش-منفيا-جورجي",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار الساقي",
+     "pcty": "لبنان",
+     "psrc": "https://jarirbooksusa.com/73863.html"
     },
     {
      "t": "ميتتان لرجل واحد",
@@ -1433,9 +1463,9 @@
      "aw": "نوبل 2010 (للكاتب)",
      "tr": "صالح علماني",
      "src": "https://www.enabbaladi.net/347800/صالح-علماني-ما-تَرجمَ-وما-قال/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار المدى",
+     "pcty": "سوريا",
+     "psrc": "https://gate.ahram.org.eg/News/2333150.aspx"
     }
    ]
   },
@@ -1486,11 +1516,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "علي إبراهيم أشقر",
      "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار ممدوح عدوان للنشر والتوزيع",
+     "pcty": "سوريا",
+     "psrc": "https://www.abjjad.com/book/2789113860/%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%B9/2790162436"
     },
     {
      "t": "الهدنة",
@@ -1567,11 +1597,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "صالح علماني",
      "src": "https://www.enabbaladi.net/605091/",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار المدى",
+     "pcty": "سوريا",
+     "psrc": "https://gate.ahram.org.eg/News/2333150.aspx"
     },
     {
      "t": "مرايا: ما يشبه تاريخاً للعالم",
@@ -1599,11 +1629,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "محمد الفولي",
      "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار الخان",
+     "pcty": "الكويت",
+     "psrc": "https://www.abjjad.com/book/2807398410/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82/2808446986"
     }
    ]
   },
@@ -1638,11 +1668,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "بسام البزاز",
      "src": "https://www.abjjad.com/book/2764341250/%D8%A7%D8%B3%D9%84%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC/2765389826",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار ممدوح عدوان للنشر والتوزيع",
+     "pcty": "سوريا",
+     "psrc": "https://www.abjjad.com/book/2769977347/%D9%83%D9%88%D9%86%D8%B4%D8%B1%D8%AA%D9%88-%D8%A8%D8%A7%D8%B1%D9%88%D9%83%D9%8A/2771025923"
     },
     {
      "t": "أسلوب المنهج",
@@ -1702,11 +1732,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "بسام البزاز",
      "src": "https://www.abjjad.com/book/2785968128/وداعا-همنغوي/2787016704",
-     "pub": "",
+     "pub": "دار المدى",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/2796879889/%D9%83%D8%BA%D8%A8%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%AD/2797928465"
     },
     {
      "t": "ثلاثة نمور حزينة",
@@ -1821,11 +1851,11 @@
       "classic"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "بسام البزاز",
      "src": "https://www.abjjad.com/book/2805137411/%D8%A7%D9%86%D8%A7-%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D9%89/2806185987",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار ممدوح عدوان للنشر والتوزيع",
+     "pcty": "سوريا",
+     "psrc": "https://www.abjjad.com/book/2781970432/%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86/2783019008"
     }
    ]
   },
@@ -1860,11 +1890,11 @@
       "selected"
      ],
      "aw": "",
-     "tr": "",
+     "tr": "أحمد عبد اللطيف",
      "src": "https://abjjad.com/author/2732261376/%D8%AC%D9%8A%D9%88%D9%83%D9%86%D8%AF%D8%A7-%D8%A8%D9%8A%D9%84%D9%8A",
-     "pub": "",
+     "pub": "دار المدى",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/2789605382/بلدي-تحت-جلدي-مذكرات-الحب-والحرب/2790653958"
     },
     {
      "t": "واسلالا: ذاكرة المستقبل",
@@ -1901,9 +1931,9 @@
      "aw": "",
      "tr": "مارك جمال",
      "src": "https://al-ain.com/article/198581",
-     "pub": "",
-     "pcty": "",
-     "psrc": ""
+     "pub": "دار صفصافة للنشر",
+     "pcty": "مصر",
+     "psrc": "https://www.abjjad.com/book/2747924480/عشرون-بطاقة-بريدية/2748809216"
     }
    ]
   },
@@ -1965,6 +1995,30 @@
      "src": "https://al-ain.com/article/the-narrow-path-to-the-jungles-of-the-north-the-biography-of-the-massacres-silent",
      "pub": "دار الجمل",
      "pcty": "",
+     "psrc": ""
+    }
+   ]
+  },
+  {
+   "id": "tt",
+   "name": "ترينيداد وتوباغو",
+   "adj": "ترينيدادي",
+   "works": [
+    {
+     "t": "منعطف النهر",
+     "a": "ف. س. نايبول",
+     "ot": "A Bend in the River",
+     "y": 1979,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 2001 (للكاتب)",
+     "tr": "محمد أحمد الجوادي",
+     "src": "https://www.goodreads.com/work/editions/1158939-a-bend-in-the-river?page=2",
+     "pub": "دار الهلال",
+     "pcty": "مصر",
      "psrc": ""
     }
    ]
