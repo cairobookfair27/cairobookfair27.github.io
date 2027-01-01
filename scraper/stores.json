@@ -1527,33 +1527,5 @@
     "link_full": true,
     "product_rx": "(?i)/arabic/books/showbook\\.aspx\\?bookid=\\d+",
     "title_sel": "#BodyContent_titlebook"
-  },
-  {
-    "id": "mutawassit",
-    "name": "منشورات المتوسط",
-    "base": "https://almutawassit.it",
-    "publishers": [
-      "منشورات المتوسط (ميلانو)"
-    ],
-    "shop": false,
-    "link_rx": "^/book/\\d+/?$",
-    "product_rx": "/book/\\d+",
-    "catalog": "موقع الدار فيه صفحة لكل كتاب، والبيع من المكتبات"
-  },
-  {
-    "id": "darkonoz",
-    "name": "دار كنوز المعرفة (الأردن)",
-    "base": "http://www.darkonoz.com",
-    "publishers": [
-      "دار كنوز المعرفة للنشر والتوزيع (الأردن)"
-    ],
-    "shop": false,
-    "start": [
-      "http://www.darkonoz.com/jo/index.php?option=com_booklibrary&task=showCategory&catid=69&Itemid=49&limitstart=10"
-    ],
-    "link_rx": "(?=.*option=com_booklibrary)(?=.*task=view)",
-    "link_full": true,
-    "product_rx": "task=view",
-    "catalog": "مكتبة الكتب على موقع الدار (Joomla) من غير بيع أونلاين"
   }
 ]
