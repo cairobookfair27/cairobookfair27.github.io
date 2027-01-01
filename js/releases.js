@@ -17,7 +17,7 @@ const where=ps=>ps.map(p=>`<a href="#hall-${p.hall}-${p.stand}">قاعة ${p.hal
 function card(p,name,it){
   const b=online(p,it),k=b?b._k:keyOf(name,it.t),on=wish.some(w=>w.k===k);
   return `<div class="book nr-it"><div class="bh"><div><h4>${esc(it.t)} ${grBook(it.t,it.a)}</h4>${it.sub?`<div class="sm nr-sub">${esc(it.sub)}</div>`:''}
-    ${it.cr?`<div class="sm">✍️ ${esc(it.cr)}</div>`:''}${it.ed?`<span class="bd nr-ed">📘 ${esc(it.ed)}</span>`:''}${it.d?`<p class="nr-d">${esc(it.d)}</p>`:''}</div></div>
+    ${it.cr?`<div class="sm">✍️ ${esc(it.cr)}</div>`:''}${it.ed?`<span class="bd nr-ed">📘 ${esc(it.ed)}</span>`:''}${it.d?`<p class="nr-d">${esc(it.d)}</p>`:''}${it.src?`<div class="sm">📰 المصدر: ${esc(it.src)}</div>`:''}</div></div>
     ${b?offerRow(b,false,false):`<p class="sm">💬 السعر لسه مش منشور على الموقع الرسمي للدار. اسأل عليه في الجناح.</p>`}
     <div class="bact">${wishBtn(k,it.t,on)}</div></div>`;
 }
