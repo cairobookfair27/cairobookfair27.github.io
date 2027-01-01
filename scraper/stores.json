@@ -1387,5 +1387,34 @@
     ],
     "shop": true,
     "currency": "USD"
+  },
+  {
+    "id": "stephan",
+    "name": "مكتبة اسطفان (بيروت)",
+    "base": "https://www.librairiestephan.com",
+    "publishers": [
+      "مكتبة اسطفان ش.م.ل (بيروت)"
+    ],
+    "shop": true,
+    "link_rx": "/livre/[^/]+-\\d+/?$",
+    "product_rx": "/livre/[^/]+-\\d+/?$",
+    "currency": "USD",
+    "arabic_only": true
+  },
+  {
+    "id": "ksupress",
+    "name": "دار جامعة الملك سعود للنشر",
+    "base": "https://ksupress.ksu.edu.sa",
+    "publishers": [
+      "دار جامعة الملك سعود للنشر (السعودية)"
+    ],
+    "shop": false,
+    "catalog": "موقع الدار بيعرض كتبها بصفحة لكل كتاب من غير أسعار",
+    "start": [
+      "https://ksupress.ksu.edu.sa/en/textbooks",
+      "https://ksupress.ksu.edu.sa/en/classification"
+    ],
+    "link_rx": "^/ar/books/\\d+/\\d+$",
+    "product_rx": "/ar/books/\\d+/\\d+$"
   }
 ]
