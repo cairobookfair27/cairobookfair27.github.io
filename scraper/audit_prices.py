@@ -7,7 +7,7 @@
 نفس قواعد السحب: robots.txt، وصفحة في الثانية لكل موقع (Polite من scrape_books.py)، وهويتنا الحقيقية.
 مابيغيّرش أي بيانات: بيكتب تقرير audit/report.json وaudit/report.md، وصفحات الكتب اللي فيها مشكلة في audit/pages/.
 تشغيل: python scraper/audit_prices.py --per 6 --out audit [--ids a,b]"""
-import argparse, json, os, random, re, sys, threading
+import argparse, json, os, random, re, sys, threading, time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
@@ -15,6 +15,7 @@ from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import scrape_books as SB
 from bs4 import BeautifulSoup
+SB.DELAY = 1.5   # أبطأ من السحب شوية، للاحتياط
 
 RELATED = re.compile(r"ذات صلة|مشابهة|قد يعجبك|قد يهمك|ربما يعجبك|شاهد أيضا|شاهد أيضًا|اشترى أيضا|اشترى أيضًا|منتجات أخرى|كتب أخرى|الأكثر مبيع|وصل حديث|"
                      r"Related|You may also like|Similar|Recently viewed|Customers also|More from", re.I)
@@ -85,7 +86,7 @@ def main_text(soup):
 
 def check(st, books, per, rnd, out_dir):
     res = {"id": st["id"], "name": st["name"], "books": []}
-    pr = [x for x in books if x.get("p")]
+    pr = [x for x in books if x.get("p") and x.get("u")]
     if not pr: res["note"] = "مفيش كتب بسعر"; return res
     top = Counter(x["p"] for x in pr).most_common(1)[0][0]
     rep = [x for x in pr if x["p"] == top]
@@ -95,6 +96,7 @@ def check(st, books, per, rnd, out_dir):
     http = SB.Polite(st["base"])
     for x in pick:
         r = http.get(x["u"])
+        if r is None and not http.bad.get("ممنوع في robots.txt"): time.sleep(5); r = http.get(x["u"])     # مرة تانية لو الموقع بطيء
         e = {"t": x["t"], "u": x["u"], "p": x["p"], "o": x.get("o"), "c": x.get("c"), "st": x.get("st"), "d": x.get("d")}
         if r is None:
             e["v"] = "fetch_fail"; e["why"] = http.summary(); res["books"].append(e); continue
@@ -113,6 +115,8 @@ def check(st, books, per, rnd, out_dir):
         mn = nums(mt)
         e["struct"] = s
         e["in_main"] = any(close(x["p"], v) for v in mn)
+        body = soup.body.get_text(" ") if soup.body else ""
+        e["in_page"] = any(close(x["p"], v) for v in nums(body))
         e["related_cut"] = cut
         e["page_out"] = bool(OUT.search(mt))
         sp = [v for (_, v, _, _) in s if v]
@@ -132,7 +136,10 @@ def check(st, books, per, rnd, out_dir):
     c = Counter(b["v"] for b in res["books"])
     res["summary"] = dict(c)
     res["out_flags"] = sum(1 for b in res["books"] if b.get("out_flag"))
-    with LOCK: print(f"== {st['id']}: {dict(c)} | متاح عندنا ونافد عندهم: {res['out_flags']}", flush=True)
+    fails = {k: v for k, v in http.bad.items()}
+    with LOCK: print(f"== {st['id']}: {dict(c)} | متاح عندنا ونافد عندهم: {res['out_flags']} | {fails or ''}", flush=True)
+    os.makedirs(os.path.join(out_dir, "stores"), exist_ok=True)
+    json.dump(res, open(os.path.join(out_dir, "stores", st["id"] + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return res
 
 
@@ -152,7 +159,10 @@ def main():
     rnd = random.Random(a.seed)
     jobs = [(s, by.get(s["id"], []), random.Random(rnd.random())) for s in stores if by.get(s["id"])]
     with ThreadPoolExecutor(a.workers) as ex:
-        rs = list(ex.map(lambda j: check(j[0], j[1], a.per, j[2], a.out), jobs))
+        def safe(j):
+            try: return check(j[0], j[1], a.per, j[2], a.out)
+            except Exception as e: print("خطأ في", j[0]["id"], type(e).__name__, e, flush=True); return {"id": j[0]["id"], "note": f"خطأ: {type(e).__name__}"}
+        rs = list(ex.map(safe, jobs))
     json.dump(rs, open(os.path.join(a.out, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     lines = ["| المتجر | النتيجة | متاح عندنا ونافد عندهم |", "|---|---|---|"]
     for r in sorted(rs, key=lambda r: -sum(v for k, v in r.get("summary", {}).items() if k not in ("ok_struct", "ok_text"))):
