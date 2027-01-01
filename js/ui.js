@@ -34,7 +34,7 @@ function tagSecs(){
   if(ht&&ht.previousElementSibling&&ht.previousElementSibling.classList.contains('sec')&&!ht.previousElementSibling.id)ht.previousElementSibling.id='sec-tags';
   if(ht&&ht.nextElementSibling&&ht.nextElementSibling.matches('p.note')&&!ht.nextElementSibling.id)ht.nextElementSibling.id='tags-note';
 }
-const CARDS='.fam-card,.aw-card,.nr-card,.wk-card';
+const CARDS='.fam-card,.aw-card,.wl-card,.nr-card,.wk-card';
 let grid=null,busy=false;
 function layout(){
   if(!home||busy)return;busy=true;
@@ -42,7 +42,7 @@ function layout(){
     tagSecs();
     if(!grid){grid=document.createElement('div');grid.className='hcards';grid.setAttribute('role','group');grid.setAttribute('aria-label','أقسام الدليل');}
     // الكروت اللي اتضافت برا الشبكة (أو قبل ما الشبكة تتعمل) بتدخلها بالترتيب ده
-    const order=['fam-card','aw-card','nr-card','wk-card'];
+    const order=['fam-card','aw-card','wl-card','nr-card','wk-card'];
     [...home.querySelectorAll(':scope > '+CARDS.split(',').join(',:scope > '))].forEach(c=>grid.appendChild(c));
     [...grid.children].sort((a,b)=>order.findIndex(k=>a.classList.contains(k))-order.findIndex(k=>b.classList.contains(k))).forEach(c=>grid.appendChild(c));
     const pick=s=>home.querySelector(':scope > '+s);

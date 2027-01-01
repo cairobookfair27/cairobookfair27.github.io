@@ -80,6 +80,7 @@ function render(){
   if(qt.length&&window.releaseSearch)h+=releaseSearch(q);
   if(qt.length&&window.pubBookSearch)h+=pubBookSearch(q);
   if(qt.length&&window.awardSearch)h+=awardSearch(q);
+  if(qt.length&&window.worldSearch)h+=worldSearch(q);
   h+=`<div class="grp">أسعار</div><button data-book="${esc(q)}">💸 دوّر على «${esc(q)}» في كل المتاجر</button>`;
   ngd.innerHTML=h;ngd.classList.add('on');
 }

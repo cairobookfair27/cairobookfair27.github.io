@@ -1,0 +1,1352 @@
+{
+ "region": "asia",
+ "countries": [
+  {
+   "id": "jp",
+   "name": "اليابان",
+   "adj": "ياباني",
+   "works": [
+    {
+     "t": "بلد الثلوج",
+     "a": "ياسوناري كاواباتا",
+     "ot": "雪国",
+     "y": 1948,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1968 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2788229121/%D8%A8%D9%84%D8%AF-%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC"
+    },
+    {
+     "t": "راقصة إيزو وقصص أخرى",
+     "a": "ياسوناري كاواباتا",
+     "ot": "伊豆の踊子",
+     "y": 1926,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2788130821/%D8%B1%D8%A7%D9%82%D8%B5%D8%A9-%D8%A7%D9%8A%D8%B2%D9%88-%D9%88%D9%82%D8%B5%D8%B5-%D8%A7%D8%AE%D8%B1%D9%89/2789179397"
+    },
+    {
+     "t": "أنا قط",
+     "a": "ناتسومي سوسيكي",
+     "ot": "吾輩は猫である",
+     "y": 1905,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.jarir.com/bh-ar/arabic-books-527608.html"
+    },
+    {
+     "t": "راشومون... وقصص أخرى",
+     "a": "ريونوسكي أكوتاغاوا",
+     "ot": "羅生門",
+     "y": 1915,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "كامل يوسف حسين",
+     "src": "https://www.alkhaleej.ae/2024-12-04/%D8%B1%D8%A7%D8%B4%D9%88%D9%85%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D9%85%D8%B1%D8%A2%D8%A9-%D9%87%D9%85%D9%88%D9%85-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1/%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D8%AA%D8%A8/%D8%AB%D9%82%D8%A7%D9%81%D8%A9"
+    },
+    {
+     "t": "لم يعد بشرًا",
+     "a": "أوسامو دازاي",
+     "ot": "人間失格",
+     "y": 1948,
+     "g": "novel",
+     "why": [
+      "classic",
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034080059397/%D9%84%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A8%D8%B4%D8%B1%D8%A7/1033779412997"
+    },
+    {
+     "t": "المعبد الذهبي",
+     "a": "يوكيو ميشيما",
+     "ot": "金閣寺",
+     "y": 1956,
+     "g": "novel",
+     "why": [
+      "classic",
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2765258752/%D8%A7%D9%84%D9%85%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A/2766307328"
+    },
+    {
+     "t": "البحار الذي لفظه البحر",
+     "a": "يوكيو ميشيما",
+     "ot": "午後の曳航",
+     "y": 1963,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2170455603/%D8%A7%D9%84%D8%A8%D8%AD%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D9%81%D8%B8%D9%87-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1/2170652218"
+    },
+    {
+     "t": "اقتلعوا البراعم، اقتلوا الأولاد",
+     "a": "كنزابورو أوي",
+     "ot": "芽むしり仔撃ち",
+     "y": 1958,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1994 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2796552198/%D8%A7%D9%82%D8%AA%D9%84%D8%B9%D9%88%D8%A7-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B9%D9%85-%D8%A7%D9%82%D8%AA%D9%84%D9%88%D8%A7-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D8%A7%D8%AF/2797600774"
+    },
+    {
+     "t": "الموت غرقاً",
+     "a": "كنزابورو أوي",
+     "ot": "水死",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2763718661/%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%BA%D8%B1%D9%82%D8%A7/2764767237"
+    },
+    {
+     "t": "كافكا على الشاطئ",
+     "a": "هاروكي موراكامي",
+     "ot": "海辺のカフカ",
+     "y": 2002,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15445275/%D9%83%D8%A7%D9%81%D9%83%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%A6/24748622"
+    },
+    {
+     "t": "الغابة النرويجية",
+     "a": "هاروكي موراكامي",
+     "ot": "ノルウェイの森",
+     "y": 1987,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15456160/%D8%A7%D9%84%D8%BA%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D8%B1%D9%88%D9%8A%D8%AC%D9%8A%D8%A9/24757184/reviews"
+    },
+    {
+     "t": "شُرطةُ الذاكرة",
+     "a": "يوكو أوغاوا",
+     "ot": "密やかな結晶",
+     "y": 1994,
+     "g": "novel",
+     "why": [
+      "selected",
+      "award"
+     ],
+     "aw": "القائمة القصيرة لجائزة البوكر الدولية 2020",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2766077952/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9/2767126528"
+    },
+    {
+     "t": "الجنة",
+     "a": "ميكو كاواكامي",
+     "ot": "ヘヴン",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "selected",
+      "award"
+     ],
+     "aw": "القائمة القصيرة لجائزة البوكر الدولية 2022",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2811723786/%D8%A7%D9%84%D8%AC%D9%86%D8%A9/2812772362"
+    },
+    {
+     "t": "عاملة متجر البقالة",
+     "a": "ساياكا موراتا",
+     "ot": "コンビニ人間",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "جائزة أكوتاغاوا 2016",
+     "tr": "",
+     "src": "https://enterpriseam.com/egypt-ar/2025/06/11/%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D9%84%D8%A9-%D8%AF%D8%B1%D9%88%D8%B3-%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A%D8%A9-%D9%87%D8%A7%D8%AF%D8%A6%D8%A9-%D9%88/"
+    },
+    {
+     "t": "قبل أن تبرد القهوة",
+     "a": "توشيكازو كاواغوتشي",
+     "ot": "コーヒーが冷めないうちに",
+     "y": 2015,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2777678042/%D9%82%D8%A8%D9%84-%D8%A7%D9%86-%D8%AA%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A7%D9%88%D9%84/2778726618"
+    }
+   ]
+  },
+  {
+   "id": "cn",
+   "name": "الصين",
+   "adj": "صيني",
+   "works": [
+    {
+     "t": "الذرة الرفيعة الحمراء",
+     "a": "مو يان",
+     "ot": "红高粱家族",
+     "y": 1987,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 2012 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2135031808/%D8%A7%D9%84%D8%B0%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D9%81%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1/2135195648"
+    },
+    {
+     "t": "التغيير",
+     "a": "مو يان",
+     "ot": "变",
+     "y": 2010,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2777743661/%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1/2778792237"
+    },
+    {
+     "t": "على قيد الحياة",
+     "a": "يو هوا",
+     "ot": "活着",
+     "y": 1993,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "يحيى مختار",
+     "src": "https://al-ain.com/article/chinese-author-yu-hua"
+    },
+    {
+     "t": "مذكرات بائع الدماء",
+     "a": "يو هوا",
+     "ot": "许三观卖血记",
+     "y": 1995,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "يحيى مختار",
+     "src": "https://al-ain.com/article/chinese-author-yu-hua"
+    },
+    {
+     "t": "حلم قرية دينغ",
+     "a": "يان ليانكه",
+     "ot": "丁庄梦",
+     "y": 2006,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2820014099/%D8%AD%D9%84%D9%85-%D9%82%D8%B1%D9%8A%D8%A9-%D8%AF%D9%8A%D9%86%D8%BA/2821062675"
+    },
+    {
+     "t": "أيام .. شهور .. سنوات",
+     "a": "يان ليانكه",
+     "ot": "年月日",
+     "y": 1997,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2774564866/%D8%A7%D9%8A%D8%A7%D9%85-%D8%B4%D9%87%D9%88%D8%B1-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/2775613442"
+    },
+    {
+     "t": "الشيفرة",
+     "a": "ماي جيا",
+     "ot": "解密",
+     "y": 2002,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2792161283/%D8%A7%D9%84%D8%B4%D9%8A%D9%81%D8%B1%D8%A9/2793209859"
+    },
+    {
+     "t": "العصر الذهبي",
+     "a": "وانغ شياوبو",
+     "ot": "黄金时代",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2744287233/%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A/2745106433"
+    },
+    {
+     "t": "قاموس ماتشياو",
+     "a": "هان شاو غونغ",
+     "ot": "马桥词典",
+     "y": 1996,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2803990534/%D9%82%D8%A7%D9%85%D9%88%D8%B3-%D9%85%D8%A7%D8%AA%D8%B4%D9%8A%D8%A7%D9%88/2805039110"
+    },
+    {
+     "t": "طلاق على الطريقة الصينية",
+     "a": "ليو جين يون",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2758541313/%D8%B7%D9%84%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9/2759589889"
+    },
+    {
+     "t": "رمز الذئب",
+     "a": "جيانغ رونغ",
+     "ot": "狼图腾",
+     "y": 2004,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "جائزة مان الآسيوية للأدب 2007",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2777776323/%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B0%D8%A6%D8%A8/2778824899"
+    },
+    {
+     "t": "رحلة إلى الشمال",
+     "a": "شيو تسي تشن",
+     "ot": "北上",
+     "y": 2018,
+     "g": "novel",
+     "why": [
+      "selected",
+      "award"
+     ],
+     "aw": "جائزة ماو دون 2019",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2783313926/%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84/2784362502"
+    }
+   ]
+  },
+  {
+   "id": "kr",
+   "name": "كوريا الجنوبية",
+   "adj": "كوري",
+   "works": [
+    {
+     "t": "النباتية",
+     "a": "هان كانغ",
+     "ot": "채식주의자",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "جائزة مان بوكر الدولية 2016؛ نوبل 2024 (للكاتب)",
+     "tr": "",
+     "src": "https://arabi21.com/story/1210753"
+    },
+    {
+     "t": "أفعال بشرية",
+     "a": "هان كانغ",
+     "ot": "소년이 온다",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    },
+    {
+     "t": "الكتاب الأبيض",
+     "a": "هان كانغ",
+     "ot": "흰",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    },
+    {
+     "t": "أرجوك اعتنِ بأمي",
+     "a": "شين كيونغ سوك",
+     "ot": "엄마를 부탁해",
+     "y": 2008,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "جائزة مان الآسيوية للأدب 2011",
+     "tr": "",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    },
+    {
+     "t": "سأكون هناك",
+     "a": "شين كيونغ سوك",
+     "ot": "어디선가 나를 찾는 전화벨이 울리고",
+     "y": 2010,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    },
+    {
+     "t": "كيم جي يونغ مولودة عام 1982",
+     "a": "تشو نام جو",
+     "ot": "82년생 김지영",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2779086862/%D9%83%D9%8A%D9%85-%D8%AC%D9%8A-%D9%8A%D9%88%D9%86%D8%AC-%D9%85%D9%88%D9%84%D9%88%D8%AF%D8%A9-%D8%B9%D8%A7%D9%85-1982/2780135438"
+    },
+    {
+     "t": "لوز",
+     "a": "سون وون بيونغ",
+     "ot": "아몬드",
+     "y": 2017,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2794684429/%D9%84%D9%88%D8%B2/2795733005"
+    },
+    {
+     "t": "مذكرات قاتل",
+     "a": "كيم يونغ ها",
+     "ot": "살인자의 기억법",
+     "y": 2013,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034086612995/%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA-%D9%82%D8%A7%D8%AA%D9%84/1033785966595"
+    },
+    {
+     "t": "الدجاجة التي حلمت بالطيران",
+     "a": "هوانغ سون مي",
+     "ot": "마당을 나온 암탉",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2777711469/%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AD%D9%84%D9%85%D8%AA-%D8%A8%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/2778760045"
+    },
+    {
+     "t": "السيّد هان",
+     "a": "هوانغ سوك يونغ",
+     "ot": "한씨연대기",
+     "y": 1972,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "زينة إدريس",
+     "src": "https://www.alkhaleej.ae/2021-01-15/%C2%AB%D8%A7%D9%84%D8%B3%D9%8A%D9%91%D8%AF-%D9%87%D8%A7%D9%86%C2%BB-%D8%AA%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%B9%D8%A7%D9%84%D9%85%D8%A7%D9%8B-%D9%85%D9%85%D8%B2%D9%82%D8%A7%D9%8B-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%8A%D8%AA%D9%8A%D9%86/%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D8%AA%D8%A8/%D8%AB%D9%82%D8%A7%D9%81%D8%A9"
+    },
+    {
+     "t": "الشعير",
+     "a": "كيم نام تشون",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    },
+    {
+     "t": "ملح",
+     "a": "كانغ كيونغ آي",
+     "ot": "소금",
+     "y": 1934,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    },
+    {
+     "t": "تشون هيانج",
+     "a": "مؤلف مجهول",
+     "ot": "춘향전",
+     "y": null,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "لي دونج أون",
+     "src": "https://ireadhub.com/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A9/"
+    }
+   ]
+  },
+  {
+   "id": "in",
+   "name": "الهند",
+   "adj": "هندي",
+   "works": [
+    {
+     "t": "جيتانجالي",
+     "a": "رابندرانات طاغور",
+     "ot": "গীতাঞ্জলি",
+     "y": 1910,
+     "g": "poetry",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1913 (للكاتب)",
+     "tr": "بديع حقي",
+     "src": "https://tagore.orient.ox.ac.uk/Arabic.htm"
+    },
+    {
+     "t": "البيت والعالم",
+     "a": "رابندرانات طاغور",
+     "ot": "ঘরে বাইরে",
+     "y": 1916,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "طانيوس عبده",
+     "src": "https://tagore.orient.ox.ac.uk/Arabic.htm"
+    },
+    {
+     "t": "القربان",
+     "a": "بريم تشند",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "رانيا محمد فوزي",
+     "src": "https://www.alkhaleej.ae/2026-08-15/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8/%D8%A7%D9%84%D9%82%D8%B1%D8%A8%D8%A7%D9%86-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D9%82%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A"
+    },
+    {
+     "t": "قطار إلى باكستان",
+     "a": "كوشوانت سينغ",
+     "ot": "Train to Pakistan",
+     "y": 1956,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "أنس سمحان",
+     "src": "https://www.abjjad.com/book/2777022477/%D9%82%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D9%89-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86/2778071053"
+    },
+    {
+     "t": "نهر النار",
+     "a": "قرة العين حيدر",
+     "ot": "آگ کا دریا",
+     "y": 1959,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "مجيب الرحمن",
+     "src": "https://al-ain.com/article/hindi-novel-river-fire"
+    },
+    {
+     "t": "أطفال منتصف الليل",
+     "a": "سلمان رشدي",
+     "ot": "Midnight's Children",
+     "y": 1981,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "البوكر 1981",
+     "tr": "",
+     "src": "https://www.arageek.com/indian-novels-to-read"
+    },
+    {
+     "t": "إله الأشياء الصغيرة",
+     "a": "أرونداتي روي",
+     "ot": "The God of Small Things",
+     "y": 1997,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "البوكر 1997",
+     "tr": "",
+     "src": "https://www.noonpost.com/21219/"
+    },
+    {
+     "t": "ميراث الخسارة",
+     "a": "كيران ديساي",
+     "ot": "The Inheritance of Loss",
+     "y": 2006,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "البوكر 2006",
+     "tr": "أحمد هريدي",
+     "src": "https://www.noonpost.com/21219/"
+    },
+    {
+     "t": "النمر الأبيض",
+     "a": "أرافيند أديغا",
+     "ot": "The White Tiger",
+     "y": 2008,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "البوكر 2008",
+     "tr": "",
+     "src": "https://www.noonpost.com/21219/"
+    },
+    {
+     "t": "المليونير المتشرد",
+     "a": "فيكاس سواروب",
+     "ot": "Q & A",
+     "y": 2005,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.noonpost.com/21219/"
+    },
+    {
+     "t": "القصر الزجاجي",
+     "a": "أميتاف غوش",
+     "ot": "The Glass Palace",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/contributors/50392409/"
+    },
+    {
+     "t": "المنبوذ",
+     "a": "ملك راج آنند",
+     "ot": "Untouchable",
+     "y": 1935,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "مهران الغايب",
+     "src": "https://www.abjjad.com/book/2749038593/%D8%A7%D9%84%D9%85%D9%86%D8%A8%D9%88%D8%B0/2749923329"
+    },
+    {
+     "t": "وزارة السعادة القصوى",
+     "a": "أرونداتي روي",
+     "ot": "The Ministry of Utmost Happiness",
+     "y": 2017,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2764406786/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D8%B5%D9%88%D9%89"
+    }
+   ]
+  },
+  {
+   "id": "ir",
+   "name": "إيران",
+   "adj": "إيراني",
+   "works": [
+    {
+     "t": "الشاهنامة",
+     "a": "الفردوسي",
+     "ot": "شاهنامه",
+     "y": 1010,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "الفتح بن علي البنداري",
+     "src": "https://jcolang.uobaghdad.edu.iq/index.php/JCL/article/view/731"
+    },
+    {
+     "t": "رباعيات الخيام",
+     "a": "عمر الخيام",
+     "ot": "رباعیات",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "classic",
+      "famous"
+     ],
+     "aw": "",
+     "tr": "أحمد رامي",
+     "src": "https://www.youm7.com/story/2020/5/15/%D8%B9%D9%85%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D9%83%D9%8A%D9%81-%D8%B5%D9%86%D8%B9-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D8%A7%D9%85%D9%89-%D8%B4%D9%87%D8%B1%D8%AA%D9%87%D8%A7-%D9%81%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/4775038"
+    },
+    {
+     "t": "فصول من المثنوي",
+     "a": "جلال الدين الرومي",
+     "ot": "مثنوی معنوی",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2173501463/%D9%81%D8%B5%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AB%D9%86%D9%88%D9%8A/2173698073"
+    },
+    {
+     "t": "جنة الورد",
+     "a": "سعدي الشيرازي",
+     "ot": "گلستان",
+     "y": 1258,
+     "g": "other",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "أمين عبد المجيد بدوي",
+     "src": "https://www.goodreads.com/el/book/show/5985286"
+    },
+    {
+     "t": "البومة العمياء",
+     "a": "صادق هدايت",
+     "ot": "بوف کور",
+     "y": 1937,
+     "g": "novel",
+     "why": [
+      "classic",
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2060484608/%D8%A7%D9%84%D8%A8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D8%A7%D8%A1/2708865029"
+    },
+    {
+     "t": "سووشون: ماتم سياوش",
+     "a": "سيمين دانشور",
+     "ot": "سووشون",
+     "y": 1969,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2802515978/%D8%B3%D9%88%D9%88%D8%B4%D9%88%D9%86-%D9%85%D8%A7%D8%AA%D9%85-%D8%B3%D9%8A%D8%A7%D9%88%D8%B4/2803564554"
+    },
+    {
+     "t": "الأمير احتجاب",
+     "a": "هوشنك كلشيري",
+     "ot": "شازده احتجاب",
+     "y": 1969,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://bookbeat.com/it/book/alamyr-ahtjab-1401097"
+    },
+    {
+     "t": "الأعمال الشعرية الكاملة",
+     "a": "فروغ فرخزاد",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2781380612/%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%81%D8%B1%D9%88%D8%BA-%D9%81%D8%B1%D8%AE%D8%B2%D8%A7%D8%AF"
+    },
+    {
+     "t": "نساء بلا رجال",
+     "a": "شهرنوش بارسي بور",
+     "ot": "زنان بدون مردان",
+     "y": 1989,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/1034082746373/%D9%86%D8%B3%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%B1%D8%AC%D8%A7%D9%84/1033782099973"
+    },
+    {
+     "t": "قصة حب إيرانية تحت مقص الرقيب",
+     "a": "شهريار مندني بور",
+     "ot": "Censoring an Iranian Love Story",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2007007232/%D9%82%D8%B5%D8%A9-%D8%AD%D8%A8-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%85%D9%82%D8%B5-%D8%A7%D9%84%D8%B1%D9%82%D9%8A%D8%A8/2007007232"
+    },
+    {
+     "t": "امرأة من طهران",
+     "a": "فريبا وفي",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2735898624/%D8%A7%D9%85%D8%B1%D8%A7%D8%A9-%D9%85%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86/quotes"
+    },
+    {
+     "t": "ريح وأوراق",
+     "a": "عباس كيارستمي",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2730360834/%D8%B1%D9%8A%D8%AD-%D9%88%D8%A7%D9%88%D8%B1%D8%A7%D9%82"
+    }
+   ]
+  },
+  {
+   "id": "tr",
+   "name": "تركيا",
+   "adj": "تركي",
+   "works": [
+    {
+     "t": "الأوراق المتساقطة",
+     "a": "رشاد نوري غونتكين",
+     "ot": "Yaprak Dökümü",
+     "y": 1930,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.arageek.com/most-beautiful-turkish-novels"
+    },
+    {
+     "t": "مادونا صاحبة معطف الفرو",
+     "a": "صباح الدين علي",
+     "ot": "Kürk Mantolu Madonna",
+     "y": 1943,
+     "g": "novel",
+     "why": [
+      "classic",
+      "famous"
+     ],
+     "aw": "",
+     "tr": "جهاد الأماسي",
+     "src": "https://www.arageek.com/most-beautiful-turkish-novels"
+    },
+    {
+     "t": "محمد يا صقري",
+     "a": "يشار كمال",
+     "ot": "İnce Memed",
+     "y": 1955,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "عبد الحميد فهمي الجمال",
+     "src": "https://www.arageek.com/most-beautiful-turkish-novels"
+    },
+    {
+     "t": "مؤسسة ضبط الساعة",
+     "a": "أحمد حمدي طانبينار",
+     "ot": "Saatleri Ayarlama Enstitüsü",
+     "y": 1961,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2777776547/%D9%85%D9%88%D8%B3%D8%B3%D8%A9-%D8%B6%D8%A8%D8%B7-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9/2778825123"
+    },
+    {
+     "t": "الحياة جميلة يا رفيقي",
+     "a": "ناظم حكمت",
+     "ot": "Yaşamak Güzel Şey Be Kardeşim",
+     "y": 1967,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2797338636/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%AC%D9%85%D9%8A%D9%84%D8%A9-%D9%8A%D8%A7-%D8%B1%D9%81%D9%8A%D9%82%D9%8A/2798387212"
+    },
+    {
+     "t": "الأعمال الشعرية الكاملة #2 (1928-1939)",
+     "a": "ناظم حكمت",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2175732811/%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-2-1928-1939"
+    },
+    {
+     "t": "ثلاث سنوات ونصف مع ناظم حكمت",
+     "a": "أورهان كمال",
+     "ot": "Nâzım Hikmet'le Üç Buçuk Yıl",
+     "y": 1965,
+     "g": "memoir",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2744156162/%D8%AB%D9%84%D8%A7%D8%AB-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%88%D9%86%D8%B5%D9%81-%D9%85%D8%B9-%D9%86%D8%A7%D8%B8%D9%85-%D8%AD%D9%83%D9%85%D8%AA-%D9%81%D9%8A-%D8%B3%D8%AC%D9%86-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%88%D9%85%D8%B1"
+    },
+    {
+     "t": "بتوش الحلوة",
+     "a": "عزيز نيسين",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2805170181/%D8%A8%D8%AA%D9%88%D8%B4-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A9"
+    },
+    {
+     "t": "اسمي أحمر",
+     "a": "أورهان باموق",
+     "ot": "Benim Adım Kırmızı",
+     "y": 1998,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 2006 (للكاتب)",
+     "tr": "عبد القادر عبد اللي",
+     "src": "https://www.arageek.com/most-beautiful-turkish-novels"
+    },
+    {
+     "t": "الكتاب الأسود",
+     "a": "أورهان باموق",
+     "ot": "Kara Kitap",
+     "y": 1990,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "عبد القادر عبد اللي",
+     "src": "https://www.arageek.com/most-beautiful-turkish-novels"
+    },
+    {
+     "t": "ثلج",
+     "a": "أورهان باموق",
+     "ot": "Kar",
+     "y": 2002,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2046918656/%D8%AB%D9%84%D8%AC/2735538178"
+    },
+    {
+     "t": "قواعد العشق الأربعون",
+     "a": "إليف شافاق",
+     "ot": "Aşk",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2138898432/%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D8%B4%D9%82-%D8%A7%D9%84%D8%A7%D8%B1%D8%A8%D8%B9%D9%88%D9%86/2173732049"
+    }
+   ]
+  },
+  {
+   "id": "af",
+   "name": "أفغانستان",
+   "adj": "أفغاني",
+   "works": [
+    {
+     "t": "عداء الطائرة الورقية",
+     "a": "خالد حسيني",
+     "ot": "The Kite Runner",
+     "y": 2003,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2008514560/%D8%B9%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9/2742681603"
+    },
+    {
+     "t": "ألف شمس مشرقة",
+     "a": "خالد حسيني",
+     "ot": "A Thousand Splendid Suns",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2008481792/%D8%A7%D9%84%D9%81-%D8%B4%D9%85%D8%B3-%D9%85%D8%B4%D8%B1%D9%82%D8%A9"
+    },
+    {
+     "t": "ورددت الجبال الصدى",
+     "a": "خالد حسيني",
+     "ot": "And the Mountains Echoed",
+     "y": 2013,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2174321509/%D9%88%D8%B1%D8%AF%D8%AF%D8%AA-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D8%B5%D8%AF%D9%89/2742681602"
+    },
+    {
+     "t": "حجر الصبر",
+     "a": "عتيق رحيمي",
+     "ot": "Syngué sabour",
+     "y": 2008,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "غونكور 2008",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2173239903/%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%B5%D8%A8%D8%B1/2173436512"
+    },
+    {
+     "t": "أرضٌ ورماد",
+     "a": "عتيق رحيمي",
+     "ot": "خاکستر و خاک",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/3111531"
+    },
+    {
+     "t": "أنطولوجيا الشعر الأفغاني الحديث",
+     "a": "مجموعة من الشعراء",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "مريم العطار",
+     "src": "https://www.ajnet.me/culture/2022/5/12/%D8%A3%D9%86%D8%B7%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB"
+    },
+    {
+     "t": "لمعان النجوم",
+     "a": "نادية هاشمي",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2821029915/%D9%84%D9%85%D8%B9%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85"
+    },
+    {
+     "t": "ملعون دوستوفسكي",
+     "a": "عتيق رحيمي",
+     "ot": "Maudit soit Dostoïevski",
+     "y": 2011,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/16172981"
+    },
+    {
+     "t": "اللؤلؤة التي كسرت محارتها",
+     "a": "نادية هاشمي",
+     "ot": "The Pearl That Broke Its Shell",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "إيمان حرز الله",
+     "src": "https://www.abjjad.com/book/3152314384/%D8%A7%D9%84%D9%84%D9%88%D9%84%D9%88%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D9%83%D8%B3%D8%B1%D8%AA-%D9%85%D8%AD%D8%A7%D8%B1%D8%AA%D9%87%D8%A7"
+    }
+   ]
+  },
+  {
+   "id": "pk",
+   "name": "باكستان",
+   "adj": "باكستاني",
+   "works": [
+    {
+     "t": "ديوان الأسرار والرموز",
+     "a": "محمد إقبال",
+     "ot": "اسرار و رموز",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/82053596/"
+    },
+    {
+     "t": "جناح جبريل",
+     "a": "محمد إقبال",
+     "ot": "بال جبریل",
+     "y": 1935,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://search.emarefa.net/en/detail/BIM-1225958-%D8%AA%D8%B1%D8%AC%D9%85%D8%A9-%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D8%AC%D9%86%D8%A7%D8%AD-%D8%AC%D8%A8%D8%B1%D9%8A%D9%84-%D9%84%D9%85%D8%AD%D9%85%D8%AF-%D8%A5%D9%82%D8%A8%D8%A7%D9%84-%D9%86%D9%82%D8%AF-%D9%84%D8%A8%D8%B9%D8%B6-%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA%D9%87"
+    },
+    {
+     "t": "ضرب الكليم: إعلان الحرب على العصر الحاضر",
+     "a": "محمد إقبال",
+     "ot": "ضرب کلیم",
+     "y": 1936,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/79291538/"
+    },
+    {
+     "t": "أرض الله",
+     "a": "شوكت صديقي",
+     "ot": "خدا کی بستی",
+     "y": 1957,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "محمد محمدي توفيق",
+     "src": "https://www.alkhaleej.ae/2026-08-07/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8/%D8%A3%D8%B1%D8%B6-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D9%88%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D9%84%D8%A7-%D8%AA%D9%86%D8%B3%D9%89-%D9%81%D9%8A-%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9"
+    },
+    {
+     "t": "الأصولي المتردد",
+     "a": "محسن حامد",
+     "ot": "The Reluctant Fundamentalist",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "القائمة القصيرة للبوكر 2007",
+     "tr": "",
+     "src": "https://www.goodreads.com/author/show/4511078._"
+    },
+    {
+     "t": "نار الدار",
+     "a": "كاملة شمسي",
+     "ot": "Home Fire",
+     "y": 2017,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "جائزة المرأة للرواية 2018",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/41209465"
+    },
+    {
+     "t": "الظلال المحترقة",
+     "a": "كاملة شمسي",
+     "ot": "Burnt Shadows",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2041479168/%D8%A7%D9%84%D8%B8%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%82%D8%A9/2742648845"
+    },
+    {
+     "t": "الصديقتان",
+     "a": "كاملة شمسي",
+     "ot": "Best of Friends",
+     "y": 2022,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2804252676/%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%D8%AA%D8%A7%D9%86/2805301252"
+    }
+   ]
+  },
+  {
+   "id": "id",
+   "name": "إندونيسيا",
+   "adj": "إندونيسي",
+   "works": [
+    {
+     "t": "الجمال جرح",
+     "a": "إيكا كورنياوان",
+     "ot": "Cantik Itu Luka",
+     "y": 2002,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "أحمد شافعي",
+     "src": "https://www.omandaily.om/article/1009394"
+    },
+    {
+     "t": "الرجل النمرة",
+     "a": "إيكا كورنياوان",
+     "ot": "Lelaki Harimau",
+     "y": 2004,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "أحمد شافعي",
+     "src": "https://www.abjjad.com/book/2776793097/%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D9%86%D9%85%D8%B1%D8%A9/2777841673"
+    },
+    {
+     "t": "محاربو قوس قزح",
+     "a": "أندريا هيراتا",
+     "ot": "Laskar Pelangi",
+     "y": 2005,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2789801995/%D9%85%D8%AD%D8%A7%D8%B1%D8%A8%D9%88-%D9%82%D9%88%D8%B3-%D9%82%D8%B2%D8%AD/2790850571"
+    }
+   ]
+  }
+ ]
+}

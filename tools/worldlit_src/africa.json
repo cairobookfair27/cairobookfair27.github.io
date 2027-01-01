@@ -1,0 +1,563 @@
+{
+ "region": "africa",
+ "countries": [
+  {
+   "id": "ng",
+   "name": "نيجيريا",
+   "adj": "نيجيري",
+   "works": [
+    {
+     "t": "الأشياء تتداعى",
+     "a": "تشينوا أتشيبي",
+     "ot": "Things Fall Apart",
+     "y": 1958,
+     "g": "novel",
+     "why": ["famous", "classic"],
+     "aw": "",
+     "tr": "أنجيل بطرس سمعان",
+     "src": "https://al-ain.com/article/union-literature-novels"
+    },
+    {
+     "t": "سهم الله",
+     "a": "تشينوا أتشيبي",
+     "ot": "Arrow of God",
+     "y": 1964,
+     "g": "novel",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "سمير عبد ربه",
+     "src": "https://www.safahat.org/contributors/60518520/"
+    },
+    {
+     "t": "كثبان النمل في السافانا",
+     "a": "تشينوا أتشيبي",
+     "ot": "Anthills of the Savannah",
+     "y": 1987,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "القائمة القصيرة لجائزة بوكر 1987",
+     "tr": "فرح الترهوني",
+     "src": "https://www.safahat.org/books/70304152/3/"
+    },
+    {
+     "t": "آكية … سنوات الطفولة",
+     "a": "وول سوينكا",
+     "ot": "Aké: The Years of Childhood",
+     "y": 1981,
+     "g": "memoir",
+     "why": ["award", "classic"],
+     "aw": "نوبل 1986 (للكاتب)",
+     "tr": "سمير عبد ربه",
+     "src": "https://www.safahat.org/books/85837484/"
+    },
+    {
+     "t": "الأسد والجوهرة",
+     "a": "وول سوينكا",
+     "ot": "The Lion and the Jewel",
+     "y": 1959,
+     "g": "drama",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/24854305"
+    },
+    {
+     "t": "موسم الفوضى",
+     "a": "وول سوينكا",
+     "ot": "Season of Anomy",
+     "y": 1973,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "عبد الكريم ناصيف",
+     "src": "https://www.safahat.org/books/70304152/1/"
+    },
+    {
+     "t": "نصف شمس صفراء",
+     "a": "تشيماماندا نغوزي أديتشي",
+     "ot": "Half of a Yellow Sun",
+     "y": 2006,
+     "g": "novel",
+     "why": ["famous", "award"],
+     "aw": "جائزة أورانج للرواية (جائزة المرأة للرواية) 2007",
+     "tr": "فاطمة ناعوت",
+     "src": "https://www.goodreads.com/book/show/10226323"
+    },
+    {
+     "t": "أمريكانا",
+     "a": "تشيماماندا نغوزي أديتشي",
+     "ot": "Americanah",
+     "y": 2013,
+     "g": "novel",
+     "why": ["famous", "award"],
+     "aw": "جائزة دائرة نقاد الكتاب الوطنية الأمريكية 2013",
+     "tr": "بثينة الإبراهيم",
+     "src": "https://www.abjjad.com/book/2790719498/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D8%A7"
+    },
+    {
+     "t": "زهرة الكركديه الأرجوانية",
+     "a": "تشيماماندا نغوزي أديتشي",
+     "ot": "Purple Hibiscus",
+     "y": 2003,
+     "g": "novel",
+     "why": ["famous"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/18483902"
+    },
+    {
+     "t": "طريق الجوع",
+     "a": "بن أوكري",
+     "ot": "The Famished Road",
+     "y": 1991,
+     "g": "novel",
+     "why": ["award", "famous"],
+     "aw": "بوكر 1991",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/15720680"
+    },
+    {
+     "t": "الصيادون",
+     "a": "تشيغوزي أوبيوما",
+     "ot": "The Fishermen",
+     "y": 2015,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "القائمة القصيرة لجائزة مان بوكر 2015",
+     "tr": "إيهاب عبد الحميد",
+     "src": "https://www.abjjad.com/book/2741895169/%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF%D9%88%D9%86/2742714369"
+    },
+    {
+     "t": "أختي قاتلة متسلسلة",
+     "a": "أويينكان بريثويت",
+     "ot": "My Sister, the Serial Killer",
+     "y": 2018,
+     "g": "novel",
+     "why": ["famous"],
+     "aw": "",
+     "tr": "محمد عثمان خليفة",
+     "src": "https://www.abjjad.com/book/2771746823/%D8%A7%D8%AE%D8%AA%D9%8A-%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D9%85%D8%AA%D8%B3%D9%84%D8%B3%D9%84%D8%A9"
+    },
+    {
+     "t": "ابقي معي",
+     "a": "أيوبامي أديبايو",
+     "ot": "Stay with Me",
+     "y": 2017,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "القائمة القصيرة لجائزة المرأة للرواية (بيليز) 2017",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/41843631"
+    }
+   ]
+  },
+  {
+   "id": "za",
+   "name": "جنوب أفريقيا",
+   "adj": "جنوب أفريقي",
+   "works": [
+    {
+     "t": "العار",
+     "a": "ج. م. كوتزي",
+     "ot": "Disgrace",
+     "y": 1999,
+     "g": "novel",
+     "why": ["famous", "award"],
+     "aw": "بوكر 1999؛ نوبل 2003 (للكاتب)",
+     "tr": "عبد المقصود عبد الكريم",
+     "src": "https://www.safahat.org/books/72959615/"
+    },
+    {
+     "t": "عصر «مايكل ك» وحياته",
+     "a": "ج. م. كوتزي",
+     "ot": "Life & Times of Michael K",
+     "y": 1983,
+     "g": "novel",
+     "why": ["award", "classic"],
+     "aw": "بوكر 1983",
+     "tr": "",
+     "src": "https://www.safahat.org/books/62690857/0/"
+    },
+    {
+     "t": "في انتظار البرابرة",
+     "a": "ج. م. كوتزي",
+     "ot": "Waiting for the Barbarians",
+     "y": 1980,
+     "g": "novel",
+     "why": ["famous", "classic"],
+     "aw": "",
+     "tr": "",
+     "src": "https://jarirbooksusa.com/72991.html"
+    },
+    {
+     "t": "شعب يوليو",
+     "a": "نادين غورديمر",
+     "ot": "July's People",
+     "y": 1981,
+     "g": "novel",
+     "why": ["famous", "award"],
+     "aw": "نوبل 1991 (للكاتب)",
+     "tr": "أحمد هريدي",
+     "src": "https://www.safahat.org/books/70304152/6/"
+    },
+    {
+     "t": "ضيف شرف",
+     "a": "نادين غورديمر",
+     "ot": "A Guest of Honour",
+     "y": 1970,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "عدنان حسن",
+     "src": "https://www.safahat.org/books/70304152/6/"
+    },
+    {
+     "t": "العالم البرجوازي الزائل",
+     "a": "نادين غورديمر",
+     "ot": "The Late Bourgeois World",
+     "y": 1966,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "سمير عبد ربه",
+     "src": "https://www.safahat.org/books/49508636/"
+    },
+    {
+     "t": "رحلتي الطويلة من أجل الحرية",
+     "a": "نيلسون مانديلا",
+     "ot": "Long Walk to Freedom",
+     "y": 1994,
+     "g": "memoir",
+     "why": ["famous"],
+     "aw": "",
+     "tr": "عاشور الشامس",
+     "src": "https://research.kwaretech.com/Record/in00000375735?lng=en"
+    },
+    {
+     "t": "جريمة الولادة",
+     "a": "تريفور نوا",
+     "ot": "Born a Crime",
+     "y": 2016,
+     "g": "memoir",
+     "why": ["famous"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/55813653"
+    },
+    {
+     "t": "الباب الأزرق",
+     "a": "أندريه برينك",
+     "ot": "The Blue Door",
+     "y": 2007,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/ar/book/show/24771820"
+    }
+   ]
+  },
+  {
+   "id": "cm",
+   "name": "الكاميرون",
+   "adj": "كاميروني",
+   "works": [
+    {
+     "t": "الشّيخ والوسام",
+     "a": "فرديناند أويونو",
+     "ot": "Le Vieux Nègre et la Médaille",
+     "y": 1956,
+     "g": "novel",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "ممدوح عدوان",
+     "src": "https://www.abjjad.com/book/2750185475/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%88%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D9%85"
+    },
+    {
+     "t": "والااندي، فن تقاسم الزوج",
+     "a": "دجايلي أمادو أمل",
+     "ot": "Walaande, l'art de partager un mari",
+     "y": 2010,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.ajnet.me/culture/2013/12/27/والااندي-تراجيديا-المرأة-الأفريقية"
+    },
+    {
+     "t": "الصابرات",
+     "a": "دجايلي أمادو أمل",
+     "ot": "Les Impatientes",
+     "y": 2020,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "غونكور طلاب الثانويات 2020",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2779512836/%D8%A7%D9%84%D8%B5%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA/2780561412"
+    },
+    {
+     "t": "موسم الظل",
+     "a": "ليونورا ميانو",
+     "ot": "La Saison de l'ombre",
+     "y": 2013,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "جائزة فيمينا 2013",
+     "tr": "",
+     "src": "https://www.noonpost.com/28662/"
+    }
+   ]
+  },
+  {
+   "id": "ke",
+   "name": "كينيا",
+   "adj": "كيني",
+   "works": [
+    {
+     "t": "لا تبكِ أيها الطفل",
+     "a": "نغوغي وا ثيونغو",
+     "ot": "Weep Not, Child",
+     "y": 1964,
+     "g": "novel",
+     "why": ["classic", "famous"],
+     "aw": "",
+     "tr": "أمينة الحسن",
+     "src": "https://www.abjjad.com/book/2789900296/لا-تبك-ايها-الطفل/2790948872"
+    },
+    {
+     "t": "حبة قمح",
+     "a": "نغوغي وا ثيونغو",
+     "ot": "A Grain of Wheat",
+     "y": 1967,
+     "g": "novel",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "عبد الكريم محفوظ",
+     "src": "https://www.marefa.org/A_Grain_of_Wheat"
+    },
+    {
+     "t": "بتلات الدم",
+     "a": "نغوغي وا ثيونغو",
+     "ot": "Petals of Blood",
+     "y": 1977,
+     "g": "novel",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.alkhaleej.ae/2025-03-12/%D8%A8%D8%AA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%85-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%AA%D8%AD%D9%8A%D9%8A-%D9%85%D8%A7-%D8%B3%D9%82%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-5820521/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%AB%D9%82%D8%A7%D9%81%D9%8A%D8%A9/%D8%AB%D9%82%D8%A7%D9%81%D8%A9"
+    },
+    {
+     "t": "يوم سعيد",
+     "a": "كين واليبورا",
+     "ot": "Siku Njema",
+     "y": 1996,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "خالد بكري",
+     "src": "https://www.dostor.org/5075441"
+    }
+   ]
+  },
+  {
+   "id": "tz",
+   "name": "تنزانيا",
+   "adj": "تنزاني",
+   "works": [
+    {
+     "t": "ذاكرة الرحيل",
+     "a": "عبد الرزاق قرنح",
+     "ot": "Memory of Departure",
+     "y": 1987,
+     "g": "novel",
+     "why": ["award", "famous"],
+     "aw": "نوبل 2021 (للكاتب)",
+     "tr": "",
+     "src": "https://www.omandaily.om/article/1124678"
+    },
+    {
+     "t": "ما بعد الموت",
+     "a": "عبد الرزاق قرنح",
+     "ot": "Afterlives",
+     "y": 2020,
+     "g": "novel",
+     "why": ["famous"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/62053929"
+    },
+    {
+     "t": "الموت في الشمس",
+     "a": "بيتر بالانجيو",
+     "ot": "Dying in the Sun",
+     "y": 1968,
+     "g": "novel",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "سمير عبد ربه",
+     "src": "https://www.safahat.org/contributors/60518520/"
+    }
+   ]
+  },
+  {
+   "id": "cg",
+   "name": "الكونغو",
+   "adj": "كونغولي",
+   "works": [
+    {
+     "t": "زجاج مكسور",
+     "a": "آلان مابانكو",
+     "ot": "Verre cassé",
+     "y": 2005,
+     "g": "novel",
+     "why": ["famous"],
+     "aw": "",
+     "tr": "",
+     "src": "https://goodreads.com/book/show/22014869"
+    },
+    {
+     "t": "مذكرات شيهم",
+     "a": "آلان مابانكو",
+     "ot": "Mémoires de porc-épic",
+     "y": 2006,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "جائزة رونودو 2006",
+     "tr": "",
+     "src": "https://www.goodreads.com/list/show/108532._2"
+    },
+    {
+     "t": "البازار الأسود",
+     "a": "آلان مابانكو",
+     "ot": "Black Bazar",
+     "y": 2009,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/3321036800/%D8%A7%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%A8%D8%A7%D9%86%D9%83%D9%88/books"
+    }
+   ]
+  },
+  {
+   "id": "sn",
+   "name": "السنغال",
+   "adj": "سنغالي",
+   "works": [
+    {
+     "t": "الزنوجة، ثلج في اللغة الجديدة: الأعمال الشعرية الكاملة",
+     "a": "ليوبولد سيدار سنغور",
+     "ot": "Œuvre poétique",
+     "y": null,
+     "g": "poetry",
+     "why": ["classic"],
+     "aw": "",
+     "tr": "جمال الجلاصي",
+     "src": "https://www.ajnet.me/culture/2014/10/13/%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%b3%d9%86%d8%ba%d9%88%d8%b1-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d8%b3%d9%8a%d8%a7%d8%ad%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%af%d8%a8"
+    },
+    {
+     "t": "رسالة طويلة جدًا",
+     "a": "مريما با",
+     "ot": "Une si longue lettre",
+     "y": 1979,
+     "g": "novel",
+     "why": ["classic", "award"],
+     "aw": "جائزة نوما 1980",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/62324448"
+    },
+    {
+     "t": "مورامبي: كتاب العظام",
+     "a": "بوبكر بوريس ديوب",
+     "ot": "Murambi, le livre des ossements",
+     "y": 2000,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "عبير عدلي",
+     "src": "https://www.abjjad.com/book/2767388673/%D9%85%D9%88%D8%B1%D8%A7%D9%85%D8%A8%D9%8A/2768437249"
+    }
+   ]
+  },
+  {
+   "id": "mz",
+   "name": "موزمبيق",
+   "adj": "موزمبيقي",
+   "works": [
+    {
+     "t": "أرض تسير نائمة",
+     "a": "ميا كوتو",
+     "ot": "Terra Sonâmbula",
+     "y": 1992,
+     "g": "novel",
+     "why": ["classic", "award"],
+     "aw": "جائزة كامويش 2013 (للكاتب)",
+     "tr": "مارك جمال",
+     "src": "https://abjjad.com/book/2766569472/%D8%A7%D8%B1%D8%B6-%D8%AA%D8%B3%D9%8A%D8%B1-%D9%86%D8%A7%D8%A6%D9%85%D8%A9/2767618048"
+    },
+    {
+     "t": "اعترافات شرسة",
+     "a": "ميا كوتو",
+     "ot": "A Confissão da Leoa",
+     "y": 2012,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "مارك جمال",
+     "src": "https://www.goodreads.com/book/show/49378552"
+    },
+    {
+     "t": "مدوزن الصمت",
+     "a": "ميا كوتو",
+     "ot": "Jesusalém",
+     "y": 2009,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/36471307"
+    }
+   ]
+  },
+  {
+   "id": "ao",
+   "name": "أنغولا",
+   "adj": "أنغولي",
+   "works": [
+    {
+     "t": "بائع الماضي",
+     "a": "جوزيه إدواردو أغوالوسا",
+     "ot": "O Vendedor de Passados",
+     "y": 2004,
+     "g": "novel",
+     "why": ["award"],
+     "aw": "جائزة الإندبندنت للرواية الأجنبية 2007",
+     "tr": "",
+     "src": "https://www.goodreads.com/book/show/32572786"
+    },
+    {
+     "t": "نظرية عامة للنسيان",
+     "a": "جوزيه إدواردو أغوالوسا",
+     "ot": "Teoria Geral do Esquecimento",
+     "y": 2012,
+     "g": "novel",
+     "why": ["award", "famous"],
+     "aw": "جائزة دبلن الأدبية الدولية 2017",
+     "tr": "سعيد بنعبد الواحد",
+     "src": "https://www.abjjad.com/book/2771714057/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86/2772762633"
+    },
+    {
+     "t": "الأحياء والآخرون",
+     "a": "جوزيه إدواردو أغوالوسا",
+     "ot": "Os Vivos e os Outros",
+     "y": 2020,
+     "g": "novel",
+     "why": ["selected"],
+     "aw": "",
+     "tr": "سعيد بنعبد الواحد",
+     "src": "https://www.abjjad.com/book/2791735302/%D8%A7%D9%84%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%A7%D8%AE%D8%B1%D9%88%D9%86/2792783878"
+    }
+   ]
+  }
+ ]
+}

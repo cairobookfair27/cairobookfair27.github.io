@@ -105,6 +105,7 @@ function route(){
   if(h==='family'&&typeof renderFamily==='function'){show('family');renderFamily();return}
   if(h==='awards'&&typeof renderAwards==='function'){show('awards');renderAwards();return}
   if(h==='new'&&typeof renderNew==='function'){show('new');renderNew();return}
+  if(h==='world'&&typeof renderWorld==='function'){show('world');renderWorld();return}
   if(h==='week'&&typeof renderWeek==='function'){show('week');renderWeek();return}
   if(h==='events'){show('events');renderEvents();return}
   if(['home','halls','tour','prices','list','info','mybooks'].includes(h)){show(h); if(h==='mybooks')renderWish(); if(h==='tour')renderTour(); if(h==='prices')renderPrices(); if(h==='list')renderList(''); return}
@@ -666,7 +667,7 @@ function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textCon
 // كتاب من غير سعر أو نافد في متجر الدار (CATALOG): قائمتي بتعرض مكان الدار و«السعر غير متاح»
 window.catInfo=k=>{const g=!GROUPS.has(k)&&CGROUPS.get(k);if(!g)return null;const b=g[0],s=storeOf(b.s);
   return{it:{t:b.t,a:b.a||''},pubs:fairPubs(g),label:`📚 على موقع ${esc(s.name)}`,price:g.some(x=>x.st===false)?'غير متوفر حاليًا على موقع الدار، اتأكد من الجناح':'السعر غير متاح، اتأكد من الجناح'}};
-window.extInfo=k=>(window.nrInfo&&window.nrInfo(k))||(window.pbInfo&&window.pbInfo(k))||window.catInfo(k)||(window.awInfo&&window.awInfo(k))||null;
+window.extInfo=k=>(window.nrInfo&&window.nrInfo(k))||(window.pbInfo&&window.pbInfo(k))||window.catInfo(k)||(window.awInfo&&window.awInfo(k))||(window.wlInfo&&window.wlInfo(k))||null;
 function renderWish(){
   const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
   const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 قائمتي (${wish.length})</b> · افتح القايمة</a></div>`:'';

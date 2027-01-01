@@ -105,6 +105,17 @@ check(not _badcur, f"العملة: أسعار المتاجر دي 8 أضعاف �
 _ay = [b for b in _BK if b.get("s") == "deerbooks" and b["t"].strip() == "أنا يوسف"]
 check(all(b.get("a") == "آية سمير" and _eg(b) < 1000 for b in _ay), "«أنا يوسف» عند ديير: لآية سمير وسعرها بالجنيه")
 
+# 🌍 أدب من حول العالم: كل عمل ليه عنوان عربي وكاتب ومصدر، ومفيش مكرر جوه البلد
+_wlp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "world-lit.json")
+if os.path.exists(_wlp):
+    _wl = json.load(open(_wlp, encoding="utf-8"))
+    _ws = [(c["id"], w) for r in _wl["regions"] for c in r["countries"] for w in c["works"]]
+    check(len(_ws) >= 100, f"أدب من حول العالم: الأعمال قليلة ({len(_ws)})")
+    check(all(w.get("t") and w.get("a") and str(w.get("src", "")).startswith("http") and (re.search("[\u0600-\u06FF]", w["t"]) or w["t"].isdigit()) for _, w in _ws), "أدب من حول العالم: عمل ناقصه عنوان عربي أو كاتب أو مصدر")
+    check(all(("award" in w.get("why", [])) == bool(w.get("aw")) for _, w in _ws), "أدب من حول العالم: «جوايز» من غير اسم الجايزة")
+    _cid = [c["id"] for r in _wl["regions"] for c in r["countries"]]
+    check(len(_cid) == len(set(_cid)), "أدب من حول العالم: بلد مكرر في منطقتين")
+
 # إصدارات 2027: اسم الدار لازم يكون مطابق للجداول الرسمية، وكل كتاب ليه عنوان
 try:
     NR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "new-releases.json"), encoding="utf-8")).get("pubs", {})

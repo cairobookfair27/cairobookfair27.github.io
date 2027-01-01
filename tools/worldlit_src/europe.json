@@ -1,0 +1,2202 @@
+{
+ "region": "europe",
+ "countries": [
+  {
+   "id": "gb",
+   "name": "المملكة المتحدة",
+   "adj": "بريطاني",
+   "works": [
+    {
+     "t": "1984",
+     "a": "جورج أورويل",
+     "ot": "Nineteen Eighty-Four",
+     "y": 1949,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "أنور الشامي",
+     "src": "https://www.abjjad.com/book/2725216256/1984/2725707776"
+    },
+    {
+     "t": "كبرياء وتحامل",
+     "a": "جين أوستن",
+     "ot": "Pride and Prejudice",
+     "y": 1813,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2799894535/%D9%83%D8%A8%D8%B1%D9%8A%D8%A7%D8%A1-%D9%88%D8%AA%D8%AD%D8%A7%D9%85%D9%84"
+    },
+    {
+     "t": "مرتفعات ويذرنج",
+     "a": "إميلي برونتي",
+     "ot": "Wuthering Heights",
+     "y": 1847,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2767618056/%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D9%88%D9%8A%D8%B0%D8%B1%D9%86%D8%AC/2768666632"
+    },
+    {
+     "t": "جين إير",
+     "a": "شارلوت برونتي",
+     "ot": "Jane Eyre",
+     "y": 1847,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034092904463/جين-اير/1033792258063"
+    },
+    {
+     "t": "قصة مدينتين",
+     "a": "تشارلز ديكنز",
+     "ot": "A Tale of Two Cities",
+     "y": 1859,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15446788/قصة-مدينتين/2208825732"
+    },
+    {
+     "t": "هاملت",
+     "a": "ويليام شكسبير",
+     "ot": "Hamlet",
+     "y": 1603,
+     "g": "drama",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2688679936/%D9%87%D8%A7%D9%85%D9%84%D8%AA/2688974848"
+    },
+    {
+     "t": "فرانكنشتاين",
+     "a": "ماري شيلي",
+     "ot": "Frankenstein",
+     "y": 1818,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2173763649/%D9%81%D8%B1%D8%A7%D9%86%D9%83%D9%86%D8%B4%D8%AA%D8%A7%D9%8A%D9%86/2475163748"
+    },
+    {
+     "t": "حياة ومغامرات روبنسون كروزو",
+     "a": "دانيال ديفو",
+     "ot": "Robinson Crusoe",
+     "y": 1719,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2771189768/%D8%AD%D9%8A%D8%A7%D8%A9-%D9%88%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%B1%D9%88%D8%A8%D9%86%D8%B3%D9%88%D9%86-%D9%83%D8%B1%D9%88%D8%B2%D9%88/2772238344"
+    },
+    {
+     "t": "السيدة دالواي",
+     "a": "فرجينيا وولف",
+     "ot": "Mrs Dalloway",
+     "y": 1925,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2780954625/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AF%D8%A7%D9%84%D9%88%D8%A7%D9%8A/2782003201"
+    },
+    {
+     "t": "عالم جديد شجاع",
+     "a": "ألدوس هكسلي",
+     "ot": "Brave New World",
+     "y": 1932,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2684289024/%D8%B9%D8%A7%D9%84%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B4%D8%AC%D8%A7%D8%B9/2684583936"
+    },
+    {
+     "t": "جريمة في قطار الشرق السريع",
+     "a": "أجاثا كريستي",
+     "ot": "Murder on the Orient Express",
+     "y": 1934,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034094215177/%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9/1033793568777"
+    },
+    {
+     "t": "أمير الذباب",
+     "a": "ويليام غولدنغ",
+     "ot": "Lord of the Flies",
+     "y": 1954,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 1983 (للكاتب)",
+     "tr": "",
+     "src": "https://areq.net/m/أمير_الذباب.html"
+    },
+    {
+     "t": "بقايا اليوم",
+     "a": "كازو إيشيغورو",
+     "ot": "The Remains of the Day",
+     "y": 1989,
+     "g": "novel",
+     "why": [
+      "award",
+      "famous"
+     ],
+     "aw": "البوكر 1989؛ نوبل 2017 (للكاتب)",
+     "tr": "",
+     "src": "https://www.safahat.org/books/59583793/"
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "name": "فرنسا",
+   "adj": "فرنسي",
+   "works": [
+    {
+     "t": "البؤساء",
+     "a": "فيكتور هوغو",
+     "ot": "Les Misérables",
+     "y": 1862,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2613051465/%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D8%A7%D8%A1/2715910148"
+    },
+    {
+     "t": "مدام بوفاري",
+     "a": "غوستاف فلوبير",
+     "ot": "Madame Bovary",
+     "y": 1857,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15455506/مدام-بوفاري/2180517373"
+    },
+    {
+     "t": "الأحمر والأسود",
+     "a": "ستندال",
+     "ot": "Le Rouge et le Noir",
+     "y": 1830,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.marefa.org/The_Red_and_the_Black"
+    },
+    {
+     "t": "كونت دي مونت كريستو",
+     "a": "ألكسندر دوما",
+     "ot": "Le Comte de Monte-Cristo",
+     "y": 1844,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2046623744/%D9%83%D9%88%D9%86%D8%AA-%D8%AF%D9%8A-%D9%85%D9%88%D9%86%D8%AA-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%88"
+    },
+    {
+     "t": "الأب جوريو",
+     "a": "أونوريه دو بلزاك",
+     "ot": "Le Père Goriot",
+     "y": 1835,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2166456320/%D8%A7%D9%84%D8%A7%D8%A8-%D8%AC%D9%88%D8%B1%D9%8A%D9%88/2166620160"
+    },
+    {
+     "t": "جرمينال",
+     "a": "إميل زولا",
+     "ot": "Germinal",
+     "y": 1885,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2771419138/%D8%AC%D8%B1%D9%85%D9%8A%D9%86%D8%A7%D9%84-%D8%B5%D8%B1%D8%AE%D8%A9-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8/2772467714"
+    },
+    {
+     "t": "أزهار الشر",
+     "a": "شارل بودلير",
+     "ot": "Les Fleurs du mal",
+     "y": 1857,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2175702412/%D8%A7%D8%B2%D9%87%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1/2175899057"
+    },
+    {
+     "t": "البحث عن الزمن المفقود",
+     "a": "مارسيل بروست",
+     "ot": "À la recherche du temps perdu",
+     "y": 1913,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://areq.net/m/البحث_عن_الزمن_المفقود_(رواية).html"
+    },
+    {
+     "t": "الأمير الصغير",
+     "a": "أنطوان دو سانت إكزوبيري",
+     "ot": "Le Petit Prince",
+     "y": 1943,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034089299971/%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1/1033788653571"
+    },
+    {
+     "t": "الغريب",
+     "a": "ألبير كامو",
+     "ot": "L'Étranger",
+     "y": 1942,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 1957 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034084909071/%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8/1033784262671"
+    },
+    {
+     "t": "الغثيان",
+     "a": "جان بول سارتر",
+     "ot": "La Nausée",
+     "y": 1938,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1964 (للكاتب، ورفضها)",
+     "tr": "",
+     "src": "https://arabicpost.net/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/2020/07/18/%d9%82%d9%84%d9%82-%d9%88%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%88%d8%aa%d8%ad%d8%b7%d9%8a%d9%85-%d9%84%d9%84%d9%85%d8%a7%d8%b6%d9%8a-%d9%87%d9%84-%d9%82%d8%b1%d8%a3%d8%aa-%d8%a7%d9%84/"
+    },
+    {
+     "t": "عشب الليالي",
+     "a": "باتريك موديانو",
+     "ot": "L'Herbe des nuits",
+     "y": 2012,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2014 (للكاتب)",
+     "tr": "توفيق سخان",
+     "src": "https://www.aljazeera.net/culture/2014/11/18/%d8%b9%d8%b4%d8%a8-%d8%a7%d9%84%d9%84%d9%8a%d8%a7%d9%84%d9%8a-%d9%85%d9%88%d8%af%d9%8a%d8%a7%d9%86%d9%88-%d9%8a%d9%86%d8%a8%d8%b4-%d8%b1%d9%83%d8%a7%d9%85"
+    },
+    {
+     "t": "المكان",
+     "a": "آني إرنو",
+     "ot": "La Place",
+     "y": 1983,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2022 (للكاتب)",
+     "tr": "",
+     "src": "https://www.enabbaladi.net/611529/?amp=1"
+    }
+   ]
+  },
+  {
+   "id": "ru",
+   "name": "روسيا",
+   "adj": "روسي",
+   "works": [
+    {
+     "t": "الجريمة والعقاب",
+     "a": "فيودور دوستويفسكي",
+     "ot": "Преступление и наказание",
+     "y": 1866,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2470379610/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A7%D9%88%D9%84/2470608986"
+    },
+    {
+     "t": "الإخوة كارامازوف",
+     "a": "فيودور دوستويفسكي",
+     "ot": "Братья Карамазовы",
+     "y": 1880,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "سامي الدروبي",
+     "src": "https://www.goodreads.com/author_blog_posts/26124460"
+    },
+    {
+     "t": "الحرب والسلم",
+     "a": "ليو تولستوي",
+     "ot": "Война и мир",
+     "y": 1869,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2662039554/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D9%85-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A7%D9%88%D9%84/2703228928"
+    },
+    {
+     "t": "آنا كارنينا",
+     "a": "ليو تولستوي",
+     "ot": "Анна Каренина",
+     "y": 1877,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15446777/انا-كارنينا/2174452155"
+    },
+    {
+     "t": "ابنة الضابط",
+     "a": "ألكسندر بوشكين",
+     "ot": "Капитанская дочка",
+     "y": 1836,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2140438528/%D8%A7%D8%A8%D9%86%D8%A9-%D8%A7%D9%84%D8%B6%D8%A7%D8%A8%D8%B7/2140602368"
+    },
+    {
+     "t": "بطل من هذا الزمان",
+     "a": "ميخائيل ليرمنتوف",
+     "ot": "Герой нашего времени",
+     "y": 1840,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2064351232/%D8%A8%D8%B7%D9%84-%D9%85%D9%86-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86/2064384000"
+    },
+    {
+     "t": "المعطف",
+     "a": "نيكولاي غوغول",
+     "ot": "Шинель",
+     "y": 1842,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2171568181/%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%81"
+    },
+    {
+     "t": "النفوس الميتة",
+     "a": "نيكولاي غوغول",
+     "ot": "Мёртвые души",
+     "y": 1842,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.aljazeera.net/blogs/2019/8/27/النفوس-الميتة-الرواية-التي-دمرت"
+    },
+    {
+     "t": "الآباء والبنون",
+     "a": "إيفان تورغينيف",
+     "ot": "Отцы и дети",
+     "y": 1862,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://e3arabi.com/%D8%A7%D9%84%D8%A2%D8%AF%D8%A7%D8%A8/%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A2%D8%A8%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%86/"
+    },
+    {
+     "t": "بستان الكرز",
+     "a": "أنطون تشيخوف",
+     "ot": "Вишнёвый сад",
+     "y": 1904,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/74869130/"
+    },
+    {
+     "t": "الأم",
+     "a": "مكسيم غوركي",
+     "ot": "Мать",
+     "y": 1906,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2036793344/%D8%A7%D9%84%D8%A7%D9%85/2175636209"
+    },
+    {
+     "t": "الدون الهادئ",
+     "a": "ميخائيل شولوخوف",
+     "ot": "Тихий Дон",
+     "y": 1928,
+     "g": "novel",
+     "why": [
+      "award",
+      "classic"
+     ],
+     "aw": "نوبل 1965 (للكاتب)",
+     "tr": "",
+     "src": "https://www.marefa.org/And_Quiet_Flows_the_Don"
+    },
+    {
+     "t": "دكتور زيفاجو",
+     "a": "بوريس باسترناك",
+     "ot": "Доктор Живаго",
+     "y": 1957,
+     "g": "novel",
+     "why": [
+      "award",
+      "famous"
+     ],
+     "aw": "نوبل 1958 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/book/2769813521/%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%B2%D9%8A%D9%81%D8%A7%D8%AC%D9%88/2770862097"
+    },
+    {
+     "t": "المعلم ومرغريتا",
+     "a": "ميخائيل بولغاكوف",
+     "ot": "Мастер и Маргарита",
+     "y": 1967,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2170618337/%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85-%D9%88%D9%85%D8%B1%D8%BA%D8%B1%D9%8A%D8%AA%D8%A7/2475327536"
+    }
+   ]
+  },
+  {
+   "id": "de",
+   "name": "ألمانيا",
+   "adj": "ألماني",
+   "works": [
+    {
+     "t": "آلام فارتر",
+     "a": "يوهان فولفغانغ فون غوته",
+     "ot": "Die Leiden des jungen Werthers",
+     "y": 1774,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2019196928/%D8%A7%D9%84%D8%A7%D9%85-%D9%81%D8%B1%D8%AA%D8%B1/2715942915"
+    },
+    {
+     "t": "فاوست",
+     "a": "يوهان فولفغانغ فون غوته",
+     "ot": "Faust",
+     "y": 1808,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/69750574/"
+    },
+    {
+     "t": "سدهارتا",
+     "a": "هرمان هسه",
+     "ot": "Siddhartha",
+     "y": 1922,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 1946 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/book/2616819844/%D8%B3%D8%AF%D9%87%D8%A7%D8%B1%D8%AA%D8%A7/2706931712"
+    },
+    {
+     "t": "الجبل السحري",
+     "a": "توماس مان",
+     "ot": "Der Zauberberg",
+     "y": 1924,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1929 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/book/2790129667/%D8%A7%D9%84%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D8%AD%D8%B1%D9%8A/2791178243"
+    },
+    {
+     "t": "ذئب البراري",
+     "a": "هرمان هسه",
+     "ot": "Der Steppenwolf",
+     "y": 1927,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/1034083860485/%D8%B0%D8%A6%D8%A8-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B1%D9%8A-steppenwolf/1033783214085"
+    },
+    {
+     "t": "كل شيء هادئ على الجبهة الغربية",
+     "a": "إريش ماريا ريمارك",
+     "ot": "Im Westen nichts Neues",
+     "y": 1929,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2737340416/%D9%83%D9%84-%D8%B4%D9%8A%D8%A1-%D9%87%D8%A7%D8%AF%D8%A6-%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9/2738061312"
+    },
+    {
+     "t": "طبل الصفيح",
+     "a": "غونتر غراس",
+     "ot": "Die Blechtrommel",
+     "y": 1959,
+     "g": "novel",
+     "why": [
+      "award",
+      "classic"
+     ],
+     "aw": "نوبل 1999 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2787508226/%D8%B7%D8%A8%D9%84-%D8%A7%D9%84%D8%B5%D9%81%D9%8A%D8%AD/2788556802"
+    },
+    {
+     "t": "مومو",
+     "a": "ميشائيل إنده",
+     "ot": "Momo",
+     "y": 1973,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://arabicpost.net/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/2016/10/23/%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b7%d9%81%d9%88%d9%84%d8%a9-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d9%84%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%85%d9%88%d9%85%d9%88-%d9%84%d9%85%d9%8a%d8%b4%d9%8a/"
+    },
+    {
+     "t": "العطر: قصة قاتل",
+     "a": "باتريك زوسكيند",
+     "ot": "Das Parfum",
+     "y": 1985,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15446447/%D8%A7%D9%84%D8%B9%D8%B7%D8%B1-%D9%82%D8%B5%D8%A9-%D9%82%D8%A7%D8%AA%D9%84"
+    },
+    {
+     "t": "القارئ",
+     "a": "برنهارد شلينك",
+     "ot": "Der Vorleser",
+     "y": 1995,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://areq.net/m/القارئ.html"
+    },
+    {
+     "t": "كايروس",
+     "a": "جيني إربنبيك",
+     "ot": "Kairos",
+     "y": 2021,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "البوكر الدولية 2024",
+     "tr": "",
+     "src": "https://abjjad.com/book/1034045816874/%D9%83%D8%A7%D9%8A%D8%B1%D9%88%D8%B3/1033745170474"
+    },
+    {
+     "t": "وكان مساء...",
+     "a": "هاينريش بول",
+     "ot": "",
+     "y": null,
+     "g": "story",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 1972 (للكاتب)",
+     "tr": "سمير جريس",
+     "src": "https://www.abjjad.com/book/2789113858/%D9%88%D9%83%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%A1"
+    }
+   ]
+  },
+  {
+   "id": "es",
+   "name": "إسبانيا",
+   "adj": "إسباني",
+   "works": [
+    {
+     "t": "دون كيخوته",
+     "a": "ميغيل دي ثربانتس",
+     "ot": "Don Quijote de la Mancha",
+     "y": 1605,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2170555320/%D8%AF%D9%88%D9%86-%D9%83%D9%8A%D8%AE%D9%88%D8%AA%D9%87/2170751929"
+    },
+    {
+     "t": "ضباب",
+     "a": "ميغيل دي أونامونو",
+     "ot": "Niebla",
+     "y": 1914,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://areq.net/m/ضباب_(رواية).html"
+    },
+    {
+     "t": "عرس الدم",
+     "a": "فيديريكو غارثيا لوركا",
+     "ot": "Bodas de sangre",
+     "y": 1933,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://areq.net/m/عرس_الدم_(مسرحية).html"
+    },
+    {
+     "t": "عائلة باسكوال دوارته",
+     "a": "كاميلو خوسيه ثيلا",
+     "ot": "La familia de Pascual Duarte",
+     "y": 1942,
+     "g": "novel",
+     "why": [
+      "award",
+      "classic"
+     ],
+     "aw": "نوبل 1989 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/author/2774204416/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D9%88-%D8%AE%D9%88%D8%B3%D9%8A%D9%87-%D8%AB%D9%8A%D9%84%D8%A7"
+    },
+    {
+     "t": "خلية النحل",
+     "a": "كاميلو خوسيه ثيلا",
+     "ot": "La colmena",
+     "y": 1951,
+     "g": "novel",
+     "why": [
+      "award",
+      "classic"
+     ],
+     "aw": "نوبل 1989 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/author/2774204416/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D9%88-%D8%AE%D9%88%D8%B3%D9%8A%D9%87-%D8%AB%D9%8A%D9%84%D8%A7"
+    },
+    {
+     "t": "مدينة العجائب",
+     "a": "إدواردو ميندوثا",
+     "ot": "La ciudad de los prodigios",
+     "y": 1986,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://arabicpost.net/opinions/2022/10/16/%d8%b1%d9%88%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9/"
+    },
+    {
+     "t": "قلب أبيض جدًا",
+     "a": "خابيير مارياس",
+     "ot": "Corazón tan blanco",
+     "y": 1992,
+     "g": "novel",
+     "why": [
+      "award",
+      "famous"
+     ],
+     "aw": "جائزة إمباك دبلن الأدبية 1997",
+     "tr": "علي إبراهيم الأشقر",
+     "src": "https://www.arageek.com/best-spanish-novels"
+    },
+    {
+     "t": "كهف الأفكار",
+     "a": "خوسيه كارلوس سوموثا",
+     "ot": "La caverna de las ideas",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "مارك جمال",
+     "src": "https://www.arageek.com/best-spanish-novels"
+    },
+    {
+     "t": "ظل الريح",
+     "a": "كارلوس رويث ثافون",
+     "ot": "La sombra del viento",
+     "y": 2001,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2609152105/%D8%B8%D9%84-%D8%A7%D9%84%D8%B1%D9%8A%D8%AD-%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%8A%D8%A9-1/2609447017/reviews"
+    },
+    {
+     "t": "غراميات",
+     "a": "خابيير مارياس",
+     "ot": "Los enamoramientos",
+     "y": 2011,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.arageek.com/best-spanish-novels"
+    },
+    {
+     "t": "وطن",
+     "a": "فرناندو أرامبورو",
+     "ot": "Patria",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2789933067/%D9%88%D8%B7%D9%86/2790981643"
+    },
+    {
+     "t": "من الظل",
+     "a": "خوان خوسيه مياس",
+     "ot": "Desde la sombra",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "أحمد عبد اللطيف",
+     "src": "https://www.arageek.com/best-spanish-novels"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "name": "إيطاليا",
+   "adj": "إيطالي",
+   "works": [
+    {
+     "t": "الكوميديا الإلهية",
+     "a": "دانتي أليغييري",
+     "ot": "Divina Commedia",
+     "y": 1320,
+     "g": "poetry",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://areq.net/m/الكوميديا_الإلهية.html"
+    },
+    {
+     "t": "الديكاميرون",
+     "a": "جوفاني بوكاتشيو",
+     "ot": "Decameron",
+     "y": 1353,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "عبد الله النجار وعصام السيد",
+     "src": "https://al-ain.com/article/52131"
+    },
+    {
+     "t": "مغامرات بينوكيو",
+     "a": "كارلو كولودي",
+     "ot": "Le avventure di Pinocchio",
+     "y": 1883,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034079830040/%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86%D9%88%D9%83%D9%8A%D9%88/1033779183640"
+    },
+    {
+     "t": "الراحل ماتيا باسكال",
+     "a": "لويجي بيرانديللو",
+     "ot": "Il fu Mattia Pascal",
+     "y": 1904,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1934 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034101555204/%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D9%84-%D9%85%D8%A7%D8%AA%D9%8A%D8%A7-%D8%A8%D8%A7%D8%B3%D9%83%D8%A7%D9%84/1033800908804"
+    },
+    {
+     "t": "صحراء التتار",
+     "a": "دينو بوتزاتي",
+     "ot": "Il deserto dei Tartari",
+     "y": 1940,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2819948600/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AA%D8%A7%D8%B1/2820997176"
+    },
+    {
+     "t": "ما إذا كان هذا إنسانًا",
+     "a": "بريمو ليفي",
+     "ot": "Se questo è un uomo",
+     "y": 1947,
+     "g": "memoir",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.alquds.co.uk/%d9%85%d8%a7-%d8%a5%d8%b0%d8%a7-%d9%83%d8%a7%d9%86-%d9%87%d8%b0%d8%a7-%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d8%a7%d9%8b-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a%d8%b7%d8%a7%d9%84/"
+    },
+    {
+     "t": "البارون ساكن الأشجار",
+     "a": "إيتالو كالفينو",
+     "ot": "Il barone rampante",
+     "y": 1957,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/62484808/"
+    },
+    {
+     "t": "الفهد",
+     "a": "جوزيبي تومازي دي لامبيدوزا",
+     "ot": "Il Gattopardo",
+     "y": 1958,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "جائزة ستريغا 1959",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2730197016/%D8%A7%D9%84%D9%81%D9%87%D8%AF/2730721305"
+    },
+    {
+     "t": "السأم",
+     "a": "ألبرتو مورافيا",
+     "ot": "La noia",
+     "y": 1960,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2079752192/السام/2206957924"
+    },
+    {
+     "t": "المدن اللامرئية",
+     "a": "إيتالو كالفينو",
+     "ot": "Le città invisibili",
+     "y": 1972,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.alquds.co.uk/معلّم-الجغرافيا-يجوب-المدن-اللامرئية/"
+    },
+    {
+     "t": "اسم الوردة",
+     "a": "أمبرتو إيكو",
+     "ot": "Il nome della rosa",
+     "y": 1980,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2021818368/%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D8%A9/quotes"
+    },
+    {
+     "t": "صديقتي المذهلة",
+     "a": "إيلينا فيرانتي",
+     "ot": "L'amica geniale",
+     "y": 2011,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2698084354/%D8%B5%D8%AF%D9%8A%D9%82%D8%AA%D9%8A-%D8%A7%D9%84%D9%85%D8%B0%D9%87%D9%84%D8%A9-1/2698379266/reviews"
+    }
+   ]
+  },
+  {
+   "id": "pt",
+   "name": "البرتغال",
+   "adj": "برتغالي",
+   "works": [
+    {
+     "t": "كتاب اللاطمأنينة",
+     "a": "فرناندو بيسوا",
+     "ot": "Livro do Desassossego",
+     "y": 1982,
+     "g": "other",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2140340224/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%84%D8%A7%D8%B7%D9%85%D8%A7%D9%86%D9%8A%D9%86%D8%A9/2140504064"
+    },
+    {
+     "t": "نصب الدير التذكاري",
+     "a": "جوزيه ساراماغو",
+     "ot": "Memorial do Convento",
+     "y": 1982,
+     "g": "novel",
+     "why": [
+      "award",
+      "classic"
+     ],
+     "aw": "نوبل 1998 (للكاتب)",
+     "tr": "عبد الجليل العربي",
+     "src": "https://www.aljazeera.net/culture/2020/10/31/%d9%85%d8%aa%d8%b1%d8%ac%d9%85-%d8%a7%d9%84%d8%a3%d8%af%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d8%aa%d8%ba%d8%a7%d9%84%d9%8a-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%ac%d9%84%d9%8a%d9%84"
+    },
+    {
+     "t": "العمى",
+     "a": "جوزيه ساراماغو",
+     "ot": "Ensaio sobre a Cegueira",
+     "y": 1995,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 1998 (للكاتب)",
+     "tr": "محمد حبيب",
+     "src": "https://www.arageek.com/the-best-of-jose-saramago"
+    },
+    {
+     "t": "أورشليم",
+     "a": "جونسالو م. تافاريس",
+     "ot": "Jerusalém",
+     "y": 2004,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "أحمد صلاح الدين ومحمد عامر",
+     "src": "https://www.omandaily.om/ampArticle/142349"
+    },
+    {
+     "t": "انقطاعات الموت",
+     "a": "جوزيه ساراماغو",
+     "ot": "As Intermitências da Morte",
+     "y": 2005,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 1998 (للكاتب)",
+     "tr": "صالح علماني",
+     "src": "https://www.arageek.com/the-best-of-jose-saramago"
+    },
+    {
+     "t": "مقبرة البيانو",
+     "a": "جوزيه لويس بيشوتو",
+     "ot": "Cemitério de Pianos",
+     "y": 2006,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2784067595/%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D9%88/2785116171"
+    },
+    {
+     "t": "دمية كوكوشكا",
+     "a": "أفونسو كروش",
+     "ot": "A Boneca de Kokoschka",
+     "y": 2010,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "مها عطفة",
+     "src": "https://www.arageek.com/afonso-cruz"
+    },
+    {
+     "t": "الكتب التي التهمت والدي",
+     "a": "أفونسو كروش",
+     "ot": "Os Livros Que Devoraram o Meu Pai",
+     "y": 2010,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "سعيد بن عبد الواحد",
+     "src": "https://www.arageek.com/afonso-cruz"
+    },
+    {
+     "t": "نيزك في جالفايش",
+     "a": "جوزيه لويس بيشوتو",
+     "ot": "Galveias",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "جمال خليفة",
+     "src": "https://www.abjjad.com/book/2772959250/%D9%86%D9%8A%D8%B2%D9%83-%D9%81%D9%8A-%D8%AC%D8%A7%D9%84%D9%81%D8%A7%D9%8A%D8%B4/2774007826"
+    },
+    {
+     "t": "فتاة تائهة في القرن العشرين",
+     "a": "جونسالو م. تافاريس",
+     "ot": "Uma Menina Está Perdida no Seu Século à Procura do Pai",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "محمد صبري عبد الفتاح",
+     "src": "https://www.abjjad.com/book/2806087688/%D9%81%D8%AA%D8%A7%D8%A9-%D8%AA%D8%A7%D8%A6%D9%87%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86/2807136264"
+    },
+    {
+     "t": "هيا نشترِ شاعرًا",
+     "a": "أفونسو كروش",
+     "ot": "Vamos Comprar um Poeta",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "عبد الجليل العربي",
+     "src": "https://www.arageek.com/afonso-cruz"
+    }
+   ]
+  },
+  {
+   "id": "ie",
+   "name": "أيرلندا",
+   "adj": "أيرلندي",
+   "works": [
+    {
+     "t": "رحلات جاليفر",
+     "a": "جوناثان سويفت",
+     "ot": "Gulliver's Travels",
+     "y": 1726,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/1034087071754/%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D9%8A%D9%81%D8%B1/1033786425354"
+    },
+    {
+     "t": "صورة دوريان جراي",
+     "a": "أوسكار وايلد",
+     "ot": "The Picture of Dorian Gray",
+     "y": 1890,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2094432256/%D8%B5%D9%88%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A%D8%A7%D9%86-%D8%AC%D8%B1%D8%A7%D9%8A/2206630839"
+    },
+    {
+     "t": "جريمة اللورد سافيل",
+     "a": "أوسكار وايلد",
+     "ot": "Lord Arthur Savile's Crime",
+     "y": 1891,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/contributors/47419369/"
+    },
+    {
+     "t": "دراكولا",
+     "a": "برام ستوكر",
+     "ot": "Dracula",
+     "y": 1897,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2771517443/%D8%AF%D8%B1%D8%A7%D9%83%D9%88%D9%84%D8%A7/2772566019"
+    },
+    {
+     "t": "بيجماليون",
+     "a": "جورج برنارد شو",
+     "ot": "Pygmalion",
+     "y": 1913,
+     "g": "drama",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1925 (للكاتب)",
+     "tr": "",
+     "src": "https://areq.net/m/بيجماليون_(مسرحية).html"
+    },
+    {
+     "t": "صورة للفنان في شبابه",
+     "a": "جيمس جويس",
+     "ot": "A Portrait of the Artist as a Young Man",
+     "y": 1916,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/84708207/"
+    },
+    {
+     "t": "عوليس",
+     "a": "جيمس جويس",
+     "ot": "Ulysses",
+     "y": 1922,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.marefa.org/%D8%B9%D9%88%D9%84%D9%8A%D8%B3_(%D8%B1%D9%88%D8%A7%D9%8A%D8%A9)"
+    },
+    {
+     "t": "في انتظار جودو",
+     "a": "صمويل بيكيت",
+     "ot": "En attendant Godot",
+     "y": 1952,
+     "g": "drama",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 1969 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2171535664/%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AC%D9%88%D8%AF%D9%88"
+    },
+    {
+     "t": "الصبي ذو البيجاما المقلمة",
+     "a": "جون بوين",
+     "ot": "The Boy in the Striped Pyjamas",
+     "y": 2006,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "رنيم العامري",
+     "src": "https://ireadhub.com/%d8%b5%d8%af%d8%b1-%d8%ad%d8%af%d9%8a%d8%ab%d9%8b%d8%a7-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d8%a8%d9%8a-%d8%b0%d9%88-%d8%a7%d9%84%d8%a8%d9%8a%d8%ac%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d9%85/"
+    },
+    {
+     "t": "أناس عاديون",
+     "a": "سالي روني",
+     "ot": "Normal People",
+     "y": 2018,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://enterpriseam.com/egypt-ar/2025/11/05/أناس-عاديون-عندما-تكون-أكثر-القصص-تأثي/"
+    }
+   ]
+  },
+  {
+   "id": "gr",
+   "name": "اليونان",
+   "adj": "يوناني",
+   "works": [
+    {
+     "t": "الإلياذة",
+     "a": "هوميروس",
+     "ot": "Ἰλιάς",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15446915/%D8%A7%D9%84%D8%A7%D9%84%D9%8A%D8%A7%D8%B0%D8%A9/2184577156"
+    },
+    {
+     "t": "الأوديسة",
+     "a": "هوميروس",
+     "ot": "Ὀδύσσεια",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "دريني خشبة",
+     "src": "https://www.safahat.org/books/90807572/"
+    },
+    {
+     "t": "بروميثيوس المقيد",
+     "a": "أسخيلوس",
+     "ot": "Προμηθεὺς Δεσμώτης",
+     "y": null,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/47584749/2/"
+    },
+    {
+     "t": "أنتيغون",
+     "a": "سوفوكليس",
+     "ot": "Ἀντιγόνη",
+     "y": null,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://areq.net/m/أنتيغون_(سوفوكليس).html"
+    },
+    {
+     "t": "مسرحيات يوربيديز",
+     "a": "يوربيديس",
+     "ot": "",
+     "y": null,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://usul.ai/t/masrahiyyat-yuribidiz"
+    },
+    {
+     "t": "الأعمال الشعرية الكاملة",
+     "a": "قسطنطين كفافيس",
+     "ot": "Ποιήματα",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "رفعت سلام",
+     "src": "https://www.aletihad.ae/articleamp/110870/2011/كفافيس-كاملاً-بالعربية"
+    },
+    {
+     "t": "زوربا اليوناني",
+     "a": "نيكوس كازانتزاكيس",
+     "ot": "Βίος και Πολιτεία του Αλέξη Ζορμπά",
+     "y": 1946,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2769846277/زوربا-اليوناني/2770894853"
+    },
+    {
+     "t": "المسيح يصلب من جديد",
+     "a": "نيكوس كازانتزاكيس",
+     "ot": "Ο Χριστός ξανασταυρώνεται",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2776072193/المسيح-يصلب-من-جديد/2777120769"
+    },
+    {
+     "t": "تقرير إلى غريكو",
+     "a": "نيكوس كازانتزاكيس",
+     "ot": "Αναφορά στον Γκρέκο",
+     "y": 1961,
+     "g": "memoir",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2039250944/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D9%89-%D8%BA%D8%B1%D9%8A%D9%83%D9%88"
+    },
+    {
+     "t": "قدح حليب دافئ - قصائد مختارة",
+     "a": "يانيس ريتسوس",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/2425126912/يانيس-ريتسوس/quotes"
+    }
+   ]
+  },
+  {
+   "id": "cz",
+   "name": "التشيك",
+   "adj": "تشيكي",
+   "works": [
+    {
+     "t": "المسخ",
+     "a": "فرانز كافكا",
+     "ot": "Die Verwandlung",
+     "y": 1915,
+     "g": "story",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.aljarida.com/articles/1462310017711172000"
+    },
+    {
+     "t": "المحاكمة",
+     "a": "فرانز كافكا",
+     "ot": "Der Process",
+     "y": 1925,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2072477696/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9/2734063616"
+    },
+    {
+     "t": "القلعة",
+     "a": "فرانز كافكا",
+     "ot": "Das Schloss",
+     "y": 1926,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2733473792/القلعة/2734063617"
+    },
+    {
+     "t": "الجندي الطيب شفيك وما جرى له في الحرب العالمية",
+     "a": "ياروسلاف هاشيك",
+     "ot": "Osudy dobrého vojáka Švejka za světové války",
+     "y": 1921,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.goodreads.com/work/editions/46899391"
+    },
+    {
+     "t": "المزحة",
+     "a": "ميلان كونديرا",
+     "ot": "Žert",
+     "y": 1967,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.enabbaladi.net/39191"
+    },
+    {
+     "t": "كائن لا تحتمل خفته",
+     "a": "ميلان كونديرا",
+     "ot": "Nesnesitelná lehkost bytí",
+     "y": 1984,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2009661440/%D9%83%D8%A7%D8%A6%D9%86-%D9%84%D8%A7-%D8%AA%D8%AD%D8%AA%D9%85%D9%84-%D8%AE%D9%81%D8%AA%D9%87/2170948557/reviews"
+    },
+    {
+     "t": "عزلة صاخبة جدًا",
+     "a": "بوهوميل هرابال",
+     "ot": "Příliš hlučná samota",
+     "y": 1976,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2687369217/%D8%B9%D8%B2%D9%84%D8%A9-%D8%B5%D8%A7%D8%AE%D8%A8%D8%A9-%D8%AC%D8%AF%D8%A7/2687664129"
+    },
+    {
+     "t": "المواطن فانيك: ثلاث مسرحيات من فصل واحد",
+     "a": "فاتسلاف هافل",
+     "ot": "Audience; Vernisáž; Protest",
+     "y": null,
+     "g": "drama",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/3334340611/%D9%81%D8%A7%D8%AA%D8%B3%D9%84%D8%A7%D9%81-%D9%87%D8%A7%D9%81%D9%84"
+    },
+    {
+     "t": "لا قديسون ولا ملائكة",
+     "a": "إيفان كليما",
+     "ot": "Ani svatí, ani andělé",
+     "y": 1999,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.aljarida.com/articles/1462352696638185000"
+    },
+    {
+     "t": "مساهمة في تاريخ السعادة",
+     "a": "رادكا دنماركوفا",
+     "ot": "Příspěvek k dějinám radosti",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/3369173001/%D8%B1%D8%A7%D8%AF%D9%83%D8%A7-%D8%AF%D9%86%D9%85%D8%A7%D8%B1%D9%83%D9%88%D9%81%D8%A7"
+    }
+   ]
+  },
+  {
+   "id": "pl",
+   "name": "بولندا",
+   "adj": "بولندي",
+   "works": [
+    {
+     "t": "كو فاديس",
+     "a": "هنريك سينكيفيتش",
+     "ot": "Quo vadis",
+     "y": 1896,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1905 (للكاتب)",
+     "tr": "",
+     "src": "https://alkitab.com/72517.html"
+    },
+    {
+     "t": "لوتنا",
+     "a": "فوتشيخ جوكروفسكي",
+     "ot": "Lotna",
+     "y": 1945,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "جورج يعقوب",
+     "src": "https://www.emaratalyoum.com/life/culture/2019-08-04-1.1239247"
+    },
+    {
+     "t": "سولاريس",
+     "a": "ستانيسواف ليم",
+     "ot": "Solaris",
+     "y": 1961,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "هاتف جنابي",
+     "src": "https://ireadhub.com/%D9%82%D8%B1%D9%8A%D8%A8%D9%8B%D8%A7-%D9%87%D9%84-%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7-%D8%AD%D9%82%D9%8B%D9%91%D8%A7-%D9%81%D9%87%D9%85-%D8%A7%D9%84%D9%83%D9%88%D9%86-%D9%85%D9%86-%D8%AD%D9%88%D9%84/"
+    },
+    {
+     "t": "كوزموس",
+     "a": "فيتولد غومبروفيتش",
+     "ot": "Kosmos",
+     "y": 1965,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://alkitab.com/80518.html"
+    },
+    {
+     "t": "رحالة",
+     "a": "أولغا توكارتشوك",
+     "ot": "Bieguni",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "البوكر الدولية 2018؛ نوبل 2018 (للكاتب)",
+     "tr": "",
+     "src": "https://aawsat.com/node/2005521"
+    },
+    {
+     "t": "جر محراثك فوق عظام الموتى",
+     "a": "أولغا توكارتشوك",
+     "ot": "Prowadź swój pług przez kości umarłych",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2018 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/book/2820866130/%D8%AC%D8%B1-%D9%85%D8%AD%D8%B1%D8%A7%D8%AB%D9%83-%D9%81%D9%88%D9%82-%D8%B9%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%88%D8%AA%D9%89"
+    },
+    {
+     "t": "كتب يعقوب",
+     "a": "أولغا توكارتشوك",
+     "ot": "Księgi Jakubowe",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2018 (للكاتب)",
+     "tr": "",
+     "src": "https://enterpriseam.com/egypt-ar/2025/11/19/كتب-يعقوب-أكبر-من-محض-رواية،-وأصعب-من-م/"
+    },
+    {
+     "t": "الويتشر: مفرق الغدفان",
+     "a": "أندجي سابكوفسكي",
+     "ot": "Rozdroże kruków",
+     "y": 2024,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.jarir.com/arabic-books-667801.html"
+    },
+    {
+     "t": "لا شيء مرتين",
+     "a": "فيسوافا شيمبورسكا",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 1996 (للكاتب)",
+     "tr": "",
+     "src": "https://abjjad.com/book/2819358725/%D9%84%D8%A7-%D8%B4%D9%8A%D8%A1-%D9%85%D8%B1%D8%AA%D9%8A%D9%86/2820407301"
+    },
+    {
+     "t": "أشعار زبيغنيف هربرت",
+     "a": "زبيغنيف هربرت",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "هاتف جنابي",
+     "src": "https://gate.ahram.org.eg/News/2412708.aspx"
+    }
+   ]
+  },
+  {
+   "id": "se",
+   "name": "السويد",
+   "adj": "سويدي",
+   "works": [
+    {
+     "t": "الآنسة جولي",
+     "a": "أوغست ستريندبرغ",
+     "ot": "Fröken Julie",
+     "y": 1888,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "إبراهيم عبد الملك",
+     "src": "https://aawsat.com/node/5207386"
+    },
+    {
+     "t": "مغامرات نيلز العجيبة",
+     "a": "سلمى لاغرلوف",
+     "ot": "Nils Holgerssons underbara resa genom Sverige",
+     "y": 1906,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1909 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2779578379/مغامرات-نيلز-العجيبة/2780626955"
+    },
+    {
+     "t": "إمبراطور البرتغال",
+     "a": "سلمى لاغرلوف",
+     "ot": "Kejsarn av Portugallien",
+     "y": 1914,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1909 (للكاتب)",
+     "tr": "سامح خلف",
+     "src": "https://www.abjjad.com/book/1034046504963/%D8%A7%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84/1033745858563"
+    },
+    {
+     "t": "باراباس",
+     "a": "بار لاغركفيست",
+     "ot": "Barabbas",
+     "y": 1950,
+     "g": "novel",
+     "why": [
+      "award",
+      "classic"
+     ],
+     "aw": "نوبل 1951 (للكاتب)",
+     "tr": "",
+     "src": "https://www.alkhaleej.ae/الثقافة/بار-لاغركفيست-طمأنينة-الإيمان-تنتصر-على-اليأس"
+    },
+    {
+     "t": "الفتاة ذات وشم التنين",
+     "a": "ستيغ لارسون",
+     "ot": "Män som hatar kvinnor",
+     "y": 2005,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.aljazeera.net/culture/2015/6/29/%d8%a3%d8%af%d8%a8-%d8%a5%d8%b3%d9%83%d9%86%d8%af%d9%86%d8%a7%d9%81%d9%8a"
+    },
+    {
+     "t": "المئوي الذي هبط من النافذة واختفى",
+     "a": "يوناس يوناسون",
+     "ot": "Hundraåringen som klev ut genom fönstret och försvann",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.alquds.co.uk/من-الأدب-السويدي-المئوي-الذي-هبط-من-ال/"
+    },
+    {
+     "t": "الطفل المفقود",
+     "a": "كاميلا لاكبيرغ",
+     "ot": "Fyrvaktaren",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/2817327267/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D8%A7-%D9%84%D8%A7%D9%83%D8%A8%D9%8A%D8%B1%D8%BA"
+    },
+    {
+     "t": "رجل يدعى أوف",
+     "a": "فريدريك باكمان",
+     "ot": "En man som heter Ove",
+     "y": 2012,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2777711124/%D8%B1%D8%AC%D9%84-%D9%8A%D8%AF%D8%B9%D9%89-%D8%A7%D9%88%D9%81/2778759700"
+    },
+    {
+     "t": "الضرورة الوحيدة",
+     "a": "شل أسبمارك",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "جاسم محمد",
+     "src": "https://www.aljarida.com/articles/1462283273594769900"
+    },
+    {
+     "t": "في الحيوان",
+     "a": "إيفا رونيفيلت",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "جاسم محمد وإبراهيم عبد الملك",
+     "src": "https://www.ajnet.me/culture/2013/9/13/في-الحيوان-للشاعرة-السويدية-رونيفيلت"
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "name": "النرويج",
+   "adj": "نرويجي",
+   "works": [
+    {
+     "t": "بيت الدمية",
+     "a": "هنريك إبسن",
+     "ot": "Et dukkehjem",
+     "y": 1879,
+     "g": "drama",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2128707584/بيت-الدمية/2128871424"
+    },
+    {
+     "t": "عدو الشعب",
+     "a": "هنريك إبسن",
+     "ot": "En folkefiende",
+     "y": 1882,
+     "g": "drama",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "إبراهيم رمزي",
+     "src": "https://www.safahat.org/books/26196406/"
+    },
+    {
+     "t": "الجوع",
+     "a": "كنوت هامسون",
+     "ot": "Sult",
+     "y": 1890,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1920 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2181693668/الجوع/2201878889"
+    },
+    {
+     "t": "بان",
+     "a": "كنوت هامسون",
+     "ot": "Pan",
+     "y": 1894,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1920 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2201583953/%D8%A8%D8%A7%D9%86/2761293826"
+    },
+    {
+     "t": "عالم صوفي",
+     "a": "جوستاين غاردر",
+     "ot": "Sofies verden",
+     "y": 1991,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.aljazeera.net/culture/2015/6/29/%d8%a3%d8%af%d8%a8-%d8%a5%d8%b3%d9%83%d9%86%d8%af%d9%86%d8%a7%d9%81%d9%8a"
+    },
+    {
+     "t": "فتاة البرتقال",
+     "a": "جوستاين غاردر",
+     "ot": "Appelsinpiken",
+     "y": 2003,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2107473920/%D9%81%D8%AA%D8%A7%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84/2107506688"
+    },
+    {
+     "t": "صباح ومساء",
+     "a": "يون فوسه",
+     "ot": "Morgon og kveld",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2023 (للكاتب)",
+     "tr": "شرين عبد الوهاب وأمل رواش",
+     "src": "https://www.al-fanarmedia.org/ar/2023/10/%d9%83%d9%8a%d9%81-%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b9%d8%b1%d8%a8-%d9%81%d9%88%d8%b2-%d9%8a%d9%88%d9%86-%d9%81%d9%88%d8%b3%d9%8e%d9%91%d9%87-%d8%a8%d8%ac%d8%a7%d8%a6/"
+    },
+    {
+     "t": "ثلاثية",
+     "a": "يون فوسه",
+     "ot": "Trilogien",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2023 (للكاتب)",
+     "tr": "شرين عبد الوهاب وأمل رواش",
+     "src": "https://www.al-fanarmedia.org/ar/2023/10/%d9%83%d9%8a%d9%81-%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b9%d8%b1%d8%a8-%d9%81%d9%88%d8%b2-%d9%8a%d9%88%d9%86-%d9%81%d9%88%d8%b3%d9%8e%d9%91%d9%87-%d8%a8%d8%ac%d8%a7%d8%a6/"
+    },
+    {
+     "t": "رجل الثلج",
+     "a": "جو نيسبو",
+     "ot": "Snømannen",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/2684583936/%D8%AC%D9%88-%D9%86%D9%8A%D8%B3%D8%A8%D9%88"
+    },
+    {
+     "t": "كفاحي",
+     "a": "كارل أوفه كناوسغارد",
+     "ot": "Min kamp",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2714075137/كفاحي-الكتاب-الثاني-الجزء-الثاني-رجل-عاشق/2714435585"
+    }
+   ]
+  },
+  {
+   "id": "at",
+   "name": "النمسا",
+   "adj": "نمساوي",
+   "works": [
+    {
+     "t": "رسالة من امرأة مجهولة",
+     "a": "ستيفان زفايغ",
+     "ot": "Brief einer Unbekannten",
+     "y": 1922,
+     "g": "story",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2771615762/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%85%D9%86-%D8%A7%D9%85%D8%B1%D8%A7%D8%A9-%D9%85%D8%AC%D9%87%D9%88%D9%84%D8%A9/2772664338"
+    },
+    {
+     "t": "لاعب الشطرنج",
+     "a": "ستيفان زفايغ",
+     "ot": "Schachnovelle",
+     "y": 1942,
+     "g": "story",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2700181504/لاعب-الشطرنج/2751791105"
+    },
+    {
+     "t": "عالم الأمس",
+     "a": "ستيفان زفايغ",
+     "ot": "Die Welt von Gestern",
+     "y": 1942,
+     "g": "memoir",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "عارف حذيفة",
+     "src": "https://arabicpost.net/opinions/2020/05/02/%d8%b3%d8%aa%d9%8a%d9%81%d8%a7%d9%86-%d8%aa%d8%b3%d9%81%d8%a7%d9%8a%d8%ac-%d8%b4%d8%a7%d9%87%d8%af-%d8%b9%d9%84%d9%89-%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d9%84/"
+    },
+    {
+     "t": "قصة حلم",
+     "a": "آرتور شنيتسلر",
+     "ot": "Traumnovelle",
+     "y": 1926,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2781446156/%D9%82%D8%B5%D8%A9-%D8%AD%D9%84%D9%85/2782494732"
+    },
+    {
+     "t": "رسائل إلى شاعر شاب",
+     "a": "راينر ماريا ريلكه",
+     "ot": "Briefe an einen jungen Dichter",
+     "y": 1929,
+     "g": "other",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2726526979/%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%89-%D8%B4%D8%A7%D8%B9%D8%B1-%D8%B4%D8%A7%D8%A8/2726985732"
+    },
+    {
+     "t": "حكاية الليلة الثانية بعد الألف",
+     "a": "يوزف روت",
+     "ot": "Die Geschichte von der 1002. Nacht",
+     "y": 1939,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/contributors/74039407/"
+    },
+    {
+     "t": "رسالة قصيرة للوداع الطويل",
+     "a": "بيتر هاندكه",
+     "ot": "Der kurze Brief zum langen Abschied",
+     "y": 1972,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2019 (للكاتب)",
+     "tr": "",
+     "src": "https://www.eremnews.com/culture/2003922"
+    },
+    {
+     "t": "الشقاء العادي",
+     "a": "بيتر هاندكه",
+     "ot": "Wunschloses Unglück",
+     "y": 1972,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2019 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2175701166/%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A/2175897797"
+    },
+    {
+     "t": "صداقة: مع ابن شقيق فيتغنشتاين",
+     "a": "توماس برنهارد",
+     "ot": "Wittgensteins Neffe",
+     "y": 1982,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/96260707/"
+    },
+    {
+     "t": "عازفة البيانو",
+     "a": "إلفريده يلينك",
+     "ot": "Die Klavierspielerin",
+     "y": 1983,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2004 (للكاتب)",
+     "tr": "سمير جريس",
+     "src": "https://www.omandaily.om/ampArticle/1124396"
+    }
+   ]
+  }
+ ]
+}

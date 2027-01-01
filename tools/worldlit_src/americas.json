@@ -1,0 +1,1434 @@
+{
+ "region": "americas",
+ "countries": [
+  {
+   "id": "us",
+   "name": "الولايات المتحدة",
+   "adj": "أمريكي",
+   "works": [
+    {
+     "t": "الحارس في حقل الشوفان",
+     "a": "جيروم ديفيد سالنجر",
+     "ot": "The Catcher in the Rye",
+     "y": 1951,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034088415312/الحارس-في-حقل-الشوفان-the-catcher-in-the-rye/1033787768912"
+    },
+    {
+     "t": "غاتسبي العظيم",
+     "a": "فرانسيس سكوت فيتزجيرالد",
+     "ot": "The Great Gatsby",
+     "y": 1925,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2207843071/غاتسبي-العظيم/2208072447"
+    },
+    {
+     "t": "العجوز والبحر",
+     "a": "إرنست همنغواي",
+     "ot": "The Old Man and the Sea",
+     "y": 1952,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic",
+      "award"
+     ],
+     "aw": "بوليتزر 1953، ونوبل 1954 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2776301584/%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2-%D9%88%D8%A7%D9%84%D8%A8%D8%AD%D8%B1/2777350160"
+    },
+    {
+     "t": "وداعا للسلاح",
+     "a": "إرنست همنغواي",
+     "ot": "A Farewell to Arms",
+     "y": 1929,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.aljazeera.net/culture/2012/7/8/%d9%88%d8%af%d8%a7%d8%b9%d8%a7-%d9%84%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d9%84%d9%87%d9%8a%d9%85%d9%86%d8%ba%d9%88%d8%a7%d9%8a-%d8%a8%d8%b7%d8%a8%d8%b9%d8%a9-%d9%85%d9%86%d9%82%d8%ad%d8%a9"
+    },
+    {
+     "t": "عناقيد الغضب",
+     "a": "جون شتاينبك",
+     "ot": "The Grapes of Wrath",
+     "y": 1939,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "بوليتزر 1940، ونوبل 1962 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1994457088/%D8%B9%D9%86%D8%A7%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%BA%D8%B6%D8%A8/2174453854"
+    },
+    {
+     "t": "موبي ديك",
+     "a": "هرمان ملفيل",
+     "ot": "Moby-Dick",
+     "y": 1851,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15455915/%D9%85%D9%88%D8%A8%D9%8A-%D8%AF%D9%8A%D9%83/2173960243"
+    },
+    {
+     "t": "أن تقتل طائراً بريئاً",
+     "a": "هاربر لي",
+     "ot": "To Kill a Mockingbird",
+     "y": 1960,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic",
+      "award"
+     ],
+     "aw": "بوليتزر 1961",
+     "tr": "",
+     "src": "https://abjjad.com/book/1994555392/%D8%A7%D9%86-%D8%AA%D9%82%D8%AA%D9%84-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7-%D8%A8%D8%B1%D9%8A%D8%A6%D8%A7"
+    },
+    {
+     "t": "الصخب والعنف",
+     "a": "وليم فوكنر",
+     "ot": "The Sound and the Fury",
+     "y": 1929,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1949 (للكاتب)",
+     "tr": "",
+     "src": "https://www.aljazeera.net/culture/2025/9/21/الصخب-والعنف-كيف-عالج-وليم-فوكنر-قضية"
+    },
+    {
+     "t": "فهرنهايت 451",
+     "a": "راي برادبري",
+     "ot": "Fahrenheit 451",
+     "y": 1953,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2046787584/%D9%81%D9%87%D8%B1%D9%86%D9%87%D8%A7%D9%8A%D8%AA-451/quotes"
+    },
+    {
+     "t": "اللون الأرجواني",
+     "a": "أليس ووكر",
+     "ot": "The Color Purple",
+     "y": 1982,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "بوليتزر 1983",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034089529349/اللون-الارجواني/1033788882949"
+    },
+    {
+     "t": "موت بائع متجول",
+     "a": "آرثر ميلر",
+     "ot": "Death of a Salesman",
+     "y": 1949,
+     "g": "drama",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "بوليتزر 1949",
+     "tr": "",
+     "src": "https://www.majalla.com/node/328600"
+    },
+    {
+     "t": "عربة اسمها الرغبة",
+     "a": "تينيسي ويليامز",
+     "ot": "A Streetcar Named Desire",
+     "y": 1947,
+     "g": "drama",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "بوليتزر 1948",
+     "tr": "",
+     "src": "https://discovery.spaa.ae/Record/5206/Similar"
+    },
+    {
+     "t": "أوراق العشب",
+     "a": "والت ويتمان",
+     "ot": "Leaves of Grass",
+     "y": 1855,
+     "g": "poetry",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.safahat.org/books/37204069/1/"
+    },
+    {
+     "t": "كوخ العم توم",
+     "a": "هارييت بيتشر ستو",
+     "ot": "Uncle Tom's Cabin",
+     "y": 1852,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15447835/%D9%83%D9%88%D8%AE-%D8%A7%D9%84%D8%B9%D9%85-%D8%AA%D9%88%D9%85/24751182"
+    },
+    {
+     "t": "ثلاثية نيويورك",
+     "a": "بول أوستر",
+     "ot": "The New York Trilogy",
+     "y": 1987,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2140471296/%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83/2140635136"
+    }
+   ]
+  },
+  {
+   "id": "ca",
+   "name": "كندا",
+   "adj": "كندي",
+   "works": [
+    {
+     "t": "حكاية الجارية",
+     "a": "مارغريت آتوود",
+     "ot": "The Handmaid's Tale",
+     "y": 1985,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2744778752/حكاية-الجارية/2745630720"
+    },
+    {
+     "t": "العهود",
+     "a": "مارغريت آتوود",
+     "ot": "The Testaments",
+     "y": 2019,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "البوكر 2019",
+     "tr": "",
+     "src": "https://abjjad.com/author/3300655104/%D9%85%D8%A7%D8%B1%D8%BA%D8%B1%D9%8A%D8%AA-%D8%A7%D8%AA%D9%88%D9%88%D8%AF"
+    },
+    {
+     "t": "السفاح الأعمى",
+     "a": "مارغريت آتوود",
+     "ot": "The Blind Assassin",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "award"
+     ],
+     "aw": "البوكر 2000",
+     "tr": "",
+     "src": "https://abjjad.com/author/3300655104/%D9%85%D8%A7%D8%B1%D8%BA%D8%B1%D9%8A%D8%AA-%D8%A7%D8%AA%D9%88%D9%88%D8%AF"
+    },
+    {
+     "t": "حب امرأة طيبة",
+     "a": "أليس مونرو",
+     "ot": "The Love of a Good Woman",
+     "y": 1998,
+     "g": "story",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2013 (للكاتب)",
+     "tr": "أميرة علي عبد الصادق وشهاب ياسين",
+     "src": "https://www.safahat.org/books/51693975/"
+    },
+    {
+     "t": "أقمار المشتري",
+     "a": "أليس مونرو",
+     "ot": "The Moons of Jupiter",
+     "y": 1982,
+     "g": "story",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2013 (للكاتب)",
+     "tr": "أحمد محمد الروبي ومروة عبد السلام",
+     "src": "https://www.safahat.org/books/49303746/"
+    },
+    {
+     "t": "المتسولة",
+     "a": "أليس مونرو",
+     "ot": "The Beggar Maid",
+     "y": 1978,
+     "g": "story",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 2013 (للكاتب)",
+     "tr": "أميرة علي عبد الصادق وشيماء طه الريدي",
+     "src": "https://www.safahat.org/books/74641397/"
+    },
+    {
+     "t": "حياة باي",
+     "a": "يان مارتل",
+     "ot": "Life of Pi",
+     "y": 2001,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "البوكر 2002",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2065334272/%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A8%D8%A7%D9%8A-life-of-pi/2065367040/quotes/1"
+    },
+    {
+     "t": "المريض الإنجليزي",
+     "a": "مايكل أونداتجي",
+     "ot": "The English Patient",
+     "y": 1992,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "البوكر 1992",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2174420435/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89"
+    },
+    {
+     "t": "آن في المرتفعات الخضراء",
+     "a": "لوسي مود مونتغمري",
+     "ot": "Anne of Green Gables",
+     "y": 1908,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2769453061/%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1/2770501637"
+    },
+    {
+     "t": "كرنفال",
+     "a": "راوي الحاج",
+     "ot": "Carnival",
+     "y": 2012,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "ريتا بستاني",
+     "src": "https://www.aljarida.com/articles/1462311251941690400"
+    }
+   ]
+  },
+  {
+   "id": "mx",
+   "name": "المكسيك",
+   "adj": "مكسيكي",
+   "works": [
+    {
+     "t": "بيدرو بارامو",
+     "a": "خوان رولفو",
+     "ot": "Pedro Páramo",
+     "y": 1955,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.omandaily.om/ampArticle/1141598"
+    },
+    {
+     "t": "السهل المحترق",
+     "a": "خوان رولفو",
+     "ot": "El llano en llamas",
+     "y": 1953,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "بسام البزاز",
+     "src": "https://www.omandaily.om/ampArticle/1141598"
+    },
+    {
+     "t": "أوّل الغيث",
+     "a": "أغوستين يانييس",
+     "ot": "Al filo del agua",
+     "y": 1947,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "أحمد عبد اللطيف",
+     "src": "https://www.alkhaleej.ae/2026-07-14/ثقافة/كتاب/أول-الغيثرواية-مميزة-في-أدب-الطفرة-اللاتينية"
+    },
+    {
+     "t": "الحملة",
+     "a": "كارلوس فوينتيس",
+     "ot": "La campaña",
+     "y": 1990,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/2801107108/%D9%83%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%D9%81%D9%88%D9%8A%D9%86%D8%AA%D9%8A%D8%B3"
+    },
+    {
+     "t": "كالماء للشوكولاتة",
+     "a": "لاورا إسكيبيل",
+     "ot": "Como agua para chocolate",
+     "y": 1989,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "مختارات من شعر أوكتابيو باث",
+     "a": "أوكتافيو باث",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "award"
+     ],
+     "aw": "نوبل 1990 (للكاتب)",
+     "tr": "",
+     "src": "https://www.goodreads.com/work/quotes/10872137"
+    },
+    {
+     "t": "الكتاب البري",
+     "a": "خوان بيورو",
+     "ot": "El libro salvaje",
+     "y": 2008,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "رحاب وهدان",
+     "src": "https://www.albawabhnews.com/4770834"
+    },
+    {
+     "t": "محاضرة في المطر",
+     "a": "خوان بيورو",
+     "ot": "Conferencia sobre la lluvia",
+     "y": 2013,
+     "g": "other",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673"
+    },
+    {
+     "t": "الابنة الفريدة",
+     "a": "جوادالوبي نتل",
+     "ot": "La hija única",
+     "y": 2020,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/3708059661/%D8%AC%D9%88%D8%A7%D8%AF%D8%A7%D9%84%D9%88%D8%A8%D9%8A-%D9%86%D8%AA%D9%84"
+    },
+    {
+     "t": "معارك الصحراء",
+     "a": "خوسيه إميليو باتشيكو",
+     "ot": "Las batallas en el desierto",
+     "y": 1981,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "سمر عزت",
+     "src": "https://www.alquds.co.uk/?p=2034092"
+    }
+   ]
+  },
+  {
+   "id": "co",
+   "name": "كولومبيا",
+   "adj": "كولومبي",
+   "works": [
+    {
+     "t": "مئة عام من العزلة",
+     "a": "غابرييل غارسيا ماركيز",
+     "ot": "Cien años de soledad",
+     "y": 1967,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1982 (للكاتب)",
+     "tr": "صالح علماني",
+     "src": "https://www.enabbaladi.net/347800/صالح-علماني-ما-تَرجمَ-وما-قال/"
+    },
+    {
+     "t": "الحب في زمن الكوليرا",
+     "a": "غابرييل غارسيا ماركيز",
+     "ot": "El amor en los tiempos del cólera",
+     "y": 1985,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.enabbaladi.net/347800/صالح-علماني-ما-تَرجمَ-وما-قال/"
+    },
+    {
+     "t": "قصة موت معلن",
+     "a": "غابرييل غارسيا ماركيز",
+     "ot": "Crónica de una muerte anunciada",
+     "y": 1981,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2083291136/%D9%82%D8%B5%D8%A9-%D9%85%D9%88%D8%AA-%D9%85%D8%B9%D9%84%D9%86/2083323904"
+    },
+    {
+     "t": "الدوامة",
+     "a": "خوسيه إوستاسيو ريبيرا",
+     "ot": "La vorágine",
+     "y": 1924,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "باسم الجندي",
+     "src": "https://www.alkhaleej.ae/2026-06-21/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8/%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85%D8%A9-%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D8%AF%D8%A8-%D8%A7%D9%84%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA"
+    },
+    {
+     "t": "النسيان",
+     "a": "إكتور آباد فاسيولينسي",
+     "ot": "El olvido que seremos",
+     "y": 2006,
+     "g": "memoir",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "مارك جمال",
+     "src": "https://www.abjjad.com/book/2180287427/%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86/2730754052"
+    },
+    {
+     "t": "هذيان",
+     "a": "لاورا ريستريبو",
+     "ot": "Delirio",
+     "y": 2004,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "محمد الفولي",
+     "src": "https://www.abjjad.com/book/2794749963/%D9%87%D8%B0%D9%8A%D8%A7%D9%86/2795798539"
+    },
+    {
+     "t": "روساريو تيجيراس",
+     "a": "خورخي فرانكو",
+     "ot": "Rosario Tijeras",
+     "y": 1999,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://aawsat.com/node/2192421"
+    },
+    {
+     "t": "الكلبة",
+     "a": "بيلار كينتانا",
+     "ot": "La perra",
+     "y": 2017,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "أحمد محسن",
+     "src": "https://www.abjjad.com/book/2802909188/%D8%A7%D9%84%D9%83%D9%84%D8%A8%D8%A9/2803957764"
+    },
+    {
+     "t": "كيف قتلت أبي",
+     "a": "سارة خاراميو كلينكيرت",
+     "ot": "Cómo maté a mi padre",
+     "y": 2020,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "محمد الفولي",
+     "src": "https://abjjad.com/book/2786328587/%D9%83%D9%8A%D9%81-%D9%82%D8%AA%D9%84%D8%AA-%D8%A7%D8%A8%D9%8A/2787377163"
+    },
+    {
+     "t": "العودة إلى الوادي المظلم",
+     "a": "سانتياجو جامبوا",
+     "ot": "Volver al oscuro valle",
+     "y": 2016,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/3326181377/%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%AC%D9%88-%D8%AC%D8%A7%D9%85%D8%A8%D9%88%D8%A7"
+    }
+   ]
+  },
+  {
+   "id": "ar",
+   "name": "الأرجنتين",
+   "adj": "أرجنتيني",
+   "works": [
+    {
+     "t": "الألف",
+     "a": "خورخي لويس بورخيس",
+     "ot": "El Aleph",
+     "y": 1949,
+     "g": "story",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "مزوار الإدريسي",
+     "src": "https://www.abjjad.com/book/2781642763/%D8%A7%D9%84%D8%A7%D9%84%D9%81/2782691339"
+    },
+    {
+     "t": "كتاب الرمل",
+     "a": "خورخي لويس بورخيس",
+     "ot": "El libro de arena",
+     "y": 1975,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "سعيد الغانمي",
+     "src": "https://www.abjjad.com/book/2021163008/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B1%D9%85%D9%84"
+    },
+    {
+     "t": "الحجلة",
+     "a": "خوليو كورتاثار",
+     "ot": "Rayuela",
+     "y": 1963,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2798682113/%D8%A7%D9%84%D8%AD%D8%AC%D9%84%D8%A9/2799730689"
+    },
+    {
+     "t": "كل النيران",
+     "a": "خوليو كورتاثار",
+     "ot": "Todos los fuegos el fuego",
+     "y": 1966,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/3349118977/%D8%AE%D9%88%D9%84%D9%8A%D9%88-%D9%83%D9%88%D8%B1%D8%AA%D8%A7%D8%AB%D8%A7%D8%B1"
+    },
+    {
+     "t": "النفق",
+     "a": "إرنستو ساباتو",
+     "ot": "El túnel",
+     "y": 1948,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "عبد السلام عقيل",
+     "src": "https://abjjad.com/book/2492400636/%D8%A7%D9%84%D9%86%D9%81%D9%82/2492630012/reviews"
+    },
+    {
+     "t": "اختراع موريل",
+     "a": "أدولفو بيوي كاساريس",
+     "ot": "La invención de Morel",
+     "y": 1940,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "أحمد يماني",
+     "src": "https://www.majalla.com/node/325293"
+    },
+    {
+     "t": "قبلة المرأة العنكبوت",
+     "a": "مانويل بويج",
+     "ot": "El beso de la mujer araña",
+     "y": 1976,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2803892230/%D9%82%D8%A8%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA/2804940806"
+    },
+    {
+     "t": "لا شيء يشبه القلب",
+     "a": "أليخاندرا بيثارنيك",
+     "ot": "",
+     "y": null,
+     "g": "poetry",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "أحمد يماني ورنا التونسي",
+     "src": "https://www.alkhaleej.ae/2021-07-12/%D8%A3%D9%84%D9%8A%D8%AE%D8%A7%D9%86%D8%AF%D8%B1%D8%A7-%D8%A8%D9%8A%D8%AB%D8%A7%D8%B1%D9%86%D9%8A%D9%83-%D8%B4%D8%A7%D8%B9%D8%B1%D8%A9-%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86%D9%8A%D8%A9-%D8%A3%D8%B9%D8%A7%D8%AF%D8%AA-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D9%8A%D8%A7%D9%84%D9%8A%D8%A9/%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D8%AA%D8%A8/%D8%AB%D9%82%D8%A7%D9%81%D8%A9"
+    },
+    {
+     "t": "حمى الأحلام",
+     "a": "سامنتا شوابلين",
+     "ot": "Distancia de rescate",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "إيلينا تعرف",
+     "a": "كلاوديا بينيرو",
+     "ot": "Elena sabe",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2781347841/%D8%A7%D9%8A%D9%84%D9%8A%D9%86%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81/2782396417"
+    },
+    {
+     "t": "أرامل الخميس",
+     "a": "كلاوديا بينيرو",
+     "ot": "Las viudas de los jueves",
+     "y": 2005,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/3324674074/%D9%83%D9%84%D8%A7%D9%88%D8%AF%D9%8A%D8%A7-%D8%A8%D9%8A%D9%86%D9%8A%D8%B1%D9%88"
+    },
+    {
+     "t": "سالباتييرَّا",
+     "a": "بيدرو مايرال",
+     "ot": "Salvatierra",
+     "y": 2008,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "مارك جمال",
+     "src": "https://al-ain.com/article/198581"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "name": "البرازيل",
+   "adj": "برازيلي",
+   "works": [
+    {
+     "t": "الخيميائي",
+     "a": "باولو كويلو",
+     "ot": "O Alquimista",
+     "y": 1988,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15446453/%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A/2178744633"
+    },
+    {
+     "t": "فيرونيكا تقرر أن تموت",
+     "a": "باولو كويلو",
+     "ot": "Veronika decide morrer",
+     "y": 1998,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/15455462/%D9%81%D9%8A%D8%B1%D9%88%D9%86%D9%8A%D9%83%D8%A7-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A7%D9%86-%D8%AA%D9%85%D9%88%D8%AA/24756486"
+    },
+    {
+     "t": "دون كازمورو",
+     "a": "ماشادو دي أسيس",
+     "ot": "Dom Casmurro",
+     "y": 1899,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "خليل كلفت",
+     "src": "https://al-ain.com/article/language-modernity-novels"
+    },
+    {
+     "t": "كونكاس بوربا",
+     "a": "ماشادو دي أسيس",
+     "ot": "Quincas Borba",
+     "y": 1891,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "سامي الدروبي",
+     "src": "https://al-ain.com/article/language-modernity-novels"
+    },
+    {
+     "t": "كاكاو",
+     "a": "جورجي أمادو",
+     "ot": "Cacau",
+     "y": 1933,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.ajnet.me/culture/2024/8/15/اعتقل-وأحرقت-كتبه-وعاش-منفيا-جورجي"
+    },
+    {
+     "t": "ميتتان لرجل واحد",
+     "a": "جورجي أمادو",
+     "ot": "A Morte e a Morte de Quincas Berro Dágua",
+     "y": 1959,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.ajnet.me/culture/2024/8/15/اعتقل-وأحرقت-كتبه-وعاش-منفيا-جورجي"
+    },
+    {
+     "t": "ماكوناييما.. بطل بلا شخصية",
+     "a": "ماريو دي أندراي",
+     "ot": "Macunaíma",
+     "y": 1928,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "سعيد بنعبد الواحد",
+     "src": "https://akhbarelyom.com/news/newdetails/4120411/1/ماكوناييما-بطل-بلا-شخصية"
+    },
+    {
+     "t": "قريباً من القلب المتوحش",
+     "a": "كلاريس ليسبكتور",
+     "ot": "Perto do Coração Selvagem",
+     "y": 1943,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/author/3329622018/%D9%83%D9%84%D8%A7%D8%B1%D9%8A%D8%B3-%D9%84%D9%8A%D8%B3%D8%A8%D9%83%D8%AA%D9%88%D8%B1/quotes/2"
+    },
+    {
+     "t": "ساعة النجمة",
+     "a": "كلاريس ليسبكتور",
+     "ot": "A Hora da Estrela",
+     "y": 1977,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://abjjad.com/book/2778136577/%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%85%D8%A9/2779185153"
+    },
+    {
+     "t": "بنّي أصفر",
+     "a": "باولو سكوت",
+     "ot": "Marrom e Amarelo",
+     "y": 2019,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "نور طلال نصرة",
+     "src": "https://www.jadaliyya.com/Details/45007"
+    },
+    {
+     "t": "السكين الأسود",
+     "a": "إتامار فييرا جونيور",
+     "ot": "",
+     "y": null,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "فاطمة محمد",
+     "src": "https://www.albawabhnews.com/5021969"
+    },
+    {
+     "t": "امرأة في حقيبة",
+     "a": "رافاييل مونتيز",
+     "ot": "Dias Perfeitos",
+     "y": 2014,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "شرقاوي حافظ",
+     "src": "https://www.noonpost.com/29204/"
+    }
+   ]
+  },
+  {
+   "id": "cl",
+   "name": "تشيلي",
+   "adj": "تشيلي",
+   "works": [
+    {
+     "t": "عشرون قصيدة حب وأغنية يأس واحدة",
+     "a": "بابلو نيرودا",
+     "ot": "Veinte poemas de amor y una canción desesperada",
+     "y": 1924,
+     "g": "poetry",
+     "why": [
+      "famous",
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 1971 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2176778440/عشرون-قصيدة-حب-واغنية-ياس-واحدة/2177007838"
+    },
+    {
+     "t": "بيت الأرواح",
+     "a": "إيزابيل الليندي",
+     "ot": "La casa de los espíritus",
+     "y": 1982,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "ابنة الحظ",
+     "a": "إيزابيل الليندي",
+     "ot": "Hija de la fortuna",
+     "y": 1999,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "باولا",
+     "a": "إيزابيل الليندي",
+     "ot": "Paula",
+     "y": 1994,
+     "g": "memoir",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "ساعي بريد نيرودا (صبر متأجّج)",
+     "a": "أنطونيو سكارميتا",
+     "ot": "Ardiente paciencia",
+     "y": 1985,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "راوية الأفلام",
+     "a": "إيرنان ريبيرا لتيلير",
+     "ot": "La contadora de películas",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "عشر نساء",
+     "a": "مارثيلا سيرانو",
+     "ot": "Diez mujeres",
+     "y": 2011,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "العجوز الذي كان يقرأ الروايات الغرامية",
+     "a": "لويس سيبولفيدا",
+     "ot": "Un viejo que leía novelas de amor",
+     "y": 1989,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.noonpost.com/36743/?noonpdf=1"
+    },
+    {
+     "t": "مذكرات قاتل عاطفي",
+     "a": "لويس سيبولفيدا",
+     "ot": "Diario de un killer sentimental",
+     "y": 1996,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.noonpost.com/36743/?noonpdf=1"
+    },
+    {
+     "t": "شاعر من تشيلي",
+     "a": "أليخاندرو سامبرا",
+     "ot": "Poeta chileno",
+     "y": 2020,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "جعفر العلوني",
+     "src": "https://www.abjjad.com/book/1034080747547/%D8%B4%D8%A7%D8%B9%D8%B1-%D9%85%D9%86-%D8%AA%D8%B4%D9%8A%D9%84%D9%8A/1033780101147"
+    },
+    {
+     "t": "مذكرات بابلو نيرودا : أعترف بأنني قد عشت",
+     "a": "بابلو نيرودا",
+     "ot": "Confieso que he vivido",
+     "y": 1974,
+     "g": "memoir",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 1971 (للكاتب)",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/2308767744/%D8%A8%D8%A7%D8%A8%D9%84%D9%88-%D9%86%D9%8A%D8%B1%D9%88%D8%AF%D8%A7"
+    },
+    {
+     "t": "الحياة السريّة للأشجار",
+     "a": "أليخاندرو سامبرا",
+     "ot": "La vida privada de los árboles",
+     "y": 2007,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/3284959242/%D8%A7%D9%84%D9%8A%D8%AE%D8%A7%D9%86%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85%D8%A8%D8%B1%D8%A7"
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "name": "بيرو",
+   "adj": "بيروفي",
+   "works": [
+    {
+     "t": "المدينة والكلاب",
+     "a": "ماريو بارغاس يوسا",
+     "ot": "La ciudad y los perros",
+     "y": 1963,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 2010 (للكاتب)",
+     "tr": "مارك جمال",
+     "src": "https://www.almodon.com/culture/2026/05/31/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%A8-%D9%84%D8%A8%D8%A7%D8%B1%D8%BA%D8%A7%D8%B3-%D9%8A%D9%88%D8%B3%D8%A7-%D9%85%D8%B9%D9%86%D9%89-%D8%A3%D9%86-%D8%AA%D8%B9%D9%8A%D8%B4-%D9%85%D9%86%D8%B3%D8%AD%D9%82%D8%A7"
+    },
+    {
+     "t": "البيت الأخضر",
+     "a": "ماريو بارغاس يوسا",
+     "ot": "La casa verde",
+     "y": 1966,
+     "g": "novel",
+     "why": [
+      "classic",
+      "award"
+     ],
+     "aw": "نوبل 2010 (للكاتب)",
+     "tr": "رفعت عطفة",
+     "src": "https://www.abjjad.com/book/2781741058/%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A7%D8%AE%D8%B6%D8%B1/2782789634"
+    },
+    {
+     "t": "حفلة التيس",
+     "a": "ماريو بارغاس يوسا",
+     "ot": "La fiesta del chivo",
+     "y": 2000,
+     "g": "novel",
+     "why": [
+      "famous",
+      "award"
+     ],
+     "aw": "نوبل 2010 (للكاتب)",
+     "tr": "صالح علماني",
+     "src": "https://www.enabbaladi.net/347800/صالح-علماني-ما-تَرجمَ-وما-قال/"
+    }
+   ]
+  },
+  {
+   "id": "uy",
+   "name": "الأوروغواي",
+   "adj": "أوروغواياني",
+   "works": [
+    {
+     "t": "قصص الحب والجنون والموت",
+     "a": "أوراسيو كيروغا",
+     "ot": "Cuentos de amor de locura y de muerte",
+     "y": 1917,
+     "g": "story",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.omandaily.om/ampArticle/138772"
+    },
+    {
+     "t": "البئر",
+     "a": "خوان كارلوس أونيتي",
+     "ot": "El pozo",
+     "y": 1939,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "علي إبراهيم أشقر",
+     "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673"
+    },
+    {
+     "t": "الوداع",
+     "a": "خوان كارلوس أونيتي",
+     "ot": "Los adioses",
+     "y": 1954,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673"
+    },
+    {
+     "t": "الهدنة",
+     "a": "ماريو بنديتي",
+     "ot": "La tregua",
+     "y": 1960,
+     "g": "novel",
+     "why": [
+      "famous",
+      "classic"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/book/2008842240/%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9/2008842240"
+    },
+    {
+     "t": "شكراً على النار",
+     "a": "ماريو بنديتي",
+     "ot": "Gracias por el fuego",
+     "y": 1965,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/2118189056/ماريو-بنديتي"
+    },
+    {
+     "t": "تفل القهوة",
+     "a": "ماريو بنديتي",
+     "ot": "La borra del café",
+     "y": 1992,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/author/2118189056/ماريو-بنديتي"
+    },
+    {
+     "t": "كتاب المعانقات",
+     "a": "إدواردو غاليانو",
+     "ot": "El libro de los abrazos",
+     "y": 1989,
+     "g": "story",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2060288000/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D9%82%D8%A7%D8%AA/2060320768"
+    },
+    {
+     "t": "أفواه الزمن",
+     "a": "إدواردو غاليانو",
+     "ot": "Bocas del tiempo",
+     "y": 2004,
+     "g": "story",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.enabbaladi.net/605091/"
+    },
+    {
+     "t": "مرايا: ما يشبه تاريخاً للعالم",
+     "a": "إدواردو غاليانو",
+     "ot": "Espejos: una historia casi universal",
+     "y": 2008,
+     "g": "other",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "صالح علماني",
+     "src": "https://www.abjjad.com/author/2810708031/%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+     "t": "بيت الورق",
+     "a": "كارلوس ماريا دومينغيث",
+     "ot": "La casa de papel",
+     "y": 2002,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2789081097/%D8%A7%D9%84%D8%A8%D8%A6%D8%B1/2790129673"
+    }
+   ]
+  },
+  {
+   "id": "cu",
+   "name": "كوبا",
+   "adj": "كوبي",
+   "works": [
+    {
+     "t": "مملكة هذا العالم",
+     "a": "آلخو كاربنتييه",
+     "ot": "El reino de este mundo",
+     "y": 1949,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "علي إبراهيم أشقر",
+     "src": "https://www.abjjad.com/book/2750382080/%D9%85%D9%85%D9%84%D9%83%D8%A9-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/2751266816"
+    },
+    {
+     "t": "كونشرتو باروكي",
+     "a": "آلخو كاربنتييه",
+     "ot": "Concierto barroco",
+     "y": 1974,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2764341250/%D8%A7%D8%B3%D9%84%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC/2765389826"
+    },
+    {
+     "t": "أسلوب المنهج",
+     "a": "آلخو كاربنتييه",
+     "ot": "El recurso del método",
+     "y": 1974,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "بسام البزاز",
+     "src": "https://www.abjjad.com/book/2764341250/%D8%A7%D8%B3%D9%84%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC/2765389826"
+    },
+    {
+     "t": "الرجل الذي كان يحب الكلاب",
+     "a": "ليوناردو بادورا",
+     "ot": "El hombre que amaba a los perros",
+     "y": 2009,
+     "g": "novel",
+     "why": [
+      "famous"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2786000898/%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D8%B0%D9%8A-%D9%83%D8%A7%D9%86-%D9%8A%D8%AD%D8%A8-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%A8/2787049474"
+    },
+    {
+     "t": "وداعا همنغوي",
+     "a": "ليوناردو بادورا",
+     "ot": "Adiós Hemingway",
+     "y": 2001,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "بسام البزاز",
+     "src": "https://www.abjjad.com/book/2785968128/وداعا-همنغوي/2787016704"
+    },
+    {
+     "t": "كغبار في الريح",
+     "a": "ليوناردو بادورا",
+     "ot": "Como polvo en el viento",
+     "y": 2020,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/2785968128/وداعا-همنغوي/2787016704"
+    },
+    {
+     "t": "ثلاثة نمور حزينة",
+     "a": "غييرمو كابريرا إنفانتي",
+     "ot": "Tres tristes tigres",
+     "y": 1967,
+     "g": "novel",
+     "why": [
+      "classic"
+     ],
+     "aw": "",
+     "tr": "بسام البزاز",
+     "src": "https://www.majalla.com/node/332099"
+    },
+    {
+     "t": "الغناء من البئر",
+     "a": "رينالدو أريناس",
+     "ot": "Celestino antes del alba",
+     "y": 1967,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "سعيد بنعبد الواحد",
+     "src": "https://www.majalla.com/node/331096"
+    }
+   ]
+  }
+ ]
+}
