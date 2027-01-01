@@ -872,17 +872,17 @@
      "y": 2021,
      "g": "novel",
      "why": [
-      "selected"
+      "award"
      ],
-     "aw": "",
+     "aw": "جائزة غسان كنفاني 2025",
      "tr": "",
-     "src": "https://qiraatafrican.com/32089/%D8%AA%D8%B7%D9%88%D9%8F%D9%91%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D8%A8-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D9%88%D8%A8-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/",
-     "pub": "",
+     "src": "https://www.majalla.com/node/331307",
+     "pub": "نرتقي للنشر والتوزيع",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/1034078978056/زمن-الملل/1033778331656"
     },
     {
-     "t": "قودالا",
+     "t": "غودالا",
      "a": "طاهر النور",
      "ot": "",
      "y": null,
@@ -893,9 +893,9 @@
      "aw": "جائزة توفيق بكار للرواية 2022",
      "tr": "",
      "src": "https://qiraatafrican.com/32089/%D8%AA%D8%B7%D9%88%D9%8F%D9%91%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D8%A8-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D9%88%D8%A8-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/",
-     "pub": "",
+     "pub": "منشورات رامينا",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://www.abjjad.com/book/1034100342812/%D8%BA%D9%88%D8%AF%D8%A7%D9%84%D8%A7/1033799696412"
     },
     {
      "t": "سمفونية الجنوب",
@@ -976,6 +976,22 @@
      "pub": "",
      "pcty": "",
      "psrc": ""
+    },
+    {
+     "t": "ارتدادات الذاكرة",
+     "a": "روزي جدي",
+     "ot": "",
+     "y": 2023,
+     "g": "novel",
+     "why": [
+      "selected"
+     ],
+     "aw": "",
+     "tr": "",
+     "src": "https://www.abjjad.com/book/1034046406677/ارتدادات-الذاكرة/1033745760277",
+     "pub": "نرتقي للنشر والتوزيع",
+     "pcty": "",
+     "psrc": ""
     }
    ]
   },
@@ -1051,9 +1067,9 @@
      "aw": "",
      "tr": "",
      "src": "https://www.goodreads.com/book/show/6687927",
-     "pub": "",
+     "pub": "دار الفرجاني",
      "pcty": "",
-     "psrc": ""
+     "psrc": "https://storytel.com/tv/books/تيتانيكات-أفريقية-2861598"
     }
    ]
   },
@@ -1372,7 +1388,7 @@
    "works": [
     {
      "t": "الطريق الطويل: مذكرات صبي مجند",
-     "a": "إسماعيل بيه",
+     "a": "إشمائيل بيه",
      "ot": "A Long Way Gone: Memoirs of a Boy Soldier",
      "y": 2007,
      "g": "memoir",
@@ -1380,10 +1396,10 @@
       "famous"
      ],
      "aw": "",
-     "tr": "",
-     "src": "https://www.goodreads.com/book/show/6561488",
-     "pub": "",
-     "pcty": "",
+     "tr": "سحر توفيق",
+     "src": "https://www.abjjad.com/book/2058223616/%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84-%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA-%D8%B5%D8%A8%D9%8A-%D9%85%D8%AC%D9%86%D8%AF/2058256384",
+     "pub": "دار الشروق",
+     "pcty": "مصر",
      "psrc": ""
     }
    ]
