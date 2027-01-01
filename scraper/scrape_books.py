@@ -283,6 +283,15 @@ def shopify(st, http, mx):
 NONBOOK = re.compile(r"\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b", re.I)
 
 
+def wapi(st, rest):
+    """رابط الـStore API. rest_route في stores.json: موقع ووردبريس من غير permalinks (زي مكتبة آدم: ?product=22023)،
+    فـ/wp-json/ بترجع 404 والـAPI بيتفتح من index.php?rest_route=/wc/store/v1/…"""
+    if st.get("rest_route"):
+        path, _, q = rest.partition("?")
+        return urljoin(st["base"], "/index.php?rest_route=" + path[len("/wp-json"):] + ("&" + q if q else ""))
+    return urljoin(st["base"], rest)
+
+
 def wq(st):
     """تصنيف واحد نطلبه من الـ Store API (زي ديوان: «Arabic Books»)، علشان الحد اللي المتجر حاطه (أول 2000 منتج) يبقى كله كتب عربية.
     ده مش بيعدّي حد المتجر: نفس عدد الصفحات المسموح، بس بنختار القسم."""
@@ -296,7 +305,7 @@ def woo_book_cats(st, http):
     if not slug: return None
     cats = {}
     for page in range(1, 30):
-        r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products/categories?per_page=100&page={page}"))
+        r = http.get(wapi(st, f"/wp-json/wc/store/v1/products/categories?per_page=100&page={page}"))
         if not r: break
         try: items = r.json()
         except ValueError: break
@@ -322,7 +331,7 @@ def woo(st, http, mx):
     while True:
         page += 1
         if time.time() - http.t0 > BUDGET: sst["page"] = page; log("   وقت المتجر خلص، هنكمّل من هنا المرة الجاية"); break
-        r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?per_page=100&page={page}" + wq(st)))
+        r = http.get(wapi(st, f"/wp-json/wc/store/v1/products?per_page=100&page={page}" + wq(st)))
         if not r:
             sst["page"] = 1; sst["full"] = time.time()
             if start > 1 and not out: start = 1; page = 0; continue
@@ -403,7 +412,7 @@ def parse_product(st, url, html):
     if not price and not tsel:
         box = soup.select_one(".summary .price, .product-info .price, .product__price, .price-box, .product-price, [class*=price]")
         if box:
-            ins, dl = box.find("ins"), box.find("del")
+            ins, dl = box.find("ins") or box.select_one(".price-new"), box.find("del") or box.select_one(".price-old")   # price-new/price-old: OpenCart
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
     if not price and not tsel:                                     # جدول فيه «السعر» وجنبه الرقم (زي دار الساقي)
         lab = soup.find(lambda t: t.name in ("th", "td", "dt", "span", "label", "strong", "b") and t.get_text(strip=True).rstrip(":：").strip() in ("السعر", "Price", "سعر الكتاب"))
@@ -519,6 +528,30 @@ def json_in_scripts(st, url, soup):
     return rec(st["id"], best[1], url, best[2], best[3], best[4], "", best[6], cur=best[5]) if best else None
 
 
+def clean_url(st, u):
+    """رابط جاهز للطلب: «&amp;» الحرفية (لو الموقع كاتبها مرتين أو الرابط جاي من نص خام) بتبقى «&»،
+    ولو المتجر محدد keep_params (زي OpenCart: route وproduct_id) بنسيب البارامترات دي بس،
+    علشان نفس الكتاب مايتكررش بروابط مختلفة (path=60&product_id=… و path=61&product_id=…)."""
+    u = str(u or "").strip()
+    while "&amp;" in u: u = u.replace("&amp;", "&")
+    u = u.split("#")[0]
+    kp = st.get("keep_params")
+    if kp:
+        from urllib.parse import parse_qsl, urlencode, urlunparse
+        p = urlparse(u); q = parse_qsl(p.query, keep_blank_values=True)
+        if is_link(st, u):
+            q = sorted((x for x in q if x[0] in kp), key=lambda x: kp.index(x[0]))
+            u = urlunparse(p._replace(query=urlencode(q, safe="/")))
+    return u
+
+
+def is_link(st, u):
+    """رابط كتاب؟ link_rx بيتطابق على المسار بس، إلا لو link_full (زي OpenCart: index.php?route=product/product&product_id=…)."""
+    p = urlparse(u)
+    if st.get("link_rx"): return bool(re.search(st["link_rx"], p.path + ("?" + p.query if p.query else "") if st.get("link_full") else p.path))
+    return bool(PRODUCT_HINT.search(p.path))
+
+
 IMG = re.compile(r"\.(jpe?g|png|webp|gif|svg|pdf|mp4|zip)$|/wp-content/uploads/", re.I)
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p|product-page)/|/\d{3,}", re.I)   # product-page: متاجر Wix
 # منصة سلة ("platform": "salla" في stores.json): صفحة المنتج شكلها /<slug>/p123 أو /-/p123 أو /ar/<slug>/p123،
@@ -604,6 +637,7 @@ def sitemap_urls(st, http, mx):
         if locs is None: http.diag["sm_bad"] = http.diag.get("sm_bad", 0) + 1; continue
         http.diag["sm"] = http.diag.get("sm", 0) + 1
         for tag, u in locs:
+            u = clean_url(st, u)                                     # لو الـsitemap كاتبها &amp;amp; بتفضل &amp; فبنصلّحها
             http.diag["locs"] = http.diag.get("locs", 0) + 1
             ex = http.diag.setdefault("ex", [])
             is_sm = re.search(r"\.xml(\.gz)?$", u, re.I)
@@ -631,29 +665,30 @@ CARD = "li.product, div.product, .product-item, .product-card, .grid-product, .p
 def cards(st, base_url, soup):
     """يقرا الكتب والأسعار من صفحة القايمة مباشرة (أسرع من فتح كل كتاب)."""
     out = []
-    for c in soup.select(CARD):
-        a = next((a for a in c.find_all("a", href=True) if PRODUCT_HINT.search(urlparse(urljoin(base_url, a["href"])).path)), None)
+    for c in soup.select(st.get("card") or CARD):                  # card: شكل كارت الكتاب لو مختلف (زي OpenCart: .product-thumb)
+        a = next((a for a in c.find_all("a", href=True) if PRODUCT_HINT.search(urlparse(urljoin(base_url, a["href"])).path)
+                  or (st.get("link_full") and is_link(st, clean_url(st, urljoin(base_url, a["href"]))))), None)
         if not a: continue
         t = c.select_one("h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name")
         title = (t.get_text(" ", strip=True) if t else "") or a.get("title") or a.get_text(" ", strip=True)
         pb = c.select_one(".price, .product-price, .price-item, [class*=price]")
         if not pb: continue
-        ins, dl = pb.find("ins"), pb.find("del")
+        ins, dl = pb.find("ins") or pb.select_one(".price-new"), pb.find("del") or pb.select_one(".price-old")   # price-new/price-old: OpenCart
         price = num((ins or pb).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
         if ins is None and dl is None:
             ps = [num(x) for x in re.findall(r"\d[\d,٠-٩]*(?:[.٫]\d+)?", pb.get_text(" "))]
             ps = [x for x in ps if x]
             if len(ps) >= 2: price, old = min(ps), max(ps)
         stock = False if c.select_one(".out-of-stock, .outofstock, .sold-out, .soldout") or "outofstock" in " ".join(c.get("class", [])) else None
-        x = rec(st["id"], title, urljoin(base_url, a["href"]).split("#")[0], price, old, "", "", stock, cur=cur_of(pb.get_text(" ")))
+        x = rec(st["id"], title, clean_url(st, urljoin(base_url, a["href"])), price, old, "", "", stock, cur=cur_of(pb.get_text(" ")))
         if x: out.append(x)
     return out
 
 
 def listing_urls(st, http, mx):
     sst = STATE.setdefault(st["id"], {})
-    first_pages = list(st.get("start", [])) or [urljoin(st["base"], p) for p in ("/shop/", "/products/", "/books/", "/")]
-    urls, found, pages = [], {}, list(sst.get("pending") or []) or first_pages
+    first_pages = [clean_url({}, u) for u in st.get("start", [])] or [urljoin(st["base"], p) for p in ("/shop/", "/products/", "/books/", "/")]
+    urls, found, pages = [], {}, [clean_url({}, u) for u in sst.get("pending") or []] or first_pages
     host = urlparse(st["base"]).netloc
     seen = set()
     while pages and len(urls) < mx and len(found) < mx and len(seen) < 300:
@@ -669,11 +704,11 @@ def listing_urls(st, http, mx):
         before = len(found)
         for x in cards(st, pg, soup): found.setdefault(x["u"], x)
         for a in soup.find_all("a", href=True):
-            u = urljoin(pg, a["href"]).split("#")[0]
+            u = clean_url(st, urljoin(pg, a["href"]))
             if urlparse(u).netloc != host: continue
             if re.search(r"[?&]page=\d+|/page/\d+", u) or (st.get("follow_rx") and re.search(st["follow_rx"], u)):
                 if u not in seen and u not in pages: pages.append(u)
-            elif (re.search(st["link_rx"], urlparse(u).path) if st.get("link_rx") else (SALLA_PROD if is_salla(st) else PRODUCT_HINT).search(urlparse(u).path)) and u not in urls and u not in first_pages: urls.append(u)
+            elif (is_link(st, u) if (st.get("link_rx") or not is_salla(st)) else SALLA_PROD.search(urlparse(u).path)) and u not in urls and u not in first_pages: urls.append(u)
         if is_salla(st):                                           # سلة: روابط المنتجات اللي في JSON-LD/scripts كمان، ومنتج واحد لكل رقم (الرابط بالعربي وبالـ%XX نفس المنتج)
             for m in SALLA_TXT.finditer(r.text):
                 u = urljoin(pg, m.group(0).replace("\\/", "/")).split("#")[0]
@@ -699,7 +734,7 @@ def popular(st, http, kind):
                 for i, p in enumerate((r.json().get("products") or []) if r else [], 1):
                     ranks[urljoin(st["base"], "/products/" + p.get("handle", ""))] = i
             else:
-                r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?orderby={wo}&order=desc&per_page=100" + wq(st)))
+                r = http.get(wapi(st, f"/wp-json/wc/store/v1/products?orderby={wo}&order=desc&per_page=100" + wq(st)))
                 for i, p in enumerate((r.json() if r else []) or [], 1):
                     if isinstance(p, dict) and p.get("permalink"): ranks[p["permalink"]] = i
         except Exception as e:

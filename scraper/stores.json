@@ -341,7 +341,9 @@
     "base": "https://www.adambookshop.com",
     "publishers": [
       "مكتبة آدم Adam Bookshop"
-    ]
+    ],
+    "rest_route": true,
+    "currency": "EGP"
   },
   {
     "id": "nilepublishing",
@@ -490,7 +492,33 @@
     "publishers": [
       "شركة رياض الريس للكتب والنشر (بيروت)"
     ],
-    "currency": "USD"
+    "currency": "USD",
+    "start": [
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=60&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=61&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=62&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=63&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=64&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=65&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=66&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=67&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=68&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=69&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=70&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=71&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=72&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=73&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=74&limit=100",
+      "https://www.elrayyesbooks.com/index.php?route=product/category&path=76&limit=100"
+    ],
+    "link_rx": "^/(?:index\\.php)?\\?(?=.*\\broute=product/product(?:&|$))(?=.*\\bproduct_id=\\d+)",
+    "link_full": true,
+    "keep_params": [
+      "route",
+      "product_id"
+    ],
+    "card": ".product-list > div, .product-grid > div, .bestbox-product > div, .product-thumb",
+    "force_currency": true
   },
   {
     "id": "daralhilal",
@@ -1195,7 +1223,28 @@
     "publishers": [
       "مكتبة الإمام الذهبي (الكويت)"
     ],
-    "shop": true
+    "shop": true,
+    "start": [
+      "https://elzahby.com/index.php?route=product/allproduct&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=72&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=74&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=77&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=79&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=80&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=81&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=82&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=83&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=84&limit=100",
+      "https://elzahby.com/index.php?route=product/category&path=86&limit=100"
+    ],
+    "link_rx": "^/(?:index\\.php)?\\?(?=.*\\broute=product/product(?:&|$))(?=.*\\bproduct_id=\\d+)",
+    "link_full": true,
+    "keep_params": [
+      "route",
+      "product_id"
+    ],
+    "card": ".product-thumb",
+    "currency": "KWD"
   },
   {
     "id": "hasimiya",
