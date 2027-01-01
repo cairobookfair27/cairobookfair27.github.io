@@ -199,7 +199,7 @@
 {"id": 198, "name": "دار همسة للنشر والتوزيع", "hall": 2, "stand": "D35", "area": 18, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/darhamsa/"}},
 {"id": 199, "name": "دار بصيرة للنشر والتوزيع (السعودية)", "hall": 2, "stand": "D36", "area": 9, "country": "السعودية", "tags": ["gen", "arab"]},
 {"id": 200, "name": "دار أروى العربية للنشر (السعودية)", "hall": 2, "stand": "D37", "area": 9, "country": "السعودية", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/p/%D8%AF%D8%A7%D8%B1-%D8%A3%D8%B1%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%B4%D8%B1-100067123119933"}},
-{"id": 201, "name": "مؤسسة كنوز للنشر والتوزيع", "hall": 2, "stand": "D38", "area": 18, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/share/1E8rbaqiN1/"}},
+{"id": 201, "name": "مؤسسة كنوز للنشر والتوزيع", "hall": 2, "stand": "D38", "area": 18, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/share/1E8rbaqiN1/", "fb2": "https://www.facebook.com/share/1EZq75jczQ/"}},
 {"id": 202, "name": "دار يورك للنشر والتوزيع والترجمة", "hall": 2, "stand": "D39", "area": 18, "country": "", "tags": ["trans"]},
 {"id": 203, "name": "منشورات قيم للنشر", "hall": 2, "stand": "D40", "area": 18, "country": "", "tags": ["gen"]},
 {"id": 204, "name": "الوطن للنشر والتوزيع", "hall": 2, "stand": "D41", "area": 9, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/DAR.ELWATAN"}},

@@ -13,7 +13,7 @@ for p in P:
 changed, clash = [], []
 for (name, _), L in by.items():
     if len(L) < 2: continue
-    for k in ("web", "fb", "ig"):
+    for k in ("web", "fb", "fb2", "ig"):
         vals = {(p.get("links") or {}).get(k) for p in L} - {None, ""}
         if len(vals) > 1: clash.append((name, k, sorted(vals))); continue
         if not vals: continue

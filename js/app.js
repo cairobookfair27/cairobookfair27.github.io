@@ -525,6 +525,7 @@ function linkBtns(p,small){
   let h='';
   if(L.web) h+=`<button class="${cls}" data-leave="${esc(L.web)}">🌐 الموقع</button>`;
   if(L.fb) h+=`<button class="${cls}" data-leave="${esc(L.fb)}">📘 فيسبوك</button>`;
+  if(L.fb2) h+=`<button class="${cls}" data-leave="${esc(L.fb2)}">📘 فيسبوك ٢</button>`;
   if(L.ig) h+=`<button class="${cls}" data-leave="${esc(L.ig)}">📸 إنستجرام</button>`;
   return h;
 }
