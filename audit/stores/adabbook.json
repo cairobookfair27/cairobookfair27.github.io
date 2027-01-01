@@ -1,0 +1,334 @@
+{
+ "id": "adabbook",
+ "name": "مركز الأدب العربي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "أنتامافوبيا",
+   "u": "https://adab-book.com/products/%D8%A3%D9%86%D8%AA%D8%A7%D9%85%D8%A7%D9%81%D9%88%D8%A8%D9%8A%D8%A7",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الروابط الخفية لفهم أنماط الشخصية",
+   "u": "https://adab-book.com/products/%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%84%D8%AE%D9%81%D9%8A%D8%A9-%D9%84%D9%81%D9%87%D9%85-%D8%A3%D9%86%D9%85%D8%A7%D8%B7-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أميرة أملينيا",
+   "u": "https://adab-book.com/products/%D8%A7%D9%85%D9%8A%D8%B1%D8%A9-%D8%A7%D9%85%D9%84%D9%8A%D9%86%D9%8A%D8%A7",
+   "p": 11.98,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.98,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.98,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     11.98,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفراشة تحلق فوق اللهب",
+   "u": "https://adab-book.com/products/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%B4%D8%A9-%D8%AA%D8%AD%D9%84%D9%82-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D9%84%D9%87%D8%A8",
+   "p": 810.2,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    15.18,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.18,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     15.18,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "الضحية",
+   "u": "https://adab-book.com/products/%D8%A7%D9%84%D8%B6%D8%AD%D9%8A%D8%A9",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التعويذة",
+   "u": "https://adab-book.com/products/%D8%A7%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B0%D8%A9",
+   "p": 13.32,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    13.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.32,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     13.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ليالي دخنة",
+   "u": "https://adab-book.com/products/%D9%84%D9%8A%D8%A7%D9%84%D9%8A-%D8%AF%D8%AE%D9%86%D8%A9",
+   "p": 9.32,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.32,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مريم الحيسي",
+   "u": "https://adab-book.com/products/%D8%A3%D9%83%D8%AA%D8%A8-%D8%AD%D8%AA%D9%89-%D9%84%D8%A7-%D9%8A%D8%A3%D9%83%D9%84%D9%86%D9%8A-%D8%A7%D9%84%D8%B4%D9%8A%D8%B7%D8%A7%D9%86",
+   "p": 923.91,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    17.31,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     17.31,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     17.31,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "احبك ليتها تكفي",
+   "u": "https://adab-book.com/products/%D8%A7%D8%AD%D8%A8%D9%83-%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%AA%D9%83%D9%81%D9%8A",
+   "p": 11.45,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.45,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.45,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     11.45,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رحلة إلى الظلام",
+   "u": "https://adab-book.com/products/%D8%B1%D8%AD%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B8%D9%84%D8%A7%D9%85",
+   "p": 14.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    14.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     14.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     14.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 8,
+  "ok_fx": 2
+ },
+ "out_flags": 0,
+ "parser_differs": 2
+}

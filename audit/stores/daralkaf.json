@@ -1,0 +1,201 @@
+{
+ "id": "daralkaf",
+ "name": "الكاف للنشر والترجمة",
+ "books": [
+  {
+   "t": "إرث الناجين",
+   "u": "https://daralkaf.com/product/60/إرث-الناجين",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "نبض القرآن",
+   "u": "https://daralkaf.com/product/107/نبض-القرآن",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "متاهة",
+   "u": "https://daralkaf.com/product/76/متاهة",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الحجاج بن يوسف الثقفي",
+   "u": "https://daralkaf.com/product/29/الحجاج-بن-يوسف-الثقفي",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "التامر الدولي على السودان",
+   "u": "https://daralkaf.com/product/73/التامر-الدولي-على-السودان",
+   "p": 380.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    380.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "المدير المبدع",
+   "u": "https://daralkaf.com/product/110/المدير-المبدع",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ونفس وما سواها",
+   "u": "https://daralkaf.com/product/18/ونفس-وما-سواها",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "من أول السطر",
+   "u": "https://daralkaf.com/product/115/من-أول-السطر",
+   "p": 290.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    290.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كيف تخسر الجميع وتكسب نفسك",
+   "u": "https://daralkaf.com/product/64/كيف-تخسر-الجميع-وتكسب-نفسك",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "شروق بلا غروب",
+   "u": "https://daralkaf.com/product/54/شروق-بلا-غروب",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,331 @@
+{
+ "id": "elmasrypublishing",
+ "name": "دار المصري للنشر والتوزيع",
+ "books": [
+  {
+   "t": "الملاك العاصي",
+   "u": "https://elmasrypublishing.com/product/%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%83-%d8%a7%d9%84%d8%b9%d8%a7%d8%b5%d9%8a/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الجاليرى",
+   "u": "https://elmasrypublishing.com/product/%d8%a7%d9%84%d8%ac%d8%a7%d9%84%d9%8a%d8%b1%d9%89/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مذكرات أنطون بوللي",
+   "u": "https://elmasrypublishing.com/product/%d9%85%d8%b0%d9%83%d8%b1%d8%a7%d8%aa-%d8%a3%d9%86%d8%b7%d9%88%d9%86-%d8%a8%d9%88%d9%84%d9%84%d9%8a/",
+   "p": 160.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     160.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Happy family : قواعد لتحقيق مفهوم الأسرة السعيدة",
+   "u": "https://elmasrypublishing.com/product/happy-family-%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d9%84%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%81%d9%87%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%b3%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d8%b9%d9%8a%d8%af%d8%a9/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "منزل الموت الأكيد",
+   "u": "https://elmasrypublishing.com/product/%d9%85%d9%86%d8%b2%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%aa-%d8%a7%d9%84%d8%a3%d9%83%d9%8a%d8%af/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أشرار السينما المصرية",
+   "u": "https://elmasrypublishing.com/product/%d8%a3%d8%b4%d8%b1%d8%a7%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نحو صناعة عقل جديد مقالات فكرية",
+   "u": "https://elmasrypublishing.com/product/%d9%86%d8%ad%d9%88-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%b9%d9%82%d9%84-%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%83%d8%b1%d9%8a%d8%a9/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بعد أن أغلق الستار",
+   "u": "https://elmasrypublishing.com/product/%d8%a8%d8%b9%d8%af-%d8%a3%d9%86-%d8%a3%d8%ba%d9%84%d9%82-%d8%a7%d9%84%d8%b3%d8%aa%d8%a7%d8%b1/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إتيكيت الهوانم",
+   "u": "https://elmasrypublishing.com/product/%d8%a5%d8%aa%d9%8a%d9%83%d9%8a%d8%aa-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d9%86%d9%85-2/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اليوم الأخير في بومبي",
+   "u": "https://elmasrypublishing.com/product/%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1-%d9%81%d9%8a-%d8%a8%d9%88%d9%85%d8%a8%d9%8a/",
+   "p": 260.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    260.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     260.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     260.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

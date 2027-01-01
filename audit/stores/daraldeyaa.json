@@ -1,0 +1,201 @@
+{
+ "id": "daraldeyaa",
+ "name": "دار الضياء (الكويت)",
+ "books": [
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/16 ",
+   "p": 19.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    19.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/22 ",
+   "p": 19.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    19.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/17",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/23 ",
+   "p": 45.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/24",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/21",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/24 ",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/16",
+   "p": 19.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    19.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/23",
+   "p": 45.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "دار الضياء",
+   "u": "https://www.daraldeyaa.net/books/18",
+   "p": 16.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  }
+ ],
+ "summary": {
+  "not_found": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

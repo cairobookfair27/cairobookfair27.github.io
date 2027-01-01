@@ -1,0 +1,391 @@
+{
+ "id": "maarefpublisher",
+ "name": "دار المعارف (بيروت)",
+ "books": [
+  {
+   "t": "شخصيات لامعة  رينيه ديكارت",
+   "u": "https://daralmaarefpublisher.com/products/شخصيات-لامعة-رينيه-ديكارت",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صحابة الرسول - عثمان بن عفان",
+   "u": "https://daralmaarefpublisher.com/products/صحابة-الرسول-عثمان-بن-عفان",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Embrace A New Perspective - Planner 2026",
+   "u": "https://daralmaarefpublisher.com/products/embrace-a-new-perspective-planner-2026",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     15.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     15.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاسرار العقلية في الكلمات النبوية",
+   "u": "https://daralmaarefpublisher.com/products/الاسرار-العقلية-في-الكلمات-النبوية",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     5.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لاجل طفلي - لعب الاطفال",
+   "u": "https://daralmaarefpublisher.com/products/لاجل-طفلي-لعب-الاطفال",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Be Positive - Good Things are going to Happen",
+   "u": "https://daralmaarefpublisher.com/products/be-positive-good-things-are-going-to-happen",
+   "p": 3.0,
+   "o": 6.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     3.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "يوم القواعد العربية  سلسلة القواعد",
+   "u": "https://daralmaarefpublisher.com/products/يوم-القواعد-العربية-سلسلة-القواعد",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     5.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مع البحار الصغير - من المحيط الاطلسي الى المحيط الهندي",
+   "u": "https://daralmaarefpublisher.com/products/مع-البحار-الصغير-من-المحيط-الاطلسي-الى-المحيط-الهندي",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     10.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Torch Book - Dinosaurs",
+   "u": "https://daralmaarefpublisher.com/products/torch-book-dinosaurs",
+   "p": 18.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     18.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     18.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "My First Book Of Shapes Montessori",
+   "u": "https://daralmaarefpublisher.com/products/my-first-book-of-shapes-montessori",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     6.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

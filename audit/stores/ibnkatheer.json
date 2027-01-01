@@ -1,0 +1,201 @@
+{
+ "id": "ibnkatheer",
+ "name": "دار ابن كثير",
+ "books": [
+  {
+   "t": "| الفقه | الارتقاء من مقاصد الشريعة إلى المنظومة المقاصدية",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/11/939/الارتقاء-من-مقاصد-الشريعة-إلى-المنظومة-المقاصدية",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| اللغة العربية | الأساس في علم النحو",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/13/932/الأساس-في-علم-النحو",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| التربية | تربية المرأة والحجاب",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/6/934/تربية-المرأة-والحجاب",
+   "p": 11.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| التاريخ | موسوعة الحروب الصليبية 1-6",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/15/528/موسوعة-الحروب-الصليبية-1-6",
+   "p": 110.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    110.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| دراسات | نبيا الله اسحاق ويعقوب عليهما السلام",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/21/936/نبيا-الله-اسحاق-ويعقوب-عليهما-السلام",
+   "p": 13.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    13.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| علوم القرآن | الكنز الثمين في القراءات وتوجيهها 1-2",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/16/942/الكنز-الثمين-في-القراءات-وتوجيهها-1-2",
+   "p": 40.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    40.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| أصول الفقه | المحلى في علم أصول الفقه",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/8/911/المحلى-في-علم-أصول-الفقه",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| الفقه | خارطة النظر الفقهي تأصيلاً وتنزيلاً  1-4",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/11/947/خارطة-النظر-الفقهي-تأصيلا-وتنزيلا-1-4",
+   "p": 70.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| الفقه | السراج الوهاج شرح متن المنهاج 1-2",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/11/920/السراج-الوهاج-شرح-متن-المنهاج-1-2",
+   "p": 35.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| ثقافة إسلامية | ماذا خسر العالم بانحطاط المسلمين ؟",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/10/506/ماذا-خسر-العالم-بانحطاط-المسلمين",
+   "p": 13.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    13.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

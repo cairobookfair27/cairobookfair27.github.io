@@ -1,0 +1,331 @@
+{
+ "id": "darelollaa",
+ "name": "دار العلا",
+ "books": [
+  {
+   "t": "المقال العلمي المتأدب في مصر في العصر الحديث",
+   "u": "https://darelollaa.com/product/%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%84-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d9%8a-%d8%a7%d9%84%d9%85%d8%aa%d8%a3%d8%af%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7/",
+   "p": 330.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    330.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     330.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     330.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تجديد الخطاب الديني",
+   "u": "https://darelollaa.com/product/%d8%aa%d8%ac%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d8%ae%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%af%d9%8a%d9%86%d9%8a/",
+   "p": 330.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    330.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     330.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     330.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفقه الميسر في ضوء الكتاب والسنة",
+   "u": "https://darelollaa.com/product/%d8%a7%d9%84%d9%81%d9%82%d9%87-%d8%a7%d9%84%d9%85%d9%8a%d8%b3%d8%b1-%d9%81%d9%8a-%d8%b6%d9%88%d8%a1-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d8%a7%d9%84%d8%b3%d9%86%d8%a9/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اقرا (نحن أمة اقرأ) 2/1",
+   "u": "https://darelollaa.com/product/%d8%a7%d9%82%d8%b1%d8%a7-%d9%86%d8%ad%d9%86-%d8%a3%d9%85%d8%a9-%d8%a7%d9%82%d8%b1%d8%a3-2-1/",
+   "p": 660.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    660.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     660.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     660.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 مائة من عظماء امة الاسلام غيروا مجري التاريخ",
+   "u": "https://darelollaa.com/product/100-%d9%85%d8%a7%d8%a6%d8%a9-%d9%85%d9%86-%d8%b9%d8%b8%d9%85%d8%a7%d8%a1-%d8%a3%d9%85%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d8%ba%d9%8a%d8%b1%d9%88%d8%a7-%d9%85%d8%ac%d8%b1%d9%8a-%d8%a7/",
+   "p": 325.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    325.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     325.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     325.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المواهب الربانية من الآيات القرانية",
+   "u": "https://darelollaa.com/product/%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%87%d8%a8-%d8%a7%d9%84%d8%b1%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%a2%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86%d9%8a%d8%a9/",
+   "p": 525.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    525.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     525.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     525.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "انا صاحبك القران",
+   "u": "https://darelollaa.com/product/%d8%a7%d9%86%d8%a7-%d8%b5%d8%a7%d8%ad%d8%a8%d9%83-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زاد السائر إلي قراءة ابن عامر بروايتي هشام وابن ذكوان",
+   "u": "https://darelollaa.com/product/%d8%b2%d8%a7%d8%af-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d8%b1-%d8%a5%d9%84%d9%8a-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%a7%d8%a8%d9%86-%d8%b9%d8%a7%d9%85%d8%b1-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%aa%d9%8a-%d9%87/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تهذيب أعمال القلوب",
+   "u": "https://darelollaa.com/product/%d8%aa%d9%87%d8%b0%d9%8a%d8%a8-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d9%82%d9%84%d9%88%d8%a8/",
+   "p": 675.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    675.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     675.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     675.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اللمع في أصول الفقه",
+   "u": "https://darelollaa.com/product/%d8%a7%d9%84%d9%84%d9%85%d8%b9-%d9%81%d9%8a-%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%81%d9%82%d9%87/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     400.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

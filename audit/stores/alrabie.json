@@ -1,0 +1,271 @@
+{
+ "id": "alrabie",
+ "name": "منشورات الربيع",
+ "books": [
+  {
+   "t": "المدينة الغول",
+   "u": "https://alrabiepublication.cloud/books/book-585107",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زحف النمل",
+   "u": "https://alrabiepublication.cloud/books/book-585161",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لأبنائي وجوه (جائزة جنوب أفريقيا)",
+   "u": "https://alrabiepublication.cloud/books/book-585075",
+   "p": 298.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    298.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     298.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نيتشه وأخلاق السوبرمان",
+   "u": "https://alrabiepublication.cloud/books/book-1093461",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تلابيب الكتابة",
+   "u": "https://alrabiepublication.cloud/books/book-585118",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مدارات عاصفة",
+   "u": "https://alrabiepublication.cloud/books/book-585088",
+   "p": 298.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    298.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     298.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موت الفلسفة",
+   "u": "https://alrabiepublication.cloud/books/book-585089",
+   "p": 298.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    298.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     298.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سلالات منقرضة (قائمة قصيرة غسان كنفاني 2023)",
+   "u": "https://alrabiepublication.cloud/books/book-585156",
+   "p": 213.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    213.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     213.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مذكراتي في سجن النساء",
+   "u": "https://alrabiepublication.cloud/books/book-585149",
+   "p": 340.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    340.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     340.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لا سماء فوق المدينة",
+   "u": "https://alrabiepublication.cloud/books/book-585157",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,201 @@
+{
+ "id": "sufaraalhedaya",
+ "name": "جمعية سفراء الهداية",
+ "books": [
+  {
+   "t": "البرنامج العلمي",
+   "u": "https://sufaraalhedaya.com/product/learning/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "برنامج التعليم الفصلي",
+   "u": "https://sufaraalhedaya.com/product/class/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "البرنامج التربوي",
+   "u": "https://sufaraalhedaya.com/product/teach/",
+   "p": 210.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    210.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "برنامج القرآن الكريم",
+   "u": "https://sufaraalhedaya.com/product/quran/",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "البرنامج الترفيهي والرياضي",
+   "u": "https://sufaraalhedaya.com/product/sports/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "البرنامج الثقافي",
+   "u": "https://sufaraalhedaya.com/product/reading/",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كفالة شاملة 12 برامج الدعم",
+   "u": "https://sufaraalhedaya.com/product/full-sponsorship/",
+   "p": 5420.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5420.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "المنح المالية (مصروف جيب شخصي)",
+   "u": "https://sufaraalhedaya.com/product/pocket-money/",
+   "p": 1500.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1500.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "البرنامج المهاري والإداري",
+   "u": "https://sufaraalhedaya.com/product/management/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "البرنامج الصحي",
+   "u": "https://sufaraalhedaya.com/product/healthy/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

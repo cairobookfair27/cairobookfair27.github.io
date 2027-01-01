@@ -1,0 +1,271 @@
+{
+ "id": "eabcbooks",
+ "name": "المركز المصري الأمريكي للكتاب",
+ "books": [
+  {
+   "t": "The House of Special Purpose",
+   "u": "https://eabcbooks.com/product/the-house-of-special-purpose/",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    395.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     395.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Fancy Nancy: Day in Room  (I Can Read Level 1)",
+   "u": "https://eabcbooks.com/product/fancy-nancy-day-in-room-i-can-read-level-1/",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    395.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     395.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "In Your Dreams",
+   "u": "https://eabcbooks.com/product/in-your-dreams/",
+   "p": 895.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    895.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     895.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "LEGO Ninjago: Ninja Style",
+   "u": "https://eabcbooks.com/product/lego-ninjago-ninja-style/",
+   "p": 795.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    795.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     795.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Five Little Pigs",
+   "u": "https://eabcbooks.com/product/five-little-pigs/",
+   "p": 795.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    795.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     795.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "simply grammar 5",
+   "u": "https://eabcbooks.com/product/simply-grammar-5-2/",
+   "p": 495.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    495.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     495.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Less Than Heroes",
+   "u": "https://eabcbooks.com/product/less-than-heroes/",
+   "p": 750.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    750.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     750.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Brain Quest: Presidents, Ages 9-12",
+   "u": "https://eabcbooks.com/product/brain-quest-presidents/",
+   "p": 595.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    595.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     595.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Art Of The Good Life",
+   "u": "https://eabcbooks.com/product/art-of-the-good-life/",
+   "p": 1095.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1095.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1095.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Herland",
+   "u": "https://eabcbooks.com/product/herland-2/",
+   "p": 195.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    195.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     195.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

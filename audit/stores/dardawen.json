@@ -1,0 +1,92 @@
+{
+ "id": "dardawen",
+ "name": "دار دوّن للنشر والتوزيع",
+ "books": [
+  {
+   "t": "أيام الوردة",
+   "u": "https://dardawen.com/books/reality-novels/%d8%a3%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d9%88%d8%b1%d8%af%d8%a9/",
+   "p": 160.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    null,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الثقافة والمنهج",
+   "u": "https://dardawen.com/books/intellectual-works/%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d9%86%d9%87%d8%ac/",
+   "p": 39000.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    null,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "عنبر رقم 10",
+   "u": "https://dardawen.com/books/free-writings/%d8%b9%d9%86%d8%a8%d8%b1-%d8%b1%d9%82%d9%85-10/",
+   "p": 10.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    null,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 3
+ },
+ "out_flags": 0,
+ "parser_differs": 3
+}

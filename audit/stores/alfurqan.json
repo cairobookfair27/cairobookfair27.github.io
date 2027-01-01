@@ -1,0 +1,121 @@
+{
+ "id": "alfurqan",
+ "name": "مؤسسة الفرقان للتراث الإسلامي",
+ "books": [
+  {
+   "t": "Islamic Historical Places in the Holy City of Makkah Al-Mukarramah",
+   "u": "https://al-furqan.com/publications/islamic-historical-places-in-the-holy-city-of-makkah-al-mukarramah-9789960961811/",
+   "p": 18.21,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×2"
+  },
+  {
+   "t": "The Objectives of Sharīʿah: Principles and Concepts",
+   "u": "https://al-furqan.com/publications/the-objectives-of-shari%ca%bfah-principles-and-concepts-9781905650415/",
+   "p": 18.21,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×4"
+  },
+  {
+   "t": "History of the Study Circles in the Two Holy Mosques",
+   "u": "https://al-furqan.com/publications/history-of-the-study-circles-in-the-two-holy-mosques-9781788145176/",
+   "p": 7.47,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×6"
+  },
+  {
+   "t": "Palaeographical Aspects of Qurʾānic Manuscripts",
+   "u": "https://al-furqan.com/publications/palaeographical-aspects-of-qur%ca%beanic-manuscripts-9781788146890/",
+   "p": 4.48,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×8"
+  },
+  {
+   "t": "Encyclopedia of Makkah Al-Mukarramah and Al-Madīnah Al-Munawwarah Vol 4",
+   "u": "https://al-furqan.com/publications/encyclopedia-of-makkah-al-mukarramah-and-al-madinah-al-munawwarah-8-9781905122196/",
+   "p": 48.16,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×10"
+  },
+  {
+   "t": "Editing Manuscripts of Qurʾānic Sciences",
+   "u": "https://al-furqan.com/publications/editing-manuscripts-of-qur%ca%beanic-sciences-9781905122721/",
+   "p": 21.25,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×12"
+  },
+  {
+   "t": "Catalogue of Islamic Manuscripts in Khizānat ʾĀl al-Fakhrī al-Mūṣilī",
+   "u": "https://al-furqan.com/publications/catalogue-of-islamic-manuscripts-in-khizanat-%ca%beal-al-fakhri-al-mu%e1%b9%a3ili-9781905122431/",
+   "p": 11.47,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×14"
+  },
+  {
+   "t": "Encyclopedia of Makkah Al-Mukarramah and Al-Madīnah Al-Munawwarah Vol 1",
+   "u": "https://al-furqan.com/publications/encyclopedia-of-makkah-al-mukarramah-and-al-madinah-al-munawwarah-5-9781905122165/",
+   "p": 48.16,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×16"
+  },
+  {
+   "t": "Catalogue of Arabic Manuscripts in The Egyptian National Library",
+   "u": "https://al-furqan.com/publications/catalogue-of-arabic-manuscripts-in-the-egyptian-national-library-9781905122400/",
+   "p": 85.68,
+   "o": null,
+   "c": "GBP",
+   "st": false,
+   "d": "2026-12-30",
+   "v": "fetch_fail",
+   "why": "HTTP 404×18"
+  },
+  {
+   "t": "The Role of the Purposes of Islamic Law in Contemporary Legislation",
+   "u": "https://al-furqan.com/publications/the-role-of-the-purposes-of-islamic-law-in-contemporary-legislation-9781905650026/",
+   "p": 3.73,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×20"
+  }
+ ],
+ "summary": {
+  "fetch_fail": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

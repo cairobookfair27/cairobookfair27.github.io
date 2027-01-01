@@ -1,0 +1,331 @@
+{
+ "id": "farouk-haditha",
+ "name": "الفاروق الحديثة للطباعة والنشر",
+ "books": [
+  {
+   "t": "مجموع رسائل ابن رجب",
+   "u": "https://www.dar-alfarouk.com/home/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9-%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a7%d8%a8%d9%86-%d8%b1%d8%ac%d8%a8/",
+   "p": 1600.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1600.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1600.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1600.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تفسير القران العزيز",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d8%b9%d8%b2%d9%8a%d8%b2/",
+   "p": 1600.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1600.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1600.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1600.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "السنة للامام عبدالله بن احمد بن حنبل",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d9%84%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d8%a8%d9%86-%d8%a3%d8%ad%d9%85%d8%af-%d8%a8%d9%86-%d8%ad%d9%86%d8%a8%d9%84/",
+   "p": 700.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    700.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     700.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     700.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصنف ابن ابى شيبة",
+   "u": "https://www.dar-alfarouk.com/home/product/%d9%85%d8%b5%d9%86%d9%81-%d8%a7%d8%a8%d9%86-%d8%a3%d8%a8%d9%8a-%d8%b4%d9%8a%d8%a8%d8%a9/",
+   "p": 6300.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    6300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     6300.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المستخرج على صحيح البخاري",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%b1%d8%ac-%d8%b9%d9%84%d9%89-%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a/",
+   "p": 600.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    600.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     600.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     600.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الصارم المسلول",
+   "u": "https://www.dar-alfarouk.com/home/product/alsarem/",
+   "p": 130.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     130.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاستذكار",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b0%d9%83%d8%a7%d8%b1/",
+   "p": 5900.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    5900.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5900.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     5900.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شرح علل ابن ابي حاتم",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%b4%d8%b1%d8%ad-%d8%b9%d9%84%d9%84-%d8%a7%d8%a8%d9%86-%d8%a3%d8%a8%d9%8a-%d8%ad%d8%a7%d8%aa%d9%85/",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "19 – سؤالات أبي داود",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%b3%d8%a4%d8%a7%d9%84%d8%a7%d8%aa-%d8%a3%d8%a8%d9%8a-%d8%af%d8%a7%d9%88%d8%af/",
+   "p": 190.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    190.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     190.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     190.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اكمال تهذيب الكمال ( تكملة المجلد 4 )",
+   "u": "https://www.dar-alfarouk.com/home/product/%d8%aa%d9%83%d9%85%d9%84%d8%a9-%d8%a5%d9%83%d9%85%d8%a7%d9%84-%d8%aa%d9%87%d8%b0%d9%8a%d8%a8-%d8%a7%d9%84%d9%83%d9%85%d8%a7%d9%84/",
+   "p": 320.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    320.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     320.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     320.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

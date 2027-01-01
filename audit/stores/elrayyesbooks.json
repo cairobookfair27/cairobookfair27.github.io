@@ -1,0 +1,201 @@
+{
+ "id": "elrayyesbooks",
+ "name": "شركة رياض الريس للكتب والنشر (بيروت)",
+ "books": [
+  {
+   "t": "كاتب السلطان- حرفة الفقهاء والمثقفين",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=285",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "طائر في الجهة الأخرى",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=1047",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "قابوس سلطان ام صاحب رسالة",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=887",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "النقد التزاماً- نظرات في التاريخ والعروبة والثورة",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=859",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الإسلام في الأسر - من سرق الجامع وأين ذهب يوم الجمعة",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=699",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "لبنان: أزمات وهجرات، مجالات وسكان",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=1044",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ختان الذكور والإناث- عند اليهود والمسيحيين والمسلمين- الجدل الديني",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=289",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "السيدة البيضاء في شهوتها الكحلية",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=476",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "شخصيات عرفتها وحاورتها ـ أحاديث في الفكر والسياسة والفن - جزءان",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=50",
+   "p": 25.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "المتواري خلف الكلمات - زهران بن زاهر الصارمي",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=834",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

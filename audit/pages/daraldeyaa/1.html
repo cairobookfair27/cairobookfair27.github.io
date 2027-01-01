@@ -1,0 +1,421 @@
+<!-- https://www.daraldeyaa.net/books/22  -->
+<!DOCTYPE html>
+<html lang="ar">
+    <head>
+    	
+
+	    <meta charset="utf-8">
+	    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+	    <meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>دار الضياء</title>
+		<link rel="shortcut icon" href="https://www.daraldeyaa.net/site/img\icon.png" >
+		<!-- Bootstrap -->
+        <link media="all" type="text/css" rel="stylesheet" href="https://www.daraldeyaa.net/site/css/bootstrap.css">
+
+		<link media="all" type="text/css" rel="stylesheet" href="https://www.daraldeyaa.net/site/css/main.css">
+
+		<link rel="stylesheet" media="screen" href="site/css/sequencejs-theme.modern-slide-in.css" />
+
+		<!--Pulling Awesome Font -->
+	    <link media="all" type="text/css" rel="stylesheet" href="https://www.daraldeyaa.net/site/css/style.css">
+
+		<link media="all" type="text/css" rel="stylesheet" href="https://www.daraldeyaa.net/site/css/font-awesome.min.css">
+
+		<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	    <!--[if lt IE 9]>
+	      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>.
+	    <![endif]-->
+        	    <meta name="description" content="موقع دار الضياء للنشر و التوزيع بالكويت
+تفاصيل كل اصدار - كل ما هو جديد من الاصدارات
+قائمة الإصدارات" />
+        <meta name="keywords" content="dareldyaa" />
+    </head>
+ 
+
+    <body class="arabic" id="page1">
+        <!-- Start container-->
+		<div class="container-fluid">
+	        <!-- Start row-->
+		    <div class="row">
+	        	<!-- line-->
+	        	<div class="line"></div> 
+	        </div>
+	        <!-- End row-->
+	        <!-- Start row header-->
+	        <div class="row">
+	        	<div class="container">
+	        		<div class="header_top col-lg-12"></div>
+	        		<!-- search-->
+	        	</div>
+	        </div>
+	        <!-- search and date-->
+	        <div class="row">
+	        	<div class="container">
+		        	<div class="body1 col-lg-12">
+		        		<div class="right-date col-md-6 col-xs-12 pull-right">
+		        			
+		        			<p class="pull-right">
+		        			
+		        			<script language="JavaScript">
+
+var fixd;
+
+function isGregLeapYear(year)
+{
+return year%4 == 0 && year%100 != 0 || year%400 == 0;
+}
+
+
+function gregToFixed(year, month, day)
+{
+var a = Math.floor((year - 1) / 4);
+var b = Math.floor((year - 1) / 100);
+var c = Math.floor((year - 1) / 400);
+var d = Math.floor((367 * month - 362) / 12);
+
+if (month <= 2)
+e = 0;
+else if (month > 2 && isGregLeapYear(year))
+e = -1;
+else
+e = -2;
+
+return 1 - 1 + 365 * (year - 1) + a - b + c + d + e + day;
+}
+
+function Hijri(year, month, day)
+{
+this.year = year;
+this.month = month;
+this.day = day;
+this.toFixed = hijriToFixed;
+this.toString = hijriToString;
+}
+
+function hijriToFixed()
+{
+return this.day + Math.ceil(29.5 * (this.month - 1)) + (this.year - 1) * 354 +
+Math.floor((3 + 11 * this.year) / 30) + 227015 - 1;
+}
+
+function hijriToString()
+{
+var months = new Array("محرم","صفر","ربيع أول","ربيع ثانى","جمادى أول","جمادى ثانى","رجب","شعبان","رمضان","شوال","ذو القعدة","ذو الحجة");
+return this.day + " " + months[this.month - 1]+ " " + this.year;
+}
+
+function fixedToHijri(f)
+{
+var i=new Hijri(1100, 1, 1);
+i.year = Math.floor((30 * (f - 227015) + 10646) / 10631);
+var i2=new Hijri(i.year, 1, 1);
+var m = Math.ceil((f - 29 - i2.toFixed()) / 29.5) + 1;
+i.month = Math.min(m, 12);
+i2.year = i.year;
+i2.month = i.month;
+i2.day = 1;
+i.day = f - i2.toFixed() + 1;
+return i;
+}
+
+var tod=new Date();
+var weekday=new Array("الأحد","الإثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت");
+var monthname=new Array("يناير","فبراير","مارس","إبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر");
+
+var y = tod.getFullYear();
+var m = tod.getMonth();
+var d = tod.getDate();
+var dow = tod.getDay();
+document.write(weekday[dow] + " " + d + " " + monthname[m] + " " + y);
+m++;
+fixd=gregToFixed(y, m, d);
+var h=new Hijri(1421, 11, 28);
+h = fixedToHijri(fixd);
+document.write(" ميلادى - " + h.toString() + " هجرى &nbsp;&nbsp;");
+
+</script>  
+
+		        			</p>
+		        		</div>
+		        		<form method="GET" action="https://www.daraldeyaa.net/search" accept-charset="UTF-8">
+		        		<div class="left-search col-md-6 col-xs-12 push-left">
+				            <div class="input-group" id="adv-search">
+				            	
+				                <input type="text" name='keyword' class="form-control" required='required' placeholder="البحث" />
+				                <div class="input-group-btn">
+				                    <div class="btn-group" role="group">
+				                  
+				                        <button type="submit"  class="btn btn-primary btn-sear2"><span class="glyphicon glyphicon-search" aria-hidden="true"></span></button>
+				                    </form>
+				                    </div>
+				                </div>
+				            </div>		        			
+		        		</div>
+		    		</div>
+		    	</div>
+		    </div>
+	        <!-- body-->		    
+<div class="row">
+	        	<div class="container">
+		        	<div class="body col-lg-12">
+		        		<!-- menu-->
+		        		<div class="menu-right col-lg-4 pull-right">
+							<nav class="navbar navbar-default sidebar" role="navigation">
+							    <div class="container-fluid">
+							    <div class="navbar-header">
+							      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-sidebar-navbar-collapse-1">
+							        <span class="sr-only">Toggle navigation</span>
+							        <span class="icon-bar"></span>
+							        <span class="icon-bar"></span>
+							        <span class="icon-bar"></span>
+							      </button>      
+							    </div>
+							    <div class="collapse navbar-collapse" id="bs-sidebar-navbar-collapse-1">
+							      <ul class="nav navbar-nav nav-icon">
+
+							        <li class="nav-menu active"><a href="https://www.daraldeyaa.net">الصفحة الرئيسية<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-home"></span></a></li>
+
+
+
+
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/16 ">القرأن الكريم و علومه<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/17 ">الحديث الشريف وعلومه<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/18 ">الفقة وأصوله<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/20 ">السيرة النبوية<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/21 ">اللغة العربية وعلومها<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/22 ">العقيدة الاسلامية<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/23 ">التاريخ والتراجم<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/24 ">الأخلاق<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/books/25 ">المنطق<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-folder-open"></span></a></li> 
+                                    
+
+
+
+							        <li class="nav-menu"><a href="https://www.daraldeyaa.net/download">حمل قائمة الإصدارات<span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-download-alt"></span></a></li>
+
+							      </ul>
+							    </div>
+							  </div>
+							</nav>
+
+		        		</div>
+		        		 
+
+
+	<div class="body-left col-lg-8 col-md-8 col-sm-8 push-left">
+		        			<div class="call-us">
+		        				<div class="line2"></div>
+		        				<h2>العقيدة الاسلامية</h2>
+		        				<div class="line2"></div>
+		        			</div>
+		        			<!--book1-->
+		        					        			<div class="book-view">
+		        				<h3 class="col-lg-12 col-md-12 col-sm-12">الإبانة عن أصول الديانة   	</h3>
+		        				<div class="book-left">
+            	           <img src="https://www.daraldeyaa.net/uploads/posts/1757442516-الإبانة-محب الكتب-www.muhibalkutub.com.jpg" title="الإبانة عن أصول الديانة" width="180" height="280" alt="">
+
+		        			 	
+		        				<div class="book-right pull-right"> 
+		      	  
+
+            	  
+
+            	  
+
+            	  
+
+		        						  
+             		        					             <p><span class="details">تأليف:</span> 	 أبي الحسن الأشعري</p>	
+             	
+             		        					             <p><span class="details">تحقيق ودراسة:</span> 	 نزار حمادي</p>	
+             	
+             		        						
+             		        						
+
+ <p><span class="details">موضوع الكتاب :</span> العقيدة الإسلامية</p>	
+
+            
+
+		        					<br>
+		        					<h4>سعر النسخة: </h4>
+ <p><span class="details">سعر النسخة بالدولار الأمريكي :</span> <span class="price">( 19 ) دولار أمريكي</span></p>	
+		        				</div>
+		        				<a href="view/566" class="col-lg-12 col-md-12 col-sm-12 more">إقرأ المزيد </a>
+		        				<div class="line3 col-lg-12 col-md-12"></div>
+
+		        			</div>
+		        			
+		        					        			<div class="book-view">
+		        				<h3 class="col-lg-12 col-md-12 col-sm-12">الرسالة القدسية   	</h3>
+		        				<div class="book-left">
+            	           <img src="https://www.daraldeyaa.net/uploads/posts/1757093535-888.jpeg" title="الرسالة القدسية" width="180" height="280" alt="">
+
+		        			 	
+		        				<div class="book-right pull-right"> 
+		      	  
+
+            	  
+
+            	  
+
+            	  
+
+		        						  
+             		        					             <p><span class="details">تأليف:</span> 	 أبي حامد الغزالي</p>	
+             	
+             		        					             <p><span class="details">تحقيق ودراسة:</span> 	 نزار حمادي</p>	
+             	
+             		        						
+             		        						
+
+ <p><span class="details">موضوع الكتاب :</span> العقيدة الإسلامية</p>	
+
+            
+
+		        					<br>
+		        					<h4>سعر النسخة: </h4>
+ <p><span class="details">سعر النسخة بالدولار الأمريكي :</span> <span class="price">( 18 ) دولار أمريكي</span></p>	
+		        				</div>
+		        				<a href="view/516" class="col-lg-12 col-md-12 col-sm-12 more">إقرأ المزيد </a>
+		        				<div class="line3 col-lg-12 col-md-12"></div>
+
+		        			</div>
+		        			
+		        					        			<div class="book-view">
+		        				<h3 class="col-lg-12 col-md-12 col-sm-12">كتاب الإنتقاد في الإعتقاد   	</h3>
+		        				<div class="book-left">
+            	           <img src="https://www.daraldeyaa.net/uploads/posts/1757093707-888.jpeg" title="كتاب الإنتقاد في الإعتقاد" width="180" height="280" alt="">
+
+		        			 	
+		        				<div class="book-right pull-right"> 
+		      	  
+
+            	  
+
+            	  
+
+            	  
+
+		        						  
+             		        					             <p><span class="details">تأليف:</span> شهاب الدين القرافي المالكي</p>	
+             	
+             		        					             <p><span class="details">تحقيق ودراسة:</span> 	 نزار حمادي</p>	
+             	
+             		        						
+             		        						
+
+ <p><span class="details">موضوع الكتاب :</span> العقيدة الإسلامية</p>	
+
+            
+
+		        					<br>
+		        					<h4>سعر النسخة: </h4>
+ <p><span class="details">سعر النسخة بالدولار الأمريكي :</span> <span class="price">( 16 ) دولار أمريكي</span></p>	
+		        				</div>
+		        				<a href="view/517" class="col-lg-12 col-md-12 col-sm-12 more">إقرأ المزيد </a>
+		        				<div class="line3 col-lg-12 col-md-12"></div>
+
+		        			</div>
+		        			
+		        			 
+
+		        			<div class="col-lg-12 col-md-12 col-sm-12">
+								<nav class="NL-page">
+									<center>	<ul class="pagination">
+			<li class="disabled"><span>&laquo;</span></li><li class="active"><span>1</span></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=2">2</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=3">3</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=4">4</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=5">5</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=6">6</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=7">7</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=8">8</a></li><li class="disabled"><span>...</span></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=25">25</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=26">26</a></li><li><a href="https://www.daraldeyaa.net/books/22%20?page=2" rel="next">&raquo;</a></li>	</ul>
+ </center>
+
+								</nav>
+		        			</div>
+		        		</div>
+		        	</div>
+		        </div>      </div>
+	  
+
+
+
+
+
+      </div>      </div>
+<!-- footer-->
+	        <div class="row">
+	        	<div class="container">
+		        	<div class="footer-lg col-lg-12">
+		        		<div class="col-md-4 col-sm-4 col-xs-12">
+							<div class="footer-menu1">
+		        				<h3 class="footer-head">وكــلاء التوزيــع</h3>
+		        				<a href="https://www.daraldeyaa.net/agents">قــائمة وكــلاء التوزيــع</a>
+
+		        				<h3 class="footer-head">صــور وفيديوهــات</h3>
+		        				<a href="https://www.daraldeyaa.net/m3ard/4">صــور فروعنــا</a>
+		        				<a href="https://www.daraldeyaa.net/m3ard/5">صــور المعــارض التــي شاركنــا فيهــا</a>
+		        				<a href="https://www.daraldeyaa.net/m3ard/6">إعلاناتنــا في الصحــف والمجــلات</a>
+		        				
+		        			</div>		        			
+		        		</div>
+		        		<div class="col-md-4 col-sm-4 col-xs-12">
+		        			<div class="footer-menu1">
+		        				<h3 class="footer-head">قـائمة المؤلفـين والمحققـين</h3>
+		        				<a href="https://www.daraldeyaa.net/authors">المؤلفون والمحققون</a>
+
+		        				<h3 class="footer-head">معارض نشارك فيها</h3>
+		        				<a href="https://www.daraldeyaa.net/m3ard/1">معــارض شاركنــا فيهــا</a>
+		        				<a href="https://www.daraldeyaa.net/m3ard/2">معــارض نشــارك فيهــا حاليــًا</a>
+		        				<a href="https://www.daraldeyaa.net/m3ard/3">المعــارض المستقبليــة</a>
+		        			</div>		        			
+		        		</div>
+		        		<div class="col-md-4 col-sm-4 col-xs-12">
+		        			<div class="footer-menu1">
+		        				<h3 class="footer-head">إصداراتنــا</h3>
+		        				<a href="https://www.daraldeyaa.net/books/4">اصدارتنا الحديثه</a>
+		        				<a href="https://www.daraldeyaa.net/books/15">كتــاب الجيــب</a>
+                          </div>
+
+		        			<div class="footer-menu1">
+		        				<h3 class="footer-head">كيفيه التواصل معنا </h3>
+		        				<a href="https://www.daraldeyaa.net/terms">سياسة التعامل</a>
+		        				<a href="https://www.daraldeyaa.net">اتصل بنا </a>
+                          </div>
+
+		        		</div>
+		        	</div>
+		        </div>
+		    </div>
+		    <div class="row">
+	        	<div class="container">
+		        	<div class="footer-sm col-lg-12">
+		        		<h3 class="text-center footer-head2">جميع الحقوق محفوظة © 2015 دار الضياء للنشر و التوزيع</h3>
+		        		<div class="social">
+								<div class="col-md-12">
+							        <ul class="social-network social-circle">
+							        	               
+							            <li><a href="https://maktoob.yahoo.com/?p=us" target="_blank" class="icoRss" title="Email"><i class="fa fa-envelope"></i></a></li>
+							            <li><a href="https://www.facebook.com/pages/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D8%A1-%D8%A8%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/1617931338491167?ref=ts&fref=ts" target="_blank" class="icoFacebook" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+							            <li><a href="https://twitter.com/daraldheyaa2" target="_blank" class="icoTwitter" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+							            <li><a href="https://plus.google.com/u/0/104913764740453200428" target="_blank" class="icoGoogle" title="Google +"><i class="fa fa-google-plus" ></i></a></li>
+							        </ul>				
+								</div>
+		        		</div>
+		        	</div>
+		        </div>
+		    </div>
+		</div>
+		<!-- End container-->
+         <!--javascript -->
+		<script src="https://www.daraldeyaa.net/site/js/jquery-1.11.1.js"></script>
+
+
+		<script src="https://www.daraldeyaa.net/site/js/bootstrap.min.js"></script>
+
+		<script>
+		 if (typeof jQuery == 'undefined'){
+		    document.write(unescape("%3Cscript src="https://www.daraldeyaa.net/site/js/jquery-min.js" %3E%3C/script%3E"));
+		 }
+		</script>
+		<script src="https://www.daraldeyaa.net/site/js/jquery.sequence-min.js"></script>
+
+		<script src="https://www.daraldeyaa.net/site/js/sequencejs-options.modern-slide-in.js"></script>
+
+    </body>
+</html> 

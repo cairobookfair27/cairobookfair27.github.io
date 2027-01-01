@@ -1,0 +1,331 @@
+{
+ "id": "ibnaljawzi",
+ "name": "دار ابن الجوزي",
+ "books": [
+  {
+   "t": "منهج شيخ الاسلام ابن تيمية في تقويم المخالفين في العقيدة",
+   "u": "https://ibnaljawzi.com/mABXAy",
+   "p": 3.06,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.06,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.06,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مفردات القراء (4) مفردة عبد الله بن عامر الشامى",
+   "u": "https://ibnaljawzi.com/aoxYdD",
+   "p": 3.06,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.06,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.06,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عمدة الفقه (مجلد)",
+   "u": "https://ibnaljawzi.com/ReBpXP",
+   "p": 7.35,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.35,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.35,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الدلائل القرانية",
+   "u": "https://ibnaljawzi.com/DDWqBj",
+   "p": 1.22,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.22,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.22,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.22,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بدائع المعاني آيات الصيام تدبر وتحليل (صافي)",
+   "u": "https://ibnaljawzi.com/DDWqxD",
+   "p": 0.61,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    0.61,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.61,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     0.61,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قوادح الإيمان",
+   "u": "https://ibnaljawzi.com/ZoODZZ",
+   "p": 2.76,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.76,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.76,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.76,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "احكام العبادات المترتبة على طلوع الفجر الثانى",
+   "u": "https://ibnaljawzi.com/KpqADV",
+   "p": 3.37,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.37,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.37,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.37,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أحكام العقيقة في الفقه الإسلامي",
+   "u": "https://ibnaljawzi.com/OeNjaN",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "منحة العلام شرح بلوغ المرام ج 9",
+   "u": "https://ibnaljawzi.com/nNrzNE",
+   "p": 13.47,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    13.47,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.47,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     13.47,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اتحاف الطالب الاحوذي 4 / 6",
+   "u": "https://ibnaljawzi.com/xNRGdq",
+   "p": 57.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    57.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     57.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     57.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

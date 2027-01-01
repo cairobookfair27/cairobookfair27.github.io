@@ -1,0 +1,271 @@
+{
+ "id": "kotobkhan",
+ "name": "الكتب خان للنشر والتوزيع",
+ "books": [
+  {
+   "t": "The Rooms .. and Other Stories",
+   "u": "https://kotobkhan.com/publications/literature/arabic-novel/the-rooms-and-other-stories/",
+   "p": 6.4,
+   "o": 8.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.4,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.4,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ناس وأماكن",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d9%82%d8%b5%d8%b5%d9%8a%d8%a9/%d9%86%d8%a7%d8%b3-%d9%88%d8%a3%d9%85%d8%a7%d9%83%d9%86/",
+   "p": 6.4,
+   "o": 8.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.4,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.4,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عصر الأفندية",
+   "u": "https://kotobkhan.com/publications/%d9%85%d8%b9%d8%b1%d9%81%d8%a9-%d8%b9%d8%a7%d9%85%d8%a9/%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae/%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a3%d9%81%d9%86%d8%af%d9%8a%d8%a9/",
+   "p": 13.6,
+   "o": 16.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    13.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.6,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عن الذي يربي حجرا في بيته",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d8%b1%d9%88%d8%a7%d9%8a%d8%a9/%d8%b9%d9%86-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%b1%d8%a8%d9%8a-%d8%ad%d8%ac%d8%b1%d8%a7-%d9%81%d9%8a-%d8%a8%d9%8a%d8%aa%d9%87/",
+   "p": 4.0,
+   "o": 6.4,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Abyss – Macocha",
+   "u": "https://kotobkhan.com/publications/literature/novel/the-abyss-macocha/",
+   "p": 9.6,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    9.6,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.6,
+     "USD",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "من داخل غرفة زرقاء",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d9%82%d8%b5%d8%b5%d9%8a%d8%a9/%d9%85%d9%86-%d8%af%d8%a7%d8%ae%d9%84-%d8%ba%d8%b1%d9%81%d8%a9-%d8%b2%d8%b1%d9%82%d8%a7%d8%a1/",
+   "p": 4.8,
+   "o": 6.4,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.8,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Revolution Now",
+   "u": "https://kotobkhan.com/publications/non-fiction/history/the-revolution-now/",
+   "p": 4.0,
+   "o": 6.4,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Becoming Palestine – Volverse Palestina",
+   "u": "https://kotobkhan.com/publications/literature/fiction/becoming-palestine-volverse-palestina/",
+   "p": 9.6,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    9.6,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.6,
+     "USD",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Indo Mando",
+   "u": "https://kotobkhan.com/publications/literature/short-stories/indo-mando/",
+   "p": 4.0,
+   "o": 6.4,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Writing Stories and Building Nests",
+   "u": "https://kotobkhan.com/publications/non-fiction/articles/writing-stories-and-building-nests/",
+   "p": 8.8,
+   "o": 11.2,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.8,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

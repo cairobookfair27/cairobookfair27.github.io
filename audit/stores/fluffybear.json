@@ -1,0 +1,331 @@
+{
+ "id": "fluffybear",
+ "name": "شركة فلافي بيير للتوزيع",
+ "books": [
+  {
+   "t": "Mohamed Ali Mosque – 500 pcs",
+   "u": "https://fluffy-bear.com/product/mohamed-ali-mosque-500-pcs/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     400.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Scenes from Egypt",
+   "u": "https://fluffy-bear.com/product/scenes-from-egypt-2/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     400.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Sea World – Coloring Puzzle",
+   "u": "https://fluffy-bear.com/product/sea-world-coloring-puzzle/",
+   "p": 70.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     70.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     70.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Al-Metwaley Gate",
+   "u": "https://fluffy-bear.com/product/al-metwaley-gate/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     400.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "River Nile",
+   "u": "https://fluffy-bear.com/product/river-nile/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Cat – Coloring Puzzle",
+   "u": "https://fluffy-bear.com/product/cat-coloring-puzzle/",
+   "p": 70.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     70.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     70.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Pharaonic character",
+   "u": "https://fluffy-bear.com/product/pharaonic-character/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Papyri",
+   "u": "https://fluffy-bear.com/product/papyri-24/",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Elephant – Coloring Puzzle",
+   "u": "https://fluffy-bear.com/product/elephant-coloring-puzzle/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Match & Learn – Deutsches Alphabet",
+   "u": "https://fluffy-bear.com/product/match-learn-deutsches-alphabet/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

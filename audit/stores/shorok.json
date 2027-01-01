@@ -1,0 +1,307 @@
+{
+ "id": "shorok",
+ "name": "دار الشروق للنشر والتوزيع (الأردن)",
+ "books": [
+  {
+   "t": "المطر في الداخل",
+   "u": "https://shorok.com/books/20040098986",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تموز والشيء الاخر",
+   "u": "https://shorok.com/books/0878765423",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اغنيات للوطن",
+   "u": "https://shorok.com/books/7898770045",
+   "p": 2.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    2.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     2.0,
+     "USD",
+     null
+    ],
+    [
+     "itemprop",
+     2.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عبد الحميد بن يحيى الكاتب وما تبقى من رسائله ورسائل أبى العل",
+   "u": "https://shorok.com/books/-52",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     14.0,
+     "USD",
+     null
+    ],
+    [
+     "itemprop",
+     14.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الجيولوجيا الهندسية التطبيقية ( مجلد)",
+   "u": "https://shorok.com/books/-68",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     14.0,
+     "USD",
+     null
+    ],
+    [
+     "itemprop",
+     14.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صباح الخير يا اطفال صباح الخير يا ثورة",
+   "u": "https://shorok.com/books/198718",
+   "p": 2.5,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    2.5,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     2.5,
+     "USD",
+     null
+    ],
+    [
+     "itemprop",
+     2.5,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوزير المغربي -ابو القاسم الحسين بن علي،العالم-الشاعر-الناث",
+   "u": "https://shorok.com/books/-50",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     10.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "طلق الرمل",
+   "u": "https://shorok.com/books/-51",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     5.0,
+     "USD",
+     null
+    ],
+    [
+     "itemprop",
+     5.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الشعرية والشاعرية",
+   "u": "https://shorok.com/books/002006533100",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "itemprop",
+     4.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التفكك الاجتماعي ( مجلد)",
+   "u": "https://shorok.com/books/2000000505800",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     15.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

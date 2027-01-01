@@ -1,0 +1,271 @@
+{
+ "id": "ibnragb",
+ "name": "دار ابن رجب",
+ "books": [
+  {
+   "t": "المشاكلات الزوجية و طرق حلولها",
+   "u": "https://ibnragb.com/product/%d8%a7%d9%84%d9%85%d8%b4%d8%a7%d9%83%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b2%d9%88%d8%ac%d9%8a%d8%a9-%d9%88-%d8%b7%d8%b1%d9%82-%d8%ad%d9%84%d9%88%d9%84%d9%87%d8%a7/",
+   "p": 60.0,
+   "o": 75.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الشباب إلى أين؟",
+   "u": "https://ibnragb.com/product/%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%a5%d9%84%d9%89-%d8%a3%d9%8a%d9%86%d8%9f/",
+   "p": 60.0,
+   "o": 75.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الطفل المسلم (مستوى ثان)",
+   "u": "https://ibnragb.com/product/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b7%d9%81%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d9%85-%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%ab%d8%a7%d9%86/",
+   "p": 55.0,
+   "o": 70.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    55.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     55.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دراسات عربية وإسلامية",
+   "u": "https://ibnragb.com/product/%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a%d8%a9/",
+   "p": 440.0,
+   "o": 550.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    440.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     440.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الطفل المسلم (مستوى أول)",
+   "u": "https://ibnragb.com/product/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b7%d9%81%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d9%85-%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%a3%d9%88%d9%84/",
+   "p": 60.0,
+   "o": 75.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختصر في شرح أسماء الله الحسنى وصفاته العلى",
+   "u": "https://ibnragb.com/product/%d9%85%d8%ae%d8%aa%d8%b5%d8%b1-%d9%81%d9%8a-%d8%b4%d8%b1%d8%ad-%d8%a3%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d9%84%d9%87-%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%89-%d9%88%d8%b5%d9%81%d8%a7%d8%aa%d9%87-%d8%a7/",
+   "p": 130.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المتنبي",
+   "u": "https://ibnragb.com/product/%d8%a7%d9%84%d9%85%d8%aa%d9%86%d8%a8%d9%8a/",
+   "p": 440.0,
+   "o": 550.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    440.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     440.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جمهرة مقالات الأستاذ محمود محمد شاكر",
+   "u": "https://ibnragb.com/product/%d8%ac%d9%85%d9%87%d8%b1%d8%a9-%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b3%d8%aa%d8%a7%d8%b0-%d9%85%d8%ad%d9%85%d9%88%d8%af-%d9%85%d8%ad%d9%85%d8%af-%d8%b4%d8%a7%d9%83%d8%b1/",
+   "p": 800.0,
+   "o": 1000.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    800.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     800.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تعليم الصلاة فرنسي",
+   "u": "https://ibnragb.com/product/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d8%b5%d9%84%d8%a7%d8%a9-%d9%81%d8%b1%d9%86%d8%b3%d9%8a/",
+   "p": 45.0,
+   "o": 55.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المختصر في التفسير",
+   "u": "https://ibnragb.com/product/%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%b5%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d9%81%d8%b3%d9%8a%d8%b1/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

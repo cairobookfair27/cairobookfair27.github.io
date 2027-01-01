@@ -1,0 +1,271 @@
+{
+ "id": "gharhira",
+ "name": "دار غار حراء",
+ "books": [
+  {
+   "t": "مصحف التدوين",
+   "u": "https://gharhira.com/product/tadween-mushaf/",
+   "p": 19.8,
+   "o": 22.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.8,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف متشابه الآيات",
+   "u": "https://gharhira.com/product/mutashabih-ayat-mushaf/",
+   "p": 19.8,
+   "o": 22.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.8,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف ورق المدينة – غلاف مخمل",
+   "u": "https://gharhira.com/product/madinah-mushaf-velvet/",
+   "p": 6.75,
+   "o": 7.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.75,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.75,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف ورق المدينة – غلاف فني",
+   "u": "https://gharhira.com/product/madinah-mushaf-art-cover/",
+   "p": 4.5,
+   "o": 5.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف القيام والتهجد برواية ورش",
+   "u": "https://gharhira.com/product/qiyam-mushaf-warsh/",
+   "p": 22.5,
+   "o": 25.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    22.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     22.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف الحافظ المتقن – غلاف مخمل",
+   "u": "https://gharhira.com/product/hafiz-mutqin-mushaf-velvet/",
+   "p": 22.5,
+   "o": 25.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    22.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     22.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف القيام والتهجد العرضي",
+   "u": "https://gharhira.com/product/qiyam-mushaf-landscape/",
+   "p": 10.35,
+   "o": 11.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.35,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "معلم التجويد الناطق",
+   "u": "https://gharhira.com/product/talking-tajweed-teacher/",
+   "p": 146.25,
+   "o": 162.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    146.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     146.25,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف ورق المدينة – جيب بسحّاب",
+   "u": "https://gharhira.com/product/madinah-mushaf-pocket-zipper/",
+   "p": 5.85,
+   "o": 6.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.85,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.85,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف التقسيم الموضوعي – غلاف فني مرن",
+   "u": "https://gharhira.com/product/taqseem-mushaf-flexible-art-cover/",
+   "p": 5.85,
+   "o": 6.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.85,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.85,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

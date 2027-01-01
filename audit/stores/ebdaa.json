@@ -1,0 +1,281 @@
+{
+ "id": "ebdaa",
+ "name": "مؤسسة إبداع للترجمة والنشر",
+ "books": [
+  {
+   "t": "خادم الوشم (جايدن)",
+   "u": "https://ibda3eg.com/product/%d8%ae%d8%a7%d8%af%d9%85-%d8%a7%d9%84%d9%88%d8%b4%d9%85-%d8%ac%d8%a7%d9%8a%d8%af%d9%86/",
+   "p": 200.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "ليلة زفاف السيدة زيزي",
+   "u": "https://ibda3eg.com/product/%d9%84%d9%8a%d9%84%d8%a9-%d8%b2%d9%81%d8%a7%d9%81-%d8%a7%d9%84%d8%b3%d9%8a%d8%af%d8%a9-%d8%b2%d9%8a%d8%b2%d9%8a/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "حكايات من دفتر غرام – أحفاد الجارحي 2 ، 3",
+   "u": "https://ibda3eg.com/product/%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d9%85%d9%86-%d8%af%d9%81%d8%aa%d8%b1-%d8%ba%d8%b1%d8%a7%d9%85-%d8%a3%d8%ad%d9%81%d8%a7%d8%af-%d8%a7%d9%84%d8%ac%d8%a7%d8%b1%d8%ad%d9%8a-2-%d8%8c-3/",
+   "p": 125.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "مزرعة الحيوان (جورج أورويل)",
+   "u": "https://ibda3eg.com/product/%d9%85%d8%b2%d8%b1%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%8a%d9%88%d8%a7%d9%86-%d8%ac%d9%88%d8%b1%d8%ac-%d8%a3%d9%88%d8%b1%d9%88%d9%8a%d9%84/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7500.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "عوالم سفلية: عهد السحر والدم",
+   "u": "https://ibda3eg.com/product/%d8%b9%d9%88%d8%a7%d9%84%d9%85-%d8%b3%d9%81%d9%84%d9%8a%d8%a9-%d8%b9%d9%87%d8%af-%d8%a7%d9%84%d8%b3%d8%ad%d8%b1-%d9%88%d8%a7%d9%84%d8%af%d9%85/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "الأوديسا – هوميروس",
+   "u": "https://ibda3eg.com/product/%d8%a7%d9%84%d8%a3%d9%88%d8%af%d9%8a%d8%b3%d8%a7-%d9%87%d9%88%d9%85%d9%8a%d8%b1%d9%88%d8%b3/",
+   "p": 125.0,
+   "o": 175.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "صاحب الظل الطويل",
+   "u": "https://ibda3eg.com/product/%d8%b5%d8%a7%d8%ad%d8%a8-%d8%a7%d9%84%d8%b8%d9%84-%d8%a7%d9%84%d8%b7%d9%88%d9%8a%d9%84/",
+   "p": 200.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7500.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "سلسلة عوالم خفية – ظواهر خارقة للطبيعة",
+   "u": "https://ibda3eg.com/product/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d8%b9%d9%88%d8%a7%d9%84%d9%85-%d8%ae%d9%81%d9%8a%d8%a9-%d8%b8%d9%88%d8%a7%d9%87%d8%b1-%d8%ae%d8%a7%d8%b1%d9%82%d8%a9-%d9%84%d9%84%d8%b7%d8%a8%d9%8a%d8%b9%d8%a9/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "لأجلك دائمًا",
+   "u": "https://ibda3eg.com/product/%d9%84%d8%a3%d8%ac%d9%84%d9%83-%d8%af%d8%a7%d8%a6%d9%85%d9%8b%d8%a7/",
+   "p": 150.0,
+   "o": 175.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8500.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "السيد بروهارتشين",
+   "u": "https://ibda3eg.com/product/%d8%a7%d9%84%d8%b3%d9%8a%d8%af-%d8%a8%d8%b1%d9%88%d9%87%d8%a7%d8%b1%d8%aa%d8%b4%d9%8a%d9%86/",
+   "p": 75.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15000.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "not_found": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

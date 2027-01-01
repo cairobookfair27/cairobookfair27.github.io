@@ -1,0 +1,392 @@
+{
+ "id": "albalsam",
+ "name": "شركة دار البلسم للنشر والتوزيع",
+ "books": [
+  {
+   "t": "تاريخ الفلسفة اليونانية",
+   "u": "https://al-balsam.com/products/تاريخ-الفلسفة-اليونانية",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    510.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     510.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     510.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct",
+   "parser_differs": true
+  },
+  {
+   "t": "مصر ضد مصر",
+   "u": "https://al-balsam.com/products/مصر-ضد-مصر",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رحلة الحروف العربية",
+   "u": "https://al-balsam.com/products/رحلة-الحروف-العربية",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     180.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نيسان على العتبة - سلسلة حكايات ملونة",
+   "u": "https://al-balsam.com/products/نيسان-على-العتبة-سلسلة-حكايات-ملونة",
+   "p": 265.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    265.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     265.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     265.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     265.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محرك الدمى",
+   "u": "https://al-balsam.com/products/محرك-الدمى",
+   "p": 410.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    410.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     410.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     410.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     410.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اختلال العالم",
+   "u": "https://al-balsam.com/products/اختلال-العالم",
+   "p": 1010.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1010.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1010.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1010.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1010.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ماتيلدا",
+   "u": "https://al-balsam.com/products/ماتيلدا",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     250.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفتي الجالس في آخر الصف",
+   "u": "https://al-balsam.com/products/الفتى-الجالس-في-أخر-الصف",
+   "p": 835.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    835.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     835.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     835.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     835.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ليلى تقول لا - سلسلة تعديل السلوك - طفلي أريده مشاركا",
+   "u": "https://al-balsam.com/products/ُليلى-تقول-لا-سلسلة-تعديل-السلوك-طفلي-أريده-مشاركا",
+   "p": 15.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    15.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     15.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     15.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Write Your Own Egyptian Hieroglyphs: Names, Greetings, Insults, Sayings",
+   "u": "https://al-balsam.com/products/write-your-own-egyptian-hieroglyphs-names-greetings-insults-sayings",
+   "p": 500.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    500.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     500.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     500.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     500.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 1
+}

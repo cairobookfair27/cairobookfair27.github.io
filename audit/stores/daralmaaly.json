@@ -1,0 +1,331 @@
+{
+ "id": "daralmaaly",
+ "name": "مكتبة المعالي",
+ "books": [
+  {
+   "t": "الفطرية (بعثة التجديد المقبلة)",
+   "u": "https://daralma3aly.com/product/al-ftria-batha-al-tjdid-al-mqbla/",
+   "p": 250.0,
+   "o": 275.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دفع إيهام الإضطراب عن آيات الكتاب",
+   "u": "https://daralma3aly.com/product/dfa-iiham-al-idtrab-an-aiat-al-ktab/",
+   "p": 250.0,
+   "o": 275.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القواعد الفقهية طبعة دار الحديث",
+   "u": "https://daralma3aly.com/product/al-quaad-al-fqhia-tbaa-dar-al-hdith/",
+   "p": 375.0,
+   "o": 400.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    375.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     375.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     375.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تنوير القلوب في قراءة يعقوب",
+   "u": "https://daralma3aly.com/product/tnuir-al-qlub-fi-qraa-yaqub/",
+   "p": 160.0,
+   "o": 180.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     160.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التجويد المصور – النسخة باللغة الإنجليزية –",
+   "u": "https://daralma3aly.com/product/al-tjuid-al-msur-al-nskha-ballgha-al-injlizia/",
+   "p": 1150.0,
+   "o": 1200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جامع فتاوى المرأة المسلمة – من الكتاب والسنة – ( العبادات )",
+   "u": "https://daralma3aly.com/product/jama-ftaua-al-mraa-al-mslma-mn-al-ktab-walsna-al-abadat/",
+   "p": 325.0,
+   "o": 350.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    325.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     325.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     325.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التسويق الشبكي",
+   "u": "https://daralma3aly.com/product/al-tsuiq-al-shbki/",
+   "p": 120.0,
+   "o": 140.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     120.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بوكس هدايا (لون أسود * أزرق كريستال)  (مقاس22سم عرض – 32سم طول – ارتفاع 6 سم)",
+   "u": "https://daralma3aly.com/product/buks-hdaia-lun-asud-azrq-kristal-mqas22sm-ard-32sm-tul-artfaa-6-sm/",
+   "p": 95.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    95.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     95.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     95.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أنيس المتعبد (دليل يرافقك في رحلتك إلى الله لا سيما في المواسم الفاضلة كرمضان وعشر ذي الحجة)",
+   "u": "https://daralma3aly.com/product/anis-al-mtabd-dlil-yrafqk-fi-rhltk-ila-al-lh-la-sima-fi-al-muasm-al/",
+   "p": 375.0,
+   "o": 400.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    375.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     375.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     375.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف طبعة السحار مقاس الجيب المحير 8*12 سم ورق شمواه طباعة 2 لون  تجليد سوستـة",
+   "u": "https://daralma3aly.com/product/mshf-tbaa-al-shar-mqas-al-jib-al-mhir-8-12-sm-wrq-shmuah-tbaaa-2-lun-2/",
+   "p": 95.0,
+   "o": 105.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    95.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     95.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     95.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,391 @@
+{
+ "id": "diamondpub",
+ "name": "دايموند للنشر والتوزيع",
+ "books": [
+  {
+   "t": "The Magpie Society: One for Sorrow: Volume 1 (The Magpie Society, 1)",
+   "u": "https://diamond-pub.com/products/the-magpie-society-one-for-sorrow-volume-1-the-magpie-society-1",
+   "p": 686.0,
+   "o": 857.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    686.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     686.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     686.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     686.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Tom Gates 3: Tom Gates: Everything's Amazing (sort of) (NE)",
+   "u": "https://diamond-pub.com/products/tom-gates-3-tom-gates-everythings-amazing-sort-of-ne",
+   "p": 686.0,
+   "o": 857.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    686.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     686.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     686.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     686.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Magic Finger",
+   "u": "https://diamond-pub.com/products/the-magic-finger",
+   "p": 512.0,
+   "o": 640.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    512.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     512.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     512.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     512.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Housemaid",
+   "u": "https://diamond-pub.com/products/the-housemaid",
+   "p": 815.0,
+   "o": 1019.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    815.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     815.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     815.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     815.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Feel-Good Productivity: How to Do More of What Matters to You - PB",
+   "u": "https://diamond-pub.com/products/feel-good-productivity-how-to-do-more-of-what-matters-to-you-pb-9781847943750",
+   "p": 1142.0,
+   "o": 1427.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1142.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1142.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     1142.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1142.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اسئلتي واجوبتي الاولى: السنوريات",
+   "u": "https://diamond-pub.com/products/my-first-questions-and-answers-felines",
+   "p": 280.0,
+   "o": 350.2,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    280.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     280.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     280.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     280.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Ten Minutes to Bed: Little Dinosaur",
+   "u": "https://diamond-pub.com/products/ten-minutes-to-bed-little-dinosaur",
+   "p": 599.0,
+   "o": 749.0,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    599.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     599.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     599.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     599.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Too Many Reasons to Live",
+   "u": "https://diamond-pub.com/products/too-many-reasons-to-live",
+   "p": 897.0,
+   "o": 1121.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    897.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     897.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     897.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     897.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Bluey: Cubby: A colourful board book with flaps to explore",
+   "u": "https://diamond-pub.com/products/bluey-cubby-a-colourful-board-book-with-flaps-to-explore-9780241784853",
+   "p": 671.0,
+   "o": 839.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    671.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     671.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     671.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     671.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Midnight Sun",
+   "u": "https://diamond-pub.com/products/midnight-sun",
+   "p": 831.0,
+   "o": 1039.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    831.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     831.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     831.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     831.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

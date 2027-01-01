@@ -1,0 +1,37 @@
+{
+ "id": "almasryalloloum",
+ "name": "الدار المصرية للعلوم",
+ "books": [
+  {
+   "t": "الكتاب الاحمر",
+   "u": "https://www.almasryalloloum.com/products/Red-book",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 1
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

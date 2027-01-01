@@ -1,0 +1,332 @@
+{
+ "id": "rewayatmasreya",
+ "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
+ "books": [
+  {
+   "t": "أنت قدري 39 - زهور",
+   "u": "https://rewayatmasreya.com/products/أنت-قدري-39-سلسلة-زهور",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct",
+   "parser_differs": true
+  },
+  {
+   "t": "البديل 3 - كوكتيل 2000",
+   "u": "https://rewayatmasreya.com/products/البديل-3-سلسلة-كوكتيل-2000",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الزمن الآخر 128 - ملف المستقبل",
+   "u": "https://rewayatmasreya.com/products/الزمن-الآخر-128-ملف-المستقبل",
+   "p": 75.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     75.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حكاية ثقب 29 - سافاري",
+   "u": "https://rewayatmasreya.com/products/حكاية-ثقب-29-سافاري",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محيط الدم 130 - رجل المستحيل",
+   "u": "https://rewayatmasreya.com/products/محيط-الدم-130-رجل-المستحيل",
+   "p": 75.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     75.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كونتيكى 64 - فانتازيا",
+   "u": "https://rewayatmasreya.com/products/كونتيكى-فانتازيا-64",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مجلد فانتازيا جــ 1",
+   "u": "https://rewayatmasreya.com/products/مجلد-فانتازيا-ج-1",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     400.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البداية 16 - سلسلة الأعداد الخاصة د. نبيل فاروق",
+   "u": "https://rewayatmasreya.com/products/البداية-16-رجل-و-ملف-خاص",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     100.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مجلد أشبال الاسلام جـ 2 من 13 : 24",
+   "u": "https://rewayatmasreya.com/products/مجلد-أشبال-الاسلام-ج-2-من-13-24",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     200.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عملية المشروع السرى -\"مكتب \"\"17\"\" 19\"",
+   "u": "https://rewayatmasreya.com/products/عملية-المشروع-السرى-مكتب-17-19",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 1
+}

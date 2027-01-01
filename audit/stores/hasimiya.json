@@ -1,0 +1,167 @@
+{
+ "id": "hasimiya",
+ "name": "المكتبة الهاشمية (تركيا)",
+ "books": [
+  {
+   "t": "1071 Malazgirt Zaferi Boyama Kitabı | Muhammet Emin Oyar",
+   "u": "https://www.hasimiyayinevi.com/tr/1071-malazgirt-zaferi-boyama-kitabi-muhammet-emin-oyar-9786051594668.html",
+   "p": 93.6,
+   "o": null,
+   "c": "TRY",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    93.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     93.6,
+     "TRY",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1915 Çanakkale Zaferi Boyama Kitabı | Muhammet Emin Oyar",
+   "u": "https://www.hasimiyayinevi.com/tr/1915-canakkale-zaferi-boyama-kitabi-muhammet-emin-oyar-9786051594682.html",
+   "p": 93.6,
+   "o": null,
+   "c": "TRY",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    93.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     93.6,
+     "TRY",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 Yılın Destanı 15 Temmuz 2016 | Hüseyin Okur",
+   "u": "https://www.hasimiyayinevi.com/tr/100-yilin-destani-15-temmuz-2016-huseyin-okur-9786051594514.html",
+   "p": 211.12,
+   "o": null,
+   "c": "TRY",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    211.12,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     211.12,
+     "TRY",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1916 Kutül Amare Zaferi Boyama Kitabı | Muhammet Emin Oyar",
+   "u": "https://www.hasimiyayinevi.com/tr/1916-kutul-amare-zaferi-boyama-kitabi-muhammet-emin-oyar-9786051594699.html",
+   "p": 93.6,
+   "o": null,
+   "c": "TRY",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    93.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     93.6,
+     "TRY",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "2016 15 Temmuz Destanı Boyama Kitabı | Muhammet Emin Oyar",
+   "u": "https://www.hasimiyayinevi.com/tr/2016-15-temmuz-destani-boyama-kitabi-muhammet-emin-oyar-9786051594705.html",
+   "p": 93.6,
+   "o": null,
+   "c": "TRY",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    93.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     93.6,
+     "TRY",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1453 İstanbulun Fethi Boyama Kitabı | Muhammet Emin Oyar",
+   "u": "https://www.hasimiyayinevi.com/tr/1453-istanbulun-fethi-boyama-kitabi-muhammet-emin-oyar-9786051594675.html",
+   "p": 93.6,
+   "o": null,
+   "c": "TRY",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    93.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     93.6,
+     "TRY",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 6
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

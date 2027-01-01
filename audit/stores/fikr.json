@@ -1,0 +1,331 @@
+{
+ "id": "fikr",
+ "name": "دار الفكر (سوريا)",
+ "books": [
+  {
+   "t": "المتدين بين النعمة والتهمة .. ماله وماعليه",
+   "u": "https://fikr.com/products/fikr-3171",
+   "p": 6.0,
+   "o": 7.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     6.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فقه الربا والصرف والقروض والنقود",
+   "u": "https://fikr.com/products/فقه-الربا-والصرف-والقروض-والنقود",
+   "p": 6.0,
+   "o": 10.94,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     6.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفيروس العجيب",
+   "u": "https://fikr.com/products/fikr-2816",
+   "p": 2.0,
+   "o": 2.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     2.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كيف سرق الغرب الديمقراطية من العرب",
+   "u": "https://fikr.com/products/كيف-سرق-الغرب-الديمقراطية-من-العرب",
+   "p": 22.0,
+   "o": 27.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    22.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     22.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     22.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فقه العبادة 2/1",
+   "u": "https://fikr.com/products/فقه-العبادة-2-1",
+   "p": 40.0,
+   "o": 72.81,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     40.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفقه الشافعي الميسر (1-2)",
+   "u": "https://fikr.com/products/fikr-2417",
+   "p": 36.0,
+   "o": 45.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    36.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     36.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     36.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صناديق الثروة السيادية",
+   "u": "https://fikr.com/products/صناديق-الثروة-السيادية",
+   "p": 8.0,
+   "o": 10.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     8.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الإلحاد المعاصر بين التلفيق والتفكيك",
+   "u": "https://fikr.com/products/fikr-3250",
+   "p": 12.0,
+   "o": 15.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     12.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إبتلاء النفس البشرية وامتحان الصبر والشكر في الإسلام",
+   "u": "https://fikr.com/products/fikr-3254",
+   "p": 12.0,
+   "o": 15.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     12.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الجيب للإيجابيات رفيق مطمئن في رحلة الحياة",
+   "u": "https://fikr.com/products/كتاب-الجيب-للإيجابيات-رفيق-مطمئن-في-رحلة-الحياة",
+   "p": 18.34,
+   "o": 22.91,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.34,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.34,
+     "USD",
+     true
+    ],
+    [
+     "shopify.js",
+     18.34,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

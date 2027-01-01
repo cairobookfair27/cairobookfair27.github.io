@@ -1,0 +1,331 @@
+{
+ "id": "alminhaj",
+ "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
+ "books": [
+  {
+   "t": "الرسالة في علم أصول الفقه",
+   "u": "https://alminhaj.com/rrOzWQ",
+   "p": 69.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    69.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     69.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     69.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المجالسة وجواهر العلم",
+   "u": "https://alminhaj.com/Wzxpgzz",
+   "p": 69.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    69.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     69.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     69.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مقرب التحرير للنشر والتحبير",
+   "u": "https://alminhaj.com/mVyoqq",
+   "p": 80.5,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.5,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     80.5,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مراتب الأجماع",
+   "u": "https://alminhaj.com/DpPBDjV",
+   "p": 85.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    85.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     85.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     85.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موسوعة علوم الحديث",
+   "u": "https://alminhaj.com/KRyxrvy",
+   "p": 85.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    85.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     85.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     85.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فتح القوي على حزب الإمام النووي",
+   "u": "https://alminhaj.com/ngWmNwK",
+   "p": 40.25,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.25,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     40.25,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المكافئة",
+   "u": "https://alminhaj.com/ABXNbZn",
+   "p": 34.99,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    34.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     34.99,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     34.99,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحب الضائع",
+   "u": "https://alminhaj.com/qGoZbnA",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شرح مختصر الحوفي 1/3",
+   "u": "https://alminhaj.com/eQKajBK",
+   "p": 100.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ثلاث رسائل في آداب الإفتاء",
+   "u": "https://alminhaj.com/xvznvAp",
+   "p": 55.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    55.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     55.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     55.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,339 @@
+{
+ "id": "thebookhome",
+ "name": "بيت الكتب للنشر والتوزيع",
+ "books": [
+  {
+   "t": "طبقات الأطباء والحكماء",
+   "u": "https://www.thebookhome.com/product/index/79221/%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A7%D8%A1",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.99994,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     5.99994,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوجبات الأخيرة : الطعام في لحظات التاريخ الحاسمة",
+   "u": "https://www.thebookhome.com/product/index/83794/%D8%A7%D9%84%D9%88%D8%AC%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D9%81%D9%8A-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%85%D8%A9",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.0,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     0.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "no_price_on_page",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "استكشف العالم - طيور البطريق",
+   "u": "https://www.thebookhome.com/product/index/22489/%D8%A7%D8%B3%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B7%D9%8A%D9%88%D8%B1-%D8%A7%D9%84%D8%A8%D8%B7%D8%B1%D9%8A%D9%82",
+   "p": 1.8,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    1.8,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.799982,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     1.799982,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "Baby cards - ages 0-3",
+   "u": "https://www.thebookhome.com/product/index/66154/baby-cards-ages-0-3",
+   "p": 8.44,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    8.44,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.44436,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     8.44436,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نداء كتولو",
+   "u": "https://www.thebookhome.com/product/index/83552/%D9%86%D8%AF%D8%A7%D8%A1-%D9%83%D8%AA%D9%88%D9%84%D9%88",
+   "p": 6.22,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    6.22,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.22216,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     6.22216,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ضجة فارغة",
+   "u": "https://www.thebookhome.com/product/index/71207/%D8%B6%D8%AC%D8%A9-%D9%81%D8%A7%D8%B1%D8%BA%D8%A9",
+   "p": 6.65,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    6.65,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.65,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     6.65,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أي شيء إلا هاتفي يا أمي",
+   "u": "https://www.thebookhome.com/product/index/83782/%D8%A3%D9%8A-%D8%B4%D9%8A%D8%A1-%D8%A5%D9%84%D8%A7-%D9%87%D8%A7%D8%AA%D9%81%D9%8A-%D9%8A%D8%A7-%D8%A3%D9%85%D9%8A",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.0,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     0.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "no_price_on_page",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "استكشف العالم - الليل",
+   "u": "https://www.thebookhome.com/product/index/31358/%D8%A7%D8%B3%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+   "p": 1.8,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    1.8,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.799982,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     1.799982,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Witcher 3 : Baptism Of Fire",
+   "u": "https://www.thebookhome.com/product/index/67949/the-witcher-3-baptism-of-fire",
+   "p": 18.56,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    18.56,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.55537,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     18.55537,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أفشل روائي على سطح الأرض",
+   "u": "https://www.thebookhome.com/product/index/82616/%D8%A3%D9%81%D8%B4%D9%84-%D8%B1%D9%88%D8%A7%D8%A6%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D8%B7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6",
+   "p": 7.56,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.0,
+     "EGP",
+     null
+    ],
+    [
+     "og",
+     0.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "no_price_on_page",
+   "out_flag": true,
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_struct": 7,
+  "no_price_on_page": 3
+ },
+ "out_flags": 4,
+ "parser_differs": 3
+}

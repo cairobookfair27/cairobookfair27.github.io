@@ -1,0 +1,201 @@
+{
+ "id": "alrewaq",
+ "name": "الرواق للنشر والتوزيع",
+ "books": [
+  {
+   "t": "يهود مصر القديمة",
+   "u": "https://alrewaqpublishing.com/product/%d9%8a%d9%87%d9%88%d8%af-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9/",
+   "p": 115.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    115.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "خطايا صغيرة",
+   "u": "https://alrewaqpublishing.com/product/%d8%ae%d8%b7%d8%a7%d9%8a%d8%a7-%d8%b5%d8%ba%d9%8a%d8%b1%d8%a9/",
+   "p": 115.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    115.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الشنطة البمبي",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d8%b4%d9%86%d8%b7%d8%a9-%d8%a7%d9%84%d8%a8%d9%85%d8%a8%d9%8a/",
+   "p": 55.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    55.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سيدا",
+   "u": "https://alrewaqpublishing.com/product/%d8%b3%d9%8a%d8%af%d8%a7/",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "التاسع من نوفمبر",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d8%aa%d8%a7%d8%b3%d8%b9-%d9%85%d9%86-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1/",
+   "p": 460.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    460.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الأعرافي",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d8%a3%d8%b9%d8%b1%d8%a7%d9%81%d9%8a/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سلسال الباشا-الاسرار المخفية لأمراء وأميرات الأسرة العلوية",
+   "u": "https://alrewaqpublishing.com/product/%d8%b3%d9%84%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%a8%d8%a7%d8%b4%d8%a7-%d8%a7%d9%84%d8%a7%d8%b3%d8%b1%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d8%ae%d9%81%d9%8a%d8%a9-%d9%84%d8%a3%d9%85%d8%b1%d8%a7%d8%a1-%d9%88/",
+   "p": 275.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    275.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "نوفاتيرا",
+   "u": "https://alrewaqpublishing.com/product/%d9%86%d9%88%d9%81%d8%a7%d8%aa%d9%8a%d8%b1%d8%a7/",
+   "p": 80.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الجوهرية",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d8%ac%d9%88%d9%87%d8%b1%d9%8a%d8%a9/",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    395.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الكل يحب كلارا",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d9%83%d9%84-%d9%8a%d8%ad%d8%a8-%d9%83%d9%84%d8%a7%d8%b1%d8%a7/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

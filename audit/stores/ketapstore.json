@@ -1,0 +1,210 @@
+{
+ "id": "ketapstore",
+ "name": "دار كتاب للنشر والتوزيع",
+ "books": [
+  {
+   "t": "العقد الأجتماعي",
+   "u": "https://ketapstore.com/public/product/259/The%20Social%20Contract",
+   "p": 200.0,
+   "o": 240.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الكلاب السوداء",
+   "u": "https://ketapstore.com/public/product/277/The%20Black%20Dogs",
+   "p": 200.0,
+   "o": 240.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "ماجدولين",
+   "u": "https://ketapstore.com/public/product/166/Majdolin",
+   "p": 180.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "لغز مقتل عمتي",
+   "u": "https://ketapstore.com/public/product/441/The%20Mystery%20of%20My%20Aunt%27s%20Murder",
+   "p": 350.0,
+   "o": 440.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    440.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "جحيم الرفض ونعيم التخلي",
+   "u": "https://ketapstore.com/public/product/336/The%20hell%20of%20rejection%20and%20the%20bliss%20of%20letting%20go",
+   "p": 292.0,
+   "o": 365.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    365.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "نفسك التي لا تعرفها",
+   "u": "https://ketapstore.com/public/product/338/The%20Self%20You%20Do%20Not%20Know",
+   "p": 312.0,
+   "o": 390.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    390.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "علمني الدعــــاء",
+   "u": "https://ketapstore.com/public/product/415/%D8%B9%D9%84%D9%85%D9%86%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B9%D9%80%D9%80%D9%80%D9%80%D8%A7%D8%A1",
+   "p": 292.0,
+   "o": 365.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    365.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "The Prophet",
+   "u": "https://ketapstore.com/public/product/373/The%20Prophet",
+   "p": 232.0,
+   "o": 290.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    290.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "1984",
+   "u": "https://ketapstore.com/public/product/150/1984",
+   "p": 250.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "ذئب البوادي",
+   "u": "https://ketapstore.com/public/product/144/Steppenwolf",
+   "p": 250.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 9
+}

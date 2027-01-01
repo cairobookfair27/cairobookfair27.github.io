@@ -1,0 +1,331 @@
+{
+ "id": "zadbooks",
+ "name": "مجموعة زاد للنشر",
+ "books": [
+  {
+   "t": "زاد الحج",
+   "u": "https://zad-books.com/ar/Wzozgd",
+   "p": 2.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "وسائل الثبات على دين الله",
+   "u": "https://zad-books.com/ar/dzoPvA",
+   "p": 2.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أعمال القلوب",
+   "u": "https://zad-books.com/ar/zodWEo",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "70 مسألة في الصيام",
+   "u": "https://zad-books.com/ar/YzyaWW",
+   "p": 0.8,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    0.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.8,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     0.8,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زاد الصائم",
+   "u": "https://zad-books.com/ar/xvNvqG",
+   "p": 2.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "33 سببًا للخشوع في الصلاة",
+   "u": "https://zad-books.com/ar/xvaPye",
+   "p": 1.07,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.07,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.07,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.07,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شرح الأربعين النووية",
+   "u": "https://zad-books.com/ar/dbobBj",
+   "p": 15.98,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.98,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.98,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     15.98,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختصر في زكاة العقار",
+   "u": "https://zad-books.com/ar/zobPmp",
+   "p": 2.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف كبير",
+   "u": "https://zad-books.com/ar/xyBOVl",
+   "p": 19.17,
+   "o": 22.63,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.17,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.17,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     22.63,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "على عتبة الزواج",
+   "u": "https://zad-books.com/ar/GqbRyn",
+   "p": 3.2,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.2,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.2,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.2,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,331 @@
+{
+ "id": "ataat",
+ "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
+ "books": [
+  {
+   "t": "مجموع الرسائل ابن قيم الجوزية",
+   "u": "https://ataat-alalm.com/ar/%D9%85%D8%AC%D9%85%D9%88%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D8%A8%D9%86-%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D9%88%D8%B2%D9%8A%D8%A9/p314133149",
+   "p": 43.35,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.35,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.35,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "هداية الحيارى في أجوبة اليهود والنصارى",
+   "u": "https://ataat-alalm.com/ar/%D9%87%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%B1%D9%89-%D9%81%D9%8A-%D8%A3%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D8%B1%D9%89/p1135925022",
+   "p": 43.35,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.35,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.35,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الصلاة",
+   "u": "https://ataat-alalm.com/ar/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/p1392044063",
+   "p": 43.05,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.05,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.05,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.05,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "روضة المحبين ونزهة المشتاقين",
+   "u": "https://ataat-alalm.com/ar/%D8%B1%D9%88%D8%B6%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D9%8A%D9%86-%D9%88%D9%86%D8%B2%D9%87%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%A7%D9%82%D9%8A%D9%86/p2071070025",
+   "p": 38.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    38.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     38.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     38.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مدارج السالكين   (1 / 4 )",
+   "u": "https://ataat-alalm.com/ar/%D9%85%D8%AF%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%83%D9%8A%D9%86-1-4/p411514622",
+   "p": 200.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الجامع لسيرة الإمام ابن قيم الجوزية خلال ستة قرون",
+   "u": "https://ataat-alalm.com/ar/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D9%84%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-%D8%A7%D8%A8%D9%86-%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D9%88%D8%B2%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%B3%D8%AA%D8%A9-%D9%82%D8%B1%D9%88%D9%86/p138790510",
+   "p": 29.99,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    29.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     29.99,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     29.99,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رفع اليدين في الصلاة",
+   "u": "https://ataat-alalm.com/ar/%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/p1540907883",
+   "p": 41.57,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    41.57,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     41.57,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     41.57,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بدائع الفوائد (1 /5)",
+   "u": "https://ataat-alalm.com/ar/%D8%A8%D8%AF%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF-1-5/p1353832966",
+   "p": 173.1,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    173.1,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     173.1,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     173.1,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المنار المنيف في الصحيح والضعيف",
+   "u": "https://ataat-alalm.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD-%D9%88%D8%A7%D9%84%D8%B6%D8%B9%D9%8A%D9%81/p1179171619",
+   "p": 28.21,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    28.21,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     28.21,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     28.21,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفوائد",
+   "u": "https://ataat-alalm.com/ar/%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF/p1034217091",
+   "p": 40.25,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.25,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     40.25,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

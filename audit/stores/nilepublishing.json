@@ -1,0 +1,271 @@
+{
+ "id": "nilepublishing",
+ "name": "شركة النيل للنشر",
+ "books": [
+  {
+   "t": "9781474979887",
+   "u": "https://www.nilepublishing.net/shop/9781474979887-9781474979887-21569",
+   "p": 313.11,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-30",
+   "parser": [
+    313.11,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     313.11,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9781786707345",
+   "u": "https://www.nilepublishing.net/shop/9781786707345-9781786707345-21460",
+   "p": 313.11,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    313.11,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     313.11,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9780241342763",
+   "u": "https://www.nilepublishing.net/shop/9780241342763-20579",
+   "p": 390.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-30",
+   "parser": [
+    390.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     390.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9788177308969",
+   "u": "https://www.nilepublishing.net/shop/9788177308969-9788177308969-16348",
+   "p": 240.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    240.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     240.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9789354402487",
+   "u": "https://www.nilepublishing.net/shop/9789354402487-18855",
+   "p": 235.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    235.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     235.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9789354710001",
+   "u": "https://www.nilepublishing.net/shop/9789354710001-20482",
+   "p": 575.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    575.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     575.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9781805222088",
+   "u": "https://www.nilepublishing.net/shop/9781805222088-9781805222088-28704",
+   "p": 525.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    525.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     525.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9781444901214",
+   "u": "https://www.nilepublishing.net/shop/9781444901214-20550",
+   "p": 310.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-30",
+   "parser": [
+    310.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     310.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9781526302458",
+   "u": "https://www.nilepublishing.net/shop/9781526302458-9781526302458-16651",
+   "p": 140.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-30",
+   "parser": [
+    140.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     140.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9788131942550",
+   "u": "https://www.nilepublishing.net/shop/9788131942550-9788131942550-2508",
+   "p": 90.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    90.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     90.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

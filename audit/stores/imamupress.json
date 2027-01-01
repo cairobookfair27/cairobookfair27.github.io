@@ -1,0 +1,331 @@
+{
+ "id": "imamupress",
+ "name": "جامعة الإمام محمد بن سعود",
+ "books": [
+  {
+   "t": "نظام التوثيق ولائحته التنفيذية مع الفهارس",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82-%D9%88%D9%84%D8%A7%D8%A6%D8%AD%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D9%87%D8%A7%D8%B1%D8%B3",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محمد بل والدولة الصكتية في عهده",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D9%83%D8%AA%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D9%87%D8%AF%D9%87",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المدن الذكية",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+   "p": 26.45,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    26.45,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     26.45,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     26.45,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أصول التربية الحضارية في الإسلام",
+   "u": "https://imampublishing.imamu.edu.sa/products/%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85",
+   "p": 36.8,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    36.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     36.8,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     36.8,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تقييد السلطة القضائية في الاختصاص والحكم واجب التطبيق",
+   "u": "https://imampublishing.imamu.edu.sa/products/%D8%AA%D9%82%D9%8A%D9%8A%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%88%D8%A7%D8%AC%D8%A8-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+   "p": 45.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصادر الالتزام غير الإرادية",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%BA%D9%8A%D8%B1-%D8%A7",
+   "p": 81.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    81.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     81.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     81.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ريادة الأعمال الفعالة",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%B2%D9%8A%D8%A7%D8%AF%D9%87-%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D8%B9%D8%A7%D9%84%D8%A9",
+   "p": 57.5,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    57.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     57.5,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     57.5,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بحوث أسبوع الشيخ محمد بن عبدالوهاب رحمه الله (جزأين)",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A8%D8%AD%D9%88%D8%AB-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8-%D8%B1%D8%AD%D9%85%D9%87-%D8%A7%D9%84%D9%84%D9%87-%D8%AC%D8%B2%D8%A3%D9%8A%D9%86",
+   "p": 49.45,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    49.45,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     49.45,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     49.45,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نظام المنافسة ولائحته التنفيذية",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A9-%D9%88%D9%84%D8%A7%D8%A6%D8%AD%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "النوازل في الجرائم الطبية والمسؤولية الجنائية المترتبة عليها (جزأين)",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%B2%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D8%AA%D8%A8%D8%A9-%D8%B9%D9%84%D9%8A%D9%87%D8%A7-%D8%AC1",
+   "p": 56.35,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    56.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     56.35,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     56.35,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

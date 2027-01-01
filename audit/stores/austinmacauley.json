@@ -1,0 +1,201 @@
+{
+ "id": "austinmacauley",
+ "name": "أوستن ماكولي للنشر (الإمارات)",
+ "books": [
+  {
+   "t": "قصة عدنان الصغير",
+   "u": "https://austinmacauley.ae/ar/book/قصة-عدنان-الصغير",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "حوار مع صديقي العاشق",
+   "u": "https://austinmacauley.ae/ar/book/حوار-مع-صديقي-العاشق",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كاميرا مان",
+   "u": "https://austinmacauley.ae/ar/book/كاميرا-مان",
+   "p": 55.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    55.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "وأشرقت شمس",
+   "u": "https://austinmacauley.ae/ar/book/وأشرقت-شمس",
+   "p": 35.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    35.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رصيف",
+   "u": "https://austinmacauley.ae/ar/book/رصيف",
+   "p": 45.0,
+   "o": null,
+   "c": "AED",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "عُمْرٌ وَحِبْرْ",
+   "u": "https://austinmacauley.ae/ar/book/عُمْرٌ-وَحِبْرْ",
+   "p": 50.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "فيلاوتيا",
+   "u": "https://austinmacauley.ae/ar/book/فيلاوتيا",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "علم الطاقة والبرمجة الكونية",
+   "u": "https://austinmacauley.ae/ar/book/علم-الطاقة-والبرمجة-الكونية",
+   "p": 80.0,
+   "o": null,
+   "c": "AED",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    80.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "إضاءات على علم إدارة المشاريع الهندسية من التصميم إلى التنفيذ",
+   "u": "https://austinmacauley.ae/ar/book/إضاءات-على-علم-إدارة-المشاريع-الهندسية-من-التصميم-إلى-التنفيذ",
+   "p": 55.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    55.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ما وراء الحواس",
+   "u": "https://austinmacauley.ae/ar/book/ما-وراء-الحواس",
+   "p": 70.0,
+   "o": null,
+   "c": "AED",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    70.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,271 @@
+{
+ "id": "darlayan",
+ "name": "ليان للنشر والتوزيع",
+ "books": [
+  {
+   "t": "أم الفضل",
+   "u": "https://layanpub.com/product/%d8%a3%d9%85-%d8%a7%d9%84%d9%81%d8%b6%d9%84/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "حذيفة بن اليمان",
+   "u": "https://layanpub.com/product/%d8%ad%d8%b0%d9%8a%d9%81%d8%a9-%d8%a8%d9%86-%d8%a7%d9%84%d9%8a%d9%85%d8%a7%d9%86/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "منازل السائرين",
+   "u": "https://layanpub.com/product/%d9%85%d9%86%d8%a7%d8%b2%d9%84-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d8%b1%d9%8a%d9%86/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "تبارك (مفتاح الهداية)",
+   "u": "https://layanpub.com/product/%d8%aa%d8%a8%d8%a7%d8%b1%d9%83-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d9%87%d8%af%d8%a7%d9%8a%d8%a9/",
+   "p": 180.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "نقص احسن القصص",
+   "u": "https://layanpub.com/product/%d9%86%d9%82%d8%b5-%d8%a7%d8%ad%d8%b3%d9%86-%d8%a7%d9%84%d9%82%d8%b5%d8%b5/",
+   "p": 200.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سمعت الله",
+   "u": "https://layanpub.com/product/%d8%b3%d9%85%d8%b9%d8%aa-%d8%a7%d9%84%d9%84%d9%87/",
+   "p": 100.0,
+   "o": 180.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الحسين بن علي",
+   "u": "https://layanpub.com/product/%d8%a7%d9%84%d8%ad%d8%b3%d9%8a%d9%86-%d8%a8%d9%86-%d8%b9%d9%84%d9%8a/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ماذا يريد الله منا",
+   "u": "https://layanpub.com/product/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b1%d9%8a%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d9%85%d9%86%d8%a7/",
+   "p": 150.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ما اخفية عنك",
+   "u": "https://layanpub.com/product/%d9%85%d8%a7-%d8%a7%d8%ae%d9%81%d9%8a%d8%a9-%d8%b9%d9%86%d9%83/",
+   "p": 50.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الأخلاق",
+   "u": "https://layanpub.com/product/%d8%a7%d9%84%d8%a3%d8%ae%d9%84%d8%a7%d9%82/",
+   "p": 50.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

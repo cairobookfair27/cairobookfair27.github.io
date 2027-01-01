@@ -1,0 +1,331 @@
+{
+ "id": "dartaybaa",
+ "name": "دار طيبة",
+ "books": [
+  {
+   "t": "صفة الصلاة",
+   "u": "https://dartaybaa.com/%D8%B5%D9%81%D8%A9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/p1623347019",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المفاضلة بين القراءات المتواترة",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%B6%D9%84%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%A7%D8%AA%D8%B1%D8%A9/p819957543",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "علام يقتل أحدكم أخاه",
+   "u": "https://dartaybaa.com/%D8%B9%D9%84%D8%A7%D9%85-%D9%8A%D9%82%D8%AA%D9%84-%D8%A3%D8%AD%D8%AF%D9%83%D9%85-%D8%A3%D8%AE%D8%A7%D9%87/p306880875",
+   "p": 9.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     9.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوجيز في أحكام الصيام",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%88%D8%AC%D9%8A%D8%B2-%D9%81%D9%8A-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85/p46349011",
+   "p": 11.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     11.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شرح منظومة أصول السير إلى الله",
+   "u": "https://dartaybaa.com/%D8%B4%D8%B1%D8%AD-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87/p131869802",
+   "p": 19.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     19.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ضوابط الجرح والتعديل",
+   "u": "https://dartaybaa.com/%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%84%D8%AC%D8%B1%D8%AD-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84/p1782772289",
+   "p": 27.0,
+   "o": 33.0,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    27.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     27.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     33.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تقريب تفسير السعدي",
+   "u": "https://dartaybaa.com/%D8%AA%D9%82%D8%B1%D9%8A%D8%A8-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D8%AF%D9%8A/p1030825416",
+   "p": 70.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     70.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     70.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القصة النبوية وأثرها في تعزيز الأخلاق",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D8%AB%D8%B1%D9%87%D8%A7-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82/p793059839",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "معارف اللطائف في اختصار لطائف المعارف",
+   "u": "https://dartaybaa.com/%D9%85%D8%B9%D8%A7%D8%B1%D9%81-%D8%A7%D9%84%D9%84%D8%B7%D8%A7%D8%A6%D9%81-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B1-%D9%84%D8%B7%D8%A7%D8%A6%D9%81-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%81/p1775513369",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إرشاد الكرام إلى بلوغ المرام",
+   "u": "https://dartaybaa.com/%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85/p1404759645",
+   "p": 170.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     170.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

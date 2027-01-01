@@ -1,0 +1,273 @@
+{
+ "id": "rwaeaelkotb",
+ "name": "دار روائع الكتب",
+ "books": [
+  {
+   "t": "فضائل القرآن الكريم وآداب تلاوته وبعض أحكامه وفوائده من فتاوى ونصائح وتوجيهات",
+   "u": "https://rwaeaelkotb.com/product/%d9%81%d8%b6%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%88%d8%a2%d8%af%d8%a7%d8%a8-%d8%aa%d9%84%d8%a7%d9%88%d8%aa%d9%87-%d9%88%d8%a8%d8%b9%d8%b6/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تعريف عام بدين الإسلام",
+   "u": "https://rwaeaelkotb.com/product/%d8%aa%d8%b9%d8%b1%d9%8a%d9%81-%d8%b9%d8%a7%d9%85-%d8%a8%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كشف النقاب عما روى الشيخان للأصحاب",
+   "u": "https://rwaeaelkotb.com/product/%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%a8-%d8%b9%d9%85%d8%a7-%d8%b1%d9%88%d9%89-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae%d8%a7%d9%86-%d9%84%d9%84%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8/",
+   "p": 575.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    575.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     575.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حواش و فوائد على زاد المستقنع في اختصار المقنع",
+   "u": "https://rwaeaelkotb.com/product/%d8%ad%d9%88%d8%a7%d8%b4-%d9%88-%d9%81%d9%88%d8%a7%d8%a6%d8%af-%d8%b9%d9%84%d9%89-%d8%b2%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d9%86%d8%b9-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d8%b5%d8%a7%d8%b1/",
+   "p": 475.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    475.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     475.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحواشي السابغات على أخصر المختصرات",
+   "u": "https://rwaeaelkotb.com/product/%d8%a7%d9%84%d8%ad%d9%88%d8%a7%d8%b4%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%ba%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a3%d8%ae%d8%b5%d8%b1-%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%b5%d8%b1%d8%a7%d8%aa/",
+   "p": 800.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    800.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     800.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "علوم القرآن",
+   "u": "https://rwaeaelkotb.com/product/%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86/",
+   "p": 190.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    190.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     190.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "مصحف التجويد – غلاف فلكس مرن قياس 10×14سم – مع تفسير الكلمات وفهرس المواضيع",
+   "u": "https://rwaeaelkotb.com/product/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af-%d8%ba%d9%84%d8%a7%d9%81-%d9%81%d9%84%d9%83%d8%b3-%d9%85%d8%b1%d9%86-%d9%82%d9%8a%d8%a7%d8%b3-10x14%d8%b3%d9%85/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "انتفاع الأموات من سعي الأحياء",
+   "u": "https://rwaeaelkotb.com/product/%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%a3%d9%85%d9%88%d8%a7%d8%aa-%d9%85%d9%86-%d8%b3%d8%b9%d9%8a-%d8%a7%d9%84%d8%a3%d8%ad%d9%8a%d8%a7%d8%a1/",
+   "p": 15.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سيرة عمر بن عبد العزيز",
+   "u": "https://rwaeaelkotb.com/product/%d8%b3%d9%8a%d8%b1%d8%a9-%d8%b9%d9%85%d8%b1-%d8%a8%d9%86-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b9%d8%b2%d9%8a%d8%b2/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب بر الوالدين ومعه رسالة في بر الوالدين لولده تاج الدين السبكي",
+   "u": "https://rwaeaelkotb.com/product/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a8%d8%b1-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d9%85%d8%b9%d9%87-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%81%d9%8a-%d8%a8%d8%b1-%d8%a7%d9%84%d9%88%d8%a7%d9%84/",
+   "p": 325.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    325.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     325.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 2,
+ "parser_differs": 0
+}

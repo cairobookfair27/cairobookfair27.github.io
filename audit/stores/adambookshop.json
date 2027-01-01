@@ -1,0 +1,271 @@
+{
+ "id": "adambookshop",
+ "name": "مكتبة آدم Adam Bookshop",
+ "books": [
+  {
+   "t": "القاهرة الجديدة",
+   "u": "https://adambookshop.com/?product=%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-2",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كيف تنجو عبر التاريخ",
+   "u": "https://adambookshop.com/?product=%d9%83%d9%8a%d9%81-%d8%aa%d9%86%d8%ac%d9%88-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Auto-Kennzeichen: Deutschland, Österreich und Schweiz",
+   "u": "https://adambookshop.com/?product=auto-kennzeichen-deutschland-osterreich-und-schweiz",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Filthy Rich Vampires: Second Rite",
+   "u": "https://adambookshop.com/?product=filthy-rich-vampires-second-rite",
+   "p": 750.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    750.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     750.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لماذا نكتئب وكيف نتعافى",
+   "u": "https://adambookshop.com/?product=%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%86%d9%83%d8%aa%d8%a6%d8%a8-%d9%88%d9%83%d9%8a%d9%81-%d9%86%d8%aa%d8%b9%d8%a7%d9%81%d9%89",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Valkyries",
+   "u": "https://adambookshop.com/?product=the-valkyries",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القطائع ثلاثية ابن طولون",
+   "u": "https://adambookshop.com/?product=%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%a6%d8%b9-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d8%a9-%d8%a7%d8%a8%d9%86-%d8%b7%d9%88%d9%84%d9%88%d9%86",
+   "p": 475.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    475.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     475.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Zom B Gladiator Pa",
+   "u": "https://adambookshop.com/?product=zom-b-gladiator-pa",
+   "p": 195.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    195.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     195.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Ancient Rome",
+   "u": "https://adambookshop.com/?product=ancient-rome",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Al-Metwaley Gate",
+   "u": "https://adambookshop.com/?product=al-metwaley-gate",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

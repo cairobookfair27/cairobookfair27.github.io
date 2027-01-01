@@ -1,0 +1,331 @@
+{
+ "id": "hbkupress",
+ "name": "دار جامعة حمد بن خليفة للنشر (قطر)",
+ "books": [
+  {
+   "t": "I Could Never Be a Bee",
+   "u": "https://hbkupress.com/products/i-could-never-be-a-bee-english",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Daddy for the First Time",
+   "u": "https://hbkupress.com/products/daddy-for-the-first-time-arabic",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Making its Mark: Art Therapy in the Arabian Peninsula",
+   "u": "https://hbkupress.com/products/making-its-mark-art-therapy-in-the-arabian-peninsula",
+   "p": 100.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     100.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "What You Should Know About Anti-Corruption",
+   "u": "https://hbkupress.com/products/what-you-should-know-about-anti-corruption",
+   "p": 40.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     40.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Poetic Tales",
+   "u": "https://hbkupress.com/products/poetic-tales-arabic",
+   "p": 40.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     40.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Flesh and Blood",
+   "u": "https://hbkupress.com/products/flesh-and-blood-arabic",
+   "p": 50.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     50.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "China in the Eyes of Travelers",
+   "u": "https://hbkupress.com/products/china-in-the-eyes-of-travelers-arabic",
+   "p": 40.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     40.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "My Environment, Life Cycle series: Shapes",
+   "u": "https://hbkupress.com/products/shapes-arabic",
+   "p": 20.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     20.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     20.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Sadness",
+   "u": "https://hbkupress.com/products/sadness",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     30.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Kareem and Hanan Learning Series: Solar and Lunar Letters",
+   "u": "https://hbkupress.com/products/kareem-and-hanan-learning-solar-and-lunar-letters-arabic",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

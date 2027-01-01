@@ -1,0 +1,331 @@
+{
+ "id": "nahdetmisr",
+ "name": "دار نهضة مصر للنشر",
+ "books": [
+  {
+   "t": "رسائل الزمن المستترة",
+   "u": "https://nahdetmisrbookstore.com/ar/c010413120060p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الشيطان يسكن المدينة",
+   "u": "https://nahdetmisrbookstore.com/ar/c011099120119p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحياة ليست دائماً وردية",
+   "u": "https://nahdetmisrbookstore.com/ar/c010913120009p",
+   "p": 110.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     110.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ابنته (رقية انور السادات)",
+   "u": "https://nahdetmisrbookstore.com/ar/c010412120004p",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "من معالم الحق فى كفاحنا",
+   "u": "https://nahdetmisrbookstore.com/ar/C010338120019P",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أنت جيش عدوك",
+   "u": "https://nahdetmisrbookstore.com/ar/c010416120004p",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     60.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوشم",
+   "u": "https://nahdetmisrbookstore.com/ar/c010914120040p",
+   "p": 145.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    145.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     145.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     145.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كلمة السر",
+   "u": "https://nahdetmisrbookstore.com/ar/c010413120045p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الزينى بركات",
+   "u": "https://nahdetmisrbookstore.com/ar/zayni-barakat-novel-gamal-ghitany-history",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نساء بلا شاطىء",
+   "u": "https://nahdetmisrbookstore.com/ar/c010907120080p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

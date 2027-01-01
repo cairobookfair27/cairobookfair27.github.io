@@ -1,0 +1,238 @@
+{
+ "id": "easyt",
+ "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
+ "books": [
+  {
+   "t": "تعلم المسمارية بسهولة",
+   "u": "https://easyt.online/books/learn-akkadian-cuneiform-easily/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تعلم وتحدث النيبالية بسهولة",
+   "u": "https://easyt.online/books/learn-and-speak-nepali-easily/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إعلانات CGI للمنتجات بالذكاء الاصطناعى",
+   "u": "https://easyt.online/books/cgi-advertising-products-ai/about",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تعلم وتحدث المجرية بسهولة",
+   "u": "https://easyt.online/books/learn-and-speak-hungarian-easily/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البرمجة باستخدام ماتلاب",
+   "u": "https://easyt.online/books/matlab-programming/about",
+   "p": 9.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دبلومة تصميم المواقع باستخدام ووردبريس",
+   "u": "https://easyt.online/p/web-design-diploma",
+   "p": 15.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "دبلومة تحليل البيانات",
+   "u": "https://easyt.online/p/data-analysis-diploma",
+   "p": 5.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "أمن الشبكات والاتصالات اللاسلكية",
+   "u": "https://easyt.online/books/network-and-wireless-communications-security/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تعلم HTML: تعلم استخدام HTML لتصميم صفحات الويب",
+   "u": "https://easyt.online/p/html-5-version-2020",
+   "p": 41.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مهارات التفاوض: الحصول على صفقات مربحة فى العمل والحياة",
+   "u": "https://easyt.online/p/negotiation-skills",
+   "p": 17.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_struct": 6,
+  "ok_text": 4
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

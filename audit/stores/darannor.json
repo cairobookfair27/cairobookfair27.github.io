@@ -1,0 +1,198 @@
+{
+ "id": "darannor",
+ "name": "دار النور المبين للدراسات والنشر (الأردن)",
+ "books": [
+  {
+   "t": "حدق المقلتين في شرح بيتي الرقمتين للقاضي البجائي ، تحقيق : عاصم عبد ربه محمود",
+   "u": "https://darannor.com/product/%d8%ad%d8%af%d9%82-%d8%a7%d9%84%d9%85%d9%82%d9%84%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-%d8%b4%d8%b1%d8%ad-%d8%a8%d9%8a%d8%aa%d9%8a-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d8%aa%d9%8a%d9%86-%d9%84%d9%84%d9%82%d8%a7/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رسالة في علم الكلام",
+   "u": "https://darannor.com/product/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%81%d9%8a-%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d9%85/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الدرر الغوالي شرح بدء الامالي",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d8%af%d8%b1%d8%b1-%d8%a7%d9%84%d8%ba%d9%88%d8%a7%d9%84%d9%8a-%d8%b4%d8%b1%d8%ad-%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d8%a7%d9%85%d8%a7%d9%84%d9%8a/",
+   "p": 1.9,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.9,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الدر المكنون في تفسير عمّ يتساءلون في جزأين ، كوثر التايه",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d8%af%d8%b1-%d8%a7%d9%84%d9%85%d9%83%d9%86%d9%88%d9%86-%d9%81%d9%8a-%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%b9%d9%85%d9%91-%d9%8a%d8%aa%d8%b3%d8%a7%d8%a1%d9%84%d9%88%d9%86-%d9%81%d9%8a-%d8%ac/",
+   "p": 16.0,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "التصرفات الجنسية  وأثرها في العبادات تأليف أ.د محمد الشلش",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%86%d8%b3%d9%8a%d8%a9-%d9%88%d8%a3%d8%ab%d8%b1%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%a8%d8%a7%d8%af%d8%a7%d8%aa-%d8%aa/",
+   "p": 12.0,
+   "o": 18.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مقدمة الغزنوي على مذهب الإمام أبي حنيفة ، تحقيق : اليماني الفخراني و خالد دويدار",
+   "u": "https://darannor.com/product/%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d8%ba%d8%b2%d9%86%d9%88%d9%8a-%d8%b9%d9%84%d9%89-%d9%85%d8%b0%d9%87%d8%a8-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a3%d8%a8%d9%8a-%d8%ad%d9%86%d9%8a%d9%81/",
+   "p": 9.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "تأملات صاخبة ، ديوان شعر ، د. فراس عبد الرزاق السوداني",
+   "u": "https://darannor.com/product/%d8%aa%d8%a3%d9%85%d9%84%d8%a7%d8%aa-%d8%b5%d8%a7%d8%ae%d8%a8%d8%a9-%d8%8c-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%b4%d8%b9%d8%b1-%d8%8c-%d8%af-%d9%81%d8%b1%d8%a7%d8%b3-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "تحرير الدلائل في تقرير المسائل للعلامة أثير الدين الأبهري",
+   "u": "https://darannor.com/product/%d8%aa%d8%ad%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d9%84%d8%a7%d8%a6%d9%84-%d9%81%d9%8a-%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%a6%d9%84-%d9%84%d9%84%d8%b9%d9%84%d8%a7%d9%85/",
+   "p": 4.0,
+   "o": 6.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "القواعد الأصولية والفقهية الكبرى من خلال الوضوح شرح المحرر للبيرخضري ، تأليف : آراد جلال البيرخضري",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d9%81%d9%82%d9%87%d9%8a%d8%a9-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d9%85%d9%86-%d8%ae/",
+   "p": 16.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الإبتهاج في شرح المنهاج للإمام تقي الدين السبكي محققاً في خمسة عشر مجلداًا",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d8%a5%d8%a8%d8%aa%d9%87%d8%a7%d8%ac-%d9%81%d9%8a-%d8%b4%d8%b1%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d9%87%d8%a7%d8%ac-%d9%84%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%aa%d9%82%d9%8a-%d8%a7%d9%84%d8%af/",
+   "p": 213.0,
+   "o": 400.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    213.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

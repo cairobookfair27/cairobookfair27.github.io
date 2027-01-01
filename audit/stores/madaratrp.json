@@ -1,0 +1,202 @@
+{
+ "id": "madaratrp",
+ "name": "شركة مدارات للأبحاث والنشر",
+ "books": [
+  {
+   "t": "الصراع على روح الإسلام في المنطقة العربية",
+   "u": "https://madarat-rp.com/books/book-9789776459786",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "التوحيد؛ مضامينه على الفكر والحياة",
+   "u": "https://madarat-rp.com/books/book-9789778502282",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "جمهرة المقالات ج2: في التراجم والسير",
+   "u": "https://madarat-rp.com/books/book-9789776459007",
+   "p": 525.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "هيمنة الكم وعلامات آخر الزمان",
+   "u": "https://madarat-rp.com/books/book-9789776459830",
+   "p": 490.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    490.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "حفظ الله الاتحاد السوفييتي: المسلمون السوفييت والحرب العالمية الثانية",
+   "u": "https://madarat-rp.com/books/book-9789776459533",
+   "p": 525.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    525.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "فيم نفكر حين نفكر في كرة القدم؟",
+   "u": "https://madarat-rp.com/books/book-9789776459427",
+   "p": 280.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    280.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "آثار استعمارية: تشكُّل الهوية الوطنية في الأردن",
+   "u": "https://madarat-rp.com/books/book-9789776459335",
+   "p": 700.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    700.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "جمهرة المقالات ج1: من وحي السيرة الذاتية",
+   "u": "https://madarat-rp.com/books/book-9789776459588",
+   "p": 560.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    560.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "كيف ضاعت فلسطين؟ حكاية الوثائق",
+   "u": "https://madarat-rp.com/books/book-9786338355111",
+   "p": 490.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    490.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "حراس العقيدة: العلماء في العصر الحديث",
+   "u": "https://madarat-rp.com/books/book-9789776459328",
+   "p": 630.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    630.0,
+    true
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  }
+ ],
+ "summary": {
+  "not_found": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 1
+}

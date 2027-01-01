@@ -1,0 +1,391 @@
+{
+ "id": "almasriah",
+ "name": "الدار المصرية اللبنانية",
+ "books": [
+  {
+   "t": "مدخل الى فلسفات الشرق القديم",
+   "u": "https://almasriahbookstores.com/products/مدخل-الى-فلسفات-الشرق-القديم",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتابى الاول فى تجارب الحياة والارض",
+   "u": "https://almasriahbookstores.com/products/كتابى-الاول-فى-تجارب-الحياة-والارض",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فاروق الأخير",
+   "u": "https://almasriahbookstores.com/products/فاروق-الأخير",
+   "p": 110.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     110.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     110.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جسور مقاطعة ماديسون",
+   "u": "https://almasriahbookstores.com/products/جسور-مقاطعة-ماديسون",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     200.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "خادمة",
+   "u": "https://almasriahbookstores.com/products/خادمة",
+   "p": 295.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    295.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     295.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     295.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     295.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دم على نهد",
+   "u": "https://almasriahbookstores.com/products/دم-على-نهد",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     240.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     240.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "It Didn't Start With You",
+   "u": "https://almasriahbookstores.com/products/it-didnt-start-with-you",
+   "p": 1225.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1225.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1225.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1225.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1225.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "منسي إنسان نادر على طريقته",
+   "u": "https://almasriahbookstores.com/products/منسي-إنسان-نادر-على-طريقته",
+   "p": 330.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    330.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     330.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     330.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     330.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اسمي شيكسبير",
+   "u": "https://almasriahbookstores.com/products/اسمي-شيكسبير",
+   "p": 125.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     125.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     125.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     125.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "هارون الرشيد",
+   "u": "https://almasriahbookstores.com/products/هارون-الرشيد",
+   "p": 160.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     160.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     160.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

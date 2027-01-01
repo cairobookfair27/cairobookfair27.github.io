@@ -1,0 +1,331 @@
+{
+ "id": "tabsier",
+ "name": "مركز تبصير للنشر والتوزيع",
+ "books": [
+  {
+   "t": "نظرية التطور : الدعاوى والرد",
+   "u": "https://tabsier.center/product/%d9%86%d8%b8%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1-%d8%a7%d9%84%d8%af%d8%b9%d8%a7%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%b1%d8%af/",
+   "p": 175.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أنثى كمصد الريح",
+   "u": "https://tabsier.center/product/%d8%a3%d9%86%d8%ab%d9%89-%d9%83%d9%85%d8%b5%d8%af-%d8%a7%d9%84%d8%b1%d9%8a%d8%ad/",
+   "p": 175.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ابن نفيل – رواية",
+   "u": "https://tabsier.center/product/%d8%a7%d8%a8%d9%86-%d9%86%d9%81%d9%8a%d9%84-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9/",
+   "p": 200.0,
+   "o": 350.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ابن العميد",
+   "u": "https://tabsier.center/product/%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d8%af/",
+   "p": 175.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القواعد الفقهية الكلية وتوظيفها عند المالكية",
+   "u": "https://tabsier.center/product/%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d9%81%d9%82%d9%87%d9%8a%d8%a9-%d8%a7%d9%84%d9%83%d9%84%d9%8a%d8%a9-%d9%88%d8%aa%d9%88%d8%b8%d9%8a%d9%81%d9%87%d8%a7-%d8%b9%d9%86%d8%af-%d8%a7/",
+   "p": 200.0,
+   "o": 350.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شرح الأربعين النووية  في الأحاديث الصحيحة النبوية",
+   "u": "https://tabsier.center/product/%d8%b4%d8%b1%d8%ad-%d8%a7%d9%84%d8%a3%d8%b1%d8%a8%d8%b9%d9%8a%d9%86-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%b5/",
+   "p": 175.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رؤية الاستشراق البريطاني للنبي ﷺ في القرن السابع عشر",
+   "u": "https://tabsier.center/product/%d8%b1%d8%a4%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b4%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d9%84%d9%84%d9%86%d8%a8%d9%8a-%ef%b7%ba-%d9%81%d9%8a-%d8%a7/",
+   "p": 375.0,
+   "o": 600.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    375.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     375.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفرزدق",
+   "u": "https://tabsier.center/product/%d8%a7%d9%84%d9%81%d8%b1%d8%b2%d8%af%d9%82/",
+   "p": 150.0,
+   "o": 240.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "علمتني سورة الحجرات",
+   "u": "https://tabsier.center/product/%d8%b9%d9%84%d9%85%d8%aa%d9%86%d9%8a-%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%b1%d8%a7%d8%aa/",
+   "p": 90.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تأثير داروين الطبعة الثانية",
+   "u": "https://tabsier.center/product/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%af%d8%a7%d8%b1%d9%88%d9%8a%d9%86-2-%d8%ac%d8%b2%d8%a1/",
+   "p": 400.0,
+   "o": 650.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

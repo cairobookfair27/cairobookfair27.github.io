@@ -1,0 +1,331 @@
+{
+ "id": "kalimatgroup",
+ "name": "مجموعة كلمات (الإمارات)",
+ "books": [
+  {
+   "t": "ما هو لون الحب؟",
+   "u": "https://kalimatgroup.ae/ar/product/what-s-the-color-of-love",
+   "p": 50.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شمس صغيرة",
+   "u": "https://kalimatgroup.ae/ar/product/a-small-sun2",
+   "p": 50.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Basil, the Wish Maker",
+   "u": "https://kalimatgroup.ae/en/product/basil-the-wish-maker",
+   "p": 45.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "I Can",
+   "u": "https://kalimatgroup.ae/en/product/i-can",
+   "p": 40.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     40.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أحب عالمي",
+   "u": "https://kalimatgroup.ae/ar/product/i-love-my-world",
+   "p": 45.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "طريقتي الخاصة",
+   "u": "https://kalimatgroup.ae/ar/product/my-own-special-way",
+   "p": 37.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    37.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     37.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     37.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Spring",
+   "u": "https://kalimatgroup.ae/en/product/spring",
+   "p": 32.5,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    32.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     32.5,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     32.5,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Complete Stories of Clarice Lispector",
+   "u": "https://kalimatgroup.ae/en/product/the-complete-stories-of-clarice-lispector",
+   "p": 65.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    65.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     65.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     65.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dance of the Jakaranda",
+   "u": "https://kalimatgroup.ae/en/product/dance-of-the-jakaranda",
+   "p": 55.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    55.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     55.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     55.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Vitalist Approach: A Critical Reading of \"Beginnings of the Body, Ends of the Sea\" by Adonis",
+   "u": "https://kalimatgroup.ae/en/product/the-vitalist-approach-a-critical-reading-of-beginnings-of-the-body-ends-of-the-sea-by-adonis",
+   "p": 50.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

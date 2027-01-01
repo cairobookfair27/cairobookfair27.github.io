@@ -1,0 +1,206 @@
+{
+ "id": "darrawafed",
+ "name": "دار الروافد الثقافية (بيروت)",
+ "books": [
+  {
+   "t": "الرواية العربية الجديدة “من الميثولوجيا إلى م",
+   "u": "https://www.dar-rawafed.com/product/%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d9%88%d9%84%d9%88%d8%ac/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مشكلة الحضارات قراءة تحليلية ونقدية لنظريات معاصرة",
+   "u": "https://www.dar-rawafed.com/product/%d9%85%d8%b4%d9%83%d9%84%d8%a9-%d8%a7%d9%84%d8%ad%d8%b6%d8%a7%d8%b1%d8%a7%d8%aa-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%aa%d8%ad%d9%84%d9%8a%d9%84%d9%8a%d8%a9-%d9%88%d9%86%d9%82%d8%af%d9%8a%d8%a9-%d9%84/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "ReadTimeout×3"
+  },
+  {
+   "t": "التعليق المحرر على كتاب الفقه الميسر الجزء الثاني",
+   "u": "https://www.dar-rawafed.com/product/%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%a7%d9%84%d9%85%d8%ad%d8%b1%d8%b1-%d8%b9%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%81%d9%82%d9%87-%d8%a7%d9%84%d9%85%d9%8a%d8%b3%d8%b1/",
+   "p": 21.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "ReadTimeout×5"
+  },
+  {
+   "t": "جدل الدين والسياسة عند ابن رشد",
+   "u": "https://www.dar-rawafed.com/product/%d8%ac%d8%af%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%b9%d9%86%d8%af-%d8%a7%d8%a8%d9%86-%d8%b1%d8%b4%d8%af/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "ReadTimeout×7"
+  },
+  {
+   "t": "الفلسفة السياسية المعاصرة : من الشموليات إلى",
+   "u": "https://www.dar-rawafed.com/product/%d8%a7%d9%84%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b5%d8%b1%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b4%d9%85%d9%88%d9%84%d9%8a/",
+   "p": 18.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     18.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المعارضات الدينية لحجة التوحيد السينوية مسالة في توحيد الفلاسفة",
+   "u": "https://www.dar-rawafed.com/product/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%b6%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%8a%d9%86%d9%8a%d8%a9-%d9%84%d8%ad%d8%ac%d8%a9-%d8%a7%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af-%d8%a7%d9%84%d8%b3%d9%8a%d9%86/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "ReadTimeout×9"
+  },
+  {
+   "t": "الغريب: قصيدة مسرحية",
+   "u": "https://www.dar-rawafed.com/product/%d8%a7%d9%84%d8%ba%d8%b1%d9%8a%d8%a8-%d9%82%d8%b5%d9%8a%d8%af%d8%a9-%d9%85%d8%b3%d8%b1%d8%ad%d9%8a%d8%a9/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الدين ، الدم والبارود في التوظيف الإستخباراتي",
+   "u": "https://www.dar-rawafed.com/product/%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%8c-%d8%a7%d9%84%d8%af%d9%85-%d9%88%d8%a7%d9%84%d8%a8%d8%a7%d8%b1%d9%88%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%b3%d8%aa/",
+   "p": 25.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     25.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زهرة عباد الشمس",
+   "u": "https://www.dar-rawafed.com/product/%d8%b2%d9%87%d8%b1%d8%a9-%d8%b9%d8%a8%d8%a7%d8%af-%d8%a7%d9%84%d8%b4%d9%85%d8%b3/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "ReadTimeout×11"
+  },
+  {
+   "t": "‬‫موسوعة المذاهب‬",
+   "u": "https://www.dar-rawafed.com/product/%e2%80%ac%e2%80%ab%d9%85%d9%88%d8%b3%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b0%d8%a7%d9%87%d8%a8%e2%80%ac/",
+   "p": 18.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "ReadTimeout×13"
+  }
+ ],
+ "summary": {
+  "ok_struct": 4,
+  "fetch_fail": 6
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

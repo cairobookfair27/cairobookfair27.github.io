@@ -1,0 +1,331 @@
+{
+ "id": "daralhadarah",
+ "name": "دار الحضارة للنشر والتوزيع (السعودية)",
+ "books": [
+  {
+   "t": "1000 questions and 4000 answers",
+   "u": "https://daralhadarah.net/en/1000-questions-and-4000-answers/p1988410704",
+   "p": 10.72,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.72,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.72,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.72,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1000 سؤال و3000إجابة",
+   "u": "https://daralhadarah.net/ar/1000-سؤال-و3000إجابة/p122967726",
+   "p": 10.72,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.72,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.72,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.72,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "150 فكرة لنا ولأولادنا في الاجازة",
+   "u": "https://daralhadarah.net/ar/150-فكرة-لنا-ولأولادنا-في-الاجازة/p921787601",
+   "p": 1.53,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    1.53,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.53,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     1.53,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1984 novel - Dar Al-Tanweer",
+   "u": "https://daralhadarah.net/en/1984-novel-dar-al-tanweer/p2086562692",
+   "p": 12.25,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    12.25,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.25,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     12.25,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "150 ideas for us and our children during the holiday",
+   "u": "https://daralhadarah.net/en/150-ideas-for-us-and-our-children-during-the-holiday/p921787601",
+   "p": 1.53,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    1.53,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.53,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     1.53,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 story and story – Dar Al Maarefa - Dar Al Maarefa",
+   "u": "https://daralhadarah.net/en/100-story-and-story-dar-al-maarefa-dar-al-maarefa/p2006989993",
+   "p": 4.59,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    4.59,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.59,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     4.59,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1000 questions and answers in the science of herbs",
+   "u": "https://daralhadarah.net/en/1000-questions-and-answers-in-the-science-of-herbs/p941299777",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 قصة وقصة – دار المعرفة - دار المعرفة",
+   "u": "https://daralhadarah.net/ar/100-قصة-وقصة-دار-المعرفة-دار-المعرفة/p2006989993",
+   "p": 4.59,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    4.59,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.59,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     4.59,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 يوم من السعادة   - ذات لسلاسل",
+   "u": "https://daralhadarah.net/ar/100-يوم-من-السعادة-ذات-لسلاسل/p1807550698",
+   "p": 19.91,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    19.91,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.91,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     19.91,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "500 طريقة تجعل أبناءك يعشقون الصلاة M2 - كتب الغير",
+   "u": "https://daralhadarah.net/ar/500-طريقة-تجعل-أبناءك-يعشقون-الصلاة-m2-كتب-الغير/p361836828",
+   "p": 15.32,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    15.32,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.32,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     15.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

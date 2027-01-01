@@ -1,0 +1,271 @@
+{
+ "id": "islamibook",
+ "name": "المكتبة الإسلامية",
+ "books": [
+  {
+   "t": "عسل نوارة البرسيم 1 ك",
+   "u": "https://islamibook.org/shop/%d8%b9%d8%b3%d9%84-%d9%86%d9%88%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d8%b3%d9%8a%d9%85-1-%d9%83/",
+   "p": 185.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    185.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     185.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف بقراءة ابن كثير",
+   "u": "https://islamibook.org/shop/%d9%85%d8%b5%d8%ad%d9%81-%d8%a8%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%a7%d8%a8%d9%86-%d9%83%d8%ab%d9%8a%d8%b1/",
+   "p": 185.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    185.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     185.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جزء عم بلاستيك",
+   "u": "https://islamibook.org/shop/juz-eami-bilastik/",
+   "p": 70.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     70.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كرتونة 10 مصاحف صدقة مقاس 20×14 ورق ابيض فاخر",
+   "u": "https://islamibook.org/shop/kirtunat-10-masahif-sadaqat-maqas-2014-waraq-abid-fakhir/",
+   "p": 1000.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1000.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصلية كسوة الكعبة ( النساجون الشرقيون )",
+   "u": "https://islamibook.org/shop/%d9%85%d8%b5%d9%84%d9%8a%d8%a9-%d9%83%d8%b3%d9%88%d8%a9-%d8%a7%d9%84%d9%83%d8%b9%d8%a8%d8%a9-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%ac%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%b1%d9%82%d9%8a%d9%88%d9%86/",
+   "p": 170.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سنن النسائي",
+   "u": "https://islamibook.org/shop/sunan-al-nasai/",
+   "p": 375.0,
+   "o": 425.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    375.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     375.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بوكس تهادوا تحابوا رجالي",
+   "u": "https://islamibook.org/shop/%d8%a8%d9%88%d9%83%d8%b3-%d8%aa%d9%87%d8%a7%d8%af%d9%88%d8%a7-%d8%aa%d8%ad%d8%a7%d8%a8%d9%88%d8%a7-%d8%b1%d8%ac%d8%a7%d9%84%d9%8a/",
+   "p": 200.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حقيبة اقرأ وارتق مقاس 17×24 سم",
+   "u": "https://islamibook.org/shop/%d8%ad%d9%82%d9%8a%d8%a8%d8%a9-%d8%a7%d9%82%d8%b1%d8%a3-%d9%88%d8%a7%d8%b1%d8%aa%d9%82/",
+   "p": 1450.0,
+   "o": 1785.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اصول الايمان",
+   "u": "https://islamibook.org/shop/asul-alayman/",
+   "p": 125.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     125.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف المسجد الأقصى",
+   "u": "https://islamibook.org/shop/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b3%d8%ac%d8%af-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

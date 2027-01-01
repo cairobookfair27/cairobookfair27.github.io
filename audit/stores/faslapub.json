@@ -1,0 +1,276 @@
+{
+ "id": "faslapub",
+ "name": "دار فاصلة للنشر والتوزيع",
+ "books": [
+  {
+   "t": "الثائر الأحمر",
+   "u": "https://faslapub.com/product/%d8%a7%d9%84%d8%ab%d8%a7%d8%a6%d8%b1-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1/",
+   "p": 90.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "بنت إبليس",
+   "u": "https://faslapub.com/product/%d8%a8%d9%86%d8%aa-%d8%a5%d8%a8%d9%84%d9%8a%d8%b3/",
+   "p": 90.0,
+   "o": 120.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "لم يكن لي",
+   "u": "https://faslapub.com/product/%d9%84%d9%85-%d9%8a%d9%83%d9%86-%d9%84%d9%8a/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "من قلبي إليك",
+   "u": "https://faslapub.com/product/%d9%85%d9%86-%d9%82%d9%84%d8%a8%d9%8a-%d8%a5%d9%84%d9%8a%d9%83/",
+   "p": 110.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "بنت طولون",
+   "u": "https://faslapub.com/product/%d8%a8%d9%86%d8%aa-%d8%b7%d9%88%d9%84%d9%88%d9%86/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أشباح منزل بلي الكبير",
+   "u": "https://faslapub.com/product/%d8%a3%d8%b4%d8%a8%d8%a7%d8%ad-%d9%85%d9%86%d8%b2%d9%84-%d8%a8%d9%84%d9%8a-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1/",
+   "p": 180.0,
+   "o": 240.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "انافياتو",
+   "u": "https://faslapub.com/product/%d8%a7%d9%86%d8%a7%d9%81%d9%8a%d8%a7%d8%aa%d9%88/",
+   "p": 105.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    105.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     105.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التاج المسحور",
+   "u": "https://faslapub.com/product/%d8%a7%d9%84%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d9%85%d8%b3%d8%ad%d9%88%d8%b1/",
+   "p": 99.0,
+   "o": 130.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    99.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     99.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "ولنا في المكتبه حكايات",
+   "u": "https://faslapub.com/product/%d9%88%d9%84%d9%86%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d9%83%d8%aa%d8%a8%d9%87-%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختارات من الأدب الياباني",
+   "u": "https://faslapub.com/product/%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%af%d8%a8-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a/",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 5,
+ "parser_differs": 0
+}

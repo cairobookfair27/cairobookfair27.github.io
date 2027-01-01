@@ -1,0 +1,271 @@
+{
+ "id": "almarefa-eg",
+ "name": "دار المعرفة",
+ "books": [
+  {
+   "t": "صاحب الظل الطويل ( أبى طويل الساقين )",
+   "u": "https://almarefapublishing-eg.com/product/%d8%b5%d8%a7%d8%ad%d8%a8-%d8%a7%d9%84%d8%b8%d9%84-%d8%a7%d9%84%d8%b7%d9%88%d9%8a%d9%84-%d8%a3%d8%a8%d9%89-%d8%b7%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b3%d8%a7%d9%82%d9%8a%d9%86/",
+   "p": 110.0,
+   "o": 145.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موسوعة أخلاق الطفل المسلم",
+   "u": "https://almarefapublishing-eg.com/product/%d9%85%d9%88%d8%b3%d9%88%d8%b9%d8%a9-%d8%a3%d8%ae%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%b7%d9%81%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d9%85/",
+   "p": 110.0,
+   "o": 140.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مدمن كتب ثمانون عاما بين الكتب",
+   "u": "https://almarefapublishing-eg.com/product/%d9%85%d8%af%d9%85%d9%86-%d9%83%d8%aa%d8%a8-%d8%ab%d9%85%d8%a7%d9%86%d9%88%d9%86-%d8%b9%d8%a7%d9%85%d8%a7-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%83%d8%aa%d8%a8/",
+   "p": 350.0,
+   "o": 495.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "السحاب الأحمر",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1/",
+   "p": 55.0,
+   "o": 70.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    55.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     55.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نظرات فى الإسلام",
+   "u": "https://almarefapublishing-eg.com/product/%d9%86%d8%b8%d8%b1%d8%a7%d8%aa-%d9%81%d9%89-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85/",
+   "p": 340.0,
+   "o": 490.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    340.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     340.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سبل الوصول إلى الله اعمال الجوارح",
+   "u": "https://almarefapublishing-eg.com/product/%d8%b3%d8%a8%d9%84-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%84%d9%87-%d8%a7%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b1%d8%ad/",
+   "p": 450.0,
+   "o": 640.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "(البعيد والقريب (قصص مترجمة",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d8%a8%d8%b9%d9%8a%d8%af-%d9%88%d8%a7%d9%84%d9%82%d8%b1%d9%8a%d8%a8-%d9%82%d8%b5%d8%b5-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+   "p": 80.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البوساء",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d8%a8%d9%88%d8%b3%d8%a7%d8%a1/",
+   "p": 80.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تاجر البندقية",
+   "u": "https://almarefapublishing-eg.com/product/%d8%aa%d8%a7%d8%ac%d8%b1-%d8%a7%d9%84%d8%a8%d9%86%d8%af%d9%82%d9%8a%d8%a9/",
+   "p": 70.0,
+   "o": 90.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     70.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قصص الأنبياء مصورة",
+   "u": "https://almarefapublishing-eg.com/product/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d8%a7%d9%86%d8%a8%d9%8a%d8%a7%d8%a1-2/",
+   "p": 550.0,
+   "o": 815.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    550.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     550.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

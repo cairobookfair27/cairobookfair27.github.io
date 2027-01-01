@@ -1,0 +1,391 @@
+{
+ "id": "abcacademic",
+ "name": "المكتبة الأكاديمية",
+ "books": [
+  {
+   "t": "Sensory Saurus",
+   "u": "https://www.abcacademic.com/products/sensory-saurus",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     450.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dr. Jekyll and Mr. Hyde",
+   "u": "https://www.abcacademic.com/products/dr-jekyll-and-mr-hyde",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     450.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Information Architecture: Enhancing User Experience Through Artifical Intelligence",
+   "u": "https://www.abcacademic.com/products/information-architecture-enhancing-user-experience-through-artifical-intelligence",
+   "p": 1200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1200.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1200.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "It's Elementary!",
+   "u": "https://www.abcacademic.com/products/its-elementary",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     450.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Oxford Primary Illustrated Science Dictionary with Arabic Words",
+   "u": "https://www.abcacademic.com/products/oxford-primary-illustrated-science-dictionary-with-arabic-words",
+   "p": 580.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    580.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     580.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     580.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     580.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Drawing the Body: Reading the Human Form in Art",
+   "u": "https://www.abcacademic.com/products/drawing-the-body-reading-the-human-form-in-art",
+   "p": 2250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     2250.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     2250.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Data Engineering with Databricks Cookbook: Build effective d",
+   "u": "https://www.abcacademic.com/products/data-engineering-with-databricks-cookbook-build-effective-d",
+   "p": 3000.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3000.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3000.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     3000.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     3000.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "In Her Own League (UK Edition)",
+   "u": "https://www.abcacademic.com/products/in-her-own-league-uk-edition",
+   "p": 850.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    850.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     850.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     850.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     850.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Memphis",
+   "u": "https://www.abcacademic.com/products/memphis",
+   "p": 710.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    710.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     710.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     710.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     710.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Pentester BluePrint: Starting a Career as an Ethical Hac",
+   "u": "https://www.abcacademic.com/products/the-pentester-blueprint-starting-a-career-as-an-ethical-hac",
+   "p": 510.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    510.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     510.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     510.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     510.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

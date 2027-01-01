@@ -1,0 +1,391 @@
+{
+ "id": "baytelhekma",
+ "name": "مجموعة بيت الحكمة للصناعات الثقافية",
+ "books": [
+  {
+   "t": "ديوان الآلام (تقديم أدونيس)",
+   "u": "https://baytelhekma.com/products/ديوان-الآلامتقديم-أدونيس",
+   "p": 235.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    235.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     235.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     235.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     235.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عمل خالي الجديد",
+   "u": "https://baytelhekma.com/products/عمل-خالي-الجديد3",
+   "p": 235.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    235.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     235.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     235.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     235.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاقدام نحو الطريق إلى العالم",
+   "u": "https://baytelhekma.com/products/الاقدام-نحو-الطريق-إلى-العالم",
+   "p": 1250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1250.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1250.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صورة الرجل في السرد النسوي المعاصر (أفق)",
+   "u": "https://baytelhekma.com/products/صورة-الرجل-في-السرد-النسوي-المعاصر-أفق",
+   "p": 230.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    230.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     230.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     230.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     230.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الأرض التائهة",
+   "u": "https://baytelhekma.com/products/الأرض-التائهة",
+   "p": 460.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    460.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     460.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     460.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     460.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كذبة بيضاء في إيطاليا",
+   "u": "https://baytelhekma.com/products/كذبة-بيضاء-في-إيطاليا",
+   "p": 235.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    235.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     235.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     235.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     235.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فصول في علم لغة النص (أفق)",
+   "u": "https://baytelhekma.com/products/فصول-في-علم-لغة-النصأفق",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حرف يدوية تحتضر",
+   "u": "https://baytelhekma.com/products/حرف-يدوية-تحتضر",
+   "p": 265.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    265.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     265.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     265.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     265.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المسرح البديل في العالم العربي",
+   "u": "https://baytelhekma.com/products/المسرح-البديل-في-العالم-العربي",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحضارة الإيكولوجية مستقبل العالم",
+   "u": "https://baytelhekma.com/products/الحضارة-الإيكولوجية-مستقبل-العالم",
+   "p": 380.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    380.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     380.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     380.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     380.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

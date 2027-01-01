@@ -1,0 +1,271 @@
+{
+ "id": "alkarmabooks",
+ "name": "الكرمة للنشر والتوزيع",
+ "books": [
+  {
+   "t": "A Recipe for Home",
+   "u": "https://alkarmabooks.com/book/a-recipe-for-home",
+   "p": 575.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    575.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     575.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ألوان ناقصة",
+   "u": "https://alkarmabooks.com/book/%D8%A3%D9%84%D9%88%D8%A7%D9%86-%D9%86%D8%A7%D9%82%D8%B5%D8%A9",
+   "p": 575.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    575.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     575.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Overcoming Smallness",
+   "u": "https://alkarmabooks.com/book/overcoming-smallness",
+   "p": 1315.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    1315.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1315.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دروب - طبعة جديدة",
+   "u": "https://alkarmabooks.com/book/%D8%AF%D8%B1%D9%88%D8%A8-%D8%B7%D8%A8%D8%B9%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "p": 280.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    280.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     280.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الساعات الأخيرة: لطائفة من أعلام الشرق والغرب",
+   "u": "https://alkarmabooks.com/book/%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D8%A9-%D9%85%D9%86-%D8%A3%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D9%88%D8%A7%D9%84%D8%BA%D8%B1%D8%A8",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ديبو الذئب الذي يحب الأشجار",
+   "u": "https://alkarmabooks.com/book/%D8%AF%D9%8A%D8%A8%D9%88-%D8%A7%D9%84%D8%B0%D8%A6%D8%A8-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%AD%D8%A8-%D8%A7%D9%84%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1",
+   "p": 230.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    230.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     230.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الدليل العام لعمد وأعيان القطر المصري",
+   "u": "https://alkarmabooks.com/book/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D8%B9%D9%85%D8%AF-%D9%88%D8%A3%D8%B9%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%86%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A9",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صاحب البيت - مختارات الكرمة",
+   "u": "https://alkarmabooks.com/book/%D8%B5%D8%A7%D8%AD%D8%A8-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A9",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أتعلم وامرح مع دورية المخلب - أساسيات الحساب",
+   "u": "https://alkarmabooks.com/book/%D8%A3%D8%AA%D8%B9%D9%84%D9%85-%D9%88%D8%A7%D9%85%D8%B1%D8%AD-%D9%85%D8%B9-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D8%A8-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نعوم يتعلم الطيران",
+   "u": "https://alkarmabooks.com/book/%D9%86%D8%B9%D9%88%D9%85-%D9%8A%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86",
+   "p": 495.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    495.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     495.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

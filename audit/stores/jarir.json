@@ -1,0 +1,271 @@
+{
+ "id": "jarir",
+ "name": "مكتبة جرير (السعودية)",
+ "books": [
+  {
+   "t": "احدث الطرق لدراسة وتحسين خط النسخ أحمد صبري زايد - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/1110na044-arabic-books-41890.html",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفاروق عمر بن الخطاب كرتونية محمد رضا - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-230436.html",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مراسلات فى التجارةوادارةالاعمال منذر سرحان - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-290016.html",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "السيرة النبوية الميسرةللناشئين عبدالمنعم الهاشمي - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-256009.html",
+   "p": 29.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    29.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     29.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محمد رسول الله عليةالصلاةوالسلام محمد رضا - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-175469.html",
+   "p": 26.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    26.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     26.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ملكوم اكس السيرة الذاتية اليكس هاليي - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-182451.html",
+   "p": 43.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التوبة صغير محمد متولي الشعراوي - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-291832.html",
+   "p": 11.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جامع العلوم والحكم ابن رجب الحنبلي - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-233383.html",
+   "p": 20.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     20.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قصص القران محمد أحمد جاد المولى - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-196934.html",
+   "p": 27.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    27.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     27.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البيان والتبيين ملون درويش جويدي - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-140021.html",
+   "p": 49.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    49.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     49.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

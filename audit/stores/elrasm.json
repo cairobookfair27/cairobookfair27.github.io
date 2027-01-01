@@ -1,0 +1,221 @@
+{
+ "id": "elrasm",
+ "name": "دار الرسم بالكلمات",
+ "books": [
+  {
+   "t": "النصف الاول من حزيران",
+   "u": "https://elrasm-blkalemat.com/product/%d8%a7%d9%84%d9%86%d8%b5%d9%81-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d9%85%d9%86-%d8%ad%d8%b2%d9%8a%d8%b1%d8%a7%d9%86/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "أخطاء الليلة الماضية في إسطنبول",
+   "u": "https://elrasm-blkalemat.com/product/%d8%a3%d8%ae%d8%b7%d8%a7%d8%a1-%d8%a7%d9%84%d9%84%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d8%b6%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a5%d8%b3%d8%b7%d9%86%d8%a8%d9%88%d9%84/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "تابوت العهد",
+   "u": "https://elrasm-blkalemat.com/product/%d8%aa%d8%a7%d8%a8%d9%88%d8%aa-%d8%a7%d9%84%d8%b9%d9%87%d8%af/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.2,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "بدائة عصر البطالمة",
+   "u": "https://elrasm-blkalemat.com/product/%d8%a8%d8%af%d8%a7%d8%a6%d8%a9-%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d9%84%d9%85%d8%a9/",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.4,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "صلاة محمد في الكنيسة",
+   "u": "https://elrasm-blkalemat.com/product/%d8%b5%d9%84%d8%a7%d8%a9-%d9%85%d8%ad%d9%85%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d9%83%d9%86%d9%8a%d8%b3%d8%a9/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "قلوب بلا رحمة",
+   "u": "https://elrasm-blkalemat.com/product/%d9%82%d9%84%d9%88%d8%a8-%d8%a8%d9%84%d8%a7-%d8%b1%d8%ad%d9%85%d8%a9/",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.8,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "انيما",
+   "u": "https://elrasm-blkalemat.com/product/%d8%a7%d9%86%d9%8a%d9%85%d8%a7/",
+   "p": 1.68,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.01,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "نوجين",
+   "u": "https://elrasm-blkalemat.com/product/%d9%86%d9%88%d8%ac%d9%8a%d9%86/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "رسائل تحت الثري",
+   "u": "https://elrasm-blkalemat.com/product/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d8%ab%d8%b1%d9%8a/",
+   "p": 3.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.8,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "حالة طوارئ ج",
+   "u": "https://elrasm-blkalemat.com/product/%d8%ad%d8%a7%d9%84%d8%a9-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d8%ac/",
+   "p": 2.1,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.26,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 10,
+ "parser_differs": 10
+}

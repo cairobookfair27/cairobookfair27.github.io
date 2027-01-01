@@ -1,0 +1,331 @@
+{
+ "id": "rushd",
+ "name": "مكتبة الرشد - ناشرون",
+ "books": [
+  {
+   "t": "الانسان ذلك المجهول",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86-%D8%B0%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D9%88%D9%84",
+   "p": 6.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عقيدة المؤمن (شاموا)",
+   "u": "https://rushd.sa/products/%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86-%D8%B4%D8%A7%D9%85%D9%88%D8%A7",
+   "p": 6.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    6.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دور الزراعة في تحريك التنمية الصناعية",
+   "u": "https://rushd.sa/products/%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D8%AA%D8%AD%D8%B1%D9%8A%D9%83-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "p": 2.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مدخل الى قلب حواء",
+   "u": "https://rushd.sa/products/%D9%85%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%89-%D9%82%D9%84%D8%A8-%D8%AD%D9%88%D8%A7%D8%A1",
+   "p": 2.93,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.93,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.93,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.93,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التربية والتعليم في الدول ( غلاف ) ابيض",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%BA%D9%84%D8%A7%D9%81-%D8%A7%D8%A8%D9%8A%D8%B6",
+   "p": 0.8,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    0.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.8,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     0.8,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "احكام الايلاء",
+   "u": "https://rushd.sa/products/%D8%A7%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%8A%D9%84%D8%A7%D8%A1",
+   "p": 1.86,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.86,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.86,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.86,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التزكية بين اهل السنة والصوفية ( غلاف ) ابيض",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%AA%D8%B2%D9%83%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%88%D9%81%D9%8A%D8%A9-%D8%BA%D9%84%D8%A7%D9%81-%D8%A7%D8%A8%D9%8A%D8%B6",
+   "p": 1.07,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    1.07,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.07,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.07,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اسس التصميم الداخلى وتنسيق الديكور (غلاف)",
+   "u": "https://rushd.sa/products/%D8%A7%D8%B3%D8%B3-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%89-%D9%88%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A7%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1-%D8%BA%D9%84%D8%A7%D9%81",
+   "p": 15.98,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    15.98,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.98,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     15.98,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاحصاء الاجتماعى ( مجلد ) ابيض",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%89-%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D8%A8%D9%8A%D8%B6",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الجوف ارض الاثار والحضارة",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%AC%D9%88%D9%81-%D8%A7%D8%B1%D8%B6-%D8%A7%D9%84%D8%A7%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9",
+   "p": 4.79,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    4.79,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.79,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.79,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

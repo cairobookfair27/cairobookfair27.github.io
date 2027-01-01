@@ -1,0 +1,271 @@
+{
+ "id": "kayanpublishing",
+ "name": "كيان للنشر والتوزيع",
+ "books": [
+  {
+   "t": "Enola Holmes- The Case of the Left-Handed Lady",
+   "u": "https://kayanpublishing.com/book/enola-holmes-the-case-of-the-left-handed-lady/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Atatürk",
+   "u": "https://kayanpublishing.com/book/ataturk/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Mistborn: The Final Empire",
+   "u": "https://kayanpublishing.com/book/%d9%88%d9%84%d9%8a%d8%af%d9%88-%d8%a7%d9%84%d8%b6%d8%a8%d8%a7%d8%a8/",
+   "p": 26.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    26.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     26.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dexter in the Dark",
+   "u": "https://kayanpublishing.com/book/%d8%af%d9%83%d8%b3%d8%aa%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%b8%d9%84%d8%a7%d9%85/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Crawl Toward the Sky",
+   "u": "https://kayanpublishing.com/book/the-crawl-toward-the-sky/",
+   "p": 4.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    4.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Unravel Me",
+   "u": "https://kayanpublishing.com/book/unravel-me/",
+   "p": 13.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    13.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Beyond exclusion",
+   "u": "https://kayanpublishing.com/book/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a5%d8%a8%d8%b9%d8%a7%d8%af/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Show Me, That I May Look At You",
+   "u": "https://kayanpublishing.com/book/show-me-that-i-may-look-at-you/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Point of retreat",
+   "u": "https://kayanpublishing.com/book/%d9%85%d8%b1%d8%ad%d9%84%d8%a9-%d8%a7%d9%86%d8%b3%d8%ad%d8%a7%d8%a8/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "What’s it to you?”",
+   "u": "https://kayanpublishing.com/book/whats-it-to-you/",
+   "p": 5.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

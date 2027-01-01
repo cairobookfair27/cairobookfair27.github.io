@@ -1,0 +1,271 @@
+{
+ "id": "wahetalkotob",
+ "name": "واحة الكتب للنشر والتوزيع",
+ "books": [
+  {
+   "t": "أزمة الثقة",
+   "u": "https://wahetalkotob.com/books/%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D9%82%D8%A9",
+   "p": 450.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     450.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المنزل الأخير في شارع نيدلس",
+   "u": "https://wahetalkotob.com/books/%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%81%D9%8A-%D8%B4%D8%A7%D8%B1%D8%B9-%D9%86%D9%8A%D8%AF%D9%84%D8%B3",
+   "p": 450.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     450.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سيكولوجية الجماهير",
+   "u": "https://wahetalkotob.com/books/%D8%B3%D9%8A%D9%83%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1",
+   "p": 225.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     225.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فريدريكا",
+   "u": "https://wahetalkotob.com/books/%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D9%83%D8%A7",
+   "p": 380.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    380.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     380.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شعب أغابيا الخالد",
+   "u": "https://wahetalkotob.com/books/%D8%B4%D8%B9%D8%A8-%D8%A3%D8%BA%D8%A7%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%AF",
+   "p": 585.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    585.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     585.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أيام في مقهى تورونكا",
+   "u": "https://wahetalkotob.com/books/%D8%A3%D9%8A%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D9%82%D9%87%D9%89-%D8%AA%D9%88%D8%B1%D9%88%D9%86%D9%83%D8%A7",
+   "p": 425.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    425.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     425.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أمراء أمبر التسعة",
+   "u": "https://wahetalkotob.com/books/%D8%A3%D9%85%D8%B1%D8%A7%D8%A1-%D8%A2%D9%85%D8%A8%D8%B1-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D8%A9",
+   "p": 375.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    375.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     375.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "منطق الطير",
+   "u": "https://wahetalkotob.com/books/%D9%85%D9%86%D8%B7%D9%82-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1",
+   "p": 315.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    315.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     315.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قهوة وحديث مع الذات",
+   "u": "https://wahetalkotob.com/books/%D9%82%D9%87%D9%88%D8%A9-%D9%88%D8%AD%D8%AF%D9%8A%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%B0%D8%A7%D8%AA",
+   "p": 585.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    585.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     585.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أرض البرتقال الحزين",
+   "u": "https://wahetalkotob.com/books/%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D8%AD%D8%B2%D9%8A%D9%86",
+   "p": 150.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

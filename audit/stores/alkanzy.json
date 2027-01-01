@@ -1,0 +1,341 @@
+{
+ "id": "alkanzy",
+ "name": "دار الكنزي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "الملاك الأسود – صدمة كونية",
+   "u": "https://alkanzy.com/product/%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%83-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%af-%d8%b5%d8%af%d9%85%d8%a9-%d9%83%d9%88%d9%86%d9%8a%d8%a9/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "كيف نربي أنفسنا – أهمية الثقافة ودورها في إحياء الفرد",
+   "u": "https://alkanzy.com/product/%d9%83%d9%8a%d9%81-%d9%86%d8%b1%d8%a8%d9%8a-%d8%a3%d9%86%d9%81%d8%b3%d9%86%d8%a7-%d8%a3%d9%87%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d9%88%d8%af%d9%88%d8%b1%d9%87%d8%a7-%d9%81/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "لعنة مدينة الضباب",
+   "u": "https://alkanzy.com/product/%d9%84%d8%b9%d9%86%d8%a9-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%b6%d8%a8%d8%a7%d8%a8/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.7,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.7,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.7,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "آسية",
+   "u": "https://alkanzy.com/product/%d8%a2%d8%b3%d9%8a%d8%a9/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.24,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.24,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.24,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "مزمن – دليل التعايش مع الحالات الصحية المزمنة",
+   "u": "https://alkanzy.com/product/%d9%85%d8%b2%d9%85%d9%86-%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%8a%d8%b4-%d9%85%d8%b9-%d8%a7%d9%84%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a%d8%a9-%d8%a7%d9%84/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.5,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.5,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "مذكرات معالج روحاني – الجزء الثاني",
+   "u": "https://alkanzy.com/product/%d9%85%d8%b0%d9%83%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9%d8%a7%d9%84%d8%ac-%d8%b1%d9%88%d8%ad%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "الشاعر",
+   "u": "https://alkanzy.com/product/%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "بين الدين والعلم – تاريخ الصراع بينهما في القرون الوسطى",
+   "u": "https://alkanzy.com/product/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%b9%d9%84%d9%85-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d8%b9-%d8%a8%d9%8a%d9%86%d9%87%d9%85%d8%a7-%d9%81/",
+   "p": 220.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.96,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.96,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.96,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "المُخلّص – ملحمة الخلاص 2",
+   "u": "https://alkanzy.com/product/%d8%a7%d9%84%d9%85%d8%ae%d9%84%d8%b5-%d9%85%d9%84%d8%ad%d9%85%d8%a9-%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d8%b5-2/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.24,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.24,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.24,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "حرّاس النور",
+   "u": "https://alkanzy.com/product/%d8%ad%d8%b1%d9%91%d8%a7%d8%b3-%d8%a7%d9%84%d9%86%d9%88%d8%b1/",
+   "p": 264.0,
+   "o": 330.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.75,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.752,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.752,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_fx": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

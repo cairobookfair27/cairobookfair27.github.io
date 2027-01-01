@@ -1,0 +1,331 @@
+{
+ "id": "new",
+ "name": "مكتبة البحر الأحمر",
+ "books": [
+  {
+   "t": "Der kleine Esel Liebernicht – Baden? Lieber nicht!",
+   "u": "https://redseabookstores.com/product/der-kleine-esel-liebernicht-baden-lieber-nicht-5/",
+   "p": 520.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    520.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     520.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     520.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Merle-Trilogie, Band 1: Die Fließende Königin",
+   "u": "https://redseabookstores.com/product/merle-trilogie-band-1-die-fliesende-konigin-3/",
+   "p": 520.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    520.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     520.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     520.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "MAGNETIC MINI STICKER BOOKS BOYS 2",
+   "u": "https://redseabookstores.com/product/magnetic-mini-sticker-books-boys-2-2/",
+   "p": 495.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    495.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     495.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     495.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Lord of the Shadows",
+   "u": "https://redseabookstores.com/product/lord-of-the-shadows-3/",
+   "p": 455.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    455.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     455.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     455.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Story of Tracy Beaker",
+   "u": "https://redseabookstores.com/product/the-story-of-tracy-beaker-2/",
+   "p": 435.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    435.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     435.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     435.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Harry Potter und der Gefangene von Askaban.# 3",
+   "u": "https://redseabookstores.com/product/harry-potter-und-der-gefangene-von-askaban-3-3/",
+   "p": 900.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    900.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     900.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     900.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Bibi&Tina EL: Tinas Geheimnis",
+   "u": "https://redseabookstores.com/product/bibitina-el-tinas-geheimnis/",
+   "p": 520.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    520.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     520.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     520.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dreamworks Dragons: Das große Schulstartbuch",
+   "u": "https://redseabookstores.com/product/dreamworks-dragons-das-grose-schulstartbuch-2/",
+   "p": 650.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    650.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     650.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     650.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "krankenwagen im einsatz Puzzle",
+   "u": "https://redseabookstores.com/product/krankenwagen-im-einsatz-puzzle-2/",
+   "p": 425.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    425.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     425.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     425.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Karnak Café (Babel)",
+   "u": "https://redseabookstores.com/product/karnak-cafe-babel-2/",
+   "p": 440.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    440.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     440.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     440.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

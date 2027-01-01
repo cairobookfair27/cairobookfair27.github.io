@@ -1,0 +1,271 @@
+{
+ "id": "darak",
+ "name": "دارك للنشر والتوزيع",
+ "books": [
+  {
+   "t": "جروح نفسية",
+   "u": "https://darak-egy.com/product/%d8%ac%d8%b1%d9%88%d8%ad-%d9%86%d9%81%d8%b3%d9%8a%d8%a9/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الغيلان السود",
+   "u": "https://darak-egy.com/product/%d8%a7%d9%84%d8%ba%d9%8a%d9%84%d8%a7%d9%86-%d8%a7%d9%84%d8%b3%d9%88%d8%af/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صلاة الممسوس",
+   "u": "https://darak-egy.com/product/%d8%b5%d9%84%d8%a7%d8%a9-%d8%a7%d9%84%d9%85%d9%85%d8%b3%d9%88%d8%b3/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رحلة السيدة العجوز",
+   "u": "https://darak-egy.com/product/%d8%b1%d8%ad%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%af%d8%a9-%d8%a7%d9%84%d8%b9%d8%ac%d9%88%d8%b2/",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحب والفضيلة",
+   "u": "https://darak-egy.com/product/%d8%a7%d9%84%d8%ad%d8%a8-%d9%88%d8%a7%d9%84%d9%81%d8%b6%d9%8a%d9%84%d8%a9/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إلى أن نلتقي",
+   "u": "https://darak-egy.com/product/%d8%a5%d9%84%d9%89-%d8%a3%d9%86-%d9%86%d9%84%d8%aa%d9%82%d9%8a/",
+   "p": 7.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لعنة الذاكرة",
+   "u": "https://darak-egy.com/product/%d9%84%d8%b9%d9%86%d8%a9-%d8%a7%d9%84%d8%b0%d8%a7%d9%83%d8%b1%d8%a9/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اضطراب تعدد الشخصيات",
+   "u": "https://darak-egy.com/product/%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8-%d8%aa%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d8%b4%d8%ae%d8%b5%d9%8a%d8%a7%d8%aa/",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     14.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اليهودية والإسرائيلية",
+   "u": "https://darak-egy.com/product/%d8%a7%d9%84%d9%8a%d9%87%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أن تكون شخصًا حقيقيًّا",
+   "u": "https://darak-egy.com/product/%d8%a7%d9%86-%d8%aa%d9%83%d9%88%d9%86-%d8%b4%d8%ae%d8%b5%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d9%8a%d8%a7/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

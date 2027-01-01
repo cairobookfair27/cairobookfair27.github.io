@@ -1,0 +1,331 @@
+{
+ "id": "darathar",
+ "name": "دار أثر للنشر والتوزيع (السعودية)",
+ "books": [
+  {
+   "t": "ترتيلة - آيان راند",
+   "u": "https://darathar.net/pewwEj",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شبابيك - مهند الكاملي",
+   "u": "https://darathar.net/dYpYGa",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "استلاب - نوال فهد",
+   "u": "https://darathar.net/NVGare",
+   "p": 15.0,
+   "o": 30.0,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سراديب العاشقين - مرح محمد",
+   "u": "https://darathar.net/WlgNywj",
+   "p": 45.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "في الطريق إليه",
+   "u": "https://darathar.net/QbpybD",
+   "p": 20.0,
+   "o": 40.0,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     20.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     40.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "روح جميلة",
+   "u": "https://darathar.net/NKyNyWn",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الغرق فوق اليابسة",
+   "u": "https://darathar.net/ZqRPzpb",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفتى المفقود - توماس وولف",
+   "u": "https://darathar.net/YlxxWp",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قنص",
+   "u": "https://darathar.net/oerrEl",
+   "p": 10.0,
+   "o": 20.0,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     20.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "يوتيرن",
+   "u": "https://darathar.net/XEDDED",
+   "p": 10.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     10.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

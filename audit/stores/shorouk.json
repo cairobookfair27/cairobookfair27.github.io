@@ -1,0 +1,331 @@
+{
+ "id": "shorouk",
+ "name": "مكتبات الشروق",
+ "books": [
+  {
+   "t": "ضل حيطة",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=44349686-d2f3-4148-be9e-068b29c723f3",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مغاورى القطار المجرى",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=6d79d6d9-5db4-4f51-bd9f-59bad2182faf",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بنات الباشا",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=dc4e1051-8da0-4d43-8b28-d75f4daae143",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "للقلب مرسى أخير",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=d0485fef-5252-4852-af71-57464b58ab4d",
+   "p": 275.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    275.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     275.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     275.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفاعل",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=8c1ced74-b924-4c9a-90d5-ae111b45db68",
+   "p": 65.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    65.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     65.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     65.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شاعر تكدير الأمن العام",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=b601b1ba-2afd-4e0d-8a54-fad1eb748881",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     60.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صباح استثنائي كل يوم",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=f7f27742-760c-46ba-ac1f-c4232a82a38e",
+   "p": 330.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    330.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     330.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     330.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أرض الإله",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=30d812c9-a4ce-4960-ac78-f065aeeb9a37",
+   "p": 280.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    280.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     280.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     280.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ماذا حدث للمصريين؟",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=bd4c3755-f7a3-414d-b360-fcf8eb50c6d4",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     255.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إسماعيل صدقى - الواقعية السياسية فى مواجهة الحركة الوطنية",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=2e708b6b-13ce-4d3d-8074-d5d82b7317d0",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

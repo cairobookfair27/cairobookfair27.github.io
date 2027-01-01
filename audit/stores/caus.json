@@ -1,0 +1,301 @@
+{
+ "id": "caus",
+ "name": "مركز دراسات الوحدة العربية (بيروت)",
+ "books": [
+  {
+   "t": "الحوار القومي – الديني",
+   "u": "https://caus.org.lb/product/%d8%a7%d9%84%d8%ad%d9%88%d8%a7%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d9%85%d9%8a-%d8%a7%d9%84%d8%af%d9%8a%d9%86%d9%8a/",
+   "p": 10.0,
+   "o": 12.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مشروع النهوض العربي: أفكار في التجدد الحضاري",
+   "u": "https://caus.org.lb/product/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%a7%d9%84%d9%86%d9%87%d9%88%d8%b6-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d8%a3%d9%81%d9%83%d8%a7%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d8%ac%d8%af%d8%af-%d8%a7%d9%84/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المعرفي والأيديولوجي في الفكر العربي المعاصر: بحوث ومناقشات الندوة الفكرية التي نظمها مركز دراسات الوحدة العربية",
+   "u": "https://caus.org.lb/product/%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%81%d9%8a-%d9%88%d8%a7%d9%84%d8%a3%d9%8a%d8%af%d9%8a%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%81%d9%83%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/",
+   "p": 18.0,
+   "o": 22.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     18.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "(علم المناظر وعلم انعكاس الضوء (أبو يوسف يعقوب بن إسحق الكندي",
+   "u": "https://caus.org.lb/product/%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b8%d8%b1-%d9%88%d8%b9%d9%84%d9%85-%d8%a7%d9%86%d8%b9%d9%83%d8%a7%d8%b3-%d8%a7%d9%84%d8%b6%d9%88%d8%a1-%d8%a3%d8%a8%d9%88-%d9%8a%d9%88%d8%b3%d9%81/",
+   "p": 14.0,
+   "o": 18.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     14.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     14.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التنمية والفقر : مراجعة نقدية للمفاهيم وأدوات القياس",
+   "u": "https://caus.org.lb/product/%d8%a7%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d9%81%d9%82%d8%b1-%d9%85%d8%b1%d8%a7%d8%ac%d8%b9%d8%a9-%d9%86%d9%82%d8%af%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d9%81%d8%a7%d9%87%d9%8a%d9%85/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاحتلال وإعادة بناء الدولة: دراسة مقارنة لحالات اليابان وأفغانستان والعراق",
+   "u": "https://caus.org.lb/product/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%88%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a9-%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d9%82%d8%a7/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نقد التراث",
+   "u": "https://caus.org.lb/product/%d9%86%d9%82%d8%af-%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d8%ab/",
+   "p": 11.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إصلاح القطاع العام في الدول العربية",
+   "u": "https://caus.org.lb/product/%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العولمة والتنمية العربية: من حملة نابليون إلى جولة الأوروغواي، 1789 – 1998",
+   "u": "https://caus.org.lb/product/%d8%a7%d9%84%d8%b9%d9%88%d9%84%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%85%d9%86-%d8%ad%d9%85%d9%84%d8%a9-%d9%86%d8%a7%d8%a8%d9%84/",
+   "p": 5.0,
+   "o": 6.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "برنامج لمستقبل العراق بعد إنهاء الاحتلال: الدستور – قانون الانتخاب – قانون الأحزاب – إعادة البناء – النفط – الإعلام – الجيش – القضية الكردية – التعويضات",
+   "u": "https://caus.org.lb/product/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d8%a8%d8%b9%d8%af-%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa/",
+   "p": 8.0,
+   "o": 10.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     8.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

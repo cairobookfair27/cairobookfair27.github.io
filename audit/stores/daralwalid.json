@@ -1,0 +1,193 @@
+{
+ "id": "daralwalid",
+ "name": "دار الوليد للنشر والتوزيع",
+ "books": [
+  {
+   "t": "تجارة الرقيق عبر صحراء إيالة طرابلس الغرب خلال القرن التاسع عشر",
+   "u": "https://daralwalid.com/product/%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b1%d9%82%d9%8a%d9%82/",
+   "p": 35.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "السنوية: دراسة لحركة إحيائية في الإسلام",
+   "u": "https://daralwalid.com/product/%d8%a7%d9%84%d8%b3%d9%86%d9%88%d9%8a%d8%a9-%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%84%d8%ad%d8%b1%d9%83%d8%a9-%d8%a5%d8%ad%d9%8a%d8%a7%d8%a6%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7/",
+   "p": 35.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "يومكم مبارك",
+   "u": "https://daralwalid.com/product/%d9%8a%d9%88%d9%85%d9%83%d9%85-%d9%85%d8%a8%d8%a7%d8%b1%d9%83/",
+   "p": 20.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الكفرة: سر الصحراء الكبرى",
+   "u": "https://daralwalid.com/product/%d8%a7%d9%84%d9%83%d9%81%d8%b1%d8%a9-%d8%b3%d8%b1-%d8%a7%d9%84%d8%b5%d8%ad%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89/",
+   "p": 75.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "المنهج في العروض والقافية",
+   "u": "https://daralwalid.com/product/%d8%a7%d9%84%d9%85%d9%86%d9%87%d8%ac-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6-%d9%88%d8%a7%d9%84%d9%82%d8%a7%d9%81%d9%8a%d8%a9/",
+   "p": 25.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "حقول القرعون",
+   "u": "https://daralwalid.com/product/%d8%ad%d9%82%d9%88%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%b9%d9%88%d9%86/",
+   "p": 50.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "أحياء بنغازي",
+   "u": "https://daralwalid.com/product/%d8%a3%d8%ad%d9%8a%d8%a7%d8%a1-%d8%a8%d9%86%d8%ba%d8%a7%d8%b2%d9%8a/",
+   "p": 20.0,
+   "o": null,
+   "c": "LYD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 7
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

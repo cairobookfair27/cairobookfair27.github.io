@@ -1,0 +1,271 @@
+{
+ "id": "afaq",
+ "name": "آفاق للنشر والتوزيع",
+ "books": [
+  {
+   "t": "فجر الفلسفة اليونانية قبل سقراط",
+   "u": "https://afaqpublishinghouse.com/product/%d9%81%d8%ac%d8%b1-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86%d9%8a%d8%a9-%d9%82%d8%a8%d9%84-%d8%b3%d9%82%d8%b1%d8%a7%d8%b7/",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أين الله؟ اعتراف ابن الشعب",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a3%d9%8a%d9%86-%d8%a7%d9%84%d9%84%d9%87%d8%9f-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81-%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8/",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فلفل الصغير",
+   "u": "https://afaqpublishinghouse.com/product/%d9%81%d9%84%d9%81%d9%84-%d8%a7%d9%84%d8%b5%d8%ba%d9%8a%d8%b1/",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الرياضة وأدب النفس",
+   "u": "https://afaqpublishinghouse.com/product/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d9%88%d8%a3%d8%af%d8%a8-%d8%a7%d9%84%d9%86%d9%81%d8%b3/",
+   "p": 225.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     225.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الواقع الكمي: رحلة البحث عن العالم الواقعي لميكانيكا الكم",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a7%d9%84%d9%88%d8%a7%d9%82%d8%b9-%d8%a7%d9%84%d9%83%d9%85%d9%8a-%d8%b1%d8%ad%d9%84%d8%a9-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%b9%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d9%88%d8%a7/",
+   "p": 585.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    585.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     585.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تذكرة الأولياء",
+   "u": "https://afaqpublishinghouse.com/product/%d8%aa%d8%b0%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%8a%d8%a7%d8%a1/",
+   "p": 675.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    675.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     675.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قصب وطين",
+   "u": "https://afaqpublishinghouse.com/product/%d9%82%d8%b5%d8%a8-%d9%88%d8%b7%d9%8a%d9%86/",
+   "p": 405.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    405.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     405.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مفارقات الحياة",
+   "u": "https://afaqpublishinghouse.com/product/%d9%85%d9%81%d8%a7%d8%b1%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a9/",
+   "p": 270.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    270.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     270.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اليوميات 2",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a7%d9%84%d9%8a%d9%88%d9%85%d9%8a%d8%a7%d8%aa-2/",
+   "p": 810.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    810.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     810.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تمهيد لتاريخ الفلسفة الإسلامية",
+   "u": "https://afaqpublishinghouse.com/product/%d8%aa%d9%85%d9%87%d9%8a%d8%af-%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a%d8%a9/",
+   "p": 405.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    405.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     405.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

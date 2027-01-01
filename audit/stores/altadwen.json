@@ -1,0 +1,391 @@
+{
+ "id": "altadwen",
+ "name": "دار التدوين العربي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "هنا امرأة تعمل من المنزل",
+   "u": "https://altadwenalaraby.com/products/هنا-امرأة-تعمل-من-المنزل",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     240.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     240.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عبقرية المسيح",
+   "u": "https://altadwenalaraby.com/products/عبقرية-المسيح",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     240.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     240.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صاحب القلب الكسير للكاتب دستويفسكي – ترجمة عبد الرحمن عبد الرحمن الخميسي",
+   "u": "https://altadwenalaraby.com/products/صاحب-القلب-الكسير-للكاتب-دستويفسكي-ترجمة-عبد-الرحمن-عبد-الرحمن-الخميسي-1",
+   "p": 160.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     160.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     160.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ماجدولين",
+   "u": "https://altadwenalaraby.com/products/ماجدولين",
+   "p": 225.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     225.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     225.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     225.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أبناء الليل",
+   "u": "https://altadwenalaraby.com/products/أبناء-الليل",
+   "p": 320.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    320.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     320.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     320.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     320.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اكتشاف الغاية - ستيفن آر. كوفي - ترجمة رانيا صلاح",
+   "u": "https://altadwenalaraby.com/products/اكتشاف-الغاية-ستيفن-آر-كوفي-ترجمة-رانيا-صلاح",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     360.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     360.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سلوك الحيوان",
+   "u": "https://altadwenalaraby.com/products/سلوك-الحيوان",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     180.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نبوءة قصر السلطان",
+   "u": "https://altadwenalaraby.com/products/نبوءة-قصر-السلطان",
+   "p": 320.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    320.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     320.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     320.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     320.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جزار الغابة المسحورة",
+   "u": "https://altadwenalaraby.com/products/جزار-الغابة-المسحورة",
+   "p": 295.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    295.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     295.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     295.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     295.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "واحترقت أوراق القضية",
+   "u": "https://altadwenalaraby.com/products/واحترقت-أوراق-القضية",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     180.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

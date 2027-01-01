@@ -1,0 +1,271 @@
+{
+ "id": "daralfarouk",
+ "name": "دار الفاروق للاستثمارات الثقافية",
+ "books": [
+  {
+   "t": "إكســيل 2000",
+   "u": "https://daralfarouk.com/product/%d8%a5%d9%83%d8%b3%d9%80%d9%80%d9%8a%d9%84-2000/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الأشجار (بالألوان)",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d8%a3%d8%b4%d8%ac%d8%a7%d8%b1-%d8%a8%d8%a7%d9%84%d8%a3%d9%84%d9%88%d8%a7%d9%86/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ألكسندر جراهام بيل والتفكير المنطقي (الطبعة الثانية)",
+   "u": "https://daralfarouk.com/product/%d8%a3%d9%84%d9%83%d8%b3%d9%86%d8%af%d8%b1-%d8%ac%d8%b1%d8%a7%d9%87%d8%a7%d9%85-%d8%a8%d9%8a%d9%84-%d9%88%d8%a7%d9%84%d8%aa%d9%81%d9%83%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%86%d8%b7%d9%82%d9%8a-%d8%a7/",
+   "p": 125.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     125.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الإدارة عن بعد",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اللعب",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d9%84%d8%b9%d8%a8-2/",
+   "p": 90.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الطرق الخمس الفعالة للتوقف عن التدخين",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d8%b7%d8%b1%d9%82-%d8%a7%d9%84%d8%ae%d9%85%d8%b3-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d8%a9-%d9%84%d9%84%d8%aa%d9%88%d9%82%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%af%d8%ae%d9%8a%d9%86/",
+   "p": 160.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "وينــدوز 98",
+   "u": "https://daralfarouk.com/product/%d9%88%d9%8a%d9%86%d9%80%d9%80%d8%af%d9%88%d8%b2-98/",
+   "p": 500.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    500.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     500.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كيف تجتاز الامتحانات بنجاح؟",
+   "u": "https://daralfarouk.com/product/%d9%83%d9%8a%d9%81-%d8%aa%d8%ac%d8%aa%d8%a7%d8%b2-%d8%a7%d9%84%d8%a7%d9%85%d8%aa%d8%ad%d8%a7%d9%86%d8%a7%d8%aa-%d8%a8%d9%86%d8%ac%d8%a7%d8%ad%d8%9f/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الإملاء خطوة بخطوة رياض أطفال 2",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d8%a5%d9%85%d9%84%d8%a7%d8%a1-%d8%ae%d8%b7%d9%88%d8%a9-%d8%a8%d8%ae%d8%b7%d9%88%d8%a9-%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-2/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "معلمة رياض الأطفال (ترجمة الطبعة الثالثة)",
+   "u": "https://daralfarouk.com/product/%d9%85%d8%b9%d9%84%d9%85%d8%a9-%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d8%b7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%84/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

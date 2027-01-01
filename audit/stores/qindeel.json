@@ -1,0 +1,274 @@
+{
+ "id": "qindeel",
+ "name": "قنديل للطباعة والنشر (الإمارات)",
+ "books": [
+  {
+   "t": "مشط القنفذ",
+   "u": "https://qindeel.ae/product/%d9%85%d8%b4%d8%b7-%d8%a7%d9%84%d9%82%d9%86%d9%81%d8%b0/",
+   "p": 30.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الثورة الصناعية الرابعة",
+   "u": "https://qindeel.ae/product/%d8%a7%d9%84%d8%ab%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d8%a7%d8%a8%d8%b9%d8%a9/",
+   "p": 30.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "المرأة الحجرية",
+   "u": "https://qindeel.ae/product/%d8%a7%d9%84%d9%85%d8%b1%d8%a3%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%b1%d9%8a%d8%a9/",
+   "p": 40.0,
+   "o": null,
+   "c": "AED",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "بيوض",
+   "u": "https://qindeel.ae/product/%d8%a8%d9%8a%d9%88%d8%b6/",
+   "p": 25.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "عروس البئر",
+   "u": "https://qindeel.ae/product/%d8%b9%d8%b1%d9%88%d8%b3-%d8%a7%d9%84%d8%a8%d8%a6%d8%b1/",
+   "p": 35.0,
+   "o": null,
+   "c": "AED",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قبو جدتي",
+   "u": "https://qindeel.ae/product/%d9%82%d8%a8%d9%88-%d8%ac%d8%af%d8%aa%d9%8a/",
+   "p": 25.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "نخلتنا الرقمية",
+   "u": "https://qindeel.ae/product/%d9%86%d8%ae%d9%84%d8%aa%d9%86%d8%a7-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9/",
+   "p": 25.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "طقس العالم",
+   "u": "https://qindeel.ae/product/%d8%b7%d9%82%d8%b3-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/",
+   "p": 25.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "بوجدانا",
+   "u": "https://qindeel.ae/product/%d8%a8%d9%88%d8%ac%d8%af%d8%a7%d9%86%d8%a7/",
+   "p": 40.0,
+   "o": null,
+   "c": "AED",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "أرصفة الصمت",
+   "u": "https://qindeel.ae/product/%d8%a3%d8%b1%d8%b5%d9%81%d8%a9-%d8%a7%d9%84%d8%b5%d9%85%d8%aa/",
+   "p": 60.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 3
+}

@@ -1,0 +1,219 @@
+{
+ "id": "alshamiya",
+ "name": "الدار الشامية",
+ "books": [
+  {
+   "t": "كتاب في السياسة",
+   "u": "https://www.alshamiya.com.tr/urun/ktab-fy-alsyas",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كسر الشهوتين",
+   "u": "https://www.alshamiya.com.tr/urun/ksr-alshhotyn",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فقه البيوع على المذاهب اربعة",
+   "u": "https://www.alshamiya.com.tr/urun/fkh-albyoaa-aal-almthahb-arbaa",
+   "p": 40.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بعض الكتب تسافر بك إلى الله و هذا واحد منها",
+   "u": "https://www.alshamiya.com.tr/urun/baad-alktb-tsafr-bk-al-allh-o-htha-oahd-mnha",
+   "p": 7.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مجموعة رسائل ابن عابدين 1/3",
+   "u": "https://www.alshamiya.com.tr/urun/mgmoaa-rsayl-abn-aaabdyn-13",
+   "p": 60.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محطات مسيرة حياة و مسار امة",
+   "u": "https://www.alshamiya.com.tr/urun/mhtat-msyr-hya-o-msar-am",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الفتح الرباني في اتقان الحرف القراني",
+   "u": "https://www.alshamiya.com.tr/urun/ktab-alfth-alrbany-fy-atkan-alhrf-alkrany",
+   "p": 18.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موسوعة التبيان في ضبط وتوجيه متشابهات القران 1-14",
+   "u": "https://www.alshamiya.com.tr/urun/mosoaa-altbyan-fy-dbt-otogyh-mtshabhat-alkran-1-14",
+   "p": 150.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 8
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

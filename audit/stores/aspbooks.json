@@ -1,0 +1,202 @@
+{
+ "id": "aspbooks",
+ "name": "الدار العربية للعلوم ناشرون (بيروت)",
+ "books": [
+  {
+   "t": "حرب الكلب الثانية (ورقي غلاف عادي)",
+   "u": "http://www.aspbooks.com/books/bookpage.aspx?id=274088-258970",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "الفئة الفرعية: لغة",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=01&ProductCount=1",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفئة الفرعية: تاريخ وجغرافيا",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=08&ProductCount=1",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفئة الفرعية: سياحة ورحلات",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=22&ProductCount=1",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفئة الفرعية: روايات عربية",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=10&ProductCount=1&subcat=01&trans=0",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ما نفعله من أجل الحب (ورقي غلاف عادي)",
+   "u": "https://www.aspbooks.com/books/bookpage.aspx?id=439432-442695",
+   "p": 19.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    19.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "شيفرة دافنتشي (ورقي غلاف عادي)",
+   "u": "http://www.aspbooks.com/books/bookpage.aspx?id=128868-88998",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "الفئة الفرعية: زراعة وحيوان",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=09&ProductCount=1",
+   "p": 7.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    7.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفئة الفرعية: العلوم والطبيعة",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=17&ProductCount=1",
+   "p": 7.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    7.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ساعة مع القرآن تهدي إلى الصراط المستقيم (ورقي غلاف عادي)",
+   "u": "https://www.aspbooks.com/books/bookpage.aspx?id=437047-440255",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  }
+ ],
+ "summary": {
+  "not_found": 4,
+  "ok_text": 6
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,211 @@
+{
+ "id": "darelrawy",
+ "name": "دار الراوي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "لماذا خلقنا الله ؟",
+   "u": "https://dar-elrawy.com/product/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ae%d9%84%d9%82%d9%86%d8%a7-%d8%a7%d9%84%d9%84%d9%87-%d8%9f/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "كوجيتاري",
+   "u": "https://dar-elrawy.com/product/%d9%83%d9%88%d8%ac%d9%8a%d8%aa%d8%a7%d8%b1%d9%8a/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "حضارة الهند",
+   "u": "https://dar-elrawy.com/product/%d8%ad%d8%b6%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d9%86%d8%af/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "جحيم من حرير",
+   "u": "https://dar-elrawy.com/product/%d8%ac%d8%ad%d9%8a%d9%85-%d9%85%d9%86-%d8%ad%d8%b1%d9%8a%d8%b1/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    315.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "فن صناعة الأعداء",
+   "u": "https://dar-elrawy.com/product/%d9%81%d9%86-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d8%af%d8%a7%d8%a1/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "خمرة",
+   "u": "https://dar-elrawy.com/product/%d8%ae%d9%85%d8%b1%d8%a9/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "وردة بلون الدم",
+   "u": "https://dar-elrawy.com/product/%d9%88%d8%b1%d8%af%d8%a9-%d8%a8%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%af%d9%85/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "الفتنة الكبرى ( فتنة عثمان )",
+   "u": "https://dar-elrawy.com/product/%d8%a7%d9%84%d9%81%d8%aa%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "الإله الأخير",
+   "u": "https://dar-elrawy.com/product/%d8%a7%d9%84%d8%a5%d9%84%d9%87-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "Iron Man Notebook",
+   "u": "https://dar-elrawy.com/product/iron-man-notebook/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "not_found": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}
