@@ -5,7 +5,21 @@ const HALLNOTE={1:'دور مصرية كبرى وأكاديمي',2:'دور مصر
 const KIDS_NAME=/طفل|أطفال|اطفال|الصغير|الصغار|صغار|براعم|ناشئ|النشء|حكاي|حدوت|حواديت|قصص/;   // «وما شابهها»
 const TAGI={lit:'📖',kids:'🧸',rel:'🕌',acad:'🎓',thought:'💭',trans:'🔁',foreign:'🌍',selfdev:'🌱',sci:'🔬',art:'🎨',gen:'📚',arab:'🏙️',gov:'🏛️'};   // المجالات: الدار بتعرّف نفسها بيها (tools/build_fields.py)، والباقي «مجالات عامة»
 const store={get(k,d){try{const v=localStorage.getItem('cibf27_'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('cibf27_'+k,JSON.stringify(v))}catch(_){}}};
-const norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
+// توحيد الحروف للبحث (التشكيل، الهمزات، ى/ي، ة/ه، الأرقام العربي، الرموز ← مسافة). نفس نتيجة الطريقة القديمة بالظبط (١٠ regex)، بس في لفة واحدة
+const norm=(()=>{
+  // نفس نتيجة النسخة القديمة (١٠ regex) بس في لفة واحدة على النص: جدول لكل حرف بيتحسب مرة واحدة، والنتيجة بتتبني في مصفوفة أرقام
+  const T=new Int32Array(65536).fill(-2);             // -2: لسه مااتحسبش، -1: يتشال، 0: مسافة، غير كده: كود الحرف بعد التوحيد
+  const MAP={0x623:0x627,0x625:0x627,0x622:0x627,0x671:0x627,0x649:0x64A,0x629:0x647,0x624:0x648,0x626:0x64A};
+  const LN=/[\p{L}\p{N}]/u,SP=/\s/;
+  const cls=c=>{if((c>=0x64B&&c<=0x65F)||c===0x670||c===0x640)return -1;if(MAP[c])return MAP[c];if(c>=0x660&&c<=0x669)return 48+c-0x660;
+    if(c>=0xD800&&c<=0xDFFF)return -3;const ch=String.fromCharCode(c);return SP.test(ch)?0:LN.test(ch)?c:0};
+  let B=new Uint16Array(256);
+  return s=>{s=String(s||'').toLowerCase();const L=s.length;if(B.length<L*2+2)B=new Uint16Array(L*2+2);let n=0,sp=false;
+    for(let i=0;i<L;i++){const c=s.charCodeAt(i);let v=T[c];if(v===-2)v=T[c]=cls(c);
+      if(v>0){if(sp&&n)B[n++]=32;sp=false;B[n++]=v;continue}
+      if(v===0){sp=true;continue}if(v===-1)continue;
+      const cp=s.codePointAt(i);if(cp>0xFFFF){i++;if(LN.test(String.fromCodePoint(cp))){if(sp&&n)B[n++]=32;sp=false;B[n++]=s.charCodeAt(i-1);B[n++]=s.charCodeAt(i)}else sp=true}else sp=true}   // حروف برا BMP (إيموجي وغيرها)
+    let o='';for(let k=0;k<n;k+=4096)o+=String.fromCharCode.apply(null,B.subarray(k,Math.min(n,k+4096)));return o}})();
 // عدد + معدود بالقواعد الصحيحة: 1 مفرد، 2 مثنى، 3–10 جمع، 11–99 تمييز منصوب، 100+ مفرد مجرور
 const WD={book:['كتاب واحد','كتابان','كتب','كتاباً','كتاب'],dar:['دار واحدة','داران','دور','داراً','دار'],stop:['محطة واحدة','محطتان','محطات','محطةً','محطة'],site:['موقع واحد','موقعان','مواقع','موقعاً','موقع'],opt:['خيار آخر','خياران آخران','خيارات أخرى','خياراً آخر','خيار آخر']};
 function cn(n,k){const w=WD[k],f=n.toLocaleString('ar-EG');if(n===0)return 'لا '+(k==='book'?'كتب':k==='dar'?'دور':k==='stop'?'محطات':k==='site'?'مواقع':'خيارات أخرى');
@@ -32,11 +46,20 @@ async function load(){
   tour=tour.filter(id=>BYID[id]);
 }
 /* الأسعار بتتحمّل أول ما حد يفتحها بس (ملف لكل متجر)، فالصفحة الرئيسية تفتح فوري */
+// ملف متجر بالشكل الجديد (scraper/books_fmt.py): {v:2,s,base,d,k:[أسماء الحقول],r:[[صف لكل كتاب]]} ← نفس الكتب زي الشكل القديم (قايمة)
+function unpackBooks(id,j){
+  if(Array.isArray(j))return j;
+  if(!j||!Array.isArray(j.r))return [];
+  const K=j.k||[],base=j.base||'',d0=j.d,s=j.s||id,n=K.length,out=new Array(j.r.length);
+  for(let i=0;i<j.r.length;i++){const r=j.r[i],o={s};for(let c=0;c<n&&c<r.length;c++){const v=r[c];if(v!==null)o[K[c]]=v}
+    if(typeof o.u==='string'&&o.u.charCodeAt(0)===47)o.u=base+o.u;if(d0&&o.d===undefined)o.d=d0;out[i]=o}
+  return out;
+}
 function ensureBooks(){
   if(booksReady)return Promise.resolve();
   if(booksP)return booksP;
   const ids=BIDX&&BIDX.counts?Object.keys(BIDX.counts):[];
-  const get=BIDX?Promise.all(ids.map(id=>fetch('data/books/'+id+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]))).then(a=>[].concat(...a))
+  const get=BIDX?Promise.all(ids.map(id=>fetch('data/books/'+id+'.json').then(r=>r.ok?r.json():[]).then(j=>unpackBooks(id,j)).catch(()=>[]))).then(a=>[].concat(...a))
     :fetch('data/books.json').then(r=>r.json()).then(d=>d.books||[]);
   booksP=Promise.all([get,fetch('data/pubmap.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([all,pm])=>{PUBMAP=pm||{};setBooks({stores:STORES.length?undefined:(BIDX&&BIDX.stores),generated:BIDX&&BIDX.generated,rates:BIDX&&BIDX.rates,books:all},false);booksReady=true}).catch(()=>{booksReady=true;toast('الأسعار ماتحمّلتش. اتأكد من النت وجرّب تاني')});
   return booksP;
@@ -60,10 +83,12 @@ function setBooks(d,persist){
     x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true};
   BOOKS=BOOKS.filter(toEGP);
   CATALOG.forEach(x=>{if(x.p!=null&&x.p>0&&!toEGP(x)){x.p=null;x.o=null}});   // نافد بعملة مالهاش سعر صرف: بيفضل من غير سعر
-  BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=kFix(norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,'')))});
-  CATALOG.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=kFix(norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,'')))});
-  CGROUPS=new Map(); CATALOG.forEach(b=>{if(!CGROUPS.has(b._k))CGROUPS.set(b._k,[]);CGROUPS.get(b._k).push(b)});
-  GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
+  // norm(عنوان+' '+مؤلف) = norm(عنوان) + ' ' + norm(مؤلف)، فالعنوان بيتحسب مرة واحدة، والمؤلفين المتكررين من الذاكرة
+  const AUN=new Map(),aun=a=>{if(!a)return '';let v=AUN.get(a);if(v===undefined){v=norm(a);AUN.set(a,v)}return v};
+  const prep=x=>{const nt=norm(x.t),na=aun(x.a);x._n=nt&&na?nt+' '+na:nt||na;const t=String(x.t);x._k=kFix(/[(\[]/.test(t)?norm(t.replace(/\(.*?\)|\[.*?\]/g,'')):nt)};
+  BOOKS.forEach(prep);CATALOG.forEach(prep);
+  CGROUPS=new Map(); CATALOG.forEach(b=>{const g=CGROUPS.get(b._k);g?g.push(b):CGROUPS.set(b._k,[b])});   // دورة واحدة في الجدول بدل ٣
+  GROUPS=new Map(); BOOKS.forEach(b=>{const g=GROUPS.get(b._k);g?g.push(b):GROUPS.set(b._k,[b])});
   migrateKeys();
   STORES.forEach(st=>{const n=new Set(st.publishers||[]);STORE_TAGS[st.id]=new Set(PUBS.filter(p=>!p.zone&&n.has(p.name)).flatMap(p=>p.tags||[]))});
 }

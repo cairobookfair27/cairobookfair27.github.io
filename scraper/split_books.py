@@ -2,6 +2,7 @@
 """يقسّم data/books.json لملف صغير لكل متجر + فهرس، عشان الموقع مايحمّلش 9 ميجا أول ما يفتح.
 الناتج: data/books-index.json (المتاجر والعملات وعدد الكتب) و data/books/<متجر>.json
 بيتشغل بعد السحب في نفس الـworkflow. data/books.json نفسه مابيتعدلش."""
+import books_fmt
 import json, os, re, sys
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "data/books.json"
@@ -103,11 +104,12 @@ for b in books:
     if re.fullmatch(r"[A-Za-z0-9_-]{1,60}", s):          # اسم ملف آمن بس
         by.setdefault(s, []).append(b)
 os.makedirs(os.path.join(OUT, "books"), exist_ok=True)
+_BASE = {str(x.get("id")): x.get("base", "") for x in (d.get("stores") or []) if isinstance(x, dict)}
 keep = set()
 for s, lst in by.items():
     keep.add(s + ".json")
-    with open(os.path.join(OUT, "books", s + ".json"), "w", encoding="utf-8") as f:
-        json.dump([slim(b) for b in lst], f, ensure_ascii=False, separators=(",", ":"))
+    with open(os.path.join(OUT, "books", s + ".json"), "w", encoding="utf-8") as f:   # الشكل الجديد (الإصدار ٢): scraper/books_fmt.py
+        json.dump(books_fmt.encode(s, _BASE.get(s, ""), [slim(b) for b in lst]), f, ensure_ascii=False, separators=(",", ":"))
 for fn in os.listdir(os.path.join(OUT, "books")):          # شيل ملفات متاجر اتشالت
     if fn.endswith(".json") and fn not in keep:
         os.remove(os.path.join(OUT, "books", fn))

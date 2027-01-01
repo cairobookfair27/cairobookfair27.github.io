@@ -114,6 +114,18 @@ document.addEventListener('focusin',e=>{if(e.target&&e.target.id==='asst-fab')e.
   mb.addEventListener('pointerdown',on,{passive:true});addEventListener('pointerup',off,{passive:true});addEventListener('pointercancel',off,{passive:true});
   mb.addEventListener('wheel',()=>{on();off()},{passive:true});})();
 
+/* ---------- 6) تجهيز الأسعار في الخلفية ---------- */
+// بعد ما الرئيسية تفتح وتهدى، بنبدأ نحمّل ونجهّز الأسعار بهدوء، فلما الزائر يفتح «الكتب وأسعارها» يلاقيها جاهزة.
+// مابنعملش كده لو الموبايل على «توفير البيانات» أو النت 2G، ولا لو الزائر طلب كده قبل كده (cibf27_noprefetch).
+(()=>{try{
+  const c=navigator.connection||{};
+  if(c.saveData||/(^|-)2g$/.test(c.effectiveType||'')||store.get('noprefetch',false))return;
+  const go=()=>{if(typeof ensureBooks==='function'&&!booksReady)ensureBooks().catch(()=>{})};
+  const idle=window.requestIdleCallback||(f=>setTimeout(f,1));
+  const start=()=>setTimeout(()=>idle(go,{timeout:4000}),1500);
+  if(document.readyState==='complete')start();else addEventListener('load',start,{once:true});
+}catch(_){}})();
+
 /* ---------- 4) أرقام عربية في النصوص الظاهرة ---------- */
 const AR='٠١٢٣٤٥٦٧٨٩';
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','SELECT','CODE','PRE','NOSCRIPT','TITLE']);

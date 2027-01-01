@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """فحص سلامة البيانات (من غير متصفح). بيتشغّل: python tests/test_data.py"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__))), "scraper")); import books_fmt
 import json, os, re, sys
 from urllib.parse import urlparse
 
@@ -41,7 +42,7 @@ for sid, n in idx["counts"].items():
     f = D("books", sid + ".json")
     check(os.path.exists(f), f"ملف المتجر ناقص: {sid}")
     if os.path.exists(f):
-        bk = json.load(open(f, encoding="utf-8"))
+        bk = books_fmt.load(f)   # الشكل القديم أو الجديد (scraper/books_fmt.py)
         check(len(bk) == n, f"عدد كتب {sid} مش مطابق للفهرس")
         base = urlparse(by_id.get(sid, {}).get("base", "")).hostname or ""
         base = base[4:] if base.startswith("www.") else base
@@ -84,7 +85,7 @@ import re as _re, statistics as _stat
 _BK = []
 _bdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "books")
 for _f in os.listdir(_bdir):
-    if _f.endswith(".json"): _BK += json.load(open(os.path.join(_bdir, _f), encoding="utf-8"))
+    if _f.endswith(".json"): _BK += books_fmt.load(os.path.join(_bdir, _f))
 _IX = json.load(open(os.path.join(_bdir, "..", "books-index.json"), encoding="utf-8"))
 _FX = {"USD": 54.2, "SAR": 14.45, "AED": 14.76, "QAR": 14.89, "KWD": 176.5, "JOD": 76.4, "OMR": 140.8, "BHD": 143.8, "TRY": 1.2, "LYD": 9.8, "GBP": 68.5, "EUR": 58.5, "INR": 0.63}
 _FX.update(_IX.get("rates") or {})
