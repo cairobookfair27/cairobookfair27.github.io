@@ -173,6 +173,13 @@ def shopify(st, http, mx):
 NONBOOK = re.compile(r"\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b", re.I)
 
 
+def wq(st):
+    """تصنيف واحد نطلبه من الـ Store API (زي ديوان: «Arabic Books»)، علشان الحد اللي المتجر حاطه (أول 2000 منتج) يبقى كله كتب عربية.
+    ده مش بيعدّي حد المتجر: نفس عدد الصفحات المسموح، بس بنختار القسم."""
+    c = st.get("woo_category")
+    return f"&category={c}" if c else ""
+
+
 def woo_book_cats(st, http):
     """أرقام تصنيف «الكتب» وكل التصنيفات اللي تحته (من الـ Store API) علشان نسيب الكتب بس في المتاجر المختلطة."""
     slug = st.get("books_cat")
@@ -205,7 +212,7 @@ def woo(st, http, mx):
     while True:
         page += 1
         if time.time() - http.t0 > BUDGET: sst["page"] = page; log("   وقت المتجر خلص، هنكمّل من هنا المرة الجاية"); break
-        r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?per_page=100&page={page}"))
+        r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?per_page=100&page={page}" + wq(st)))
         if not r:
             sst["page"] = 1; sst["full"] = time.time()
             if start > 1 and not out: start = 1; page = 0; continue
@@ -477,7 +484,7 @@ def popular(st, http, kind):
                 for i, p in enumerate((r.json().get("products") or []) if r else [], 1):
                     ranks[urljoin(st["base"], "/products/" + p.get("handle", ""))] = i
             else:
-                r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?orderby={wo}&order=desc&per_page=100"))
+                r = http.get(urljoin(st["base"], f"/wp-json/wc/store/v1/products?orderby={wo}&order=desc&per_page=100" + wq(st)))
                 for i, p in enumerate((r.json() if r else []) or [], 1):
                     if isinstance(p, dict) and p.get("permalink"): ranks[p["permalink"]] = i
         except Exception as e:

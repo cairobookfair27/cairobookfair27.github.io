@@ -20,9 +20,10 @@
       "شركة الشرق للمكتبات (ديوان)",
       "شركة ديوان الشرق لإدارة المكتبات"
     ],
-    "books_cat": "books",
+    "books_cat": "arabic-books",
     "mixed": true,
-    "shop": true
+    "shop": true,
+    "woo_category": "20070"
   },
   {
     "id": "aseer",
