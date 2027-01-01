@@ -74,6 +74,7 @@ for path in FILES:
     for P in (d["prizes"] if "prizes" in d else [d]):
         if P["prize_id"] not in PZ:
             PZ[P["prize_id"]] = {"id": P["prize_id"], "name": P["prize"], "url": P.get("url", ""), "cty": P.get("country", "")}
+            if P.get("short"): PZ[P["prize_id"]]["short"] = P["short"]
             prizes.append(PZ[P["prize_id"]])
         elif P.get("country") and not PZ[P["prize_id"]]["cty"]: PZ[P["prize_id"]]["cty"] = P["country"]
         for e in P["entries"]:

@@ -31,7 +31,7 @@ document.head.appendChild(css);
 
 let AW=null,awP=null,f={p:[],st:[],y:[],g:[],c:[],fair:false,price:false,q:''},openP=false,openY=false,openC=false,lim=60,PRICE=null,BYKEY=new Map(),BYPUB=new Map();
 let PC={};
-function load(){return awP||(awP=fetch('data/awards.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{AW=j;PC={};(AW.prizes||[]).forEach(p=>PC[p.id]=CN(p.cty));index()}).catch(()=>{AW={items:[],prizes:[]}}))}
+function load(){return awP||(awP=fetch('data/awards.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{AW=j;PC={};(AW.prizes||[]).forEach(p=>{PC[p.id]=CN(p.cty);if(p.short&&!SHORT[p.id])SHORT[p.id]=p.short});index()}).catch(()=>{AW={items:[],prizes:[]}}))}
 const key=s=>norm(String(s||'').replace(/\(.*?\)|\[.*?\]/g,''));
 const toks=s=>norm(s).split(' ').filter(w=>w.length>=3);
 const ORD={winner:0,shortlist:1,longlist:2};

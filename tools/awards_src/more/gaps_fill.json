@@ -1,0 +1,497 @@
+{
+ "prizes": [
+  {
+   "prize_id": "kabdulaziz_book",
+   "prize": "جائزة الملك عبدالعزيز للكتاب",
+   "url": "",
+   "country": "السعودية",
+   "entries": []
+  },
+  {
+   "prize_id": "sharjah_kids",
+   "prize": "جائزة الشارقة لكتاب الطفل",
+   "url": "",
+   "country": "الإمارات",
+   "entries": [
+    {
+     "year": 2017,
+     "category": "كتاب الطفل بالعربية (4-12 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "كل يوم",
+     "author": "رانيا زبيب",
+     "translator": "",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/4/19/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A6%D9%89-%D9%84%D9%84%D8%B7%D9%81%D9%84/3197021"
+    },
+    {
+     "year": 2017,
+     "category": "كتاب اليافعين بالعربية (13-17 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "رحلات وسيم",
+     "author": "إبراهيم شلبي",
+     "translator": "",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.youm7.com/story/2017/4/19/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A6%D9%89-%D9%84%D9%84%D8%B7%D9%81%D9%84/3197021"
+    },
+    {
+     "year": 2018,
+     "category": "كتاب الطفل بالعربية (4-12 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "حلم أم اثنان",
+     "author": "ناهد الشوا",
+     "translator": "",
+     "publisher": "دار كتب نون",
+     "country": "",
+     "source": "https://www.emaratalyoum.com/life/culture/2018-04-19-1.1091192"
+    },
+    {
+     "year": 2018,
+     "category": "كتاب اليافعين بالعربية (13-17 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "طائر الرعد",
+     "author": "سونيا النمر",
+     "translator": "",
+     "publisher": "مؤسسة تامر للتعليم المجتمعي",
+     "country": "",
+     "source": "https://www.emaratalyoum.com/life/culture/2018-04-19-1.1091192"
+    },
+    {
+     "year": 2019,
+     "category": "كتاب الطفل بالعربية (4-12 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "يد أمي",
+     "author": "عائشة العاجل",
+     "translator": "",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.emaratalyoum.com/life/culture/2019-04-18-1.1203921"
+    },
+    {
+     "year": 2019,
+     "category": "كتاب اليافعين بالعربية (13-17 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "جزيرة الخواتم",
+     "author": "هند سيف البار",
+     "translator": "",
+     "publisher": "",
+     "country": "",
+     "source": "https://www.emaratalyoum.com/life/culture/2019-04-18-1.1203921"
+    },
+    {
+     "year": 2023,
+     "category": "كتاب الطفل بالعربية (4-12 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "حكاية من لونين",
+     "author": "عبد الله محمد الشرهان",
+     "translator": "",
+     "publisher": "دار أجيال",
+     "country": "",
+     "source": "https://sharjah24.ae/ar/Articles/2023/05/04/ZX37"
+    },
+    {
+     "year": 2023,
+     "category": "كتاب اليافعين بالعربية (13-17 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "جدتي الرقمية",
+     "author": "أحمد قرني",
+     "translator": "",
+     "publisher": "دار شأن للنشر والتوزيع",
+     "country": "",
+     "source": "https://sharjah24.ae/ar/Articles/2023/05/04/ZX37"
+    },
+    {
+     "year": 2024,
+     "category": "كتاب الطفل بالعربية (4-12 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "سأصطاد فطوري",
+     "author": "ميثاء الخياط",
+     "translator": "",
+     "publisher": "مجموعة كلمات",
+     "country": "الإمارات",
+     "source": "https://sharjah24.ae/ar/Articles/2024/05/01/Z11"
+    },
+    {
+     "year": 2024,
+     "category": "كتاب اليافعين بالعربية (13-17 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "السر المدفون",
+     "author": "طارق البكري",
+     "translator": "",
+     "publisher": "مجموعة كلمات",
+     "country": "لبنان",
+     "source": "https://sharjah24.ae/ar/Articles/2024/05/01/Z11"
+    },
+    {
+     "year": 2025,
+     "category": "كتاب الطفل بالعربية (4-12 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "ششش... هذا سر",
+     "author": "محمد كسبر",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.emaratalyoum.com/life/culture/2025-04-24-1.1938846"
+    },
+    {
+     "year": 2025,
+     "category": "كتاب اليافعين بالعربية (13-17 سنة)",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "على خط الاستواء",
+     "author": "أسماء السكاف",
+     "translator": "",
+     "publisher": "",
+     "country": "البحرين",
+     "source": "https://www.emaratalyoum.com/life/culture/2025-04-24-1.1938846"
+    },
+    {
+     "year": 2025,
+     "category": "الكتاب الصوتي العربي",
+     "genre": "kids",
+     "stage": "winner",
+     "rank": 1,
+     "title": "البقراتُ العزيزات",
+     "author": "ناهد الشوا",
+     "translator": "",
+     "publisher": "",
+     "country": "الأردن",
+     "source": "https://www.emaratalyoum.com/life/culture/2025-04-24-1.1938846"
+    }
+   ]
+  },
+  {
+   "prize_id": "katara",
+   "prize": "جائزة كتارا للرواية العربية",
+   "url": "https://kataranovels.katara.net/",
+   "country": "قطر",
+   "entries": [
+    {
+     "year": 2024,
+     "category": "الروايات المنشورة",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "نجع المحاريق",
+     "author": "أنهار عطية",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.alaraby.co.uk/culture/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%809-%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9"
+    },
+    {
+     "year": 2024,
+     "category": "الروايات المنشورة",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "حكاية السيدة التي سقطت في الحفرة",
+     "author": "إيناس حليم",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.alaraby.co.uk/culture/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%809-%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9"
+    },
+    {
+     "year": 2024,
+     "category": "الروايات المنشورة",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "الشماشرجي",
+     "author": "محمود جمال",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.alaraby.co.uk/culture/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%809-%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9"
+    },
+    {
+     "year": 2024,
+     "category": "الروايات المنشورة",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "رجل تتعقبه الغربان",
+     "author": "يوسف المحيميد",
+     "translator": "",
+     "publisher": "",
+     "country": "السعودية",
+     "source": "https://www.alaraby.co.uk/culture/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%809-%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9"
+    },
+    {
+     "year": 2024,
+     "category": "الروايات المنشورة",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "طبول الوادي",
+     "author": "محمود الرحبي",
+     "translator": "",
+     "publisher": "",
+     "country": "عُمان",
+     "source": "https://www.alaraby.co.uk/culture/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%809-%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9"
+    },
+    {
+     "year": 2024,
+     "category": "الروايات المنشورة",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "جسر النحاس",
+     "author": "نزار آغري",
+     "translator": "",
+     "publisher": "",
+     "country": "سوريا",
+     "source": "https://www.alaraby.co.uk/culture/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%809-%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9"
+    }
+   ]
+  },
+  {
+   "prize_id": "sawiris",
+   "prize": "جائزة ساويرس الثقافية",
+   "url": "",
+   "country": "مصر",
+   "entries": [
+    {
+     "year": 2024,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "الغابة والقفص",
+     "author": "طلال فيصل",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.vetogate.com/5048168"
+    },
+    {
+     "year": 2024,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "هناك حيث ينتهي النهر",
+     "author": "مريم عبد العزيز",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.vetogate.com/5048168"
+    },
+    {
+     "year": 2024,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "مساكن الأمريكان",
+     "author": "هبة خميس",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.vetogate.com/5048168"
+    },
+    {
+     "year": 2024,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "صورة شخصية للموت",
+     "author": "إسلام أحمد",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.vetogate.com/5048168"
+    },
+    {
+     "year": 2024,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "أرشيف ريبليكا",
+     "author": "بسمة ناجي",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.vetogate.com/5048168"
+    },
+    {
+     "year": 2024,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "أيام سمير حمص",
+     "author": "هند جعفر",
+     "translator": "",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.vetogate.com/5048168"
+    }
+   ]
+  },
+  {
+   "prize_id": "zayed",
+   "prize": "جائزة الشيخ زايد للكتاب",
+   "url": "",
+   "country": "الإمارات",
+   "entries": [
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "النور ينتظرك",
+     "author": "د. شما بنت محمد بن خالد آل نهيان",
+     "translator": "",
+     "publisher": "منشورات الدار المصرية اللبنانية",
+     "country": "",
+     "source": "https://www.albayan.ae/five-senses/east-and-west/2018-11-15-1.3410076"
+    },
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "ستشرق الشمس ولو بعد حين",
+     "author": "تغريد عارف النجار",
+     "translator": "",
+     "publisher": "السلوى للدراسات والنشر",
+     "country": "",
+     "source": "https://ahmedtoson.blogspot.com/2018/11/10.html"
+    },
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "سر على دفتر ساري",
+     "author": "رانيا زبيب ضاهر",
+     "translator": "",
+     "publisher": "دار الساقي",
+     "country": "",
+     "source": "https://ahmedtoson.blogspot.com/2018/11/10.html"
+    },
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "أصوات العالم",
+     "author": "نادية النجار",
+     "translator": "",
+     "publisher": "دار الهدهد للنشر والتوزيع",
+     "country": "",
+     "source": "https://ahmedtoson.blogspot.com/2018/11/10.html"
+    },
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "حور تشرب الشاي مع القمر",
+     "author": "جمال بوطيب",
+     "translator": "",
+     "publisher": "مؤسسة مقاربات للنشر والصناعات الثقافية",
+     "country": "",
+     "source": "https://ahmedtoson.blogspot.com/2018/11/10.html"
+    },
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "أجنحة طائرتي",
+     "author": "رجاء ملاح",
+     "translator": "",
+     "publisher": "معالم للطباعة والنشر والتوزيع - دار المؤلف للنشر والطباعة والتوزيع",
+     "country": "",
+     "source": "https://ahmedtoson.blogspot.com/2018/11/10.html"
+    },
+    {
+     "year": 2019,
+     "category": "أدب الطفل والناشئة",
+     "genre": "kids",
+     "stage": "longlist",
+     "title": "معطفي القرمزي",
+     "author": "حصة جوعان المزروعي",
+     "translator": "",
+     "publisher": "دار العالم العربي للنشر والتوزيع",
+     "country": "",
+     "source": "https://ahmedtoson.blogspot.com/2018/11/10.html"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "prize_id": "kabdulaziz_book",
+   "year": 2018,
+   "why": "No 2018 edition: the 3rd edition was announced Sep 2017 (Okaz 1571764), with its ceremony in Dec 2017, and the 4th was announced Jul 2019 (Okaz 1736806). Both are already covered as 2017 and 2019."
+  },
+  {
+   "prize_id": "kabdulaziz_book",
+   "year": 2020,
+   "why": "No edition after the 4th (2019) found in SPA, Okaz, Aleqt, Sabq or Saudipedia. Searches for a 5th edition (الدورة الخامسة) only turned up other prizes, so the prize appears dormant from 2020 to 2026."
+  },
+  {
+   "prize_id": "sharjah_kids",
+   "year": 2020,
+   "why": "No award in 2020: the festival was not held (11th edition Apr 2019, 12th edition May 2021)."
+  },
+  {
+   "prize_id": "sharjah_kids",
+   "year": 2026,
+   "why": "No 2026 award found. The 16th festival was Apr 2025, and the 17th festival (entries open until 1 Feb 2027) is the next one, so no edition appears to have been held in 2026."
+  },
+  {
+   "prize_id": "sharjah_kids",
+   "year": 2025,
+   "why": "Publishers for the 2025 winners are not named in the sources."
+  },
+  {
+   "prize_id": "sharjah_kids",
+   "year": 2017,
+   "why": "Publishers not stated for 2017. 2019 publishers are also unknown."
+  },
+  {
+   "prize_id": "katara",
+   "year": 2024,
+   "why": "6 non-winning shortlist titles added; the 3 winners are already in the data. Existing 2024 longlist rows with blank titles for these same authors should be merged or superseded. Publishers not given in the source."
+  },
+  {
+   "prize_id": "katara",
+   "year": 2017,
+   "why": "No published-novel shortlist was found for 2017 to 2022. Katara appears to have announced only winners in those years (lists of 9 or 18 start with the 2023 edition)."
+  },
+  {
+   "prize_id": "sawiris",
+   "year": 2017,
+   "why": "The 12th-round shortlist (announced Dec 2016) was not found. The likely Ahram Gate page (News/1361587) could not be fetched because of a server error."
+  },
+  {
+   "prize_id": "sawiris",
+   "year": 2024,
+   "why": "Only the young-writer shortlists were published (Dec 2023). No senior-writer (كبار الكتاب) shortlist found. Publishers not given."
+  },
+  {
+   "prize_id": "zayed",
+   "year": 2019,
+   "why": "7 longlist titles added; the other 3 (the winner and 2 shortlisted) are already in the data. The sources give no author countries; these were filled from general knowledge and left blank for رجاء ملاح."
+  }
+ ]
+}
