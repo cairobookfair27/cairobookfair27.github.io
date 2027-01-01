@@ -1331,5 +1331,15 @@
     ],
     "shop": true,
     "currency": "SAR"
+  },
+  {
+    "id": "allprints",
+    "name": "شركة المطبوعات للتوزيع والنشر",
+    "base": "https://all-prints.com",
+    "publishers": [
+      "شركة المطبوعات للتوزيع والنشر (بيروت)"
+    ],
+    "shop": true,
+    "currency": "USD"
   }
 ]

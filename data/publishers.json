@@ -369,7 +369,7 @@
 {"id": 368, "name": "دار اليازوري العلمية للنشر والتوزيع (الأردن)", "hall": 3, "stand": "K64", "area": 9, "country": "الأردن", "tags": ["acad", "arab"], "links": {"fb": "https://www.facebook.com/yazorigroup/"}},
 {"id": 369, "name": "دار العصماء للطباعة والنشر والتوزيع (سوريا)", "hall": 3, "stand": "K65", "area": 9, "country": "سوريا", "tags": ["gen", "arab"]},
 {"id": 370, "name": "اتحاد كتّاب وأدباء الإمارات (الإمارات)", "hall": 3, "stand": "K66", "area": 9, "country": "الإمارات", "tags": ["gen", "arab", "gov"], "links": {"fb": "https://www.facebook.com/EWUABUDHABI"}},
-{"id": 371, "name": "شركة المطبوعات للتوزيع والنشر (بيروت)", "hall": 3, "stand": "K67", "area": 18, "country": "لبنان", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/allprintslb"}},
+{"id": 371, "name": "شركة المطبوعات للتوزيع والنشر (بيروت)", "hall": 3, "stand": "K67", "area": 18, "country": "لبنان", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/allprintslb", "web": "https://all-prints.com"}},
 {"id": 372, "name": "المكتبة الشرقية (بيروت)", "hall": 3, "stand": "K68", "area": 18, "country": "لبنان", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/LibrairieOrientaleOfficial"}},
 {"id": 373, "name": "دار المجاني (بيروت)", "hall": 3, "stand": "K68", "area": 18, "country": "لبنان", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/Daralmajani"}},
 {"id": 374, "name": "دار أدب للنشر والتوزيع (السعودية)", "hall": 3, "stand": "K69", "area": 9, "country": "السعودية", "tags": ["gen", "arab"]},
