@@ -1,5 +1,5 @@
 /* 🤖 مساعد المعرض: شات بيرد من بيانات الموقع نفسه (الدور، الأجنحة، الأبواب، الأسعار، معلومات الزيارة).
-   مفيش ذكاء اصطناعي خارجي ولا سيرفر: الأسئلة مابتخرجش من الموبايل، وبيشتغل من غير نت بعد أول فتحة (قرار عمر).
+   مفيش ذكاء اصطناعي خارجي ولا سيرفر: الأسئلة مابتخرجش من الموبايل، وبيشتغل من غير نت بعد أول فتحة.
    بيتحمّل بعد app.js وsearch.js، وبيستخدم: PUBS, HALLS, BOOKS, ensureBooks, storeOf, storeStands, standPubs,
    standCenter, nearestDoor, doorTxt, stepDirections, toggleTour, tour, linkBtns, fmt, norm, esc, go, searchBooks, HALLNOTE. */
 (function(){
@@ -62,7 +62,7 @@ body.asst-open #asst{display:flex}
 `;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
-/* الشخصيات: بتتغيّر عشوائي كل 5 دقايق (طلب عمر). كلها مرسومة هنا، مش مأخوذة من أي شخصية معروفة */
+/* الشخصيات: بتتغيّر عشوائي كل 5 دقايق. كلها مرسومة هنا، مش مأخوذة من أي شخصية معروفة */
 const CHARS=[
  {k:'boy',n:'ولد صغير',sc:.8,skin:'#e0a676',cl:'#f08c00',lg:'#1c4f8a',hair:'boy',hi:['أنا بحب القصص! 📚','اسألني على أي كتاب','عايز تروح أنهي دار؟']},
  {k:'man',n:'راجل',sc:1,skin:'#d9976a',cl:'#0d7a8c',lg:'#2d3a63',hair:'man',gl:1,hi:['عندك سؤال؟ 📚','أوصّلك لأي دار 🧭','تايه؟ قولي جناحك']},
@@ -136,7 +136,7 @@ box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b id="asst-
 document.body.appendChild(box);
 
 const log=box.querySelector('#asst-log'),q=box.querySelector('#asst-q'),chips=box.querySelector('#asst-chips');
-/* الأسئلة المقترحة بتتغيّر عشوائي كل ما المساعد يتفتح (قرار عمر: مفيش دار أو كتاب ثابت يتقدم على غيره).
+/* الأسئلة المقترحة بتتغيّر عشوائي كل ما المساعد يتفتح (مفيش دار أو كتاب ثابت يتقدم على غيره).
    الدار بتتختار بالتساوي من كل دور المعرض، والكتاب: متجر عشوائي بالتساوي الأول وبعدين كتاب منه (زي عجلة «اختارلي كتاب»). */
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -400,7 +400,7 @@ async function reply(raw){
 }
 
 let busy=false;
-/* الصوت (طلب عمر): 🎤 يسأل بصوته (نفس لوحة «بسمعك» اللي بتظهر الكلام مكتوب وهو بيتقال، للصم كمان)،
+/* الصوت: 🎤 يسأل بصوته (نفس لوحة «بسمعك» اللي بتظهر الكلام مكتوب وهو بيتقال، للصم كمان)،
    والرد بيتقري بصوت لو السؤال اتسأل بالصوت، أو لو «🔈 اقرأ الردود» شغال، أو بزرار «🔊 اسمع الرد» تحت كل رد. */
 const V=()=>window.a11yVoice;
 let sayOn=!!store.get('asst_say',false);

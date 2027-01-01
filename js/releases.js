@@ -1,4 +1,4 @@
-/* 🆕 إصدارات 2027 (طلب عمر): الجديد عند كل دار زي ما الدار نفسها أعلنت عنه، من data/new-releases.json.
+/* 🆕 إصدارات 2027: الجديد عند كل دار زي ما الدار نفسها أعلنت عنه، من data/new-releases.json.
    - صفحة الدار: قسم «🆕 إصدارات 2027» فوق كتب الجوايز وكتب المتجر (بيغلّف renderPub)، في كل أجنحة الدار.
    - لو الكتاب موجود على الموقع الرسمي للدار (نفس بداية العنوان في متجرها) بيظهر سعره وزرار «تصفّح على الموقع الرسمي».
      وإلا «أضف إلى قائمتي» بمفتاح nr:… وقائمتي بتعرض مكان الدار في المعرض (window.nrInfo).
@@ -45,7 +45,7 @@ window.renderNew=function(){
   const v=$('v-new');if(!v)return;
   if(!NR){v.innerHTML='<h2 class="t">🆕 إصدارات 2027</h2><div class="empty">بيحمّل…</div>';return}
   const list=Object.entries(NR).filter(([name,x])=>x.items.length&&pubsNamed(name).length);
-  for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}   // ترتيب الدور عشوائي كل مرة عشان مفيش دار تتقدم على دار (قرار عمر)
+  for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}   // ترتيب الدور عشوائي كل مرة عشان مفيش دار تتقدم على دار
   let h=`<h2 class="t">🆕 إصدارات 2027</h2><p class="sm">الجديد عند دور النشر زي ما الدور نفسها أعلنت عنه. كل كتاب ليه مكان داره في المعرض، وسعره لو منشور على موقعها الرسمي. ترتيب الدور بيتغيّر عشوائي كل مرة.</p>`;
   if(!list.length)h+='<div class="empty">لسه مفيش إصدارات متسجلة.</div>';
   for(const [name,x] of list){const ps=pubsNamed(name);
