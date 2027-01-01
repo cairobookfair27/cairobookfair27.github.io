@@ -10,6 +10,16 @@ d = json.load(open(SRC, encoding="utf-8"))
 books_all = d.get("books", [])
 # الموقع أصلًا بيتجاهل أي كتاب من غير سعر صالح، فمفيش داعي نحمّله للزوار
 books = [b for b in books_all if isinstance(b.get("p"), (int, float)) and 0 < b["p"] <= 200000 and b.get("t")]
+# المؤلف الناقص من المصادر الموثوقة (fill_authors.py)، في ملفات الموقع بس
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import fill_authors
+    books = [dict(b) for b in books]
+    _n0 = sum(1 for b in books if b.get("a"))
+    _st = fill_authors.fill(books, d.get("stores"))
+    print(f"authors: {_n0} -> {sum(1 for b in books if b.get('a'))}", dict(_st))
+except Exception as e:                                     # لو حصل أي خطأ، الملفات تطلع زي الأول
+    print("authors: fill skipped:", e)
 def slim(b):
     """بيشيل الحقول الفاضية أو الافتراضية عشان الملفات تبقى أخف (الموقع بيفترض: عملة EGP، متوفر، من غير خصم)."""
     b = dict(b)
