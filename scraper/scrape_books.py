@@ -134,6 +134,94 @@ def rec(store, title, url, price, old=None, author="", publisher="", stock=None,
             "st": stock, "u": url, "c": (STORE_CUR.get(store) if store in FORCE_CUR else None) or cur or STORE_CUR.get(store)}
 
 
+# ---------- المؤلف (من البيانات اللي بنجيبها أصلًا، من غير طلبات زيادة) ----------
+AU_LABEL = r"(?:اسم\s+ال?مؤل[ّ]?فة?|ال?مؤل[ّ]?فة?|المؤلفون|تأليف|تاليف|ال?كاتبة?|بقلم|authors?|written\s+by|المؤلف)"
+AU_TAG = re.compile(r"^\s*" + AU_LABEL + r"\s*[:：_|\-–]\s*(.{2,120}?)\s*$", re.I)            # وسم زي «تأليف: جورج أريون» أو author:Name
+AU_TXT = re.compile(r"(?<![\w\u0600-\u06FF])(?<!عن )(?<!عن ال)" + AU_LABEL + r"\s*[:：]\s*([^\n\r|]{2,120})", re.I)   # «اسم المؤلف : أحمد مراد» في الوصف
+AU_STOP = re.compile(r"\s*(?:[|؛;•]|\s[-–]\s|(?<!\w)(?:ال)?(?:مترجم|ترجمة|تعريب|الناشر|دار النشر|الرسوم|رسوم|رسم|تحقيق|مراجعة|تقديم|عدد الصفحات|الصفحات|سنة النشر|الطبعة|ISBN|Publisher|Translat\w*|Illustrat\w*|Pages)(?!\w)\s*[:：]?).*$", re.I)
+AU_BAD = re.compile(r"(?:^|\s)(?:ال)?(?:دار|مكتبة|مكتبات|للنشر|النشر|للطباعة|والتوزيع|مؤسسة|مركز|شركة|منشورات|مجموعة\s+مؤلفين|مؤلفين|غير\s+معروف|متنوع|متنوعة|روايات|سلسلة|قصص)(?:\s|$)|publish|press\b|books?\b|\bteam\b|series\b|collection\b|various|unknown|my store|\bltd\b|\binc\b|https?:|www\.", re.I)
+AU_ATTR = re.compile(r"author|writer|mualef|moalef|muallif|almualif|al-?mo?allif|كاتب|مؤلف|تأليف|%d9%85%d8%a4%d9%84%d9%81|%d9%83%d8%a7%d8%aa%d8%a8|%d8%aa%d8%a3%d9%84%d9%8a%d9%81", re.I)
+AU_NOT = re.compile(r"translat|ترجم|مترجم|illustrat|رسوم|رسام|publisher|ناشر|نشر|%d8%aa%d8%b1%d8%ac%d9%85", re.I)
+
+
+def _nm(s):
+    return re.sub(r"[\s\u0640\u064B-\u0652()\-_.،,]+", " ", str(s or "")).strip().lower().replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").replace("ة", "ه").replace("ى", "ي")
+
+
+def clean_author(a, st=None):
+    """اسم مؤلف نظيف، أو "" لو شكله اسم ناشر أو قسم أو مترجم."""
+    a = SAFE_RX.sub(" ", BeautifulSoup(str(a or ""), "html.parser").get_text(" ") if "<" in str(a or "") else str(a or ""))
+    a = re.sub(r":::\d+$", "", a)                                  # Goodword: «Saniyasnain Khan:::100001»
+    a = AU_STOP.sub("", a).strip(" \t:：.،,-–\u200f\u200e")
+    a = re.sub(r"\s+", " ", a)
+    if not (2 <= len(a) <= 80) or len(a.split()) > 8 or AU_BAD.search(a) or not re.search(r"[A-Za-z\u0600-\u06FF]", a): return ""
+    if re.search(r"\d{3,}", a): return ""
+    if st:
+        n = _nm(a)
+        for x in [st.get("name", "")] + list(st.get("publishers") or []):
+            y = _nm(re.sub(r"\(.*?\)", "", x))
+            if y and (n == y or n in y or y in n): return ""
+    return a
+
+
+def author_from_tags(tags, st=None):
+    if isinstance(tags, str): tags = tags.split(",")
+    for t in tags or []:
+        t = t.get("name", "") if isinstance(t, dict) else str(t)
+        m = AU_TAG.match(t)
+        if m and not AU_NOT.search(t.split(m.group(1))[0]):
+            a = clean_author(m.group(1), st)
+            if a: return a
+    return ""
+
+
+def author_from_text(html, st=None):
+    if not html: return ""
+    txt = BeautifulSoup(str(html), "html.parser").get_text("\n") if "<" in str(html) else str(html)
+    for m in AU_TXT.finditer(txt):
+        a = clean_author(m.group(1), st)
+        if a: return a
+    return ""
+
+
+def shopify_author(p, st):
+    """المؤلف في Shopify: وسم صريح (author:/تأليف:)، وبعدين «المؤلف:» في الوصف، وبعدين vendor بس لو المتجر بيستخدمه للمؤلف (vendor_author في stores.json)."""
+    a = author_from_tags(p.get("tags"), st) or author_from_text(p.get("body_html"), st)
+    if not a and st.get("vendor_author"): a = clean_author(p.get("vendor"), st)
+    return a
+
+
+def woo_author(p, st):
+    """المؤلف في WooCommerce Store API: خاصية (pa_author/المؤلف/الكاتب)، وبعدين وسم «تأليف: …»، وبعدين «المؤلف:» في الوصف المختصر."""
+    for at in p.get("attributes") or []:
+        key = f"{at.get('name', '')} {at.get('taxonomy', '')}"
+        if AU_ATTR.search(key) and not AU_NOT.search(key):
+            names = [clean_author(t.get("name", ""), st) for t in (at.get("terms") or []) if isinstance(t, dict)]
+            names = [n for n in names if n]
+            if names: return "، ".join(dict.fromkeys(names))[:150]
+    return author_from_tags(p.get("tags"), st) or author_from_text(p.get("short_description"), st) or author_from_text(p.get("description"), st)
+
+
+def author_in_page(soup, st):
+    """صفحة الكتاب: خانة مكتوب جنبها «المؤلف» أو «تأليف» (جدول أو قايمة)، قريب من عنوان الكتاب بس
+    (علشان مانخدش مؤلف كتاب مقترح تحت الصفحة)."""
+    h1 = soup.find("h1")
+    if h1 is None: return ""
+    for el in h1.find_all_next(["th", "td", "dt", "span", "label", "strong", "b", "li", "div", "p"], limit=400):
+        if el.find(["div", "li", "p", "table", "ul"]): continue
+        t = el.get_text(" ", strip=True)
+        if not t or len(t) > 100: continue
+        if re.fullmatch(AU_LABEL + r"\s*[:：]?", t, re.I):
+            nxt = el.find_next_sibling()
+            if nxt is not None:
+                a = clean_author(nxt.get_text(" ", strip=True), st)
+                if a: return a[:150]
+        elif AU_TXT.search(t):
+            a = author_from_text(t, st)
+            if a: return a[:150]
+    return ""
+
+
 # ---------- 1) Shopify ----------
 def shopify(st, http, mx):
     out, seen = [], set()
@@ -160,7 +248,7 @@ def shopify(st, http, mx):
         for p in items:
             v = (p.get("variants") or [{}])[0]
             x = rec(st["id"], p.get("title"), urljoin(st["base"], "/products/" + p.get("handle", "")),
-                    num(v.get("price")), num(v.get("compare_at_price")), "", p.get("vendor", ""), v.get("available"))
+                    num(v.get("price")), num(v.get("compare_at_price")), shopify_author(p, st), p.get("vendor", ""), v.get("available"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
         log(f"   Shopify صفحة {page}: {len(out)}")
@@ -236,7 +324,7 @@ def woo(st, http, mx):
                 if not ({c.get("id") for c in (p.get("categories") or [])} & keep): skipped += 1; continue
             elif st.get("mixed") and NONBOOK.search(name) and not re.search(r"\b(books?|novel|stories|story|cookbook|handbook)\b", name, re.I): skipped += 1; continue
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
-                    "", "", p.get("is_in_stock"), cur=pr.get("currency_code"))
+                    woo_author(p, st), "", p.get("is_in_stock"), cur=pr.get("currency_code"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x)
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
         log(f"   WooCommerce صفحة {page}: {len(out)} كتاب" + (f" (اتخطّى {skipped} منتج مش كتاب)" if skipped else ""))
@@ -273,12 +361,14 @@ def parse_product(st, url, html):
                     if isinstance(br, dict): br = br.get("name", "")
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
-                    if price: return rec(st["id"], d.get("name"), url, price, None, au, br, stock, cur=off.get("priceCurrency"))
+                    if price: return rec(st["id"], d.get("name"), url, price, None, au or author_in_page(soup, st), br, stock, cur=off.get("priceCurrency"))
                     if stock is False: return None
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
     x = json_in_scripts(st, url, soup)
-    if x: return x
+    if x:
+        if not x["a"]: x["a"] = author_in_page(soup, st)[:150]
+        return x
     # بديل: وسوم og / product
     g = lambda p: (soup.find("meta", attrs={"property": p}) or {}).get("content")
     price = num(g("product:price:amount") or g("og:price:amount"))
@@ -303,7 +393,8 @@ def parse_product(st, url, html):
         if price and near_out(h1, box): return None                # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
-    x = rec(st["id"], title, url, price, old, *(ld[1:] if ld else ()), cur=cur) if price else None
+    au, br = (ld[1], ld[2]) if ld else ("", "")
+    x = rec(st["id"], title, url, price, old, au or author_in_page(soup, st), br, cur=cur) if price else None
     if x and from_text: FROM_TEXT.add(url)
     return x
 
@@ -653,6 +744,8 @@ def main():
                 if keep_old(x["d"], full_day(STATE.get(st["id"], {})), cutoff): uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
                 if st.get("arabic_only") and not AR.search(x.get("t", "")): continue
+                o = uniq.get((x["s"], x["u"]))
+                if not x.get("a") and o and o.get("a"): x["a"] = o["a"]      # السحب الجديد مالقاش مؤلف: نسيب المؤلف اللي كان محفوظ
                 x["d"] = today; uniq[(x["s"], x["u"])] = x
             for key, src in (("pop", POP), ("new", NEW)):            # الترتيب الجديد بيحل محل القديم
                 if st["id"] not in src: continue

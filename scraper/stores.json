@@ -539,7 +539,8 @@
     "publishers": [
       "Goodword Books"
     ],
-    "shop": true
+    "shop": true,
+    "vendor_author": true
   },
   {
     "id": "albalsam",
@@ -820,7 +821,8 @@
     "base": "https://rewayatmasreya.com",
     "publishers": [
       "الشركة العربية الحديثة للطبع والنشر والتوزيع"
-    ]
+    ],
+    "vendor_author": true
   },
   {
     "id": "altadwen",
