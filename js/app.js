@@ -60,11 +60,23 @@ function setBooks(d,persist){
     x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true};
   BOOKS=BOOKS.filter(toEGP);
   CATALOG.forEach(x=>{if(x.p!=null&&x.p>0&&!toEGP(x)){x.p=null;x.o=null}});   // نافد بعملة مالهاش سعر صرف: بيفضل من غير سعر
-  BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
-  CATALOG.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
+  BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=kFix(norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,'')))});
+  CATALOG.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=kFix(norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,'')))});
   CGROUPS=new Map(); CATALOG.forEach(b=>{if(!CGROUPS.has(b._k))CGROUPS.set(b._k,[]);CGROUPS.get(b._k).push(b)});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
+  migrateKeys();
   STORES.forEach(st=>{const n=new Set(st.publishers||[]);STORE_TAGS[st.id]=new Set(PUBS.filter(p=>!p.zone&&n.has(p.name)).flatMap(p=>p.tags||[]))});
+}
+// «الحب و الخوف» و«الحب والخوف» نفس الكتاب: حرف العطف بيتلزق في اللي بعده في مفتاح الكتاب
+const kFix=k=>k.replace(/ و (?=\S)/g,' و');
+// قوايم اتحفظت بالمفتاح القديم (فيه «و » منفصلة) بتتنقل للمفتاح الجديد من غير ما تضيع، وبتتشال التكرارات
+function migrateKeys(){
+  const skip=k=>/^(nr|pb):/.test(k),fix=k=>skip(k)?k:kFix(k);
+  let ch=false;
+  const seen=new Set(),w2=[];
+  for(const w of wish){const k=fix(w.k);if(k!==w.k)ch=true;if(seen.has(k)){ch=true;continue}seen.add(k);w2.push(k===w.k?w:Object.assign({},w,{k}))}
+  if(ch){wish=w2;saveWish()}
+  const b=store.get('bought',[]);if(Array.isArray(b)){const b2=[...new Set(b.map(fix))];if(b2.length!==b.length||b2.some((k,i)=>k!==b[i]))store.set('bought',b2)}
 }
 const storeOf=id=>STORES.find(s=>s.id===id)||{id,name:id,base:''};
 const storeStands=id=>{const n=new Set(storeOf(id).publishers||[]);return PUBS.filter(p=>!p.zone&&n.has(p.name))};
@@ -174,8 +186,9 @@ function renderResume(){
 function renderHome(){
   renderResume(); renderCountdown();
   $('info-halls').innerHTML=[1,2,3,4,5,6].map(h=>`<button data-go="hall-${h}" style="background:${HC[h]}">${h}</button>`).join('');
-  $('cnt-pubs').textContent=PUBS.length+' دار نشر';
-  $('cnt-pubs2').textContent=PUBS.length+' دار نشر في القاعات الست · تصفّحها وفلترها بالمجال';
+  const PUBN=new Set(PUBS.filter(x=>x.name&&!x.zone).map(x=>x.name+'|'+(x.country||''))).size;   // دور بأسماء مختلفة (من غير الأجنحة اللي اسمها مش واضح في الخريطة)
+  $('cnt-pubs').textContent=PUBN+' دار نشر';
+  $('cnt-pubs2').textContent=PUBN+' دار نشر في القاعات الست · تصفّحها وفلترها بالمجال';
   const g=[1,2,3,4,5,6].map(hallBox).join(''); $('home-halls').innerHTML=g; $('halls-grid').innerHTML=g;
   $('home-tags').innerHTML=Object.entries(TAGS).map(([k,v])=>`<button class="tag" data-go="tag-${k}">${TAGI[k]} ${v}</button>`).join('');
 }
