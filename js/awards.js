@@ -32,7 +32,8 @@ document.head.appendChild(css);
 
 let AW=null,awP=null,f={p:[],st:[],y:[],g:[],c:[],fair:false,price:false,q:''},openP=false,openY=false,openC=false,lim=60,PRICE=null,BYKEY=new Map(),BYPUB=new Map();
 let PC={};
-function load(){return awP||(awP=fetch('data/awards.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{AW=j;PC={};(AW.prizes||[]).forEach(p=>{PC[p.id]=CN(p.cty);if(p.short&&!SHORT[p.id])SHORT[p.id]=p.short});index()}).catch(()=>{AW={items:[],prizes:[]}}))}
+let _awRes;const awLoaded=new Promise(r=>_awRes=r);   // بيخلص لما الجوايز تتحمّل (من غير ما يبدأ التحميل)
+function load(){if(awP)return awP;awP=fetch('data/awards.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{AW=j;PC={};(AW.prizes||[]).forEach(p=>{PC[p.id]=CN(p.cty);if(p.short&&!SHORT[p.id])SHORT[p.id]=p.short});index()}).catch(()=>{AW={items:[],prizes:[]}});awP.then(()=>_awRes());return awP}
 const key=s=>norm(String(s||'').replace(/\(.*?\)|\[.*?\]/g,''));
 const toks=s=>norm(s).split(' ').filter(w=>w.length>=3);
 const ORD={winner:0,shortlist:1,longlist:2};
@@ -122,7 +123,7 @@ function renderAwards(){
 window.renderAwards=renderAwards;
 /* لـ awards-plus.js: القوايم والأماكن والأسعار */
 window.awSetFilter=o=>{f={p:[],st:[],y:[],g:[],c:[],fair:false,price:false,q:'',...o};lim=60;if(curView==='awards')renderAwards();else go('awards')};
-window.AWX={ready:()=>!!AW,live:()=>(AW&&AW.live)||[],items:()=>(AW&&AW.items)||[],load,key,toks,lbl,SHORT,STG,ORD,byKey:k=>BYKEY.get(k)||[],byPub:id=>BYPUB.get(id)||[],bySell:id=>BYSELL.get(id)||[],
+window.AWX={loaded:()=>awLoaded,ready:()=>!!AW,live:()=>(AW&&AW.live)||[],items:()=>(AW&&AW.items)||[],load,key,toks,lbl,SHORT,STG,ORD,byKey:k=>BYKEY.get(k)||[],byPub:id=>BYPUB.get(id)||[],bySell:id=>BYSELL.get(id)||[],
   ensure:()=>{if(AW&&booksReady&&!PRICE)computePrices();return !!PRICE},sell:i=>(SELL&&SELL.get(i))||[],price:i=>PRICE&&PRICE.get(i),last:()=>LAST,rerender:()=>{if(curView==='awards')renderAwards()}};
 
 document.addEventListener('click',e=>{
@@ -171,7 +172,17 @@ if(typeof _pub==='function')window.renderPub=function(p){const r=_pub.apply(this
 }catch(_){}return r};
 
 /* لما القوايم تتحمّل بعد ما الصفحة اترسمت: نعيد رسم الصفحة الحالية من غير ما نغيّر مكان الزائر */
-load().then(()=>{const y=scrollY;try{
+// الملف كبير (حوالي ١٫٢ ميجا) والرئيسية مش محتاجاه: بيتحمّل بعد ما الرئيسية تهدى، أو على طول لو الزائر فتح صفحة تانية أو داس على البحث
+const awStart=new Promise(res=>{
+  const now=()=>res(),home=()=>!location.hash||location.hash==='#home'||location.hash==='#';
+  if(!home())return now();
+  addEventListener('hashchange',()=>{if(!home())now()});
+  document.addEventListener('focusin',e=>{if(e.target&&e.target.matches&&e.target.matches('input,textarea'))now()});
+  const idle=window.requestIdleCallback||(f=>setTimeout(f,1));
+  const later=()=>setTimeout(()=>idle(now,{timeout:3000}),3000);
+  if(document.readyState==='complete')later();else addEventListener('load',later,{once:true});
+});
+awStart.then(load).then(()=>{const y=scrollY;try{
   if(curView==='prices'&&typeof renderPrices==='function'){const pq=$('pq');if(pq&&pq.value&&typeof searchBooks==='function')searchBooks(pq.value)}
   else if(curView==='mybooks')renderWish();else if(curView==='tour')renderTour();
   else if(['hall','list','pub'].includes(curView)&&typeof route==='function')route();

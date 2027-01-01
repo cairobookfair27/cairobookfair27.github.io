@@ -79,7 +79,7 @@ function hallBox(h){
   b.innerHTML=`<summary>🏆 كتب جوايز عند دور القاعة دي (${L.length.toLocaleString('ar-EG')})</summary>`+L.slice(0,25).map(([it,i])=>{const ps=standsOf(it,i).filter(p=>p.hall===h);return `<div class="aw-it"><b>${esc(it.t)}</b><div class="sm">${esc(it.a||'')} · ${esc(X.lbl(it))}</div><div class="row">${ps.slice(0,3).map(p=>`<button class="ic" data-go="hall-${h}-${esc(p.stand)}">📍 ${esc(shortName(p.name))} · <bdi dir="ltr">${esc(p.stand)}</bdi></button>`).join('')}</div></div>`}).join('')+`<button class="ic" data-awhall="${h}">كل كتب الجوايز في قاعة ${h} ←</button>`+(booksReady?'':'<p class="sm">لما الأسعار تتحمّل، بتظهر كمان الكتب اللي بتبيعها مكتبات القاعة.</p>');
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-awhall]');if(!b)return;HALL=+b.dataset.awhall;window.awSetFilter({})});
-X.load().then(()=>{try{if(curView==='hall')hallBox(H)}catch(_){}});
+(X.loaded?X.loaded():X.load()).then(()=>{try{if(curView==='hall')hallBox(H)}catch(_){}});   // مابيبدأش التحميل، بيستنى awards.js
 
 /* 5) ركن الأسرة: كتب أطفال فازت بجوايز */
 const _fam=window.renderFamily;
