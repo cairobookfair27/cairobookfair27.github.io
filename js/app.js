@@ -69,7 +69,7 @@ const standPubs=(h,code)=>PUBS.filter(p=>p.hall===h&&p.stand===code);
 /* ---------------- router ---------------- */
 let curView='home';
 function go(h){location.hash=h}
-const NEEDS_BOOKS=/^(prices|mybooks|pub-\d+)$/;
+const NEEDS_BOOKS=/^(prices|mybooks|week|pub-\d+)$/;
 function route(){
   let h;try{h=decodeURIComponent(location.hash.slice(1))||'home'}catch(_){h='home'}
   let m;
@@ -87,6 +87,7 @@ function route(){
   if(h==='family'&&typeof renderFamily==='function'){show('family');renderFamily();return}
   if(h==='awards'&&typeof renderAwards==='function'){show('awards');renderAwards();return}
   if(h==='new'&&typeof renderNew==='function'){show('new');renderNew();return}
+  if(h==='week'&&typeof renderWeek==='function'){show('week');renderWeek();return}
   if(h==='events'){show('events');renderEvents();return}
   if(['home','halls','tour','prices','list','info','mybooks'].includes(h)){show(h); if(h==='mybooks')renderWish(); if(h==='tour')renderTour(); if(h==='prices')renderPrices(); if(h==='list')renderList(''); return}
   show('home');
