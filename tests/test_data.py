@@ -89,6 +89,15 @@ for nm, v in NR.items():
     check(nm in names, f"إصدارات 2027: الدار «{nm}» موجودة في publishers.json بنفس الاسم")
     check(all(isinstance(it.get("t"), str) and it["t"].strip() for it in v.get("items", [])), f"إصدارات 2027: كل كتب «{nm}» ليها عنوان")
 
+# رقم الدور في وصف الصفحة لازم يطابق البيانات (python tools/sync_counts.py)
+import subprocess
+_r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "sync_counts.py"), "--check"], capture_output=True, text=True)
+check(_r.returncode == 0, "رقم الدور في index.html قديم: " + _r.stdout.strip())
+
+# الكاش: رقم النسخة من الكود وكل سكريبت في index.html موجود في CORE (python tools/build_sw.py)
+_r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_sw.py"), "--check"], capture_output=True, text=True)
+check(_r.returncode == 0, "sw.js: " + _r.stdout.strip().replace("\n", " | "))
+
 if fails:
     print("❌ فشل", len(fails), "فحص:"); [print(" -", f) for f in fails[:40]]; sys.exit(1)
 print(f"✅ البيانات سليمة: {len(pubs)} دار، {len(idx['counts'])} متجر، {sum(idx['counts'].values())} كتاب")

@@ -28,6 +28,9 @@
         done++;view(`بيحمّل ${ar(done)} من ${ar(ids.length)}…`)}};
       await Promise.all([worker(),worker(),worker(),worker()]);
       await c.put('data/books-index.json',await fetch('data/books-index.json',{cache:'no-cache'}));
+      // ملفات البحث والإضافات: من غيرها البحث بالعنوان والمؤلف مايشتغلش من غير نت
+      for(const u of ['data/search-titles.json','data/price-drops.json','data/pubmap.json','data/facilities.json']){
+        try{const r=await fetch(u,{cache:'no-cache'});if(r.ok){bytes+=(await r.clone().arrayBuffer()).byteLength;await c.put(u,r)}}catch(_){}}
       busy=false;
       if(fail){view(`⚠️ ${ar(fail)} متجر ماتحمّلوش. جرّب تاني لما النت يبقى أحسن.`)}
       else{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),n:ids.length,mb:Math.max(1,Math.round(bytes/1048576))}));view('تم التحميل ✓')}
