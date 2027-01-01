@@ -584,6 +584,11 @@ def sitemap_urls(st, http, mx):
     foreign = [u for u in robots if not same_site(u, st["base"])]
     if foreign: http.diag["sm_foreign"] = sorted({urlparse(u).hostname or u for u in foreign})[:3]
     queue = list(dict.fromkeys([u for u in robots if same_site(u, st["base"])][:3] + guess))   # اللي في robots.txt الأول (أول 3 بس علشان الوقت)، بعدين التخمين
+    # «sitemaps» في stores.json: sitemap المتجر في مكان غير المعتاد (زي جرير: /sitemap_sa_ar.xml من robots.txt).
+    # ومعاه product_rx بيبقى هو اختبار صفحة الكتاب بدل PRODUCT_HINT (روابط جرير /arabic-books-jrb123.html مفيهاش /product/ ولا /123).
+    own = bool(st.get("sitemaps"))
+    if own: queue = [urljoin(st["base"], u) for u in st["sitemaps"]]
+    own_rx = re.compile(st["product_rx"]) if own and st.get("product_rx") else None
     seen, urls = set(), []
     while queue and len(urls) < mx:
         sm = queue.pop(0)
@@ -603,6 +608,8 @@ def sitemap_urls(st, http, mx):
             if is_sm or "sitemap" in u.lower():
                 if re.search(r"product|book|item|sitemap(_index)?\.xml(\.gz)?$|sitemap-\d", u, re.I): queue.append(u)
             elif "image" in tag: continue
+            elif own_rx:
+                if own_rx.search(u) and not IMG.search(urlparse(u).path): urls.append(u)
             elif is_salla(st):
                 pth = urlparse(u).path
                 if SALLA_PROD.search(pth) or SALLA_SHORT.match(pth): urls.append(u)   # سلة: المنتجات بس

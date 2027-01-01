@@ -286,7 +286,12 @@
     "publishers": [
       "مكتبة جرير (السعودية)"
     ],
-    "currency": "SAR"
+    "currency": "SAR",
+    "force_currency": true,
+    "sitemaps": [
+      "/sitemap_sa_ar.xml"
+    ],
+    "product_rx": "^https?://[^/]+/(?:[a-z0-9-]+-)?arabic-books-[a-z]*\\d+[a-z]*\\.html$"
   },
   {
     "id": "darmolhimon",
