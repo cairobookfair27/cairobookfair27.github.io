@@ -1549,5 +1549,31 @@
     "shop": true,
     "currency": "SAR",
     "platform": "salla"
+  },
+  {
+    "id": "roza",
+    "name": "دار روزا للنشر (قطر)",
+    "base": "https://www.roza.qa",
+    "publishers": [
+      "دار روزا للنشر والتوزيع (قطر)"
+    ],
+    "shop": true,
+    "currency": "QAR",
+    "product_rx": "/product/[^/?#]+/?$"
+  },
+  {
+    "id": "daraljundi",
+    "name": "دار الجندي (القدس)",
+    "base": "https://daraljundi.com",
+    "publishers": [
+      "دار الجندي للنشر والتوزيع (فلسطين)"
+    ],
+    "shop": false,
+    "start": [
+      "https://daraljundi.com/books/"
+    ],
+    "link_rx": "^/books/(?!page/)[^/?#]+/?$",
+    "product_rx": "daraljundi\\.com/books/(?!page/)[^/?#]+/?$",
+    "catalog": "موقع الدار بيعرض صفحة لكل كتاب من غير سعر (og:type book)"
   }
 ]
