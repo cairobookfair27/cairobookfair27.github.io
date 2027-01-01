@@ -113,6 +113,8 @@ if os.path.exists(_wlp):
     check(len(_ws) >= 100, f"أدب من حول العالم: الأعمال قليلة ({len(_ws)})")
     check(all(w.get("t") and w.get("a") and str(w.get("src", "")).startswith("http") and (re.search("[\u0600-\u06FF]", w["t"]) or w["t"].isdigit()) for _, w in _ws), "أدب من حول العالم: عمل ناقصه عنوان عربي أو كاتب أو مصدر")
     check(all(("award" in w.get("why", [])) == bool(w.get("aw")) for _, w in _ws), "أدب من حول العالم: «جوايز» من غير اسم الجايزة")
+    _pids = {p["id"] for p in json.load(open(os.path.join(os.path.dirname(_wlp), "publishers.json"), encoding="utf-8"))}
+    check(all(i in _pids for _, w in _ws for p in w.get("pub", []) for i in p.get("id", [])), "أدب من حول العالم: دار ناشرة مربوطة بجناح مش موجود")
     _cid = [c["id"] for r in _wl["regions"] for c in r["countries"]]
     check(len(_cid) == len(set(_cid)), "أدب من حول العالم: بلد مكرر في منطقتين")
 

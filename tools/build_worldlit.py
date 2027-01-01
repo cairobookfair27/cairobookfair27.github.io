@@ -39,7 +39,49 @@ def tkey(t):
     return " ".join(re.sub(r"[^\w\s]", " ", t).split())
 
 
+def norm(s):
+    s = str(s or "").lower()
+    s = re.sub(r"[\u064B-\u065F\u0670\u0640]", "", s)
+    for a, b in (("أ", "ا"), ("إ", "ا"), ("آ", "ا"), ("ٱ", "ا"), ("ى", "ي"), ("ة", "ه"), ("ؤ", "و"), ("ئ", "ي")):
+        s = s.replace(a, b)
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", s)).strip()
+
+
+STOP = set(norm(w) for w in "دار منشورات مكتبه مكتبة مؤسسه مؤسسة شركه شركة للنشر والنشر النشر والتوزيع للتوزيع التوزيع للطباعه للطباعة والطباعة والترجمه والترجمة للترجمة ناشرون ش م م الثقافيه الثقافية".split())
+CTY = {"مصر": "", "القاهرة": "", "الإسكندرية": "", "عمان": "سلطنة عمان", "عُمان": "سلطنة عمان", "مسقط": "سلطنة عمان",
+       "بيروت": "لبنان", "ميلانو": "إيطاليا", "دمشق": "سوريا", "بغداد": "العراق", "الرياض": "السعودية", "جدة": "السعودية",
+       "الشارقة": "الإمارات", "أبوظبي": "الإمارات", "دبي": "الإمارات", "الدوحة": "قطر", "تونس العاصمة": "تونس", "الجزائر العاصمة": "الجزائر"}
+# دور ليها فروع في أكتر من بلد بنفس الاسم: الجناح بيبيع كتب الفروع كلها، فالبلد مابيفرقش
+GROUPS = {"التنوير", "المتوسط", "المدي", "الساقي", "الجمل", "ممدوح عدوان", "مسكلياني"}
+cty = lambda c: CTY.get((c or "").strip(), (c or "").strip())
+
+
+def core(s):
+    return " ".join(w for w in norm(re.sub(r"\(.*?\)", " ", str(s or ""))).split() if w not in STOP)
+
+
+def pub_matcher():
+    """اسم الدار الناشرة ← أجنحتها في المعرض. لازم دار واحدة بالظبط (نفس الاسم، ولو فيه بلد لازم يطابق)، وإلا مفيش ربط."""
+    P = [p for p in json.load(open(os.path.join(ROOT, "data", "publishers.json"), encoding="utf-8")) if not p.get("zone")]
+    byid = {p["id"]: p for p in P}
+    PM = json.load(open(os.path.join(ROOT, "data", "pubmap.json"), encoding="utf-8"))
+    by_core, pm = {}, {norm(k): set(v) for k, v in PM.items()}
+    for p in P:
+        c = core(p["name"])
+        if len(c) >= 3: by_core.setdefault(c, set()).add(p["id"])
+
+    def match(name, cty_):
+        ids = pm.get(norm(name)) or by_core.get(core(name)) or set()
+        ids = [i for i in ids if i in byid]
+        if cty_ is not None and not any(g in core(name).split() or core(name) == g for g in GROUPS):
+            want = cty(cty_)
+            ids = [i for i in ids if cty(byid[i].get("country")) == want]
+        return sorted(ids) if len({byid[i]["name"] for i in ids}) == 1 else []
+    return match
+
+
 def main():
+    pmatch = pub_matcher()
     where = {}
     for rid, _, _, cc in REGIONS:
         for c in cc: where[c] = rid
@@ -77,6 +119,21 @@ def main():
                 if why: it["why"] = why
                 if aw: it["aw"] = aw
                 if (w.get("tr") or "").strip(): it["tr"] = w["tr"].strip()
+                pubs = w.get("pub") or []
+                pubs = [pubs] if isinstance(pubs, str) else pubs
+                ctys = w.get("pcty") or []
+                ctys = [ctys] if isinstance(ctys, str) else ctys
+                pl = []
+                for i, pn in enumerate(x.strip() for x in pubs if isinstance(x, str)):
+                    if not pn: continue
+                    cy = ctys[i] if i < len(ctys) and isinstance(ctys[i], str) and ctys[i].strip() else None
+                    e = {"n": pn}
+                    if cy: e["c"] = cy.strip()
+                    ids = pmatch(pn, cy)
+                    if ids: e["id"] = ids
+                    pl.append(e)
+                if pl: it["pub"] = pl
+                if (w.get("psrc") or "").strip().startswith("http"): it["psrc"] = w["psrc"].strip()
                 cur["works"].append(it)
     out = []
     for rid, name, icon, order in REGIONS:
@@ -89,6 +146,9 @@ def main():
     n = sum(len(c["works"]) for r in out for c in r["countries"])
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump({"regions": out}, fh, ensure_ascii=False, separators=(",", ":"))
+    npub = sum(1 for r in out for c in r["countries"] for w in c["works"] if w.get("pub"))
+    nfair = sum(1 for r in out for c in r["countries"] for w in c["works"] if any(p.get("id") for p in w.get("pub", [])))
+    print(f"world-lit: دار النشر معروفة لـ{npub} عمل، منهم {nfair} دارهم في المعرض")
     print(f"world-lit: {n} عمل من {sum(len(r['countries']) for r in out)} بلد في {len(out)} منطقة")
     for r in out:
         print(" ", r["name"] + ":", "، ".join(f"{c['name']} {len(c['works'])}" for c in r["countries"]))

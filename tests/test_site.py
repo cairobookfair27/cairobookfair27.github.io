@@ -308,6 +308,7 @@ try:
         pg.locator("#v-world details.wl-c summary").first.click(); pg.wait_for_timeout(300)
         check(pg.locator("#v-world details.wl-c[open] .wl-w").count() >= 10, "أدب من حول العالم: مصر فيها 10 أعمال أو أكتر")
         check(pg.locator("#v-world details.wl-c[open] .wl-w [data-leave]").count() >= 10, "أدب من حول العالم: كل عمل ليه مصدر")
+        check(pg.locator("#v-world details.wl-c[open] .wl-pub").count() >= 5 and pg.locator("#v-world details.wl-c[open] .wl-pub a[href^='#hall-']").count() >= 1, "أدب من حول العالم: اسم دار النشر، ومكانها في المعرض لو ليها جناح")
         pg.click("#wl-reg [data-wlr=europe]"); pg.wait_for_timeout(300)
         check(pg.locator("#v-world h3.wl-reg").count() == 1 and "أوروبا" in pg.inner_text("#v-world h3.wl-reg"), "أدب من حول العالم: فلتر المنطقة")
         pg.click("#wl-reg [data-wlr='']"); pg.click("#wl-why [data-wlw=award]"); pg.wait_for_timeout(300)
