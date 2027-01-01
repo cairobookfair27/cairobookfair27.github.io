@@ -2077,9 +2077,9 @@
       "date": "2027-01-01"
     },
     "مكتبة اسطفان ش.م.ل (بيروت)": {
-      "status": "added",
+      "status": "unclear",
       "url": "https://www.librairiestephan.com",
-      "note": "مكتبة بيروتية ليها جناح، متجر Drupal Commerce بالدولار، JSON-LD Product/Book، الكتب من sitemap-livres (45 صفحة)، بناخد العربي بس (arabic_only). robots.txt بيسمح",
+      "note": "اتضافت واتوقفت (skip): الـsitemap فيه حوالي 888 ألف كتاب أغلبهم أجنبي، وأول سحب ماطلّعش ولا كتاب عربي. محتاجة رابط قسم الكتب العربي",
       "date": "2027-01-01"
     },
     "دار الوليد للنشر (ليبيا)": {
