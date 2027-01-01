@@ -619,10 +619,10 @@ fetch('data/goodreads.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)return;
 const grS=(k,ss)=>{if(!ss||!k.endsWith('|'))return;for(const s of String(ss).split(' ')){const id=GRS.get(k+s);if(id)return id}};
 function grBook(t,a,ss){if(!t)return '';ss=[].concat(ss||[]).filter(Boolean).join(' ');const k=norm(t)+'|'+norm(grA(a)),id=GRB.get(k)||grS(k,ss);
   const u=id?GR+'book/show/'+id:GR+'search?q='+encodeURIComponent((t+' '+grA(a)).trim());
-  return `<button class="gr" type="button" data-grt="${esc(k)}"${ss?` data-grs="${esc(ss)}"`:''} data-leave="${esc(u)}" aria-label="${esc(t)} على جودريدز" title="${id?'صفحة الكتاب على جودريدز':'ابحث عن الكتاب على جودريدز'}">📗<span>جودريدز</span></button>`}
+  return `<button class="gr" type="button" data-grt="${esc(k)}"${ss?` data-grs="${esc(ss)}"`:''} data-leave="${esc(u)}" aria-label="${esc(t)} على جودريدز" title="${id?'صفحة الكتاب على جودريدز':'ابحث عن الكتاب على جودريدز'}">📗<span lang="en" dir="ltr">Goodreads</span></button>`}
 function grAuthor(a){a=grA(a);if(!a)return '';const k=norm(a),id=GRAU.get(k);
   const u=id?GR+'author/show/'+id:GR+'search?q='+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author';
-  return `<button class="gr" type="button" data-gra="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(a)} على جودريدز" title="${id?'صفحة الكاتب على جودريدز':'ابحث عن الكاتب على جودريدز'}">📗<span>جودريدز</span></button>`}
+  return `<button class="gr" type="button" data-gra="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(a)} على جودريدز" title="${id?'صفحة الكاتب على جودريدز':'ابحث عن الكاتب على جودريدز'}">📗<span lang="en" dir="ltr">Goodreads</span></button>`}
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n`+(priced(b)?`💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)`:`🏢 على موقع ${storeOf(b.s).name} · ${b.st===false?'غير متوفر حاليًا':'السعر غير متاح'}، اتأكد من الجناح`)+`${b.u?'\n'+b.u:''}`)}
 // الناشر الأصلي: لو الكتاب عند أكتر من متجر، متجر الدار اللي نشرته بيظهر الأول بسعره،
 // والباقي ورا السهم من الأرخص للأغلى. الدار الأصلية = متجر اسم داره (أو اسمه) هو نفس «الناشر» المكتوب على الكتاب
