@@ -26,6 +26,16 @@ const CSS=document.createElement('style');
 CSS.textContent=`.nr-box{margin-top:14px}.nr-it h4{margin:0 0 2px}.nr-sub{font-weight:700;margin-bottom:4px}.nr-d{margin:6px 0 4px;font-size:14px;line-height:1.7}.nr-ed{display:inline-block;margin:4px 0}
 .nr-card{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;min-height:64px;margin:0 0 14px;padding:12px 14px;border:2px solid var(--acc);background:var(--card);color:var(--ink);border-radius:16px;font:inherit;text-align:start;cursor:pointer}
 .nr-card .sm{font-size:12.5px;color:var(--mute);display:block}.nr-pub{margin:16px 0 6px}`;
+CSS.textContent+=`.nr-acc{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.nr-d1{border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.nr-d1>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:12px 14px;min-height:48px;box-sizing:border-box}
+.nr-d1>summary::-webkit-details-marker{display:none}
+.nr-d1>summary:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
+.nr-nm{font-weight:800;flex:1 1 60%}.nr-meta{font-size:13px;color:var(--mute)}
+.nr-ar{margin-inline-start:auto;font-size:18px;transition:transform .2s}.nr-d1[open]>summary .nr-ar{transform:rotate(180deg)}
+.nr-d1[open]>summary{border-bottom:1px solid var(--line)}
+.nr-body{padding:8px 12px 12px}.nr-where{margin:4px 0 8px}.nr-close{margin-top:6px}
+@media (prefers-reduced-motion:reduce){.nr-ar{transition:none}}`;
 document.head.appendChild(CSS);
 
 const _pub=window.renderPub;
@@ -41,17 +51,27 @@ window.releaseSearch=function(q){if(!NR)return '';const n=norm(q);if(n.length<2)
     for(const it of v.items)if(norm(it.t+' '+(it.sub||'')+' '+(it.cr||'')).includes(n)||norm(name).includes(n))out.push({it,name,p:ps[0]})}
   return out.length?'<div class="grp">إصدارات 2027</div>'+out.slice(0,5).map(({it,name,p})=>`<button data-go="pub-${p.id}">🆕 <b>${esc(it.t)}</b><div class="sub">${esc(name)} · قاعة ${p.hall} · جناح <bdi dir="ltr">${esc(p.stand)}</bdi></div></button>`).join(''):''};
 
+let NEW_ORDER=null;const NEW_OPEN=new Set();   // الترتيب العشوائي بيتعمل مرة في كل فتحة للموقع، والمفتوح بيفضل مفتوح لو الصفحة اترسمت تاني (زي لما الأسعار تتحمّل)
 window.renderNew=function(){
   const v=$('v-new');if(!v)return;
   if(!NR){v.innerHTML='<h2 class="t">🆕 إصدارات 2027</h2><div class="empty">بيحمّل…</div>';return}
-  const list=Object.entries(NR).filter(([name,x])=>x.items.length&&pubsNamed(name).length);
-  for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}   // ترتيب الدور عشوائي كل مرة عشان مفيش دار تتقدم على دار
-  let h=`<h2 class="t">🆕 إصدارات 2027</h2><p class="sm">الجديد عند دور النشر زي ما الدور نفسها أعلنت عنه. كل كتاب ليه مكان داره في المعرض، وسعره لو منشور على موقعها الرسمي. ترتيب الدور بيتغيّر عشوائي كل مرة.</p>`;
-  if(!list.length)h+='<div class="empty">لسه مفيش إصدارات متسجلة.</div>';
-  for(const [name,x] of list){const ps=pubsNamed(name);
-    h+=`<div class="sec nr-pub"><a href="#pub-${ps[0].id}">${esc(name)}</a> <span class="sm">· ${where(ps)}</span></div>`+x.items.map(it=>card(ps[0],name,it)).join('')}
-  v.innerHTML=h;
+  const list=Object.entries(NR).filter(([name,x])=>x.items&&x.items.length&&pubsNamed(name).length);
+  if(!NEW_ORDER||NEW_ORDER.length!==list.length){const a=list.map(([n])=>n);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}NEW_ORDER=a}   // ترتيب الدور عشوائي عشان مفيش دار تتقدم على دار
+  const total=list.reduce((n,[,x])=>n+x.items.length,0);
+  let h=`<h2 class="t">🆕 إصدارات 2027</h2><p class="sm">الجديد عند دور النشر زي ما الدور نفسها أعلنت عنه: ${cn(total,'book')} عند ${cn(list.length,'dar')}. دوس على اسم الدار تشوف إصداراتها، ودوس تاني تقفلها. ترتيب الدور عشوائي.</p>`;
+  if(!list.length){v.innerHTML=h+'<div class="empty">لسه مفيش إصدارات متسجلة.</div>';return}
+  h+=`<div class="btns nr-tools"><button type="button" class="ic" data-nrall="1">⬇️ افتح الكل</button><button type="button" class="ic" data-nrall="0">⬆️ اقفل الكل</button></div><div class="nr-acc">`;
+  for(const name of NEW_ORDER){const x=NR[name],ps=pubsNamed(name);if(!x||!ps.length)continue;
+    h+=`<details class="nr-d1" data-nr="${esc(name)}"${NEW_OPEN.has(name)?' open':''}><summary><span class="nr-nm">${esc(name)}</span><span class="nr-meta">قاعة ${ps[0].hall} · جناح <bdi dir="ltr">${esc(ps[0].stand)}</bdi>${ps.length>1?` (+${ps.length-1})`:''} · ${cn(x.items.length,'book')}</span><span class="nr-ar" aria-hidden="true">▾</span></summary><div class="nr-body"></div></details>`}
+  v.innerHTML=h+'</div>';
+  const fill=d=>{const b=d.querySelector('.nr-body');if(b.childElementCount)return;const name=d.dataset.nr,x=NR[name],ps=pubsNamed(name);
+    b.innerHTML=`<div class="sm nr-where">📍 ${where(ps)} · <a href="#pub-${ps[0].id}">🏢 صفحة الدار</a></div>`+x.items.map(it=>card(ps[0],name,it)).join('')+`<button type="button" class="ic nr-close">⬆️ اقفل ${esc(name)}</button>`};
+  v.querySelectorAll('details.nr-d1').forEach(d=>{if(d.open)fill(d);d.addEventListener('toggle',()=>{const n=d.dataset.nr;if(d.open){NEW_OPEN.add(n);fill(d)}else NEW_OPEN.delete(n)})});
 };
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-nrall]');if(a){const on=a.dataset.nrall==='1';document.querySelectorAll('#v-new details.nr-d1').forEach(d=>{d.open=on});return}
+  const c=e.target.closest('.nr-close');if(c){const d=c.closest('details');if(d){d.open=false;d.querySelector('summary').scrollIntoView({block:'nearest',behavior:'smooth'});d.querySelector('summary').focus()}}
+});
 
 const sec=document.createElement('section');sec.className='view';sec.id='v-new';(document.querySelector('main')||$('v-home').parentNode).appendChild(sec);
 fetch('data/new-releases.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)return;NR=d.pubs||{};
@@ -60,6 +80,7 @@ fetch('data/new-releases.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)retur
   if(n&&after){const b=document.createElement('button');b.type='button';b.className='nr-card';b.setAttribute('data-go','new');
     b.innerHTML=`<span style="font-size:30px" aria-hidden="true">🆕</span><span style="flex:1"><b>إصدارات 2027</b><span class="sm">${cn(n,'book')} جديدة أعلنت عنها دور النشر، ومكان كل دار في المعرض</span></span><span aria-hidden="true">←</span>`;
     after.parentNode.insertBefore(b,after.nextSibling)}
+  if(location.hash==='#new'&&typeof curView!=='undefined'&&curView!=='new'&&typeof route==='function'){route();return}   // فتح اللينك #new على طول: الراوتر كان اشتغل قبل الملف ده
   if(typeof curView!=='undefined'){if(curView==='pub'){const m=location.hash.match(/pub-(\d+)/);if(m&&BYID[m[1]])renderPub(BYID[m[1]])}if(curView==='new')renderNew();if(curView==='mybooks')renderWish()}
 }).catch(()=>{});
 })();
