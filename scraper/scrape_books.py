@@ -222,6 +222,25 @@ def author_in_page(soup, st):
     return ""
 
 
+def author_hint(st, items, kind):
+    """لو أول صفحة مفيهاش ولا مؤلف: سطر في السجل فيه شكل أول منتجين (الوسوم والـvendor وبداية الوصف)،
+    علشان نعرف المؤلف مكتوب فين في المتجر ده ونضيف قاعدته. من البيانات اللي اتجابت أصلًا، من غير أي طلب زيادة."""
+    if not items or st["id"] in AU_HINTED: return
+    AU_HINTED.add(st["id"])
+    for p in items[:2]:
+        if kind == "shopify":
+            f = {"tags": p.get("tags"), "vendor": p.get("vendor"), "type": p.get("product_type"), "desc": p.get("body_html")}
+        else:
+            f = {"attrs": [a.get("name") for a in p.get("attributes") or []], "tags": [t.get("name") for t in p.get("tags") or [] if isinstance(t, dict)],
+                 "desc": p.get("short_description") or p.get("description")}
+        d = f.get("desc") or ""
+        f["desc"] = re.sub(r"\s+", " ", BeautifulSoup(str(d), "html.parser").get_text(" ") if "<" in str(d) else str(d)).strip()[:220]
+        log("   تشخيص المؤلف (مفيش مؤلف في أول صفحة): " + str(p.get("name") or p.get("title") or "")[:60] + " ← " + json.dumps(f, ensure_ascii=False)[:500])
+
+
+AU_HINTED = set()
+
+
 # ---------- 1) Shopify ----------
 def shopify(st, http, mx):
     out, seen = [], set()
@@ -251,6 +270,7 @@ def shopify(st, http, mx):
                     num(v.get("price")), num(v.get("compare_at_price")), shopify_author(p, st), p.get("vendor", ""), v.get("available"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
+        if not any(x.get("a") for x in out): author_hint(st, items, "shopify")
         log(f"   Shopify صفحة {page}: {len(out)}")
         if len(out) >= mx: sst["page"] = page + 1; break
     return out
@@ -327,6 +347,7 @@ def woo(st, http, mx):
                     woo_author(p, st), "", p.get("is_in_stock"), cur=pr.get("currency_code"))
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x)
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
+        if out and not any(x.get("a") for x in out): author_hint(st, items, "woo")
         log(f"   WooCommerce صفحة {page}: {len(out)} كتاب" + (f" (اتخطّى {skipped} منتج مش كتاب)" if skipped else ""))
         if len(out) >= mx: sst["page"] = page + 1; break
     return out
