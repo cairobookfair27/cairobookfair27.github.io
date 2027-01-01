@@ -2,7 +2,8 @@
 """بيجيب قوايم كتب الكتّاب من صفحاتهم على أبجد (abjjad.com)، علشان نربطها بكتب المتاجر اللي من غير مؤلف.
 بيشتغل من .github/workflows/author-books.yml، وبيكتب في tools/authors_src/abjjad.jsonl، وبعده tools/build_author_books.py.
 
-- صفحات الكتّاب: اللي المهمة المجدولة لقتها (سطور found.jsonl اللي src فيها abjjad)، وكل صفحة بتتحدّث مرة كل 7 أيام.
+- صفحات الكتّاب: اللي المهمة المجدولة لقتها (سطور found.jsonl اللي src فيها abjjad). الجديدة الأول، وبعدين الباقي بالدور،
+  وبيكتب العناوين الجديدة بس (مفيش سطر جديد لو الصفحة ماتغيرتش).
 - كتّاب قايمة الانتظار (tools/authors_src/queue.json): بيدوّر عليهم في بحث أبجد نفسه، ولو البحث ممنوع في robots.txt
   أو مش شغال، بيوقف البحث ويكمّل الصفحات المعروفة بس.
 - نفس قواعد السحب: بيحترم robots.txt، وصفحة واحدة في الثانية، وبيقول مين هو في الـUser-Agent، ومفيش أي تحايل على حماية.
@@ -72,16 +73,20 @@ def main():
     ap.add_argument("--budget", type=int, default=600, help="ثواني")
     ap.add_argument("--max-search", type=int, default=60)
     ap.add_argument("--src", default=SRC)
+    ap.add_argument("--per-run", type=int, default=15, help="كام صفحة كاتب قديمة تقريبًا في كل تشغيلة (علشان الدور يلف)")
     a = ap.parse_args()
     t0 = time.time(); src = a.src
     stp = os.path.join(src, "abjjad_state.json")
     try: state = json.load(open(stp, encoding="utf-8"))
     except (OSError, ValueError): state = {}
-    state.setdefault("fetched", {}); state.setdefault("searched", {})
+    state.pop("fetched", None); state.setdefault("searched", {}); state0 = json.dumps(state, sort_keys=True)
     http = SB.Polite(a.base)
     if http.rp is not None and not http.rp.can_fetch(SB.UA, a.base + "/author/1/x/books"):
         SB.log("أبجد: صفحات الكتّاب ممنوعة في robots.txt، مش هنسحب حاجة"); return
-    rows = jl(os.path.join(src, "found.jsonl")) + jl(os.path.join(src, "abjjad.jsonl"))
+    mine = jl(os.path.join(src, "abjjad.jsonl"))
+    rows = jl(os.path.join(src, "found.jsonl")) + mine
+    have = {}                                           # رابط ← العناوين اللي اتسجلت قبل كده (علشان نكتب الجديد بس)
+    for r in mine: have.setdefault(r.get("url", ""), set()).update(r.get("books") or [])
     pages = {}                                          # رابط صفحة الكاتب ← اسمه عندنا
     for r in rows:
         u = r.get("url", "")
@@ -102,15 +107,23 @@ def main():
             ts, soup = titles_in(r.text, u)
             got += [t for t in ts if t not in got]
             todo += [x for x in next_pages(soup, u) if x not in seen]
-        state["fetched"][url] = time.time()
-        if got: new_rows.append({"a": name, "src": "abjjad", "url": url, "books": got, "added": time.strftime("%Y-%m-%d"), "by": "actions"})
-        SB.log(f"   {name}: {len(got)} كتاب ← {url}")
+        fresh = [t for t in got if t not in have.get(url, set())]
+        if fresh:
+            new_rows.append({"a": name, "src": "abjjad", "url": url, "books": fresh, "added": time.strftime("%Y-%m-%d"), "by": "actions"})
+            have.setdefault(url, set()).update(fresh)
+        SB.log(f"   {name}: {len(got)} كتاب" + (f" ({len(fresh)} جديد)" if fresh else "") + f" ← {url}")
 
-    # 1) صفحات معروفة ماتحدّثتش من 7 أيام
-    for url, name in pages.items():
+    # 1) صفحات الكتّاب: الجديدة (اللي لسه مااتقرتش) الأول، وبعدين الباقي بالدور. من غير سجل بيترفع كل مرة:
+    #    كل تشغيلة (كل 5 دقايق) بتبدأ من مكان مختلف في القايمة حسب الوقت، فكل الصفحات بتتحدّث بالتتابع.
+    urls = sorted(pages)
+    new = [u for u in urls if u not in have]
+    old = [u for u in urls if u in have]
+    if old:
+        off = (int(time.time() // 300) * a.per_run) % len(old)
+        old = old[off:] + old[:off]
+    for url in new + old:
         if stop or time.time() - t0 > a.budget: break
-        if time.time() - state["fetched"].get(url, 0) < 7 * 86400: continue
-        fetch_author(url, name)
+        fetch_author(url, pages[url])
     # 2) كتّاب قايمة الانتظار: بحث أبجد
     try: queue = json.load(open(os.path.join(src, "queue.json"), encoding="utf-8")).get("q", [])
     except (OSError, ValueError): queue = []
@@ -155,7 +168,8 @@ def main():
             fetch_author(u, name); known.add(k)
     with open(os.path.join(src, "abjjad.jsonl"), "a", encoding="utf-8") as f:
         for r in new_rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    with open(stp, "w", encoding="utf-8") as f: json.dump(state, f, ensure_ascii=False)
+    if json.dumps(state, sort_keys=True) != state0:
+        with open(stp, "w", encoding="utf-8") as f: json.dump(state, f, ensure_ascii=False)
     SB.log(f"أبجد: {len(new_rows)} كاتب، {sum(len(r['books']) for r in new_rows)} عنوان" + (f" — {http.summary()}" if http.bad else "") + (" — وقفنا عشان أبجد رفض" if stop else ""))
 
 
