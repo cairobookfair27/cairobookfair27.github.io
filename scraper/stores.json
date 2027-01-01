@@ -1527,5 +1527,27 @@
     "link_full": true,
     "product_rx": "(?i)/arabic/books/showbook\\.aspx\\?bookid=\\d+",
     "title_sel": "#BodyContent_titlebook"
+  },
+  {
+    "id": "ghaf",
+    "name": "منشورات غاف (الإمارات)",
+    "base": "https://ghafpublishing.com",
+    "publishers": [
+      "منشورات غاف للنشر والتوزيع (الإمارات)"
+    ],
+    "shop": true,
+    "currency": "AED",
+    "product_rx": "/product/"
+  },
+  {
+    "id": "adabsa",
+    "name": "متجر أدب (السعودية)",
+    "base": "https://adab.net",
+    "publishers": [
+      "دار أدب للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR",
+    "platform": "salla"
   }
 ]
