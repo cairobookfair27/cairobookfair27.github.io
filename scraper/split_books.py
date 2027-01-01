@@ -9,7 +9,13 @@ OUT = os.path.dirname(SRC) or "."
 d = json.load(open(SRC, encoding="utf-8"))
 books_all = d.get("books", [])
 # الموقع أصلًا بيتجاهل أي كتاب من غير سعر صالح، فمفيش داعي نحمّله للزوار
-books = [b for b in books_all if isinstance(b.get("p"), (int, float)) and 0 < b["p"] <= 200000 and b.get("t")]
+# الكتب اللي ليها سعر صالح، ومعاها الكتب اللي السحب سجّلها من غير سعر (p = null) من صفحة كتاب صريحة:
+# الموقع بيعرضها «السعر غير متاح، اتأكد من الجناح». الكتاب النافد (st: false) بيفضل بسعره الأخير.
+def _ok(b):
+    if b.get("p") == 0: b["p"] = None                          # سعر صفر = السعر مش منشور
+    p = b.get("p")
+    return bool(b.get("t")) and ((p is None and bool(b.get("u"))) or (isinstance(p, (int, float)) and 0 < p <= 200000))
+books = [b for b in books_all if _ok(b)]
 # منتجات مش كتب (اشتراكات، بازل بعدد قطع، أجندات، أدوات مكتبية بماركتها): nonbook.py، في ملفات الموقع بس
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -38,7 +44,7 @@ except Exception as e:                                     # لو حصل أي خ
 def slim(b):
     """بيشيل الحقول الفاضية أو الافتراضية عشان الملفات تبقى أخف (الموقع بيفترض: عملة EGP، متوفر، من غير خصم)."""
     b = dict(b)
-    for k, dv in (("o", None), ("a", ""), ("pub", ""), ("st", True), ("c", "EGP"), ("m", None)):
+    for k, dv in (("o", None), ("a", ""), ("pub", ""), ("st", True), ("c", "EGP"), ("m", None), ("p", None)):
         if k in b and (b[k] == dv or b[k] is None): del b[k]
     if b.get("f") and F0 and b["f"] <= F0: del b["f"]           # f قبل/يوم بداية التسجيل مالوش معنى (كل الكتب القديمة)، فبنوفّر حجمه
     if not b.get("fair"): b.pop("fair", None)
@@ -62,7 +68,7 @@ idx = {k: v for k, v in d.items() if k != "books"}
 idx["counts"] = {s: len(l) for s, l in by.items()}
 with open(os.path.join(OUT, "books-index.json"), "w", encoding="utf-8") as f:
     json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
-print(f"split: {len(books)} books ({len(books_all) - len(books)} من غير سعر اتشالوا) -> {len(by)} stores")
+print(f"split: {len(books)} books ({sum(1 for b in books if b.get('p') is None)} من غير سعر، {sum(1 for b in books if b.get('st') is False)} نافد، {len(books_all) - len(books)} اتشالوا) -> {len(by)} stores")
 
 # فهرس خفيف للبحث التلقائي (عناوين ومؤلفين فقط) عشان الاقتراحات تشتغل من غير تحميل كل الأسعار
 seen, au = {}, {}

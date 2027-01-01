@@ -1318,17 +1318,17 @@
     "id": "shorouk-com",
     "name": "دار الشروق للنشر",
     "base": "https://www.shorouk.com",
-    "skip": "موقع الدار مفيهوش أسعار خالص، والبيع أونلاين من «مكتبات الشروق» (shorouk) اللي بنسحب منه",
     "publishers": [
       "دار الشروق للنشر"
     ],
-    "shop": true,
+    "shop": false,
     "start": [
       "https://www.shorouk.com/books/type.aspx?id=b7f3bc76-654b-43ed-bb88-d89fab9f3de3"
     ],
     "follow_rx": "/books/(category|type)\\.aspx\\?id=",
     "link_rx": "/books/view\\.aspx$",
-    "product_rx": "/books/view\\.aspx\\?id="
+    "product_rx": "/books/view\\.aspx\\?id=",
+    "catalog": "موقع الدار بيعرض الكتب من غير أسعار (البيع من مكتبات الشروق)"
   },
   {
     "id": "islamibook",

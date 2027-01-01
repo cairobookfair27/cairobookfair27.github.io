@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """عدد الكتب اللي الزائر يقدر يشوفها ويختارها فعلاً على الموقع (قرار عمر: ده الرقم الوحيد اللي بيتقال في أي تقرير).
 بيفتح الموقع من النسخة المحلية في متصفح حقيقي ويقرا BOOKS بعد فلاتر app.js نفسها
-(غير متوفر، من غير سعر، مش كتاب، متجر مش مربوط بدار في المعرض، لينك مش آمن، عملة مالهاش سعر صرف).
+(مش كتاب، متجر مش مربوط بدار في المعرض، لينك مش آمن، عملة مالهاش سعر صرف). الكتب اللي من غير سعر والنافدة (CATALOG) بتظهر بملاحظة، وبتتعد لوحدها.
 الاستخدام: python tools/visible_books.py   (اختياري: CHROME_PATH لمتصفح موجود)"""
 import os, sys, json, time, socket, subprocess, contextlib
 from playwright.sync_api import sync_playwright
@@ -19,8 +19,9 @@ try:
         r = pg.evaluate("""async()=>{await ensureBooks();
           const st=new Set(BOOKS.map(b=>b.s)), fair=new Set(PUBS.filter(p=>!p.zone).map(p=>p.name));
           const pubs=new Set(STORES.filter(s=>st.has(s.id)).flatMap(s=>(s.publishers||[]).filter(n=>fair.has(n))));
-          return {books:BOOKS.length, titles:GROUPS.size, stores:st.size, publishers:pubs.size}}""")
+          const cst=new Set(CATALOG.map(b=>b.s));return {books:BOOKS.length, titles:GROUPS.size, stores:st.size, publishers:pubs.size, no_price:CATALOG.filter(b=>!(b.p>0)).length, out_of_stock:CATALOG.filter(b=>b.st===false).length, all_stores:new Set([...st,...cst]).size}}""")
         print(json.dumps(r, ensure_ascii=False))
         print(f"الظاهر على الموقع: {r['books']:,} كتاب ({r['titles']:,} عنوان مختلف) من {r['stores']} موقع، لـ{r['publishers']} دار في المعرض")
+        print(f"ومعاهم من غير سعر أو نافدين (بيظهروا بملاحظة): {r['no_price']:,} من غير سعر، و{r['out_of_stock']:,} نافد")
 finally:
     srv.kill()

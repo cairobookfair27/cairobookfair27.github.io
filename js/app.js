@@ -16,7 +16,7 @@ const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTi
 let BIDX=null,booksReady=false,booksP=null,PUBMAP={};
 let SHOPSET=new Set();   // الدور اللي ليها متجر إلكتروني (سلة ودفع) — من scraper/stores.json
 fetch('scraper/stores.json').then(r=>r.ok?r.json():[]).then(a=>{SHOPSET=new Set(a.filter(x=>x.shop).map(x=>x.id));if(typeof renderChips==='function'&&STORES.length&&!storeSel)try{renderChips()}catch(_){}}).catch(()=>{});
-let PUBS=[],BYID={},HALLS=null,TAGS={},BOOKS=[],STORES=[],GEN=null,GROUPS=new Map();
+let PUBS=[],BYID={},HALLS=null,TAGS={},BOOKS=[],STORES=[],GEN=null,GROUPS=new Map(),CATALOG=[],CGROUPS=new Map();
 let wish=store.get('wish',[]); // [{k,t,a}]
 let tour=store.get('tour',[]);         // ids
 const TOUR_TAGS=['lit','kids','rel','trans','arab','gov'];   // المجالات اللي بتظهر في «جولتي»
@@ -50,13 +50,19 @@ function setBooks(d,persist){
   const NONBOOK=/\b(pens?|pencils?|ballpoint|rollerball|gel ink|markers?|highlighters?|erasers?|sharpeners?|envelopes?|tote bags?|backpacks?|mugs?|puzzles?|jigsaw|lego|toys?|stickers?|coasters?|candles?|lamps?|staplers?|scissors|glue|crayons?|craft kit|board game|playing cards?|pouch|pencil case|keychain|magnets?|mousepad|rulers?|folders?|binders?|tarot|oracle|stationery|gsm|lined|dotted|greeting cards?|bag|sketchbook|gift box|year gift|gift voucher|voucher|card game|sticky notes?|wet wipes|wipes|pcs|pdq|wind[- ]?up|inflatable|jenga|tower game|monitor|journal(?:ing)? notes?|journaling|sheets?|bubble|labubu plush|plush|figure|figurine|stamp|stamps|slime|clay|playdough|beads|bracelet|necklace|earrings?|socks?|t-?shirt|hoodie|cap|umbrella|bottle|lunch box|water bottle|pillow|blanket|poster|frame|clock|calendar|hat|scarf|gloves|ages? \d+\+?|\d+\+ ages?|playset|p\/b car|alloy|to do 20\d\d|bookmark|machine|console|drawing board|rolling|wired|projection|robotic|flying catcher|\bcars?\b|trucks?|balls?\b)\b|\(\s*(?=[A-Z0-9\/-]*[-A-Z])[A-Z0-9\/-]*\d[A-Z0-9\/-]*\s*\)|\d+\s*[x×*]\s*\d+\s*(cm|mm)|\bpieces?\b|\b(diary|planner|agenda|notebook|journal)\b.*\b(20\d\d|a[3-6]|\d+\s*pages?|hardcover|softcover|cm)\b|\b(20\d\d|a[3-6])\b.*\b(diary|planner|agenda|notebook|journal)\b/i;
   const SAYSBOOK=/\b(books?|novel|stories|story|cookbook|handbook)\b/i;
   const notBook=x=>MIXED.has(x.s)&&NONBOOK.test(x.t)&&!SAYSBOOK.test(x.t);
-  BOOKS=(d.books||[]).filter(x=>x&&x.t&&x.p!=null&&x.p>0&&(x.m||/^https:\/\//.test(x.u))&&okStore.has(x.s)&&x.st!==false&&!notBook(x));   // الكتب الغير متوفرة مبتظهرش خالص
+  const ALLB=(d.books||[]).filter(x=>x&&x.t&&(x.m||/^https:\/\//.test(x.u))&&okStore.has(x.s)&&!notBook(x));
+  BOOKS=ALLB.filter(x=>x.p!=null&&x.p>0&&x.st!==false);   // الكتب اللي ليها سعر ومتوفرة: دي اللي في الأسعار والأرخص والميزانية والعجلة
+  CATALOG=ALLB.filter(x=>!(x.p!=null&&x.p>0)||x.st===false);   // من غير سعر أو نافدة: بتظهر في البحث وكتب المتجر بس، وجنبها «السعر غير متاح» أو «غير متوفر حاليًا»
   GEN=d.generated||null;
   // كل الأسعار بالجنيه: أي سعر بعملة تانية بيتحوّل بسعر الصرف (من آخر تحديث، أو تقريبي لو مش موجود)
   const R=Object.assign({},FX0,d.rates||{});
-  BOOKS=BOOKS.filter(x=>{let c=(x.c||'EGP').toUpperCase().replace(/[^A-Z]/g,'');if(c==='LE'||c==='EGP'||c==='EGYPT')c='EGP';if(c==='EGP'){x.c='EGP';return true}const r=R[c];if(!r)return false;
-    x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true});
+  const toEGP=x=>{let c=(x.c||'EGP').toUpperCase().replace(/[^A-Z]/g,'');if(c==='LE'||c==='EGP'||c==='EGYPT')c='EGP';if(c==='EGP'){x.c='EGP';return true}const r=R[c];if(!r)return false;
+    x.c0=c;x.p0=x.p;x.p=Math.round(x.p*r);if(x.o)x.o=Math.round(x.o*r);x.c='EGP~';return true};
+  BOOKS=BOOKS.filter(toEGP);
+  CATALOG.forEach(x=>{if(x.p!=null&&x.p>0&&!toEGP(x)){x.p=null;x.o=null}});   // نافد بعملة مالهاش سعر صرف: بيفضل من غير سعر
   BOOKS.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
+  CATALOG.forEach(x=>{x._n=norm(x.t+' '+(x.a||''));x._k=norm(String(x.t).replace(/\(.*?\)|\[.*?\]/g,''))});
+  CGROUPS=new Map(); CATALOG.forEach(b=>{if(!CGROUPS.has(b._k))CGROUPS.set(b._k,[]);CGROUPS.get(b._k).push(b)});
   GROUPS=new Map(); BOOKS.forEach(b=>{if(!GROUPS.has(b._k))GROUPS.set(b._k,[]);GROUPS.get(b._k).push(b)});
   STORES.forEach(st=>{const n=new Set(st.publishers||[]);STORE_TAGS[st.id]=new Set(PUBS.filter(p=>!p.zone&&n.has(p.name)).flatMap(p=>p.tags||[]))});
 }
@@ -492,14 +498,14 @@ function renderPub(p){
   if(!ss.length&&p.links&&p.links.web) h+=`<div class="none">🌐 الدار ليها موقع، بس أسعار كتبها لسه مش متحمّلة في الدليل. تقدر تضيف موقعها لسكربت الأسعار (stores.json).</div>`;
   else if(!ss.length) h+=`<div class="none">🏷️ <b>جناح المعرض فقط</b>: مفيش متجر أونلاين متسجل للدار دي في الدليل. ممكن تلاقي كتبها في متاجر تانية من صفحة <a href="#prices">الأسعار</a>.</div>`;
   else for(const s of ss){
-    const bs=BOOKS.filter(b=>b.s===s.id), offers=bs.filter(b=>b.o&&b.o>b.p).sort((a,b)=>(b.o-b.p)/b.o-(a.o-a.p)/a.o);
+    const bs=BOOKS.filter(b=>b.s===s.id), cat=CATALOG.filter(b=>b.s===s.id), offers=bs.filter(b=>b.o&&b.o>b.p).sort((a,b)=>(b.o-b.p)/b.o-(a.o-a.p)/a.o);
     h+=`<div class="sec">🛒 متجر ${esc(s.name)} الأونلاين</div>`;
-    if(bs.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
-    if(!bs.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
+    if(bs.length||cat.length) h+=`<input class="pbq" data-store="${esc(s.id)}" type="search" placeholder="دوّر على كتاب في ${esc(s.name)} وضيفه لقائمتي" autocomplete="off" style="width:100%;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);margin:6px 0"><div class="pbres" data-store-res="${esc(s.id)}"></div>`;
+    if(!bs.length&&!cat.length) h+=`<div class="none">لسه ما اتحمّلش كتب من المتجر ده. <button class="ic" data-leave="${esc(s.base)}">افتح موقع ${esc(s.name)}</button></div>`;
     else{
-      h+=`<p class="sm">${cn(bs.length,'book')} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
+      h+=`<p class="sm">${cn(bs.length,'book')} بسعر${cat.length?` · ${cn(cat.length,'book')} من غير سعر أو نافدة`:''} · ${offers.length.toLocaleString('ar-EG')} بخصم (حسب الموقع الرسمي)</p>`+(offers.length?offers.slice(0,12).map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش كتب عليها خصم دلوقتي.</p>');
       // قائمة كل الكتب المعروضة على موقع الدار (بالترتيب الأبجدي، 30 كتاب في كل مرة)
-      const all=bs.slice().sort((a,b)=>String(a.t).localeCompare(String(b.t),'ar')),i=pbLists.push(all)-1,n0=Math.min(all.length,PB_PAGE);
+      const all=bs.concat(cat).sort((a,b)=>String(a.t).localeCompare(String(b.t),'ar')),i=pbLists.push(all)-1,n0=Math.min(all.length,PB_PAGE);
       h+=`<div class="sec" style="margin-top:14px">📖 كل الكتب المعروضة على موقع ${esc(s.name)} (${all.length.toLocaleString('ar-EG')})</div><div data-pball="${i}" data-n="${n0}">${all.slice(0,n0).map(b=>offerRow(b,true,true)).join('')}</div>`+
         `<p class="sm" role="status" aria-live="polite" data-pbcnt="${i}">معروض ${n0.toLocaleString('ar-EG')} من ${all.length.toLocaleString('ar-EG')}</p>`+
         (all.length>n0?`<button class="btn g" type="button" data-pbmore="${i}">⬇️ اعرض ${Math.min(PB_PAGE,all.length-n0).toLocaleString('ar-EG')} كتاب كمان</button>`:'');
@@ -519,7 +525,7 @@ function renderPub(p){
   document.querySelectorAll('.pbq').forEach(inp=>inp.oninput=()=>{
     const q=norm(inp.value), box=document.querySelector(`[data-store-res="${inp.dataset.store}"]`);
     if(q.length<2){box.innerHTML='';return}
-    const r=(inp.dataset.store==='__pub'?sold:BOOKS.filter(b=>b.s===inp.dataset.store)).filter(b=>b._n.includes(q)).slice(0,20);
+    const r=(inp.dataset.store==='__pub'?sold:BOOKS.concat(CATALOG).filter(b=>b.s===inp.dataset.store)).filter(b=>b._n.includes(q)).slice(0,20);
     box.innerHTML=r.length?r.map(b=>offerRow(b,true,true)).join(''):'<p class="sm">مفيش نتيجة بالاسم ده.</p>';
   });
   document.querySelectorAll('[data-pbmore]').forEach(btn=>btn.onclick=()=>{
@@ -567,14 +573,16 @@ function loc(sid,bare){const a=storeStands(sid).slice(0,2);if(!a.length)return '
 const wishBtn=(k,title,on)=>`<button class="act${on?' on':''}" data-wish="${esc(k)}" aria-pressed="${on}" aria-label="${on?'شيل من قائمتي: ':'أضف إلى قائمتي: '}${esc(title)}">${on?'❤️ في قائمتي · إزالة':'🤍 أضف إلى قائمتي'}</button>`;
 function offerRow(b,showTitle,heart){
   const s=storeOf(b.s),d=b.o&&b.o>b.p?Math.round((b.o-b.p)/b.o*100):0;
-  const age=b.d?Math.floor((Date.now()-Date.parse(b.d))/864e5):0,old=b.m?` <span class="sm">· حسب قائمة أسعار الدار بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}))}</span>`:age>=2?` <span class="sm">· السعر بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long'}))}</span>`:'';   // لو الموقع الرسمي ماتحدّثش من كام يوم نوضّح تاريخ آخر سعر عندنا
-  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b> '+grBook(b.t,b.a,b.s)+(window.awardTag?awardTag(b.t,b.a):'')+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
+  const age=b.d?Math.floor((Date.now()-Date.parse(b.d))/864e5):0,old=b.m?` <span class="sm">· حسب قائمة أسعار الدار بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}))}</span>`:age>=2&&b.p>0?` <span class="sm">· السعر بتاريخ ${esc(new Date(b.d).toLocaleDateString('ar-EG',{day:'numeric',month:'long'}))}</span>`:'';   // لو الموقع الرسمي ماتحدّثش من كام يوم نوضّح تاريخ آخر سعر عندنا
+  return `<div class="offer"><div class="st${showTitle?' wide':''}">${showTitle?'<b class="ot">'+esc(b.t)+'</b> '+grBook(b.t,b.a,b.s)+(window.awardTag?awardTag(b.t,b.a):'')+'<div class="sm">'+esc(s.name)+loc(b.s)+'</div>':esc(s.name)+'<div class="sm">'+loc(b.s,true)+'</div>'}${b.st===false?' <span class="oos">· غير متوفر حاليًا على موقع الدار، اتأكد من الجناح</span>':''}${old}</div>${d?`<span class="disc">-${d}%</span>`:''}${b.p!=null&&b.p>0?`${b.o&&b.o>b.p?`<span class="old">${fmt(b.o,b.c)}</span>`:''}<span class="pr">${fmt(b.p,b.c)}</span>`:'<span class="np">السعر غير متاح، اتأكد من الجناح</span>'}${b.u?`<button class="btn go" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح الكتاب على الموقع الرسمي لـ${esc(s.name)}"><span class="gi">🌐</span> تصفّح على الموقع الرسمي</button>`:'<span class="sm mlist">متاح حسب قائمة أسعار الدار — تأكد من الجناح</span>'}${heart?`<div class="oact">${wishBtn(b._k,b.t,wish.some(w=>w.k===b._k))}</div>`:''}</div>`;
 }
 const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,TRY:1.2,LYD:9.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
 const egp=b=>true;   // كله بقى بالجنيه
-const best=g=>{let a=g.filter(x=>x.st!==false);a=a.length?a:g;const e=a.filter(egp);a=e.length?e:a;return a.reduce((m,x)=>x.p<m.p?x:m)};
+const priced=x=>x.p!=null&&x.p>0&&x.st!==false;              // ليه سعر ومتوفر (الكتب اللي من CATALOG لأ)
+const pv=x=>priced(x)?x.p:1e12;                                // للترتيب: اللي من غير سعر أو نافد في الآخر
+const best=g=>{let a=g.filter(priced);if(!a.length)a=g.filter(x=>x.st!==false);a=a.length?a:g;return a.reduce((m,x)=>pv(x)<pv(m)?x:m)};
 const disc=b=>b.o&&b.o>b.p?(b.o-b.p)/b.o:0;
 // جودريدز: لينك مباشر لصفحة الكتاب/الكاتب لو موجود في data/goodreads.json (كتب الجوايز وأشهر كتب المتاجر، متراجعة بالعنوان والمؤلف؛ وكتب المتاجر اللي من غير مؤلف بالعنوان + المتجر بس)، وإلا بحث جودريدز بالعنوان والكاتب
 const GR='https://www.goodreads.com/',grA=a=>String(a||'').split(/[،,؛;&]| و /)[0].trim();
@@ -595,7 +603,7 @@ function grBook(t,a,ss){if(!t)return '';ss=[].concat(ss||[]).filter(Boolean).joi
 function grAuthor(a){a=grA(a);if(!a)return '';const k=norm(a),id=GRAU.get(k);
   const u=id?GR+'author/show/'+id:GR+'search?q='+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author';
   return `<button class="gr" type="button" data-gra="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(a)} على جودريدز" title="${id?'صفحة الكاتب على جودريدز':'ابحث عن الكاتب على جودريدز'}">📗<span>جودريدز</span></button>`}
-function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)${b.u?'\n'+b.u:''}`)}
+function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n`+(priced(b)?`💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)`:`🏢 على موقع ${storeOf(b.s).name} · ${b.st===false?'غير متوفر حاليًا':'السعر غير متاح'}، اتأكد من الجناح`)+`${b.u?'\n'+b.u:''}`)}
 // الناشر الأصلي (طلب عمر): لو الكتاب عند أكتر من متجر، متجر الدار اللي نشرته بيظهر الأول بسعره،
 // والباقي ورا السهم من الأرخص للأغلى. الدار الأصلية = متجر اسم داره (أو اسمه) هو نفس «الناشر» المكتوب على الكتاب
 // في أي متجر (b.pub)، بعد شيل الكلام العام زي دار/للنشر/والتوزيع. «مكتبات/للمكتبات» مابتتشالش، عشان سلسلة المكتبات ماتتحسبش ناشر.
@@ -609,16 +617,16 @@ function origOffer(g){
   if(gp.size!==1)return null;
   const o=g.filter(x=>{for(const c of storeCores(x.s))if(gp.has(c))return true;return false});
   if(!o.length||o.length===g.length)return null;          // لو كل النسخ عند الناشر نفسه مفيش داعي للتمييز
-  return o.sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p)[0];
+  return o.sort((a,b)=>(a.st===false)-(b.st===false)||pv(a)-pv(b))[0];
 }
 function groupCard(g){
-  g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); let min=best(g);const k=g[0]._k,on=wish.some(w=>w.k===k);
+  g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||pv(a)-pv(b)); let min=best(g);const k=g[0]._k,on=wish.some(w=>w.k===k);
   const org=g.length>1?origOffer(g):null,head=org||min;
-  if(org&&org.st!==false&&org.p<=min.p)min=org;          // لو سعر الناشر هو الأرخص (أو زيه)، هو اللي بياخد «الأرخص»
+  if(org&&priced(org)&&(!priced(min)||org.p<=min.p))min=org;          // لو سعر الناشر هو الأرخص (أو زيه)، هو اللي بياخد «الأرخص»
   g=[head,...g.filter(x=>x!==head)];                      // الناشر الأصلي الأول (لو معروف)، وإلا الأرخص؛ والباقي ورا سهم من الأرخص للأغلى
-  const tag=b=>(b===org?'<span class="orig">🏢 الناشر الأصلي</span> ':'')+(b===min&&g.length>1?'<span class="cheap">الأرخص</span> ':'');
+  const tag=b=>(b===org?'<span class="orig">🏢 الناشر الأصلي</span> ':'')+(b===min&&g.length>1&&priced(min)&&g.filter(priced).length>1?'<span class="cheap">الأرخص</span> ':'');
   const row=b=>offerRow(b,false).replace('<div class="st">','<div class="st">'+tag(b));
-  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt')+(org&&min!==org?` · أرخص ${fmt(min.p,min.c)}`:'');
+  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt')+(org&&min!==org&&priced(min)?` · أرخص ${fmt(min.p,min.c)}`:'');
   const more=rest.length?`<button class="moreb" type="button" aria-expanded="false" data-more data-lbl="${lbl}"><span class="ar">▾</span> <span class="ml">${lbl}</span></button><div class="restoffers" hidden>${rest.map(row).join('')}</div>`:'';
   return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)} ${grBook(g[0].t,g[0].a,g.map(x=>x.s))}</h4>${window.awardTag?awardTag(g[0].t,g[0].a):''}${g[0].a?`<div class="au"><button class="aulink" data-author="${esc(g[0].a)}" title="كل كتب ${esc(g[0].a)}">✍️ ${esc(g[0].a)}</button> ${grAuthor(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(head)}${more}</div>`;
 }
@@ -636,7 +644,10 @@ function fairPubs(g){
 }
 function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textContent=wish.length?`(${wish.length})`:''}
 // كتب من غير سعر أونلاين (إصدارات 2027 من releases.js، وقوايم كتب الدور من pubbooks.js)
-window.extInfo=k=>(window.nrInfo&&window.nrInfo(k))||(window.pbInfo&&window.pbInfo(k))||null;
+// كتاب من غير سعر أو نافد في متجر الدار (CATALOG): قائمتي بتعرض مكان الدار و«السعر غير متاح»
+window.catInfo=k=>{const g=!GROUPS.has(k)&&CGROUPS.get(k);if(!g)return null;const b=g[0],s=storeOf(b.s);
+  return{it:{t:b.t,a:b.a||''},pubs:fairPubs(g),label:`📚 على موقع ${s.name}`,price:g.some(x=>x.st===false)?'غير متوفر حاليًا على موقع الدار، اتأكد من الجناح':'السعر غير متاح، اتأكد من الجناح'}};
+window.extInfo=k=>(window.nrInfo&&window.nrInfo(k))||(window.pbInfo&&window.pbInfo(k))||window.catInfo(k)||null;
 function renderWish(){
   const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
   const pw=$('pwish'); if(pw) pw.innerHTML=wish.length?`<div class="wish"><a href="#mybooks"><b>📒 قائمتي (${wish.length})</b> · افتح القايمة</a></div>`:'';
@@ -755,11 +766,12 @@ function fuzzyHit(ks,b){
 function searchBooks(q){
   const ks=norm(q).split(' ').filter(Boolean),out=$('pres');
   if(!ks.length){out.innerHTML='';return}
-  let hits=BOOKS.filter(b=>storeOn.has(b.s)&&ks.every(k=>b._n.includes(k))),fuzzy=false;
-  if(!hits.length){hits=BOOKS.filter(b=>storeOn.has(b.s)&&fuzzyHit(ks,b));fuzzy=hits.length>0}
+  const POOL=BOOKS.concat(CATALOG);                             // ومعاهم الكتب اللي من غير سعر أو نافدة (بتظهر بملاحظة)
+  let hits=POOL.filter(b=>storeOn.has(b.s)&&ks.every(k=>b._n.includes(k))),fuzzy=false;
+  if(!hits.length){hits=POOL.filter(b=>storeOn.has(b.s)&&fuzzyHit(ks,b));fuzzy=hits.length>0}
   const groups=new Map(); hits.forEach(b=>{if(!groups.has(b._k))groups.set(b._k,[]);groups.get(b._k).push(b)});
   const nq=norm(q),rank=g=>g[0]._n.startsWith(nq)?2:g[0]._n.includes(nq)?1:0;       // العنوان اللي بيبدأ بالبحث الأول، بعدين اللي فيه العبارة كلها
-  const gs=[...groups.values()].sort((a,b)=>rank(b)-rank(a)||b.length-a.length||Math.min(...a.map(x=>x.p))-Math.min(...b.map(x=>x.p))).slice(0,30);
+  const gs=[...groups.values()].sort((a,b)=>rank(b)-rank(a)||b.length-a.length||Math.min(...a.map(pv))-Math.min(...b.map(pv))).slice(0,30);
   const links=STORES.filter(s=>storeOn.has(s.id)&&s.base).map(s=>{let host='';try{host=new URL(s.base).host}catch(_){}return `<button class="ic" data-leave="https://www.google.com/search?q=${encodeURIComponent(q+' site:'+host)}">🔎 ${esc(s.name)}</button>`}).join('');
   out.innerHTML=(fuzzy?'<p class="sm" role="status">مفيش نتيجة بالكتابة دي بالظبط. دي نتايج قريبة منها:</p>':'')+(gs.length?gs.map(groupCard).join(''):`<div class="empty">${BOOKS.length?'مفيش نتيجة في الأسعار المتحمّلة.':'لسه مفيش أسعار متحمّلة.'} تقدر تدوّر على الكتاب ده في مواقع المتاجر:</div>`)+
     `<div class="qlinks">${links}</div>`;

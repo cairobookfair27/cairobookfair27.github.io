@@ -114,25 +114,30 @@ def cur_of(text):
     return None
 
 
-def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img="", cur=None):
-    if not title or price is None or not url: return None
-    if stock is False: return None          # مبنسحبش غير الكتب المتوفرة في المخزون
+def rec(store, title, url, price, old=None, author="", publisher="", stock=None, img="", cur=None, catalog=False):
+    """سجل كتاب. catalog=True: المصدر بيقول صراحةً إنها صفحة كتاب/منتج (JSON-LD Product/Book، أو og:type كتاب أو منتج،
+    أو API المتجر نفسه)، فبنسجّله حتى لو مالوش سعر («السعر غير متاح»). من غير catalog: لازم سعر.
+    والكتاب النافد (stock=False) بيتسجّل كمان بـst: false، والموقع بيكتب جنبه «غير متوفر حاليًا»."""
+    if not title or not url: return None
+    try: price = float(price) if price not in (None, "") else None
+    except (ValueError, TypeError): price = None
+    if price is not None and price <= 0: price = None                   # سعر صفر = السعر مش منشور
+    if price is None and not catalog: return None
     # حماية من بيانات متسمّمة: الرابط لازم يكون على دومين المتجر، والسعر والنصوص جوه حدود منطقية
     try:
         u = urlparse(str(url)); host = (u.hostname or "").lower()
         if u.scheme not in ("http", "https") or not host: return None
         base = STORE_HOST.get(store)
         if base and not (host == base or host.endswith("." + base) or base.endswith("." + host)): return None
-        price = float(price)
     except (ValueError, TypeError): return None
-    if not (0 < price <= 200000): return None
+    if price is not None and not (0 < price <= 200000): return None
     title = SAFE_RX.sub(" ", str(title)).strip()[:300]; author = SAFE_RX.sub(" ", str(author or "")).strip()[:150]
     publisher = SAFE_RX.sub(" ", str(publisher or "")).strip()[:150]
     if not title: return None
-    price = float(price)
-    old = float(old) if old and float(old) > price else None
+    try: old = float(old) if old and price and float(old) > price else None
+    except (ValueError, TypeError): old = None
     return {"t": title.strip(), "a": (author or "").strip(), "pub": (publisher or "").strip(),
-            "s": store, "p": round(price, 2), "o": round(old, 2) if old else None,
+            "s": store, "p": round(price, 2) if price else None, "o": round(old, 2) if old else None,
             "st": stock, "u": url, "c": (STORE_CUR.get(store) if store in FORCE_CUR else None) or cur or STORE_CUR.get(store)}
 
 
@@ -267,9 +272,10 @@ def shopify(st, http, mx):
             except ValueError: pass
         new = 0
         for p in items:
-            v = (p.get("variants") or [{}])[0]
+            vs = p.get("variants") or [{}]
+            v = next((x for x in vs if x.get("available")), vs[0])         # أول نسخة متاحة (لو الأولى نفدت والتانية موجودة الكتاب متوفر)
             x = rec(st["id"], p.get("title"), urljoin(st["base"], "/products/" + p.get("handle", "")),
-                    num(v.get("price")), num(v.get("compare_at_price")), shopify_author(p, st), p.get("vendor", ""), v.get("available"))
+                    num(v.get("price")), num(v.get("compare_at_price")), shopify_author(p, st), p.get("vendor", ""), v.get("available"), catalog=True)
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
         if not any(x.get("a") for x in out): author_hint(st, items, "shopify")
@@ -359,7 +365,7 @@ def woo(st, http, mx):
                 if not ({c.get("id") for c in (p.get("categories") or [])} & keep): skipped += 1; continue
             elif st.get("mixed") and NONBOOK.search(name) and not re.search(r"\b(books?|novel|stories|story|cookbook|handbook)\b", name, re.I): skipped += 1; continue
             x = rec(st["id"], name, p.get("permalink"), f(pr.get("price")), f(pr.get("regular_price")),
-                    woo_author(p, st), "", p.get("is_in_stock"), cur=pr.get("currency_code"))
+                    woo_author(p, st), "", p.get("is_in_stock"), cur=pr.get("currency_code"), catalog=True)
             if x and x["u"] not in seen: seen.add(x["u"]); out.append(x)
         if not new: sst["page"] = 1; sst["full"] = time.time(); break
         if out and not any(x.get("a") for x in out): author_hint(st, items, "woo")
@@ -399,7 +405,8 @@ def parse_product(st, url, html):
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
                     if stock is False: OUT_PAGES.add(url)                 # للسجل بس: الصفحة اتشالت علشان الكتاب نفد
                     if price: return rec(st["id"], d.get("name"), url, price, salla_old(html, off), au or author_in_page(soup, st), br, stock, cur=off.get("priceCurrency"))
-                    if stock is False: return None
+                    if stock is False:                                      # نافد ومن غير سعر: بيتسجّل «غير متوفر»
+                        return rec(st["id"], d.get("name"), url, None, None, au or author_in_page(soup, st), br, False, cur=off.get("priceCurrency"), catalog=True)
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
     x = dokuzsoft_product(st, url, soup) if st.get("platform") == "dokuzsoft" else None   # منصة Dokuzsoft التركية (زي الدار الشامية)
@@ -430,12 +437,19 @@ def parse_product(st, url, html):
     from_text = False
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
         price, old, box = text_price(h1, CUR_WORD if tsel else CUR_TXT); from_text = bool(price)
-        if price and near_out(h1, box): OUT_PAGES.add(url); return None               # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
+        if price and near_out(h1, box): OUT_TXT_PAGES.add(url); return None           # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)، ومن النص بس فمابنسجّلوش
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     au, br = (ld[1], ld[2]) if ld else ("", "")
     x = rec(st["id"], title, url, price, old, au or author_in_page(soup, st), br, cur=cur) if price else None
     if x and from_text: FROM_TEXT.add(url)
+    if not x:                                                       # صفحة كتاب صريحة من غير سعر منشور: بتتسجّل «السعر غير متاح»
+        ogt = str(g("og:type") or "").lower()
+        if ld and isinstance(ld[0], str) and ld[0].strip():
+            x = rec(st["id"], ld[0], url, None, None, au or author_in_page(soup, st), br, cur=cur, catalog=True)
+        elif ogt in ("product", "book", "books.book", "product.item") and title:
+            x = rec(st["id"], title, url, None, None, au or author_in_page(soup, st), br, cur=cur, catalog=True)
+        if x: CATALOG_PAGES.add(url)
     return x
 
 
@@ -470,6 +484,8 @@ def near_out(h1, box, after=12):
             if left <= 0: break
     return bool(OUT_TXT.search(" ".join(parts)))
 OUT_PAGES = set()   # روابط كتب اتشالت علشان مش متوفرة (علشان السجل يفرّق بين «نفد» و«مالقيناش سعر»)
+CATALOG_PAGES = set()   # صفحات كتب اتسجلت من غير سعر («السعر غير متاح»)، للسجل بس
+OUT_TXT_PAGES = set()   # كتب نافدة حسب نص الصفحة بس (من غير بيانات منظمة): بتتشال زي الأول
 FROM_TEXT = set()   # روابط الكتب اللي سعرها جه من النص المكتوب (مش من بيانات منظمة)
 PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,16}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
 _lat = lambda a: (r"(?<![A-Za-z])" if a[:1].isascii() and a[:1].isalpha() else "") + a + (r"(?![A-Za-z])" if a.rstrip("?.\\b")[-1:].isascii() and a.rstrip("?.\\b")[-1:].isalpha() else "")
@@ -940,7 +956,11 @@ def by_pages(st, http, mx, urls):
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
     else: done = len(urls)
     nout = sum(1 for u in urls[:done] if u in OUT_PAGES)
-    if nout: log(f"   منهم {nout} صفحة فيها سعر بس الكتاب مش متوفر (مابنسحبش الكتب النافدة)")
+    ntxt = sum(1 for u in urls[:done] if u in OUT_TXT_PAGES)
+    ncat = sum(1 for u in urls[:done] if u in CATALOG_PAGES)
+    if nout: log(f"   منهم {nout} كتاب نافد (بيتسجّل «غير متوفر حاليًا»)")
+    if ntxt: log(f"   و{ntxt} صفحة مكتوب فيها إن الكتاب مش متوفر جنب السعر (مابتتسجّلش)")
+    if ncat: log(f"   و{ncat} كتاب من غير سعر منشور (بيتسجّل «السعر غير متاح»)")
     if not out and SAMPLES.get(st["id"]): log("   شكل أول صفحة: " + page_hint(*SAMPLES[st["id"]][0]))
     ft = [x for x in out if x["u"] in FROM_TEXT]                   # لو أغلب الأسعار اللي من النص رقم واحد، يبقى مش سعر الكتاب (شحن/تقييم…)
     if len(ft) >= 10:
@@ -1076,6 +1096,8 @@ def main():
                 if st.get("arabic_only") and not AR.search(x.get("t", "")): continue
                 o = uniq.get((x["s"], x["u"]))
                 if not x.get("a") and o and o.get("a"): x["a"] = o["a"]      # السحب الجديد مالقاش مؤلف: نسيب المؤلف اللي كان محفوظ
+                if x.get("p") is None and x.get("st") is not False and o and isinstance(o.get("p"), (int, float)) and o["p"] > 0:
+                    continue                                               # السعر ماتقراش المرة دي (الموقع غيّر شكله؟): نسيب السعر القديم لحد ما keep_old يشيله
                 x["f"] = (o or {}).get("f") or x.get("f") or today           # أول ظهور بيفضل زي ما هو
                 if o and o.get("fair"): x["fair"] = 1                        # علامة المعرض بتفضل لحد ما الكشف يقول غير كده
                 x["d"] = today; uniq[(x["s"], x["u"])] = x

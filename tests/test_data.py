@@ -50,7 +50,8 @@ for sid, n in idx["counts"].items():
             h = (urlparse(b.get("u", "")).hostname or "").lower()
             if b.get("m"): h = base   # قوائم أسعار يدوية من الدار (بدون رابط)
             if base and not (h == base or h.endswith("." + base) or base.endswith("." + h)): bad += 1
-            if not (0 < float(b.get("p", 0)) <= 200000) or not b.get("t"): bad += 1
+            if "p" in b and not (0 < float(b["p"]) <= 200000) or not b.get("t"): bad += 1   # من غير "p" = «السعر غير متاح» (مسموح)
+            if "p" not in b and not b.get("u"): bad += 1
             if "f" in b and not re.fullmatch(r"\d{4}-\d\d-\d\d", str(b["f"])): bad += 1   # أول ظهور
             if "fair" in b and b["fair"] != 1: bad += 1                                     # قسم المعرض
         check(bad == 0, f"{sid}: {bad} كتاب برابط غريب أو سعر مش منطقي")
