@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """اختبار دخاني للموقع بمتصفح حقيقي (موبايل). بيتشغّل: python tests/test_site.py
 متغيرات: CHROME_PATH لمتصفح موجود عندك (في GitHub بيستخدم متصفح playwright)."""
-import os, subprocess, sys, time, socket, contextlib
+import os, re, subprocess, sys, time, socket, contextlib
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -98,7 +98,15 @@ try:
         pg.locator("#d-pick button[data-cat=kids]").click(); pg.wait_for_timeout(1500)
         check(pg.locator("#d-pick button[data-cat=kids]").get_attribute("aria-pressed") == "true" and pg.evaluate("localStorage.getItem('cibf27_pickcat')") == '"kids"', "رشّح لي كتاب: اختيار التصنيف بيتحفظ")
         check(pg.locator("#d-pick h4").count() >= 1 or "مالقيتش" in pg.inner_text("#d-pick"), "رشّح لي كتاب: التصنيف بيرجّع كتاب أو رسالة واضحة")
+        pg.locator("#d-pick button[data-cat=aw]").click(); pg.wait_for_selector("#d-pick h4, #d-pick [aria-live]", timeout=30000); pg.wait_for_timeout(2500)
+        check(pg.locator("#d-pick h4").count() >= 1 and pg.locator("#d-pick .awb").count() >= 1, "رشّح لي كتاب: «كتب الجوائز» بيرشّح كتاب عليه شارة جايزة")
+        pg.locator("#d-pick button[data-cat=other]").click(); pg.wait_for_timeout(2000)
+        check(pg.locator("#d-pick h4").count() >= 1 or "مالقيتش" in pg.inner_text("#d-pick"), "رشّح لي كتاب: «مجالات أخرى» بيرجّع كتاب أو رسالة واضحة")
         pg.locator("#d-pick button[data-cat=all]").click(); pg.wait_for_timeout(800)
+        pg.fill("#pick-max", "100"); pg.wait_for_timeout(2500)
+        _pv = [float(re.sub(r"[^\d.]", "", ad(pg.locator("#d-pick p b").first.inner_text()).replace(",", "")) or 0)] if pg.locator("#d-pick p b").count() else []
+        check(bool(_pv) and 0 < _pv[0] <= 100 and pg.evaluate("localStorage.getItem('cibf27_pickmax')") == "100", f"رشّح لي كتاب: أقصى سعر 100 ج.م بيتحترم ({_pv})")
+        pg.fill("#pick-max", ""); pg.wait_for_timeout(1500)
         pg.evaluate("document.querySelectorAll(\"dialog[open]\").forEach(d=>d.close())")
         pg.locator("#quick .qbtn").nth(3).click(); pg.wait_for_selector("#d-park[open]", timeout=5000)
         pg.fill("#d-park input[type=text]", "بوابة 3"); pg.dispatch_event("#d-park input[type=text]", "change"); pg.wait_for_timeout(200)

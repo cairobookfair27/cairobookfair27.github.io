@@ -337,25 +337,36 @@ const PICK_CATS=[
   {k:'hist',l:'تاريخ وسياسة',kw:['تاريخ','التاريخ','حضارة','حضارات','الحرب','ثورة','سياسة','السياسة','السياسي','الدولة','إمبراطورية','الاستعمار','الاحتلال','الفراعنة','الخلافة','الديمقراطية']},
   {k:'sci',l:'علوم وفكر',kw:['علم النفس','علم الاجتماع','العلوم','علوم','الفلسفة','فلسفة','الفيزياء','الكيمياء','الرياضيات','الفلك','الكون','التطور','الذكاء الاصطناعي','الدماغ','المنطق']},
   {k:'acad',l:'تعليمي وأكاديمي',tag:'acad',kw:['القانون','المحاسبة','الإحصاء','الهندسة','الثانوية','المنهج','مراجعة نهائية','دليل المعلم']},
-  {k:'foreign',l:'كتب أجنبية',tag:'foreign',kw:[]}
+  {k:'foreign',l:'كتب أجنبية',tag:'foreign',kw:[]},
+  {k:'aw',l:'🏆 كتب الجوائز',award:true},                      // اترشحت أو فازت بجايزة (نفس قاعدة شارة الجوايز awardTag)
+  {k:'other',l:'مجالات أخرى',other:true}                        // مش داخل في ولا تصنيف من اللي فوق
 ].map(c=>Object.assign(c,{_kw:(c.kw||[]).map(norm).filter(Boolean)}));
 function pickCat(){const k=store.get('pickcat','all');return PICK_CATS.some(c=>c.k===k)?k:'all'}
 function catKw(c,text){const t=' '+text+' ';return c._kw.some(w=>t.includes(' '+w))}
+/* الحد الأقصى للسعر (ج.م، أرخص سعر أونلاين). 0 = من غير حد */
+function pickMax(){const v=+store.get('pickmax',0);return v>0?v:0}
+const OTHER_TAGS=PICK_CATS.filter(c=>c.tag).map(c=>c.tag),KW_CATS=PICK_CATS.filter(c=>c._kw.length);
+let AW_KEYS=null;                                                // مفاتيح كتب الجوايز اللي ليها نسخة في المتاجر (بتتحسب مرة واحدة)
+function awKeys(){if(AW_KEYS)return AW_KEYS;if(!window.awardTag||!(window.AWX&&AWX.ready()))return null;
+  AW_KEYS=[];for(const [k,g] of GROUPS)if(g[0].t&&awardTag(g[0].t,g[0].a))AW_KEYS.push(k);return AW_KEYS}
 function pickBook(){
   const auth=new Set(wish.map(w=>{const g=GROUPS.get(w.k);return g&&g[0].a?norm(g[0].a):''}).filter(Boolean));
   const have=new Set(wish.map(w=>w.k)),pool=[];
-  const all=[...GROUPS.entries()];
-  const cat=PICK_CATS.find(c=>c.k===pickCat())||PICK_CATS[0],filt=cat.k!=='all';
-  const maxTry=filt?3000:600,want=filt?40:Infinity,t0=performance.now();
+  const cat=PICK_CATS.find(c=>c.k===pickCat())||PICK_CATS[0],filt=cat.k!=='all',mx=pickMax();
+  const all=cat.award?(awKeys()||[]).map(k=>[k,GROUPS.get(k)]).filter(e=>e[1]):[...GROUPS.entries()];
+  const maxTry=filt||mx?3000:600,want=filt?40:Infinity,t0=performance.now();
   for(let n=0;n<maxTry&&all.length&&pool.length<want;n++){            // عينة عشوائية: حساب مكان كل كتاب تقيل لو عملناه على الكل
     if((n&7)===0&&pool.length&&performance.now()-t0>220)break;       // ميزانية وقت لكل ترشيح (fairPubs تقيلة)
     const [k,g]=all[Math.floor(Math.random()*all.length)];
     if(have.has(k)||PICKED.has(k)||!g[0].t||g[0].t.length<3)continue;
-    const kwHit=filt&&cat._kw.length&&catKw(cat,norm(g[0].t+' '+(g[0].a||'')));
-    if(filt&&!kwHit&&!cat.tag)continue;                                // أصناف بالكلمات بس: رخيص، نستبعد قبل fairPubs التقيلة
+    const b=best(g);if(!b||!(b.p>0)||(mx&&b.p>mx))continue;           // السعر الأول: رخيص، وبيستبعد اللي فوق الحد
+    const txt=norm(g[0].t+' '+(g[0].a||''));
+    if(cat.other&&KW_CATS.some(c=>catKw(c,txt)))continue;
+    const kwHit=filt&&cat._kw.length&&catKw(cat,txt);
+    if(filt&&!kwHit&&!cat.tag&&!cat.other&&!cat.award)continue;         // أصناف بالكلمات بس: رخيص، نستبعد قبل fairPubs التقيلة
     const fp=fairPubs(g);if(!fp.length)continue;                      // لازم يكون عند دار ليها جناح في المعرض
-    if(filt&&!kwHit&&!fp.some(p=>(p.tags||[]).includes(cat.tag)))continue;
-    const b=best(g);if(!b||!(b.p>0))continue;
+    if(cat.other&&fp.some(p=>(p.tags||[]).some(x=>OTHER_TAGS.includes(x))))continue;
+    if(filt&&cat.tag&&!kwHit&&!fp.some(p=>(p.tags||[]).includes(cat.tag)))continue;
     let sc=Math.random()*3;
     if(g[0].a&&auth.has(norm(g[0].a)))sc+=4;                           // نفس مؤلفي قايمتك
     if(interests.length&&fp.some(p=>interests.some(t=>(p.tags||[]).includes(t))))sc+=2.5;   // اهتماماتك في «جولتي»
@@ -368,17 +379,23 @@ function openPick(){
   b.textContent='';
   const cg=document.createElement('div');cg.setAttribute('role','group');cg.setAttribute('aria-label','اختار نوع الكتب');
   cg.style.cssText='display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px';
-  const rc=document.createElement('div');rc.setAttribute('aria-live','polite');b.append(cg,rc);
+  const rc=document.createElement('div');rc.setAttribute('aria-live','polite');
+  const mw=document.createElement('div');mw.style.cssText='display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:10px';
+  mw.innerHTML='<label for="pick-max" style="font-weight:700">💰 أقصى سعر</label><input id="pick-max" aria-label="أقصى سعر للكتاب بالجنيه" type="number" inputmode="numeric" min="0" step="10" placeholder="أي سعر" style="width:7.5em;font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:6px 8px;min-height:44px;background:var(--card);color:var(--ink)"><span>ج.م</span>';
+  const mi=mw.querySelector('input');if(pickMax())mi.value=pickMax();
+  let mt=0;mi.oninput=()=>{clearTimeout(mt);mt=setTimeout(()=>{const v=Math.max(0,Math.round(+mi.value||0));store.set('pickmax',v);PICKED.clear();show()},500)};
+  b.append(cg,mw,rc);
   const chips=PICK_CATS.map(ct=>{const x=document.createElement('button');x.type='button';x.className='btn g';x.style.cssText='padding:4px 10px;min-height:44px';
     x.textContent=ct.l;x.dataset.cat=ct.k;x.onclick=()=>{store.set('pickcat',ct.k);sync();show()};cg.append(x);return x});
   const sync=()=>{const cur=pickCat();chips.forEach(x=>{const on=x.dataset.cat===cur;x.setAttribute('aria-pressed',on);x.classList.toggle('ok',on);x.classList.toggle('g',!on)})};
   const show=()=>{
     const b=rc;b.textContent='';const r=pickBook()||(pickCat()==='all'?pickBook()||pickBook():null);
-    if(!r){b.textContent=pickCat()==='all'?'مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.':'مالقيتش كتب في التصنيف ده دلوقتي. جرّب «الكل» أو تصنيف تاني.';return}
+    if(!r){b.textContent=pickMax()?'مالقيتش كتاب بالسعر ده أو أقل في التصنيف ده. جرّب تزوّد أقصى سعر أو تختار تصنيف تاني.':pickCat()==='all'?'مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.':'مالقيتش كتب في التصنيف ده دلوقتي. جرّب «الكل» أو تصنيف تاني.';return}
     PICKED.add(r.g[0]._k);const g=r.g,bk=r.b;
     const c=document.createElement('div');
     const t=document.createElement('h4');t.style.margin='4px 0';t.textContent=g[0].t;c.append(t);focusEl(t);
     if(g[0].a){const a=document.createElement('div');a.className='sm';a.textContent=g[0].a;c.append(a)}
+    if(window.awardTag){const h=awardTag(g[0].t,g[0].a);if(h){const x=document.createElement('div');x.innerHTML=h;c.append(x)}}
     const w=[];if(g[0].a&&wish.some(x=>{const h=GROUPS.get(x.k);return h&&h[0].a&&norm(h[0].a)===norm(g[0].a)}))w.push('من نفس مؤلفي قايمتك');
     if(w.length){const x=document.createElement('div');x.className='sm';emoText(x,'✨ '+w.join(' · '));c.append(x)}
     const pr=document.createElement('p');pr.innerHTML=`أرخص سعر: <b>${nf(Math.round(bk.p))} ج.م</b> في ${esc(storeOf(bk.s).name)}`;c.append(pr);
@@ -390,7 +407,8 @@ function openPick(){
     emoText(add,'❤️ ضيفه لقايمتي');const nx=btn('','g',show);emoText(nx,'🎲 رشّح تاني');act.append(add,nx);c.append(act);b.append(c);
   };
   sync();rc.textContent='بدوّر على كتاب يعجبك…';open(d);
-  ensureBooks().then(show).catch(()=>{rc.textContent='مقدرتش أحمّل الأسعار. جرّب تاني.'});
+  const aw=window.AWX&&AWX.load?AWX.load().catch(()=>{}):Promise.resolve();   // الجوايز لتصنيف «كتب الجوائز» والشارة
+  Promise.all([ensureBooks(),aw]).then(show).catch(()=>{rc.textContent='مقدرتش أحمّل الأسعار. جرّب تاني.'});
 }
 window.openPick=openPick;
 
