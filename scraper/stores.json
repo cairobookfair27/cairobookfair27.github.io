@@ -465,7 +465,13 @@
     "publishers": [
       "دار الآداب للطباعة والنشر والتوزيع (بيروت)"
     ],
-    "currency": "USD"
+    "currency": "USD",
+    "start": [
+      "https://daraladab.net/allbooks.php"
+    ],
+    "link_rx": "^/book\\.php$",
+    "product_rx": "/book\\.php\\?id=\\d+$",
+    "title_sel": "h2"
   },
   {
     "id": "darrawafed",

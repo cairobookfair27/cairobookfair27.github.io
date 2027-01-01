@@ -399,20 +399,21 @@ def parse_product(st, url, html):
     if not price:
         ip = soup.find(attrs={"itemprop": "price"})
         if ip: price = num(ip.get("content") or ip.get_text())
-    if not price:
+    tsel = st.get("title_sel")                                     # عنوان الكتاب مش في h1 (زي دار الآداب: h2): السعر بيتقري كنص بعده على طول، من غير تخمين الـclass أو «السعر» وجنبها عنصر
+    if not price and not tsel:
         box = soup.select_one(".summary .price, .product-info .price, .product__price, .price-box, .product-price, [class*=price]")
         if box:
             ins, dl = box.find("ins"), box.find("del")
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
-    if not price:                                                  # جدول فيه «السعر» وجنبه الرقم (زي دار الساقي)
+    if not price and not tsel:                                     # جدول فيه «السعر» وجنبه الرقم (زي دار الساقي)
         lab = soup.find(lambda t: t.name in ("th", "td", "dt", "span", "label", "strong", "b") and t.get_text(strip=True).rstrip(":：").strip() in ("السعر", "Price", "سعر الكتاب"))
         if lab:
             nxt = lab.find_next_sibling() or lab.find_next(["td", "th", "dd", "span"])
             if nxt: price = num(nxt.get_text(" ")); box = nxt
-    h1 = soup.find("h1")
+    h1 = (soup.select_one(tsel) if tsel else None) or soup.find("h1")
     from_text = False
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
-        price, old, box = text_price(h1); from_text = bool(price)
+        price, old, box = text_price(h1, CUR_WORD if tsel else CUR_TXT); from_text = bool(price)
         if price and near_out(h1, box): return None                # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
@@ -458,7 +459,10 @@ _lat = lambda a: (r"(?<![A-Za-z])" if a[:1].isascii() and a[:1].isalpha() else "
 CUR_TXT = re.compile("|".join(_lat(a) for _, rx in CUR for a in rx.split("|")) + r"|جنية", re.I)   # «جنية» غلطة إملائية منتشرة في المتاجر؛ الرموز اللاتيني لازم تبقى كلمة لوحدها (عشان rs في Authors ماتتحسبش روبية)
 
 
-def text_price(h1):
+CUR_WORD = re.compile(r"(?<![\u0621-\u064A])(?:" + CUR_TXT.pattern + r")(?![\u0621-\u064A])", re.I)   # العملة كلمة لوحدها، عشان «رقم الإيداع: 978…» ماتتقريش ريال قطري (ر.ق). بتستخدم مع title_sel بس
+
+
+def text_price(h1, cur_rx=CUR_TXT):
     """يدوّر بعد الـh1 على أول عنصر نصه سعر وعملة بس. لو قبله أو جنبه سعر مشطوب (del/s/strike) يبقى ده السعر القديم."""
     STRUCK = ("del", "s", "strike")
     old = None
@@ -466,9 +470,9 @@ def text_price(h1):
         t = el.strip(); par = el.parent
         if not t or len(t) > 30 or par is None or par.name in ("script", "style", "option", "title"): continue
         full = par.get_text(" ", strip=True); holder = par
-        if not CUR_TXT.search(full) and par.parent is not None:      # الرقم والعملة في عنصرين جنب بعض: <span>315</span><span>ج.م</span>
+        if not cur_rx.search(full) and par.parent is not None:      # الرقم والعملة في عنصرين جنب بعض: <span>315</span><span>ج.م</span>
             holder = par.parent; full = holder.get_text(" ", strip=True)
-        if len(full) > 36 or not PRICE_TXT.match(full) or not CUR_TXT.search(full): continue
+        if len(full) > 36 or not PRICE_TXT.match(full) or not cur_rx.search(full): continue
         v = num(full)
         if not v: continue
         if par.name in STRUCK or par.find_parent(list(STRUCK)) is not None:
