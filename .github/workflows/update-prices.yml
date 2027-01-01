@@ -38,7 +38,13 @@ jobs:
           git add -A data/books.json data/books-index.json data/search-titles.json data/pubmap.json data/books data/highlights.json data/price-history.json data/price-drops.json scraper/state.json 2>/dev/null || git add data/books.json data/books-index.json data/books
           git diff --cached --quiet && exit 0
           git commit -m "تحديث الأسعار $(date -u +%F)"
-          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+          # بعد الـrebase بنعيد التقسيم بآخر كود على main، عشان لو حد صلّح قواعد الأسعار (زي عملة ديير) وقت السحب، ملفات الموقع ماترجعش للقديم
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main || { git rebase --abort; sleep 5; continue; }
+            python scraper/split_books.py data/books.json && git add -A data/books data/books-index.json data/search-titles.json
+            git diff --cached --quiet || git commit -m "تحديث الأسعار $(date -u +%F): تقسيم بآخر قواعد"
+            git push && break; sleep 5
+          done
 
   # GitHub ساعات مابيشغّلش الجدول (schedule) في معاده، فكل تشغيلة بتشغّل اللي بعدها بعد حوالي ساعة من بدايتها.
   # لإيقاف السحب خالص: Actions ← «تحديث الأسعار» ← ⋯ ← Disable workflow
