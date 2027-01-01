@@ -2,7 +2,7 @@
    بيتحمّل بعد family.js. كل عمل مكتوب بمصدره في الملف. الربط بالمعرض: دار النشر (pid من tools/build_awards.py)،
    والسعر أونلاين من نفس كتب صفحة الأسعار (نفس العنوان، ولازم المؤلف أو الدار يطابقوا). الترتيب بالسنة والجايزة بس، مش ترشيح. */
 (function(){
-const SHORT={ipaf:'البوكر العربية',katara:'كتارا',zayed:'الشيخ زايد',multaqa:'الملتقى للقصة',mahfouz:'نجيب محفوظ',sawiris:'ساويرس',cairo_fair:'معرض القاهرة',eg_state:'الدولة التشجيعية (مصر)',kshalaby:'خيري شلبي',yidris:'يوسف إدريس',ihsan:'إحسان عبد القدوس',fnegm:'أحمد فؤاد نجم',ati:'الهيئة العربية للمسرح',tayeb_zain:'الطيب صالح العالمية',tayeb_mirghani:'الطيب صالح (ميرغني)',hamad:'الشيخ حمد للترجمة',babtain:'البابطين للشعر',mbr:'محمد بن راشد للغة العربية',kw_state:'الدولة التشجيعية (الكويت)',ae_novel:'الإمارات للرواية',ae_owais_creative:'العويس للإبداع',ps_kanafani:'غسان كنفاني',sy_khalifa:'خالد خليفة',iq_creative:'الإبداع العراقي',ma_book:'المغرب للكتاب',dz_djebar:'آسيا جبار',dz_maachi:'علي معاشي',tn_comar:'كومار الذهبي',battuta:'ابن بطوطة لأدب الرحلة',shoman_kids:'شومان لأدب الأطفال',sharjah_creative:'الشارقة للإبداع العربي',etisalat:'اتصالات لأدب الطفل',sharjah_drama:'الشارقة للتأليف المسرحي'};
+const SHORT={ipaf:'البوكر العربية',katara:'كتارا',zayed:'الشيخ زايد',multaqa:'الملتقى للقصة',mahfouz:'نجيب محفوظ',sawiris:'ساويرس',cairo_fair:'معرض القاهرة',eg_state:'الدولة التشجيعية (مصر)',kshalaby:'خيري شلبي',yidris:'يوسف إدريس',ihsan:'إحسان عبد القدوس',fnegm:'أحمد فؤاد نجم',ati:'الهيئة العربية للمسرح',tayeb_zain:'الطيب صالح العالمية',tayeb_mirghani:'الطيب صالح (ميرغني)',hamad:'الشيخ حمد للترجمة',babtain:'البابطين للشعر',mbr:'محمد بن راشد للغة العربية',kw_state:'الدولة التشجيعية (الكويت)',ae_novel:'الإمارات للرواية',ae_owais_creative:'العويس للإبداع',ps_kanafani:'غسان كنفاني',sy_khalifa:'خالد خليفة',iq_creative:'الإبداع العراقي',ma_book:'المغرب للكتاب',dz_djebar:'آسيا جبار',dz_maachi:'علي معاشي',tn_comar:'كومار الذهبي',battuta:'ابن بطوطة لأدب الرحلة',shoman_kids:'شومان لأدب الأطفال',sharjah_creative:'الشارقة للإبداع العربي',etisalat:'اتصالات لأدب الطفل',sharjah_drama:'الشارقة للتأليف المسرحي',arab_book:'الكتاب العربي (قطر)',kabdulaziz_book:'الملك عبدالعزيز للكتاب',sharjah_kids:'الشارقة لكتاب الطفل',acbp_kids:'الملتقى العربي لناشري كتب الأطفال',intl_booker:'بوكر الدولية',intl_banipal:'بانيبال للترجمة',intl_ima:'الأدب العربي (معهد العالم العربي)',intl_nba:'الكتاب الوطني الأمريكية (مترجم)'};
 const GEN={novel:'📖 رواية',story:'✍️ قصة',poetry:'🪶 شعر',drama:'🎭 مسرح',kids:'🧸 أطفال وناشئة',study:'🔎 دراسات ونقد',translation:'🌐 ترجمة',memoir:'🧳 سيرة ورحلات',essay:'📰 مقالات',screenplay:'🎬 سيناريو',other:'📚 كتب تانية'};
 const CN=c=>String(c||'').replace('الإمارات العربية المتحدة','الإمارات').replace('سورية','سوريا').trim()||'عربية';
 const STG={winner:'🏆 فاز',shortlist:'القائمة القصيرة',longlist:'القائمة الطويلة'};
@@ -83,9 +83,11 @@ function card(it,i){
   h+=`<div class="row"><span class="sm">🏢 الناشر الأصلي: <b>${it.pub?esc(it.pub):'مش مكتوب في قايمة الجايزة'}</b>${it.pub&&!pubs.length?' (مش في المعرض أو مالقيناهاش)':''}</span>${pubs.map(st).join('')}</div>`;
   if(sel.length)h+=`<div class="row"><span class="sm">🛍️ متاح كمان في المعرض عند:</span>${sel.slice(0,6).map(({p})=>`<button class="ic" data-go="hall-${p.hall}-${esc(p.stand)}" aria-label="${esc(p.name)}، قاعة ${p.hall} جناح ${esc(p.stand)}">${esc(shortName(p.name))} · ق${p.hall} <bdi dir="ltr">${esc(p.stand)}</bdi></button>`).join('')}${sel.length>6?`<span class="sm">و${(sel.length-6).toLocaleString('ar-EG')} كمان</span>`:''}</div>`;
   if(b)h+=`<div class="row"><span class="sm">💸 أرخص سعر أونلاين:</span><span class="aw-pr">${fmt(b.p,b.c)}</span><button class="ic" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح ${esc(it.t)} على موقع ${esc(s?s.name:'')}">🌐 ${esc(s?s.name:'الموقع')}</button></div>`;
+  if(window.awCardExtra)h+=awCardExtra(it,i);
   return h+`</div>`;
 }
 
+let LAST=[];
 function renderAwards(){
   const v=$('v-awards');if(!v)return;
   if(!AW){v.innerHTML='<div class="empty">بحمّل قوايم الجوايز…</div>';load().then(renderAwards);return}
@@ -108,13 +110,18 @@ function renderAwards(){
   h+=`<p class="sm" style="margin:2px 0 6px">تقدر تختار أكتر من نوع أو بلد أو جايزة أو مرحلة أو سنة مع بعض.</p>`;
   h+=`<div class="aw-f"><button class="tag" data-awt="fair" aria-pressed="${f.fair}">📍 موجودة في المعرض</button><button class="tag" data-awt="price" aria-pressed="${f.price}"${booksReady?'':' disabled'}>💸 ليها سعر أونلاين${booksReady?'':' (بيحمّل…)'}</button></div>`;
   h+=`<p class="sm" style="margin:4px 0 10px">${cn(L.length,'book')} بالاختيارات دي.</p>`;
+  LAST=L;if(window.awListExtra)h+=awListExtra(L);
   h+=L.length?L.slice(0,lim).map(([x,i])=>card(x,i)).join(''):'<div class="empty">مفيش أعمال بالاختيارات دي. جرّب تشيل فلتر.</div>';
   if(L.length>lim)h+=`<button class="btn g" id="aw-more" style="width:100%">عرض ${Math.min(60,L.length-lim).toLocaleString('ar-EG')} كمان</button>`;
-  h+=`<p class="note">الترتيب بالسنة والجايزة والمرحلة بس، مش ترشيح لدار معيّنة. القوايم من مواقع الجوايز الرسمية والصحافة. «متاح كمان في المعرض عند» معناها إن الدار أو المكتبة دي بتبيع نفس العنوان على موقعها الأونلاين، فغالبًا هتلاقيه في جناحها، بس اتأكد منهم. ده من متاجر الدور اللي الدليل بيسحب أسعارها بس، فممكن تلاقيه كمان عند دور تانية. نفس العنوان لازم يطابق، ولو المتجر كاتب المؤلف لازم يكون هو، وممكن تكون طبعة تانية. الجوايز: البوكر العربية، وكتارا (الروايات المنشورة)، والشيخ زايد (الآداب وأدب الطفل)، والملتقى للقصة القصيرة، ونجيب محفوظ، وساويرس (الرواية والقصة).</p>`;
+  if(window.awPageExtra)h+=awPageExtra();
+  h+=`<p class="note">الترتيب بالسنة والجايزة والمرحلة بس، مش ترشيح لدار معيّنة. القوايم من مواقع الجوايز الرسمية والصحافة. «متاح كمان في المعرض عند» معناها إن الدار أو المكتبة دي بتبيع نفس العنوان على موقعها الأونلاين، فغالبًا هتلاقيه في جناحها، بس اتأكد منهم. ده من متاجر الدور اللي الدليل بيسحب أسعارها بس، فممكن تلاقيه كمان عند دور تانية. نفس العنوان لازم يطابق، ولو المتجر كاتب المؤلف لازم يكون هو، وممكن تكون طبعة تانية. كل الجوايز موجودة في «🏆 جايزة معيّنة».</p>`;
   const had=document.activeElement&&document.activeElement.id==='aw-q';v.innerHTML=h;
   if(had){const q=$('aw-q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}
 }
 window.renderAwards=renderAwards;
+/* لـ awards-plus.js: القوايم والأماكن والأسعار */
+window.AWX={ready:()=>!!AW,items:()=>(AW&&AW.items)||[],load,key,toks,lbl,SHORT,STG,ORD,byKey:k=>BYKEY.get(k)||[],byPub:id=>BYPUB.get(id)||[],bySell:id=>BYSELL.get(id)||[],
+  ensure:()=>{if(AW&&booksReady&&!PRICE)computePrices();return !!PRICE},sell:i=>(SELL&&SELL.get(i))||[],price:i=>PRICE&&PRICE.get(i),last:()=>LAST,rerender:()=>{if(curView==='awards')renderAwards()}};
 
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-awp],[data-aws],[data-awy],[data-awg],[data-awc],[data-awt],#aw-more');if(!t||curView!=='awards')return;

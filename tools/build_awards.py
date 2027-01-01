@@ -135,6 +135,7 @@ ia = []
 for a in IA["authors"]:
     ar = [n for n in a.get("ar", []) if n and len(norm(n)) >= 4]
     if not ar: continue
-    ia.append({"en": a["name_en"], "ar": ar, "h": [{"p": h["prize"], "y": int(h["year"]), "st": h["stage"], "w": h.get("work_ar") or h.get("work_en") or ""} for h in a.get("honors", [])], "src": a.get("ar_source", "")})
+    ia.append({"en": a["name_en"], "ar": ar, "h": [{"p": h["prize"], "y": int(h["year"]), "st": h["stage"], "w": h.get("work_ar") or h.get("work_en") or ""} for h in a.get("honors", [])], "src": a.get("ar_source", ""),
+               "tt": sorted({t["title"].strip() for t in a.get("arabic_translations", []) if (t.get("title") or "").strip()})})   # عناوين ترجماته العربي اللي ليها مصدر
 json.dump({"note": "أسامي الكتّاب بالعربي من مصادرها (src). h = الجوايز: nobel/intl_booker/booker/goncourt/pulitzer.", "authors": ia}, open(os.path.join(ROOT, "data/intl_authors.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(ia), "كاتب عالمي ليه اسم عربي")
