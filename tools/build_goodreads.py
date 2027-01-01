@@ -1,6 +1,6 @@
 """يبني data/goodreads.json من نتايج بحث جودريدز في tools/goodreads_src/candidates.jsonl.
 كل سطر هناك: عمل من كتب الجوايز أو من أشهر كتب المتاجر (موجود في أكتر من متجر أو من أول 5 في «الأكثر مبيعًا») (t, a) وأول نتايج بحث الويب على goodreads.com (books, authors) زي ما رجعت.
-بناخد لينك الكتاب بس لو العنوان مطابق والمؤلف مطابق (بالعربي أو بالحروف اللاتيني)، ولينك الكاتب بس لو الاسم كله مطابق.
+بناخد لينك الكتاب بس لو العنوان مطابق والمؤلف مطابق. كتب المتاجر اللي من غير مؤلف (السطر فيه "s" = المتاجر): العنوان مطابق بالظبط ومميز (كلمتين و7 حروف)، وكل نتايج جودريدز اللي بنفس العنوان لكاتب واحد، واللينك بيتحفظ للعنوان في المتجر ده بس ("s" في الملف) (بالعربي أو بالحروف اللاتيني)، ولينك الكاتب بس لو الاسم كله مطابق.
 مابنفتحش صفحات جودريدز نفسها. تشغيل: python tools/build_goodreads.py"""
 import json,re,os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -44,7 +44,10 @@ def byauth(rt):
     m=re.search(r'\sby\s+(.*)$',rt); return m.group(1).replace('…','').strip() if m else ''
 res={}
 rows=[json.loads(l) for l in open(os.path.join(ROOT,'tools/goodreads_src/candidates.jsonl'),encoding='utf-8')]
-stat={'book':0,'auth':0}
+stat={'book':0,'auth':0,'title':0}
+SO=set()
+# عناوين بيكتبها أكتر من مؤلف (شروح وتفاسير ودواوين وقواميس…): مابناخدهاش بالعنوان بس
+GENERIC=re.compile(r'^(شرح|مختصر|حاشيه|تفسير|ديوان|مجموعه|كتاب|قصص|حكايات|مذكرات|اعمال|الاعمال|تاريخ|معجم|قاموس|دليل|موسوعه|مقدمه|مدخل|اصول|مبادي|فقه|سيره|تحقيق|رساله|رسائل|the complete|complete|a guide|guide|introduction|dictionary|history of|the history|the art of|stories|tales|collected|selected|poems)\b')
 for r in rows:
     t,a=r['t'],r['a']; g={}
     for b in r['books']:
@@ -65,6 +68,15 @@ for r in rows:
             full=len(O)==len(A) and all(any(o==jfix(sk_ar(w)) for o in O) for w in A)
         if mm and a and len(A)>=2 and full and not set(A)<=COMMON:
             g['au']='https://www.goodreads.com/author/show/'+mm.group(1); g['at']=x['title']; break
+    if not a and r.get('s'):   # كتاب متجر من غير مؤلف (قرار عمر): العنوان مطابق بالظبط ومميز، وكل النتايج اللي بنفس العنوان لكاتب واحد بس
+        n=an(t); w=n.split(); ids=[]; aus=set()
+        if len(w)>=2 and len(n)>=7 and not GENERIC.match(n):
+            for b in r['books']:
+                mm=re.search(r'/book/show/(\d+)',b['url'])
+                if mm and an(tmain(b['title']))==n: ids.append(mm.group(1)); aus.add(an(byauth(b['title'])))
+        if ids and len(aus)==1 and '' not in aus:
+            for st in r['s']: SO.add((t,st,ids[0]))
+            stat['title']+=1
     if 'b' in g: stat['book']+=1
     if 'au' in g: stat['auth']+=1
     res[t+'\t'+a]=g
@@ -74,5 +86,5 @@ _ac=Counter((k.split('	')[1],v['au'].rsplit('/',1)[1]) for k,v in res.items() if
 _best={}
 for (n,i),c in sorted(_ac.items(),key=lambda x:(-x[1],x[0])): _best.setdefault(n,i)   # الكاتب اللي ليه أكتر من صفحة: ناخد اللي ظهر أكتر
 A=sorted(_best.items())
-json.dump({"note":"لينكات جودريدز المباشرة لكتب الجوايز وأشهر كتب المتاجر. بيتولد من tools/build_goodreads.py، ماتعدّلهوش بإيدك.","b":[list(x) for x in B],"a":[list(x) for x in A]},open(os.path.join(ROOT,'data/goodreads.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
-print(len(rows),'عمل ←',len(B),'لينك كتاب،',len(A),'لينك كاتب')
+json.dump({"note":"لينكات جودريدز المباشرة لكتب الجوايز وأشهر كتب المتاجر. بيتولد من tools/build_goodreads.py، ماتعدّلهوش بإيدك.","b":[list(x) for x in B],"a":[list(x) for x in A],"s":[list(x) for x in sorted(SO)]},open(os.path.join(ROOT,'data/goodreads.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+print(len(rows),'عمل ←',len(B),'لينك كتاب،',len(A),'لينك كاتب،',len(SO),'لينك كتاب متجر بالعنوان بس (',stat['title'],'عنوان)')
