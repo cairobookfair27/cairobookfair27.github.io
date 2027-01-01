@@ -60,7 +60,8 @@
     "base": "https://madarat-rp.com",
     "publishers": [
       "شركة مدارات للأبحاث والنشر"
-    ]
+    ],
+    "reset": "2027-01-01"
   },
   {
     "id": "kotopia",
@@ -374,7 +375,8 @@
     "publishers": [
       "منشورات تكوين للنشر والتوزيع (الكويت)"
     ],
-    "currency": "KWD"
+    "currency": "KWD",
+    "product_rx": "/book/\\d+/single"
   },
   {
     "id": "bibliomaniapublishin",

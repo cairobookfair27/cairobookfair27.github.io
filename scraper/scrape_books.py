@@ -432,7 +432,7 @@ def parse_product(st, url, html):
         if ip: price = num(ip.get("content") or ip.get_text())
     tsel = st.get("title_sel")                                     # عنوان الكتاب مش في h1 (زي دار الآداب: h2): السعر بيتقري كنص بعده على طول، من غير تخمين الـclass أو «السعر» وجنبها عنصر
     if not price and not tsel:
-        box = soup.select_one(".summary .price, .product-info .price, .product__price, .price-box, .product-price, [class*=price]")
+        box = price_box(soup)
         if box:
             ins, dl = box.find("ins") or box.select_one(".price-new"), box.find("del") or box.select_one(".price-old")   # price-new/price-old: OpenCart
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
@@ -459,6 +459,33 @@ def parse_product(st, url, html):
             x = rec(st["id"], title, url, None, None, au or author_in_page(soup, st), br, cur=cur, catalog=True)
         if x: CATALOG_PAGES.add(url)
     return x
+
+
+# صناديق أسعار مش بتاعة الكتاب نفسه: «كتب مشابهة»، والكتاب اللي قبله/بعده، والسلايدرز، والسلة، والقوايم الجانبية
+NOT_OWN = re.compile(r"related|upsell|up-sells|cross-?sell|similar|recommend|pagination|(?<![a-z])(?:prev|next)(?![a-z])|owl-|carousel|slider|swiper|splide|slick|"
+                     r"widget|sidebar|mini-?cart|recent|viewed", re.I)
+PRICE_SEL = ".summary .price, .product-info .price, .product__price, .price-box, .product-price, [class*=price]"
+
+
+def price_box(soup):
+    """أول صندوق سعر بعد عنوان الكتاب (h1) ومش جوه «كتب مشابهة» أو «اللي قبله/بعده» أو سلايدر.
+    (بيت الكتب: الكتاب «غير متاح» مالوش سعر، وأول سعر في الصفحة كان لكتاب في «كتب مشابهة»؛
+    قنديل: أول سعر كان للكتاب اللي قبله في أسهم «السابق/القادم».)"""
+    def own(el):
+        for p in [el] + list(el.parents):
+            if p.name in ("body", "html", "[document]"): break
+            tag = " ".join(p.get("class") or []) + " " + (p.get("id") or "")
+            if NOT_OWN.search(tag) or p.name in ("nav", "aside"): return False
+        return True
+    cands = [b for b in soup.select(PRICE_SEL) if own(b)]
+    if not cands: return None
+    h1 = soup.find("h1")
+    if h1:
+        after = [b for b in cands if h1 in b.find_all_previous("h1")]
+        top = [b for b in after if not any(o is not b and o in b.parents for o in after) and num(b.get_text(" "))]
+        if len(top) > 3: return None                                # صفحة قايمة (أسعار كتب كتير)، مش صفحة كتاب
+        return after[0] if after else None
+    return cands[0]
 
 
 SALLA_RX = re.compile(r"cdn\.salla\.(?:sa|network)|cdn\.files\.salla\.network|<salla-")
@@ -531,7 +558,7 @@ NAME_KEYS = ("name", "title", "name_ar", "title_ar", "book_name")
 def json_in_scripts(st, url, soup):
     """يدوّر على أول عنصر فيه اسم وسعر في أي JSON جوه الصفحة."""
     slug = urlparse(url).path.rstrip("/").split("/")[-1]
-    best = None
+    best = own = None
     for tag in soup.find_all("script"):
         txt = (tag.string or "").strip()
         if not txt or len(txt) > 3_000_000: continue
@@ -544,6 +571,8 @@ def json_in_scripts(st, url, soup):
             if isinstance(d, list): stack.extend(d[:500]); continue
             if not isinstance(d, dict): continue
             name = next((d[k] for k in NAME_KEYS if isinstance(d.get(k), str) and d[k].strip()), None)
+            if name and own is None and slug and d.get("slug") == slug and any(k in d for k in PRICE_KEYS):
+                own = (name, d.get("is_available"), d.get("currency") if isinstance(d.get("currency"), str) else None)   # الكتاب نفسه (حتى لو سعره 0)
             pk = next((k for k in PRICE_KEYS if d.get(k) not in (None, "", 0) and not isinstance(d.get(k), (dict, list)) and num(d.get(k))), None)
             price = num(d[pk]) / MINOR.get(pk, 1) if pk else None
             if name and price:
@@ -557,6 +586,14 @@ def json_in_scripts(st, url, soup):
                 if score == 2: break
             stack.extend(v for v in d.values() if isinstance(v, (dict, list)))
         if best and best[0] == 2: break
+    if own and not (best and best[0] == 2):                       # عنصر الكتاب نفسه (slug) سعره 0 أو فاضي: «السعر غير متاح»، مش سعر كتاب تاني
+        return rec(st["id"], own[0], url, None, None, "", "", False if own[1] is False else None, cur=own[2], catalog=True)
+    if best and best[0] < 2:                                       # الـslug مش في العنصر: ممكن يكون كتاب تاني في الصفحة («كتب مشابهة»، ويدجت جانبي)
+        g = lambda p: (soup.find("meta", attrs={"property": p}) or {}).get("content") or ""
+        h1 = soup.find("h1")
+        page_t = " ".join([g("og:title"), h1.get_text(" ", strip=True) if h1 else "", soup.title.string if soup.title and soup.title.string else ""])
+        nk = lambda t: re.sub(r"\W+", " ", str(t)).strip()
+        if not nk(best[1]) or nk(best[1]) not in nk(page_t): return None   # بناخده بس لو اسمه هو عنوان الصفحة نفسها
     return rec(st["id"], best[1], url, best[2], best[3], best[4], "", best[6], cur=best[5]) if best else None
 
 
