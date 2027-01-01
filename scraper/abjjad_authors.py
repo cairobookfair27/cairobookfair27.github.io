@@ -99,7 +99,7 @@ def main():
     try: queue = json.load(open(os.path.join(src, "queue.json"), encoding="utf-8")).get("q", [])
     except (OSError, ValueError): queue = []
     known = {F.akey(n) for n in pages.values() if n}
-    n = 0
+    n = 0; misses = 0
     for name in queue:
         if stop or n >= a.max_search or time.time() - t0 > a.budget: break
         k = F.akey(name)
@@ -111,13 +111,20 @@ def main():
             if "robots" in why or "HTTP 404" in why or "HTTP 403" in why or "HTTP 429" in why:
                 SB.log(f"أبجد: البحث مش متاح ({why})، هنكمّل بالصفحات المعروفة بس"); break
             continue
-        soup = BeautifulSoup(r.text, "html.parser"); hits = []
+        soup = BeautifulSoup(r.text, "html.parser"); hits = []; seen_names = []
         for x in soup.find_all("a", href=True):
             m = AUTH_RX.search(x["href"])
-            if m and F.akey(x.get_text(" ", strip=True)) == k:
+            if not m: continue
+            seg = [z for z in urlparse(x["href"]).path.split("/") if z]
+            slug = unquote(seg[2]).replace("-", " ") if len(seg) > 2 else ""
+            txt = x.get_text(" ", strip=True)
+            if len(seen_names) < 4: seen_names.append(txt[:40] or slug[:40])
+            if F.akey(txt) == k or F.akey(slug) == k:          # الاسم في اللينك نفسه أو في الرابط
                 u = urljoin(a.base, x["href"].split("?")[0].rstrip("/"))
                 u = u if u.endswith("/books") else u + "/books"
                 if u not in hits: hits.append(u)
+        if not hits and misses < 5:
+            misses += 1; SB.log(f"   {name}: مالقيتش صفحة بنفس الاسم بالظبط" + (f" (الكتّاب في النتايج: {' | '.join(seen_names)})" if seen_names else " (مفيش كتّاب في النتايج)"))
         for u in hits[:2]:                                # لو فيه اتنين بنفس الاسم: build_author_books بيختار اللي كتبه في المتاجر
             if time.time() - t0 > a.budget: break
             fetch_author(u, name); known.add(k)

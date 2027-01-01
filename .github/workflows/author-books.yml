@@ -25,7 +25,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r scraper/requirements.txt
       - name: صفحات الكتّاب على أبجد
-        run: timeout 12m python scraper/abjjad_authors.py --budget 600 --max-search 60 || true
+        run: timeout 12m python scraper/abjjad_authors.py --budget 660 --max-search 400 || true
       - name: ربط القوايم بكتب المتاجر
         run: python tools/build_author_books.py
       - name: حفظ
