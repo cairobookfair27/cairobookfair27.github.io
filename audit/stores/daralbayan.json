@@ -1,0 +1,167 @@
+{
+ "id": "daralbayan",
+ "name": "دار البيان",
+ "books": [
+  {
+   "t": "المنهج الإبداعي",
+   "u": "https://www.daralbayan.com.lb/book/creative-approach/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دروب ملونة",
+   "u": "https://www.daralbayan.com.lb/book/colorful-paths/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نظرة الأعمى",
+   "u": "https://www.daralbayan.com.lb/book/the-blind-man-gaze/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المصيدة",
+   "u": "https://www.daralbayan.com.lb/book/the-trap/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحلم العربي",
+   "u": "https://www.daralbayan.com.lb/book/the-arab-dream/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رؤى عروضية",
+   "u": "https://www.daralbayan.com.lb/book/presentational-visions/",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 6
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,271 @@
+{
+ "id": "daralfarouk",
+ "name": "دار الفاروق للاستثمارات الثقافية",
+ "books": [
+  {
+   "t": "Word Bank “Upper”",
+   "u": "https://daralfarouk.com/product/word-bank-upper/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "النظام المدرسي (الطبعة الثانية)",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%af%d8%b1%d8%b3%d9%8a-%d8%a7%d9%84%d8%b7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a%d8%a9/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "خيانات عبر التاريخ",
+   "u": "https://daralfarouk.com/product/%d8%ae%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حكايات الأخوين جريم الخيالية",
+   "u": "https://daralfarouk.com/product/%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%ae%d9%88%d9%8a%d9%86-%d8%ac%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d8%ae%d9%8a%d8%a7%d9%84%d9%8a%d8%a9/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أدب الأنبياء",
+   "u": "https://daralfarouk.com/product/%d8%a3%d8%af%d8%a8-%d8%a7%d9%84%d8%a3%d9%86%d8%a8%d9%8a%d8%a7%d8%a1/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أوفيس (بالألوان)",
+   "u": "https://daralfarouk.com/product/%d8%a3%d9%88%d9%81%d9%8a%d8%b3-%d8%a8%d8%a7%d9%84%d8%a3%d9%84%d9%88%d8%a7%d9%86/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دليل المواقع العالمية على الإنترنت",
+   "u": "https://daralfarouk.com/product/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%82%d8%b9-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "انتبه.. فأر!",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%86%d8%aa%d8%a8%d9%87-%d9%81%d8%a3%d8%b1/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "آداب تلاوة القرآن، مع أحكام التجويد",
+   "u": "https://daralfarouk.com/product/%d8%a2%d8%af%d8%a7%d8%a8-%d8%aa%d9%84%d8%a7%d9%88%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86%d8%8c-%d9%85%d8%b9-%d8%a3%d8%ad%d9%83%d8%a7%d9%85-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الخط الكتاب الثالث (بالألوان)",
+   "u": "https://daralfarouk.com/product/%d8%a7%d9%84%d8%ae%d8%b7-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a8%d8%a7%d9%84%d8%a3%d9%84%d9%88%d8%a7%d9%86/",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,271 @@
+{
+ "id": "alkarmabooks",
+ "name": "الكرمة للنشر والتوزيع",
+ "books": [
+  {
+   "t": "البقرة ياقوتة لاتنسى أبدًا !",
+   "u": "https://alkarmabooks.com/book/%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9-%D9%8A%D8%A7%D9%82%D9%88%D8%AA%D8%A9-%D9%84%D8%A7%D8%AA%D9%86%D8%B3%D9%89-%D8%A3%D8%A8%D8%AF%D9%8B%D8%A7",
+   "p": 575.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    575.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     575.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صقر",
+   "u": "https://alkarmabooks.com/book/%D8%B5%D9%82%D8%B1",
+   "p": 575.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    575.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     575.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاعمال الشعرية الكاملة - المجلد الثاني",
+   "u": "https://alkarmabooks.com/book/%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A",
+   "p": 1250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1250.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "طريقة سيدونا كيف تتخلص من عبئك العاطفي",
+   "u": "https://alkarmabooks.com/book/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B3%D9%8A%D8%AF%D9%88%D9%86%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%AA%D8%AE%D9%84%D8%B5-%D9%85%D9%86-%D8%B9%D8%A8%D8%A6%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%81%D9%8A",
+   "p": 960.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    960.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     960.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Against The Tide",
+   "u": "https://alkarmabooks.com/book/against-the-tide",
+   "p": 410.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    410.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     410.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Exhausted Electronics",
+   "u": "https://alkarmabooks.com/book/the-exhausted-electronics",
+   "p": 410.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    410.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     410.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "آمن واستقبل: إستخدم قوانين الطبيعة الأربعين كي تحقق رغباتك الدفينة",
+   "u": "https://alkarmabooks.com/book/%D8%A2%D9%85%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A5%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D9%83%D9%8A-%D8%AA%D8%AD%D9%82%D9%82-%D8%B1%D8%BA%D8%A8%D8%A7%D8%AA%D9%83-%D8%A7%D9%84%D8%AF%D9%81%D9%8A%D9%86%D8%A9",
+   "p": 780.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    780.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     780.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أنا وتفوق البيض",
+   "u": "https://alkarmabooks.com/book/%D8%A3%D9%86%D8%A7-%D9%88%D8%AA%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6",
+   "p": 1230.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    1230.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1230.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سكة للنجاح: حول أحلامك إلى واقع ملموس خطوة بخطوة",
+   "u": "https://alkarmabooks.com/book/%D8%B3%D9%83%D8%A9-%D9%84%D9%84%D9%86%D8%AC%D8%A7%D8%AD-%D8%AD%D9%88%D9%84-%D8%A3%D8%AD%D9%84%D8%A7%D9%85%D9%83-%D8%A5%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9-%D9%85%D9%84%D9%85%D9%88%D8%B3-%D8%AE%D8%B7%D9%88%D8%A9-%D8%A8%D8%AE%D8%B7%D9%88%D8%A9",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دورية المخلب ألعب وألون :متعة اللعب",
+   "u": "https://alkarmabooks.com/book/%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D8%A8-%D8%A3%D9%84%D8%B9%D8%A8-%D9%88%D8%A3%D9%84%D9%88%D9%86-%D9%85%D8%AA%D8%B9%D8%A9-%D8%A7%D9%84%D9%84%D8%B9%D8%A8",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

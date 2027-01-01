@@ -1,0 +1,331 @@
+{
+ "id": "new",
+ "name": "مكتبة البحر الأحمر",
+ "books": [
+  {
+   "t": "TEAM LUPE ermittelt (3). Koffer-Klau im Klassenzimmer",
+   "u": "https://redseabookstores.com/product/team-lupe-ermittelt-3-koffer-klau-im-klassenzimmer-5/",
+   "p": 520.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    520.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     520.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     520.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Jims kleines Buch der miesen Laune",
+   "u": "https://redseabookstores.com/product/jims-kleines-buch-der-miesen-laune/",
+   "p": 520.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    520.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     520.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     520.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Five Minute Mum: Starting School",
+   "u": "https://redseabookstores.com/product/five-minute-mum-starting-school/",
+   "p": 700.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    700.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     700.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     700.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Keltis – Der Weg der Steine",
+   "u": "https://redseabookstores.com/product/keltis-der-weg-der-steine-2/",
+   "p": 455.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    455.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     455.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     455.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Ancient Egypt, Art And Archaeology",
+   "u": "https://redseabookstores.com/product/ancient-egypt-art-and-archaeology-3/",
+   "p": 750.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    750.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     750.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     750.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "A Darkness of Dragons",
+   "u": "https://redseabookstores.com/product/a-darkness-of-dragons/",
+   "p": 495.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    495.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     495.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     495.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "One False Move",
+   "u": "https://redseabookstores.com/product/one-false-move-2/",
+   "p": 555.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    555.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     555.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     555.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Lesedetektive Mal mit! – Käpten Hering und seine Piraten, 2. Klasse",
+   "u": "https://redseabookstores.com/product/lesedetektive-mal-mit-kapten-hering-und-seine-piraten-2-klasse-2/",
+   "p": 520.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    520.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     520.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     520.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dangerous Animals",
+   "u": "https://redseabookstores.com/product/dangerous-animals/",
+   "p": 370.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    370.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     370.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     370.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Wörterbuch der Architektur",
+   "u": "https://redseabookstores.com/product/22438/",
+   "p": 330.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    330.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     330.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     330.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

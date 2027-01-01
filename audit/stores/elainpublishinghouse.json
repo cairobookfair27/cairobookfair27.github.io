@@ -1,0 +1,281 @@
+{
+ "id": "elainpublishinghouse",
+ "name": "دار العين للنشر والتوزيع",
+ "books": [
+  {
+   "t": "لا تمت قبل ان تحب",
+   "u": "https://elainpublishinghouse.com/books/%d9%84%d8%a7-%d8%aa%d9%85%d8%aa-%d9%82%d8%a8%d9%84-%d8%a7%d9%86-%d8%aa%d8%ad%d8%a8/",
+   "p": 160.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "ممالك الحب والنار",
+   "u": "https://elainpublishinghouse.com/books/%d9%85%d9%85%d8%a7%d9%84%d9%83-%d8%a7%d9%84%d8%ad%d8%a8-%d9%88%d8%a7%d9%84%d9%86%d8%a7%d8%b1/",
+   "p": 160.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "القاهرة الملكية",
+   "u": "https://elainpublishinghouse.com/books/%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a%d8%a9/",
+   "p": 480.0,
+   "o": 600.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "أيام لاتنسي",
+   "u": "https://elainpublishinghouse.com/books/%d8%a3%d9%8a%d8%a7%d9%85-%d9%84%d8%a7%d8%aa%d9%86%d8%b3%d9%8a/",
+   "p": 120.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "الغرق",
+   "u": "https://elainpublishinghouse.com/books/%d8%a7%d9%84%d8%ba%d8%b1%d9%82/",
+   "p": 160.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "جدل السرد وازمة الهوية",
+   "u": "https://elainpublishinghouse.com/books/%d8%ac%d8%af%d9%84-%d8%a7%d9%84%d8%b3%d8%b1%d8%af-%d9%88%d8%a7%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d9%87%d9%88%d9%8a%d8%a9/",
+   "p": 160.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "حكم علينا الهوى",
+   "u": "https://elainpublishinghouse.com/books/%d8%ad%d9%83%d9%85-%d8%b9%d9%84%d9%8a%d9%86%d8%a7-%d8%a7%d9%84%d9%87%d9%88%d9%89/",
+   "p": 360.0,
+   "o": 450.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "شوق الدرويش",
+   "u": "https://elainpublishinghouse.com/books/%d8%b4%d9%88%d9%82-%d8%a7%d9%84%d8%af%d8%b1%d9%88%d9%8a%d8%b4/",
+   "p": 280.0,
+   "o": 350.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "فوق رأسي سحابة",
+   "u": "https://elainpublishinghouse.com/books/%d9%81%d9%88%d9%82-%d8%b1%d8%a3%d8%b3%d9%8a-%d8%b3%d8%ad%d8%a7%d8%a8%d8%a9/",
+   "p": 240.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "الاقباط والدولة المسلمة الملتبسة",
+   "u": "https://elainpublishinghouse.com/books/%d8%a7%d9%84%d8%a7%d9%82%d8%a8%d8%a7%d8%b7-%d9%88%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d9%84%d8%aa%d8%a8%d8%b3%d8%a9/",
+   "p": 220.0,
+   "o": 275.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "mismatch",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "mismatch": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

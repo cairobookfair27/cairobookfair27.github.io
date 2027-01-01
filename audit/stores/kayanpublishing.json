@@ -1,0 +1,271 @@
+{
+ "id": "kayanpublishing",
+ "name": "كيان للنشر والتوزيع",
+ "books": [
+  {
+   "t": "Playing with the Mountain",
+   "u": "https://kayanpublishing.com/book/%d8%a7%d9%84%d9%84%d8%b9%d8%a8-%d9%85%d8%b9-%d8%a7%d9%84%d8%ac%d8%a8%d9%84/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Visit",
+   "u": "https://kayanpublishing.com/book/the-visit/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Fai Series – Operation Lone Eagle",
+   "u": "https://kayanpublishing.com/book/fai-series-operation-lone-eagle/",
+   "p": 4.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    4.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "After the End (Part Two)",
+   "u": "https://kayanpublishing.com/book/%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a/",
+   "p": 7.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    7.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Gharib’s Salon",
+   "u": "https://kayanpublishing.com/book/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%ba%d8%b1%d9%8a%d8%a8/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    6.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Metallic pulses",
+   "u": "https://kayanpublishing.com/book/%d9%86%d8%a8%d8%b6%d8%a7%d8%aa-%d9%85%d8%b9%d8%af%d9%86%d9%8a%d8%a9/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Machine of the Dead",
+   "u": "https://kayanpublishing.com/book/%d8%a2%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%aa%d9%89/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Darkly Dreaming Dexter",
+   "u": "https://kayanpublishing.com/book/darkly-dreaming-dexter/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Now we Open the box",
+   "u": "https://kayanpublishing.com/book/now-we-open-the-box/",
+   "p": 5.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Heater Seller",
+   "u": "https://kayanpublishing.com/book/the-heater-seller/",
+   "p": 4.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    4.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

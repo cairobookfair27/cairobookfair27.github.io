@@ -1,0 +1,331 @@
+{
+ "id": "daratlas",
+ "name": "دار أطلس الخضراء",
+ "books": [
+  {
+   "t": "المنهج اسسه ومكوناته / رشيد النوري البكر /  وليد المهوس",
+   "u": "https://daratlas.sa/products/%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC-%D8%A7%D8%B3%D8%B3%D9%87-%D9%88%D9%85%D9%83%D9%88%D9%86%D8%A7%D8%AA%D9%87-%D8%B1%D8%B4%D9%8A%D8%AF-%D8%A7%D9%84%D9%86%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%B1-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%87%D9%88%D8%B3",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بيع الجزاف وتطبيقاته المعاصرة / يوسف احمد الحداد",
+   "u": "https://daratlas.sa/products/%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D9%81-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9-%D9%8A%D9%88%D8%B3%D9%81-%D8%A7%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تحول الشعوب الذهني / غوستاف لوبون / تحقيق:باسل الزين",
+   "u": "https://daratlas.sa/products/%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D9%88%D8%A8-%D8%A7%D9%84%D8%B0%D9%87%D9%86%D9%8A-%D8%BA%D9%88%D8%B3%D8%AA%D8%A7%D9%81-%D9%84%D9%88%D8%A8%D9%88%D9%86-%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A8%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D9%86",
+   "p": 40.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     40.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الجانب الإلهي للفلسفة المادية واثره على عقيدة المسلم / رحاب محمد مصطفى",
+   "u": "https://daratlas.sa/products/%D8%A7%D9%84%D8%AC%D8%A7%D9%86%D8%A8-%D8%A7%D9%84%D8%A7%D9%84%D9%87%D9%8A-%D9%84%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D8%AB%D8%B1%D9%87-%D8%B9%D9%84%D9%89-%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%B1%D8%AD%D8%A7%D8%A8-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D8%B5%D8%B7%D9%81%D9%89",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قاعدة سد الذرائع وآثارها التربوية / مروان محمد رشدي",
+   "u": "https://daratlas.sa/products/%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B3%D8%AF-%D8%A7%D9%84%D8%B0%D8%B1%D8%A7%D8%A6%D8%B9-%D9%88%D8%A2%D8%AB%D8%A7%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A%D8%A9-%D9%85%D8%B1%D9%88%D8%A7%D9%86-%D9%85%D8%AD%D9%85%D8%AF-%D8%B1%D8%B4%D8%AF%D9%8A",
+   "p": 41.0,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    41.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     41.0,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     41.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موسوعة احاديث القيم 4/1 / همام عبد الرحيم سعيد / وآخرون",
+   "u": "https://daratlas.sa/products/%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A7%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%82%D9%8A%D9%85-41-%D9%87%D9%85%D8%A7%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%B3%D8%B9%D9%8A%D8%AF-%D9%88%D8%A2%D8%AE%D8%B1%D9%88%D9%86",
+   "p": 150.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     210.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "النكت في المسائل المختلف فيها بين الشافعي وابي حنيفة 4/1 / عبد الله احمد النسفي / تحقيق: زكريا عبد الرزاق",
+   "u": "https://daratlas.sa/products/%D8%A7%D9%84%D9%86%D9%83%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D9%81%D9%8A%D9%87%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A-%D9%88%D8%A7%D8%A8%D9%8A-%D8%AD%D9%86%D9%8A%D9%81%D8%A9-41-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%86%D8%B3%D9%81%D9%8A-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B2%D9%83%D8%B1%D9%8A%D8%A7-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%B2%D8%A7%D9%82",
+   "p": 153.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    153.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     153.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     153.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نهاية العالم / تأليف محمد عبد الرحمن العريفي",
+   "u": "https://daratlas.sa/products/%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D8%A3%D9%84%D9%8A%D9%81-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%81%D9%8A",
+   "p": 40.0,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     40.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جمهرة مستخرجات الجرح والتعديل 1/4 - محمد زياد عمر التكلة",
+   "u": "https://daratlas.sa/products/%D8%AC%D9%85%D9%87%D8%B1%D8%A9-%D9%85%D8%B3%D8%AA%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%B1%D8%AD-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-14-%D9%85%D8%AD%D9%85%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF-%D8%B9%D9%85%D8%B1-%D8%A7%D9%84%D8%AA%D9%83%D9%84%D8%A9",
+   "p": 220.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    220.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     220.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     220.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المدخل الى معرفة كتاب الاكليل / الحاكم النيسابوري",
+   "u": "https://daratlas.sa/products/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%89-%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D9%83%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D8%A7%D9%84%D9%86%D9%8A%D8%B3%D8%A7%D8%A8%D9%88%D8%B1%D9%8A",
+   "p": 38.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    38.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     38.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     38.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

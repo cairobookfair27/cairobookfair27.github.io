@@ -1,0 +1,281 @@
+{
+ "id": "ebdaa",
+ "name": "مؤسسة إبداع للترجمة والنشر",
+ "books": [
+  {
+   "t": "ما بين الحب والعقاب",
+   "u": "https://ibda3eg.com/product/%d9%85%d8%a7-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%ad%d8%a8-%d9%88%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%a8/",
+   "p": 200.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "دليل كتابة السيناريو",
+   "u": "https://ibda3eg.com/product/%d8%af%d9%84%d9%8a%d9%84-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88/",
+   "p": 200.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    null,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "سلسلة هيتشكوك: جريمة الفندق",
+   "u": "https://ibda3eg.com/product/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d9%87%d9%8a%d8%aa%d8%b4%d9%83%d9%88%d9%83-%d8%ac%d8%b1%d9%8a%d9%85%d8%a9-%d8%a7%d9%84%d9%81%d9%86%d8%af%d9%82/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "بطل صغير وبولزونكوف",
+   "u": "https://ibda3eg.com/product/%d8%a8%d8%b7%d9%84-%d8%b5%d8%ba%d9%8a%d8%b1-%d9%88%d8%a8%d9%8f%d9%88%d9%84%d8%b2%d9%88%d9%86%d9%83%d9%88%d9%81/",
+   "p": 75.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "نسائم البارود – الجزء الأول",
+   "u": "https://ibda3eg.com/product/%d9%86%d8%b3%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%a8%d8%a7%d8%b1%d9%88%d8%af-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a3%d9%88%d9%84/",
+   "p": 75.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "عوالم سفلية: أرواح وأكفان",
+   "u": "https://ibda3eg.com/product/%d8%b9%d9%88%d8%a7%d9%84%d9%85-%d8%b3%d9%81%d9%84%d9%8a%d8%a9-%d8%a3%d8%b1%d9%88%d8%a7%d8%ad-%d9%88%d8%a3%d9%83%d9%81%d8%a7%d9%86/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "النبوءة: ممالك الدم 2",
+   "u": "https://ibda3eg.com/product/%d8%a7%d9%84%d9%86%d8%a8%d9%88%d8%a1%d8%a9-%d9%85%d9%85%d8%a7%d9%84%d9%83-%d8%a7%d9%84%d8%af%d9%85-2-2/",
+   "p": 100.0,
+   "o": 125.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "( 101 طريقة) تساعد طفلك على تجنب الكذب",
+   "u": "https://ibda3eg.com/product/101-%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%aa%d8%b3%d8%a7%d8%b9%d8%af-%d8%b7%d9%81%d9%84%d9%83-%d8%b9%d9%84%d9%89-%d8%aa%d8%ac%d9%86%d8%a8-%d8%a7%d9%84%d9%83%d8%b0%d8%a8/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "21 متر مربع – لذه",
+   "u": "https://ibda3eg.com/product/21-%d9%85%d8%aa%d8%b1-%d9%85%d8%b1%d8%a8%d8%b9-%d9%84%d8%b0%d9%87/",
+   "p": 50.0,
+   "o": 75.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  },
+  {
+   "t": "مملكة كنجار والغيلان",
+   "u": "https://ibda3eg.com/product/%d9%85%d9%85%d9%84%d9%83%d8%a9-%d9%83%d9%86%d8%ac%d8%a7%d8%b1-%d9%88%d8%a7%d9%84%d8%ba%d9%8a%d9%84%d8%a7%d9%86/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "not_found",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "not_found": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

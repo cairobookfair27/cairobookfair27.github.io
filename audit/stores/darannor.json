@@ -1,0 +1,201 @@
+{
+ "id": "darannor",
+ "name": "دار النور المبين للدراسات والنشر (الأردن)",
+ "books": [
+  {
+   "t": "تأملات صاخبة ، ديوان شعر ، د. فراس عبد الرزاق السوداني",
+   "u": "https://darannor.com/product/%d8%aa%d8%a3%d9%85%d9%84%d8%a7%d8%aa-%d8%b5%d8%a7%d8%ae%d8%a8%d8%a9-%d8%8c-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%b4%d8%b9%d8%b1-%d8%8c-%d8%af-%d9%81%d8%b1%d8%a7%d8%b3-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "دعوى الحسبة",
+   "u": "https://darannor.com/product/%d8%af%d8%b9%d9%88%d9%89-%d8%a7%d9%84%d8%ad%d8%b3%d8%a8%d8%a9/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفقاح في حكم الفقاح",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d9%81%d9%82%d8%a7%d8%ad-%d9%81%d9%8a-%d8%ad%d9%83%d9%85-%d8%a7%d9%84%d9%81%d9%82%d8%a7%d8%ad/",
+   "p": 3.4,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.4,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "شرح الإمام الطيبي الشاغوري على الآجرومية في علم النحو ، تحقيق : حسين السيد القلقشندي",
+   "u": "https://darannor.com/product/%d8%b4%d8%b1%d8%ad-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%b7%d9%8a%d8%a8%d9%8a-%d8%a7%d9%84%d8%b4%d8%a7%d8%ba%d9%88%d8%b1%d9%8a-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a2%d8%ac%d8%b1%d9%88/",
+   "p": 12.5,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.5,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رسائل النجار وهي سبع رسائل ، تحقيق د سيف النصر الجبالي",
+   "u": "https://darannor.com/product/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%86%d8%ac%d8%a7%d8%b1-%d9%88%d9%87%d9%8a-%d8%b3%d8%a8%d8%b9-%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%8c-%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d8%af-%d8%b3%d9%8a%d9%81/",
+   "p": 12.0,
+   "o": 14.4,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "محك النظر لحجة الإسلام الغزالي مع النبذة اللطيفة ومقدمات إضافية تأصيلية تحقيق:د. محمد يايا",
+   "u": "https://darannor.com/product/%d9%85%d8%ad%d9%83-%d8%a7%d9%84%d9%86%d8%b8%d8%b1-%d9%84%d8%ad%d8%ac%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%ba%d8%b2%d8%a7%d9%84%d9%8a-%d9%85%d8%b9-%d8%a7%d9%84%d9%86%d8%a8/",
+   "p": 10.0,
+   "o": 11.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "داعش وأخواتها من التيارات التكفيرية ، تأليف : عبد السلام عبد المنصف",
+   "u": "https://darannor.com/product/%d8%af%d8%a7%d8%b9%d8%b4-%d9%88%d8%a3%d8%ae%d9%88%d8%a7%d8%aa%d9%87%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%83%d9%81%d9%8a%d8%b1%d9%8a%d8%a9-%d8%8c/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "السوقيون وشعرهم ، تأليف: أحمد محمد بن محمد الحاج الحسني",
+   "u": "https://darannor.com/product/%d8%a7%d9%84%d8%b3%d9%88%d9%82%d9%8a%d9%88%d9%86-%d9%88%d8%b4%d8%b9%d8%b1%d9%87%d9%85-%d8%8c-%d8%aa%d8%a3%d9%84%d9%8a%d9%81-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d8%ad%d9%85%d8%af-%d8%a8%d9%86-%d9%85%d8%ad/",
+   "p": 4.0,
+   "o": 14.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رسالة الإمام الكاتبي رحمه الله في دليل إثبات الواجب عند الحكماء",
+   "u": "https://darannor.com/product/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d9%8a-%d8%b1%d8%ad%d9%85%d9%87-%d8%a7%d9%84%d9%84%d9%87-%d9%81%d9%8a-%d8%af%d9%84%d9%8a%d9%84/",
+   "p": 4.0,
+   "o": 6.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مختارات من اشعار الحاج السنوسي الجدي",
+   "u": "https://darannor.com/product/%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d8%a7%d8%b4%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%ad%d8%a7%d8%ac-%d8%a7%d9%84%d8%b3%d9%86%d9%88%d8%b3%d9%8a-%d8%a7%d9%84%d8%ac%d8%af%d9%8a/",
+   "p": 1.9,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.9,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

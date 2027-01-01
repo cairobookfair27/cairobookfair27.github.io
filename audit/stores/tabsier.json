@@ -1,0 +1,331 @@
+{
+ "id": "tabsier",
+ "name": "مركز تبصير للنشر والتوزيع",
+ "books": [
+  {
+   "t": "المراهقون بين الدين والإلحاد",
+   "u": "https://tabsier.center/product/%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%87%d9%82%d9%88%d9%86-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a5%d9%84%d8%ad%d8%a7%d8%af/",
+   "p": 175.0,
+   "o": 325.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العرضحالجية – رواية",
+   "u": "https://tabsier.center/product/%d8%a7%d9%84%d8%b9%d8%b1%d8%b6%d8%ad%d8%a7%d9%84%d8%ac%d9%8a%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9/",
+   "p": 175.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تاريخ إنكار السنة",
+   "u": "https://tabsier.center/product/%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a5%d9%86%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%b3%d9%86%d8%a9/",
+   "p": 450.0,
+   "o": 670.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اختراق عقل – الطبعة الثالثة",
+   "u": "https://tabsier.center/product/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b9%d9%82%d9%84-%d8%a7%d9%84%d8%b7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab%d8%a9/",
+   "p": 220.0,
+   "o": 350.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    220.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     220.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "متن سفينة النجاة فيما يجب على العبد لمولاه",
+   "u": "https://tabsier.center/product/%d9%85%d8%aa%d9%86-%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d9%86%d8%ac%d8%a7%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d9%81%d9%82%d9%87-%d8%a7%d9%84%d8%b4%d8%a7%d9%81%d8%b9%d9%8a/",
+   "p": 90.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المنتقى من خصائص النبي المعظم ﷺ",
+   "u": "https://tabsier.center/product/%d8%a7%d9%84%d9%85%d9%86%d8%aa%d9%82%d9%89-%d9%85%d9%86-%d8%ae%d8%b5%d8%a7%d8%a6%d8%b5-%d8%a7%d9%84%d9%86%d8%a8%d9%8a-%d8%a7%d9%84%d9%85%d8%b9%d8%b8%d9%85-%ef%b7%ba/",
+   "p": 175.0,
+   "o": 290.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "علمتني سورة البقرة",
+   "u": "https://tabsier.center/product/%d8%b9%d9%84%d9%85%d8%aa%d9%86%d9%8a-%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9/",
+   "p": 110.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مرويات أسباب النزول الواردة في كتاب جامع البيان للإمام ابن جرير الطبري  – جمعا وتحققا ودراسة وترجيحا",
+   "u": "https://tabsier.center/product/%d9%85%d8%b1%d9%88%d9%8a%d8%a7%d8%aa-%d8%a3%d8%b3%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d9%86%d8%b2%d9%88%d9%84-%d8%a7%d9%84%d9%88%d8%a7%d8%b1%d8%af%d8%a9-%d9%81%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ac%d8%a7/",
+   "p": 900.0,
+   "o": 1500.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    900.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     900.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحركة النسوية في ميزان الشريعة",
+   "u": "https://tabsier.center/product/%d8%a7%d9%84%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%86%d8%b3%d9%88%d9%8a%d8%a9-%d9%81%d9%8a-%d9%85%d9%8a%d8%b2%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d8%b9%d8%a9/",
+   "p": 450.0,
+   "o": 700.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "غابر الأندلس وحاضرها",
+   "u": "https://tabsier.center/product/%d8%ba%d8%a7%d8%a8%d8%b1-%d8%a7%d9%84%d8%a3%d9%86%d8%af%d9%84%d8%b3-%d9%88%d8%ad%d8%a7%d8%b6%d8%b1%d9%87%d8%a7/",
+   "p": 200.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "itemprop",
+     350.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

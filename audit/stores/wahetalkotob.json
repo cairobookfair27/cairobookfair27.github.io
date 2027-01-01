@@ -1,0 +1,271 @@
+{
+ "id": "wahetalkotob",
+ "name": "واحة الكتب للنشر والتوزيع",
+ "books": [
+  {
+   "t": "فتيات أيدلويلد",
+   "u": "https://wahetalkotob.com/books/%D9%81%D8%AA%D9%8A%D8%A7%D8%AA-%D8%A5%D9%8A%D8%AF%D9%84%D9%88%D9%8A%D9%84%D8%AF",
+   "p": 450.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     450.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الهوامل والشوامل",
+   "u": "https://wahetalkotob.com/books/%D8%A7%D9%84%D9%87%D9%88%D8%A7%D9%85%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D9%85%D9%84",
+   "p": 450.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     450.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كبرياء وهوى",
+   "u": "https://wahetalkotob.com/books/%D9%83%D8%A8%D8%B1%D9%8A%D8%A7%D8%A1-%D9%88%D9%87%D9%88%D9%89",
+   "p": 540.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    540.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     540.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حارسة الحكايات",
+   "u": "https://wahetalkotob.com/books/%D8%AD%D8%A7%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA",
+   "p": 715.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    715.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     715.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فن قراءة لغة الجسد",
+   "u": "https://wahetalkotob.com/books/%D9%81%D9%86-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%AC%D8%B3%D8%AF",
+   "p": 540.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    540.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     540.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "متجر هواوولدانغ لحلوى منتصف الليل",
+   "u": "https://wahetalkotob.com/books/%D9%85%D8%AA%D8%AC%D8%B1-%D9%87%D9%88%D8%A7%D9%88%D9%88%D9%84%D8%AF%D8%A7%D9%86%D8%BA-%D9%84%D8%AD%D9%84%D9%88%D9%89-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+   "p": 660.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    660.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     660.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المسيح يصلب من جديد",
+   "u": "https://wahetalkotob.com/books/%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD-%D9%8A%D8%B5%D9%84%D8%A8-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF",
+   "p": 450.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     450.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصباح الذكريات المفقودة",
+   "u": "https://wahetalkotob.com/books/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D8%A9",
+   "p": 350.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     350.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رجال في الشمس",
+   "u": "https://wahetalkotob.com/books/%D8%B1%D8%AC%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+   "p": 150.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مناجاة أرواح",
+   "u": "https://wahetalkotob.com/books/%D9%85%D9%86%D8%A7%D8%AC%D8%A7%D8%A9-%D8%A3%D8%B1%D9%88%D8%A7%D8%AD",
+   "p": 150.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

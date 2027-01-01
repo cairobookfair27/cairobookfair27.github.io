@@ -1,0 +1,271 @@
+{
+ "id": "kotopia",
+ "name": "دار كتوبيا لطباعة ونشر وتوزيع الكتب",
+ "books": [
+  {
+   "t": "رحلات إلى عوالم خفية | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%B9%D9%88%D8%A7%D9%84%D9%85-%D8%AE%D9%81%D9%8A%D8%A9",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     120.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ورد الحكاوي 3 - جريرة العشاق | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D9%88%D8%B1%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%88%D9%8A-3-%D8%AC%D8%B1%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D9%82",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     120.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كفر عسكر 3 - حكايات المدندش | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D9%83%D9%81%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1-3-%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D8%AF%D8%B4",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المجالس العتيبية | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%D8%B3-%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D8%A8%D9%8A%D8%A9",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "باقة بطعم البيوت وأوديوهات | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A8%D8%B7%D8%B9%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D9%88%D8%AA-%D9%88%D8%A3%D9%88%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مهد كمت | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D9%85%D9%87%D8%AF-%D9%83%D9%85%D8%AA",
+   "p": 70.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     70.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لاشين 12 - الزوجة أول من يعلم | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D9%84%D8%A7%D8%B4%D9%8A%D9%86-12-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A3%D9%88%D9%84-%D9%85%D9%86-%D9%8A%D8%B9%D9%84%D9%85",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "غير مرئية | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D8%BA%D9%8A%D8%B1-%D9%85%D8%B1%D8%A6%D9%8A%D8%A9",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "يوم أكل الثور الأبيض | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D9%8A%D9%88%D9%85-%D8%A3%D9%83%D9%84-%D8%A7%D9%84%D8%AB%D9%88%D8%B1-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الشيطان يموت مرتين | كتوبيا",
+   "u": "https://kotopia.store/s/kotopia/product/%D8%A7%D9%84%D8%B4%D9%8A%D8%B7%D8%A7%D9%86-%D9%8A%D9%85%D9%88%D8%AA-%D9%85%D8%B1%D8%AA%D9%8A%D9%86",
+   "p": 230.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    230.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     230.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

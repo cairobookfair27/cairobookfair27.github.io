@@ -1,0 +1,391 @@
+{
+ "id": "almasriah",
+ "name": "الدار المصرية اللبنانية",
+ "books": [
+  {
+   "t": "روميل",
+   "u": "https://almasriahbookstores.com/products/روميل",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفسطاط وأبوابها",
+   "u": "https://almasriahbookstores.com/products/الفسطاط-وأبوابها",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لمن هـذه العيون",
+   "u": "https://almasriahbookstores.com/products/لمن-هـذه-العيون",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     100.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لمن هـذه الأنوف",
+   "u": "https://almasriahbookstores.com/products/لمن-هـذه-الأنوف",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     100.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حكاياتي الأولى: أولاف",
+   "u": "https://almasriahbookstores.com/products/حكاياتي-الأولى-أولاف",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     170.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     170.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عباس العقاد الحاضر الغائب",
+   "u": "https://almasriahbookstores.com/products/عباس-العقاد-الحاضر-الغائب",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     100.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "DORK DIARIES: SKATING SENSATION",
+   "u": "https://almasriahbookstores.com/products/dork-diaries-skating-sensation",
+   "p": 410.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    410.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     410.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     410.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     410.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أديب",
+   "u": "https://almasriahbookstores.com/products/أديب",
+   "p": 110.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     110.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     110.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ناى",
+   "u": "https://almasriahbookstores.com/products/ناى",
+   "p": 140.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    140.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     140.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     140.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     140.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نينو يقول لا",
+   "u": "https://almasriahbookstores.com/products/نينو-يقول-لا",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     350.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     350.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

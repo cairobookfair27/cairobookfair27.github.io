@@ -1,0 +1,331 @@
+{
+ "id": "suotuor",
+ "name": "مكتبة سطور البحث العلمي",
+ "books": [
+  {
+   "t": "101 لغز بربروسا",
+   "u": "https://suotuor.com/en/101-لغز-بربروسا/p967474300",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "101 المعركة الاخيرة",
+   "u": "https://suotuor.com/ar/101-المعركة-الاخيرة/p1594706081",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "101 من عمالقة ال عثمان",
+   "u": "https://suotuor.com/ar/101-من-عمالقة-ال-عثمان/p537859243",
+   "p": 12.25,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.25,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     12.25,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "151 وسيلة تربوية عملية لترغيب النشء والاطفال في حفظ القران الكريم",
+   "u": "https://suotuor.com/ar/151-وسيلة-تربوية-عملية-لترغيب-النشء-والاطفال-في-حفظ-القران-الكريم/p265845247",
+   "p": 3.06,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.06,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.06,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "101 المعركة الاخيرة",
+   "u": "https://suotuor.com/en/101-المعركة-الاخيرة/p1594706081",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1001 قصة للمربين والاباء والمدربين",
+   "u": "https://suotuor.com/en/1001-قصة-للمربين-والاباء-والمدربين/p422018631",
+   "p": 7.73,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    7.73,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.73,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     7.73,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "101 لغز بربروسا",
+   "u": "https://suotuor.com/ar/101-لغز-بربروسا/p967474300",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "151 وسيلة تربوية عملية لترغيب النشء والاطفال في حفظ القران الكريم",
+   "u": "https://suotuor.com/en/151-وسيلة-تربوية-عملية-لترغيب-النشء-والاطفال-في-حفظ-القران-الكريم/p265845247",
+   "p": 3.06,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.06,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.06,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "200 سؤال وجواب في العقيدة (اعلام السنة المنشورة لاعتقاد الطائفة الناجية المنصورة) (مترجم للفرنسية)",
+   "u": "https://suotuor.com/ar/200-سؤال-وجواب-في-العقيدة-اعلام-السنة-المنشورة-لاعتقاد-الطائفة-الناجية-المنصورة-مترجم-للفرنسية/p2124107671",
+   "p": 11.64,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.64,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.64,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     11.64,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "365 يوما من التربية الاسلامية",
+   "u": "https://suotuor.com/ar/365-يوما-من-التربية-الاسلامية/p1514137006",
+   "p": 13.78,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    13.78,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.78,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     13.78,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

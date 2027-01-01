@@ -1,0 +1,331 @@
+{
+ "id": "shorouk",
+ "name": "مكتبات الشروق",
+ "books": [
+  {
+   "t": "رقص طفيف",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=c69cfbcf-d85f-44e8-9862-9c27f9ee16ee",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حكاية فيصل",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=527d4ede-3441-4cc0-a01d-e2bde75e4956",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ماذا علمتنى الحياة ؟",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=06c37331-5ff5-463f-9a29-e07e0c28c30d",
+   "p": 375.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    375.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     375.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     375.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دكتور جيكل ومستر هايد",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=36afcd87-c24e-4177-ba09-0b545529c5b0",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     120.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رحلتى الفكرية فى البذور والجذور والثمر",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=549503ac-6ec7-4ce4-893b-437ef4a1d41b",
+   "p": 710.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    710.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     710.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     710.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فيزو يعرف",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=648453fd-ffd2-47e9-9853-06f53ed61a8a",
+   "p": 48.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    48.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     48.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     48.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شجرة الحكم",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=52c9b868-2bad-436a-abad-caa381bb291f",
+   "p": 45.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Broken Throne: A Red Queen Collection",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=21382c85-584d-4ff5-8dc6-181c0fbd74e9",
+   "p": 700.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    700.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     700.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     700.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ثلج",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=66326677-07bb-4d83-b3d5-4e4c0d0704ee",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رمسيس الثاني",
+   "u": "https://www.shoroukbookstores.com/books/view.aspx?id=75e7ec82-d926-4900-9c63-6ac008efdb73",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     170.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

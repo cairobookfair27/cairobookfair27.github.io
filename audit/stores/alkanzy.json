@@ -1,0 +1,341 @@
+{
+ "id": "alkanzy",
+ "name": "دار الكنزي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "فلسفة التاريخ",
+   "u": "https://alkanzy.com/product/%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "حارس هذا النعاس",
+   "u": "https://alkanzy.com/product/%d8%ad%d8%a7%d8%b1%d8%b3-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d9%86%d8%b9%d8%a7%d8%b3/",
+   "p": 200.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "ما بعد الغرق",
+   "u": "https://alkanzy.com/product/%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ba%d8%b1%d9%82/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.24,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.24,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.24,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "Crime and Punishment – Part 1,2,3",
+   "u": "https://alkanzy.com/product/crime-and-punishment-part1/",
+   "p": 500.0,
+   "o": 650.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.0,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "أسلوب حياة – تحدي ال 30 يوم",
+   "u": "https://alkanzy.com/product/%d8%a3%d8%b3%d9%84%d9%88%d8%a8-%d8%ad%d9%8a%d8%a7%d8%a9-%d8%aa%d8%ad%d8%af%d9%8a-%d8%a7%d9%84-30-%d9%8a%d9%88%d9%85/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.24,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.24,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.24,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "نبوءة آخر الزمان",
+   "u": "https://alkanzy.com/product/%d9%86%d8%a8%d9%88%d8%a1%d8%a9-%d8%a7%d9%93%d8%ae%d8%b1-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%86/",
+   "p": 140.0,
+   "o": 180.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.52,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.52,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.52,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "مدينة البرتقال – الجزء الأول",
+   "u": "https://alkanzy.com/product/%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d8%aa%d9%82%d8%a7%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a3%d9%88%d9%84/",
+   "p": 280.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.04,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.04,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.04,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "العالم الجديد :ظلال أطلانتس 1",
+   "u": "https://alkanzy.com/product/%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d8%b8%d9%84%d8%a7%d9%84-%d8%a3%d8%b7%d9%84%d8%a7%d9%86%d8%aa%d8%b3-1/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.7,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.7,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.7,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "ملوك الطوائف ونظرات في تاريخ الإسلام",
+   "u": "https://alkanzy.com/product/%d9%85%d9%84%d9%88%d9%83-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%a6%d9%81-%d9%88%d9%86%d8%b8%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85/",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.4,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.4,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.4,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "ناماسكار",
+   "u": "https://alkanzy.com/product/%d9%86%d8%a7%d9%85%d8%a7%d8%b3%d9%83%d8%a7%d8%b1/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.34,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.34,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.34,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_fx",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_fx": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

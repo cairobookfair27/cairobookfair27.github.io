@@ -1,0 +1,271 @@
+{
+ "id": "almarefa-eg",
+ "name": "دار المعرفة",
+ "books": [
+  {
+   "t": "أعمق من الكلمة",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d8%b9%d9%85%d9%82-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d9%84%d9%85%d8%a9/",
+   "p": 110.0,
+   "o": 145.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المقامر",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%85%d8%b1/",
+   "p": 110.0,
+   "o": 140.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    110.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     110.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الخلاصة",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d8%b5%d8%a9/",
+   "p": 80.0,
+   "o": 105.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحل",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d8%ad%d9%84/",
+   "p": 315.0,
+   "o": 460.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    315.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     315.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 قصة وقصة تحكيها لطفلك قبل النوم",
+   "u": "https://almarefapublishing-eg.com/product/100-%d9%82%d8%b5%d8%a9-%d9%88%d9%82%d8%b5%d8%a9-%d8%aa%d8%ad%d9%83%d9%8a%d9%87%d8%a7-%d9%84%d8%b7%d9%81%d9%84%d9%83-%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d9%86%d9%88%d9%85/",
+   "p": 130.0,
+   "o": 185.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الروح",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d8%b1%d9%88%d8%ad/",
+   "p": 130.0,
+   "o": 180.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "( حكم النبى محمد (صلى الله عليه وسلم",
+   "u": "https://almarefapublishing-eg.com/product/%d8%ad%d9%83%d9%85-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d9%84%d9%89-%d8%a7%d9%84%d9%84%d9%87-%d8%b9%d9%84%d9%8a%d9%87-%d9%88%d8%b3%d9%84%d9%85/",
+   "p": 125.0,
+   "o": 170.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     125.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "النظرات جزئين",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d9%86%d8%b8%d8%b1%d8%a7%d8%aa-1-2/",
+   "p": 170.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الكلب الأسود رحلة التعافي من الاكتئاب",
+   "u": "https://almarefapublishing-eg.com/product/%d8%a7%d9%84%d9%83%d9%84%d8%a8-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%af/",
+   "p": 380.0,
+   "o": 550.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    380.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     380.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سيدة القصور",
+   "u": "https://almarefapublishing-eg.com/product/%d8%b3%d9%8a%d8%af%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%88%d8%b1/",
+   "p": 80.0,
+   "o": 110.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

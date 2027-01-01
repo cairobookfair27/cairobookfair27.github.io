@@ -1,0 +1,201 @@
+{
+ "id": "asala",
+ "name": "دار أصالة (بيروت)",
+ "books": [
+  {
+   "t": "كلمة  المرحلة الثالثة في السوق",
+   "u": "https://asalapublishers.com/ar/books/details/كلمة-المرحلة-الثالثة-في-السوق",
+   "p": 1.5,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1.5,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "دجاجتي(إصعد مع أصالة مرحلة الثانية)",
+   "u": "https://asalapublishers.com/ar/books/details/دجاجتيإصعد-مع-أصالة-مرحلة-الثانية",
+   "p": 1.5,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    1.5,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سمر في بيت جحا(إصعد مع أصالة مرحلة الخامسة)",
+   "u": "https://asalapublishers.com/ar/books/details/سمر-في-بيت-جحاإصعد-مع-أصالة-مرحلة-الخامسة",
+   "p": 1.5,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    1.5,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سمير سعيد (إصعد مع أصالة مرحلة الاولى- س)",
+   "u": "https://asalapublishers.com/ar/books/details/سمير-سعيد-إصعد-مع-أصالة-مرحلة-الاولى-س",
+   "p": 1.5,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1.5,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "القاضي العادل  (إصعد مع أصالة مرحلة السابعة)",
+   "u": "https://asalapublishers.com/ar/books/details/القاضي-العادل-إصعد-مع-أصالة-مرحلة-السابعة",
+   "p": 2.5,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    2.5,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سلسلة إصعد مع أصالة مرحلة الثالثة",
+   "u": "https://asalapublishers.com/ar/books/details/إصعد-مع-أصالة-مرحلة-الثالثة",
+   "p": 90.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كيف هو الطقس؟",
+   "u": "https://asalapublishers.com/ar/books/details/كيف-هو-الطقس",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "بو",
+   "u": "https://asalapublishers.com/ar/books/details/بو",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كيف تبسيط قواعد",
+   "u": "https://asalapublishers.com/ar/books/details/كيف-تبسيط-قواعد",
+   "p": 3.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    3.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفيل المغرور(حكايات شعرية)",
+   "u": "https://asalapublishers.com/ar/books/details/الفيل-المغرورحكايات-شعرية",
+   "p": 3.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    3.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

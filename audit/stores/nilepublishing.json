@@ -1,0 +1,271 @@
+{
+ "id": "nilepublishing",
+ "name": "شركة النيل للنشر",
+ "books": [
+  {
+   "t": "9781474982627",
+   "u": "https://www.nilepublishing.net/shop/9781474982627-9781474982627-21513",
+   "p": 313.11,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-30",
+   "parser": [
+    313.11,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     313.11,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9781800224599",
+   "u": "https://www.nilepublishing.net/shop/9781800224599-9781800224599-21471",
+   "p": 313.11,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    313.11,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     313.11,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9781848956759",
+   "u": "https://www.nilepublishing.net/shop/9781848956759-9781848956759-6384",
+   "p": 99.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    99.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     99.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9786297532165",
+   "u": "https://www.nilepublishing.net/shop/9786297532165-9786297532165-22029",
+   "p": 50.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     50.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9788119172870",
+   "u": "https://www.nilepublishing.net/shop/9788119172870-9788119172870-28977",
+   "p": 370.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    370.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     370.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9789386108043",
+   "u": "https://www.nilepublishing.net/shop/9789386108043-9789386108043-9580",
+   "p": 162.5,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    162.5,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     162.5,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9780241377550",
+   "u": "https://www.nilepublishing.net/shop/9780241377550-9780241377550-28970",
+   "p": 470.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-30",
+   "parser": [
+    470.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     470.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9788131943854",
+   "u": "https://www.nilepublishing.net/shop/9788131943854-9788131943854-2914",
+   "p": 90.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    90.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     90.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9786338524104",
+   "u": "https://www.nilepublishing.net/shop/9786338524104-9786338524104-29789",
+   "p": 160.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    160.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     160.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "9789352760275",
+   "u": "https://www.nilepublishing.net/shop/9789352760275-9789352760275-9773",
+   "p": 80.0,
+   "o": null,
+   "c": null,
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    80.0,
+    null
+   ],
+   "struct": [
+    [
+     "itemprop",
+     80.0,
+     null,
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

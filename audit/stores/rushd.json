@@ -1,0 +1,331 @@
+{
+ "id": "rushd",
+ "name": "مكتبة الرشد - ناشرون",
+ "books": [
+  {
+   "t": "تدريس العلوم تأصيل وتحديث",
+   "u": "https://rushd.sa/products/%D8%AA%D8%AF%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%AA%D8%A3%D8%B5%D9%8A%D9%84-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB",
+   "p": 6.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    6.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سماحة الاسلام (كرتونى)",
+   "u": "https://rushd.sa/products/%D8%B3%D9%85%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D9%83%D8%B1%D8%AA%D9%88%D9%86%D9%89",
+   "p": 6.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حديث انما الاعمال بالنيات",
+   "u": "https://rushd.sa/products/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%86%D9%85%D8%A7-%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%AA",
+   "p": 1.6,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الامالي الحلبية",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A%D8%A9",
+   "p": 1.6,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.6,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.6,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاداب الشرعية للنساء (المقابر)",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1",
+   "p": 1.07,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.07,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.07,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.07,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دليل الخير في الاسلام",
+   "u": "https://rushd.sa/products/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85",
+   "p": 1.33,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    1.33,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.33,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.33,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفنون في عصور ما قبل التاريخ",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86-%D9%81%D9%8A-%D8%B9%D8%B5%D9%88%D8%B1-%D9%85%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جواهر الادب في كنوز كلام العرب",
+   "u": "https://rushd.sa/products/%D8%AC%D9%88%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%A7%D8%AF%D8%A8-%D9%81%D9%8A-%D9%83%D9%86%D9%88%D8%B2-%D9%83%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
+   "p": 6.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    6.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اللغة العربية دراسات في اللغة والنحو والادب",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%88%D8%A7%D9%84%D8%A7%D8%AF%D8%A8",
+   "p": 12.78,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    12.78,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.78,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     12.78,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الاسرة والبيئة",
+   "u": "https://rushd.sa/products/%D8%A7%D9%84%D8%A7%D8%B3%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9",
+   "p": 9.32,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    9.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.32,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

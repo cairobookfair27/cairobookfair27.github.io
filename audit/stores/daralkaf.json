@@ -1,0 +1,201 @@
+{
+ "id": "daralkaf",
+ "name": "الكاف للنشر والترجمة",
+ "books": [
+  {
+   "t": "أنغام على وتر الحياة",
+   "u": "https://daralkaf.com/product/56/أنغام-على-وتر-الحياة",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "بضع خطوات للأمام",
+   "u": "https://daralkaf.com/product/20/بضع-خطوات-للأمام",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ذرية النبي",
+   "u": "https://daralkaf.com/product/36/ذرية-النبي",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "معزوفة الزهد و الاشتهاء",
+   "u": "https://daralkaf.com/product/15/معزوفة-الزهد-و-الاشتهاء",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "جدول الضرب",
+   "u": "https://daralkaf.com/product/40/جدول-الضرب",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "أشباح العصور القديمة",
+   "u": "https://daralkaf.com/product/84/أشباح-العصور-القديمة",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "إرث الناجين",
+   "u": "https://daralkaf.com/product/60/إرث-الناجين",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الرجل العادي",
+   "u": "https://daralkaf.com/product/114/الرجل-العادي",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الحجاج بن يوسف الثقفي",
+   "u": "https://daralkaf.com/product/29/الحجاج-بن-يوسف-الثقفي",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "النسب الشريف",
+   "u": "https://daralkaf.com/product/34/النسب-الشريف",
+   "p": 187.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    187.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

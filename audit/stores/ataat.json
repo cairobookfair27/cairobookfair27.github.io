@@ -1,0 +1,331 @@
+{
+ "id": "ataat",
+ "name": "شركة عطاءات العلم للنشر والتوزيع (السعودية)",
+ "books": [
+  {
+   "t": "مجموع الرسائل ابن قيم الجوزية",
+   "u": "https://ataat-alalm.com/ar/%D9%85%D8%AC%D9%85%D9%88%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D8%A8%D9%86-%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D9%88%D8%B2%D9%8A%D8%A9/p314133149",
+   "p": 43.35,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.35,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.35,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "هداية الحيارى في أجوبة اليهود والنصارى",
+   "u": "https://ataat-alalm.com/ar/%D9%87%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%B1%D9%89-%D9%81%D9%8A-%D8%A3%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D8%B1%D9%89/p1135925022",
+   "p": 43.35,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.35,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.35,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الروح  (1 / 2 )",
+   "u": "https://ataat-alalm.com/ar/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B1%D9%88%D8%AD-1-2/p1530700216",
+   "p": 86.25,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    86.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     86.25,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     86.25,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الصلاة",
+   "u": "https://ataat-alalm.com/ar/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/p1392044063",
+   "p": 43.05,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.05,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.05,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.05,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جلاء الأفهام في فضل الصلاة والسلام على خير الأنام",
+   "u": "https://ataat-alalm.com/ar/%D8%AC%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%81%D9%87%D8%A7%D9%85-%D9%81%D9%8A-%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%AE%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D9%85/p306916435",
+   "p": 40.25,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.25,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     40.25,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زاد المعاد  (1 / 7 )",
+   "u": "https://ataat-alalm.com/ar/%D8%B2%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF-1-7/p561298816",
+   "p": 228.85,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    228.85,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     228.85,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     228.85,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المنار المنيف في الصحيح والضعيف",
+   "u": "https://ataat-alalm.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD-%D9%88%D8%A7%D9%84%D8%B6%D8%B9%D9%8A%D9%81/p1179171619",
+   "p": 28.21,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    28.21,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     28.21,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     28.21,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوابل الصيب ورافع الكلم الطيب",
+   "u": "https://ataat-alalm.com/ar/%D8%A7%D9%84%D9%88%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%B5%D9%8A%D8%A8-%D9%88%D8%B1%D8%A7%D9%81%D8%B9-%D8%A7%D9%84%D9%83%D9%84%D9%85-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8/p1465739965",
+   "p": 34.5,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    34.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     34.5,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     34.5,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفهارس العلمية لآثار ابن القيم   (1 / 2 )",
+   "u": "https://ataat-alalm.com/ar/%D8%A7%D9%84%D9%81%D9%87%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D9%85-1-2/p1118473169",
+   "p": 103.5,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    103.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     103.5,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     103.5,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أحكام أهل الذمة   (1 / 2 )",
+   "u": "https://ataat-alalm.com/ar/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A3%D9%87%D9%84-%D8%A7%D9%84%D8%B0%D9%85%D8%A9-1-2/p877402604",
+   "p": 90.26,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.26,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.26,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     90.26,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

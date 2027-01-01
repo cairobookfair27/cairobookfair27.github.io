@@ -1,0 +1,274 @@
+{
+ "id": "iiph",
+ "name": "الدار العالمية للكتاب الإسلامي (السعودية)",
+ "books": [
+  {
+   "t": "The Fiqh of Worship: A Commentary on Ibn Qudamah’s ‘Umdat al-Fiqh",
+   "u": "https://iiph.com/product/the-fiqh-of-worship-a-commentary-on-ibn-qudamah-s-umdat-al-fiqh/",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "mismatch",
+   "parser_differs": true
+  },
+  {
+   "t": "Islamic Creed Series Vol. 4 – The Messengers and the Messages: In the Light of the Qur’an and Sunnah",
+   "u": "https://iiph.com/product/the-messengers-and-the-messages-in-the-light-of-the-qur-an-and-sunnah-islamic-creed-series-vol-4/",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "Dutifulness to Parents: In the Light of the Holy Qur’an and the Authentic Sunnah",
+   "u": "https://iiph.com/product/dutifulness-to-parents-in-the-light-of-the-holy-qur-an-and-the-authentic-sunnah/",
+   "p": 3.5,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.5,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "Kiamat Kecil – Serial Aqidah Islam – 5 (Indonesian)",
+   "u": "https://iiph.com/product/kiamat-kecil-serial-aqidah-islam-5-indonesian/",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "40 Hadiths Relating to Islamic Finance",
+   "u": "https://iiph.com/product/40-hadiths-relating-to-islamic-finance/",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "The Fundamentals of Tawheed: Islamic Monotheism",
+   "u": "https://iiph.com/product/the-fundamentals-of-tawheed-islamic-monotheism/",
+   "p": 10.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Le divertissement à la lumière de l’Islam (French)",
+   "u": "https://iiph.com/product/le-divertissement-a-la-lumiere-de-lislam/",
+   "p": 5.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "Ang Huwarang Muslim (Filipino)",
+   "u": "https://iiph.com/product/ang-huwarang-muslim-filipino/",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "Forty Hadiths on Poisonous Social Habits – E-Book edition",
+   "u": "https://iiph.com/product/forty-hadiths-on-poisonous-social-habits-ebook/",
+   "p": 4.99,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.99,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "Jesús, Profeta del Islam (Spanish)",
+   "u": "https://iiph.com/product/jesus-profeta-del-islam-spanish/",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "mismatch": 1,
+  "ok_text": 8,
+  "ok_struct": 1
+ },
+ "out_flags": 0,
+ "parser_differs": 1
+}

@@ -1,0 +1,331 @@
+{
+ "id": "elmasrypublishing",
+ "name": "دار المصري للنشر والتوزيع",
+ "books": [
+  {
+   "t": "حدث في كارلسروه",
+   "u": "https://elmasrypublishing.com/product/%d8%ad%d8%af%d8%ab-%d9%81%d9%8a-%d9%83%d8%a7%d8%b1%d9%84%d8%b3%d8%b1%d9%88%d9%87/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إيزابيل دي سوليس: ملكة غرناطة.. ثريا النصرانية",
+   "u": "https://elmasrypublishing.com/product/%d8%a5%d9%8a%d8%b2%d8%a7%d8%a8%d9%8a%d9%84-%d8%af%d9%8a-%d8%b3%d9%88%d9%84%d9%8a%d8%b3-%d9%85%d9%84%d9%83%d8%a9-%d8%ba%d8%b1%d9%86%d8%a7%d8%b7%d8%a9-%d8%ab%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d9%86%d8%b5/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مزرعة الخيول",
+   "u": "https://elmasrypublishing.com/product/%d9%85%d8%b2%d8%b1%d8%b9%d8%a9-%d8%a7%d9%84%d8%ae%d9%8a%d9%88%d9%84/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أصلًا عادي",
+   "u": "https://elmasrypublishing.com/product/%d8%a3%d8%b5%d9%84%d9%8b%d8%a7-%d8%b9%d8%a7%d8%af%d9%8a/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التوتر والخوف والتحرر الداخلي",
+   "u": "https://elmasrypublishing.com/product/%d8%a7%d9%84%d8%aa%d9%88%d8%aa%d8%b1-%d9%88%d8%a7%d9%84%d8%ae%d9%88%d9%81-%d9%88%d8%a7%d9%84%d8%aa%d8%ad%d8%b1%d8%b1-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a/",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Ai الأمل والخوف ” الطريق إلي الذكاء الإصطناعي”",
+   "u": "https://elmasrypublishing.com/product/ai-%d8%a7%d9%84%d8%a3%d9%85%d9%84-%d9%88%d8%a7%d9%84%d8%ae%d9%88%d9%81-%d8%a7%d9%84%d8%b7%d8%b1%d9%8a%d9%82-%d8%a5%d9%84%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a5%d8%b5%d8%b7/",
+   "p": 600.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    600.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     600.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     600.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صيف واحد لا يكفي",
+   "u": "https://elmasrypublishing.com/product/%d8%b5%d9%8a%d9%81-%d9%88%d8%a7%d8%ad%d8%af-%d9%84%d8%a7-%d9%8a%d9%83%d9%81%d9%8a/",
+   "p": 280.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    280.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     280.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     280.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ناقص ملح",
+   "u": "https://elmasrypublishing.com/product/%d9%86%d8%a7%d9%82%d8%b5-%d9%85%d9%84%d8%ad/",
+   "p": 140.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    140.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     140.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     140.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "يزيد بن معاوية أشياء مسكوت عنها",
+   "u": "https://elmasrypublishing.com/product/%d9%8a%d8%b2%d9%8a%d8%af-%d8%a8%d9%86-%d9%85%d8%b9%d8%a7%d9%88%d9%8a%d8%a9-%d8%a3%d8%b4%d9%8a%d8%a7%d8%a1-%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87%d8%a7/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كاريزما",
+   "u": "https://elmasrypublishing.com/product/%d9%83%d8%a7%d8%b1%d9%8a%d8%b2%d9%85%d8%a7/",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     120.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

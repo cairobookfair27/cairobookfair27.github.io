@@ -1,0 +1,201 @@
+{
+ "id": "elrayyesbooks",
+ "name": "شركة رياض الريس للكتب والنشر (بيروت)",
+ "books": [
+  {
+   "t": "جغرافيا الوهم",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=989",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "توفيق صايغ- سيرة شاعر ومنفى",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=367",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مفاهيم الليبرتارية 1/7 - مجموعة كاملة سبع اجزاء- ضمن علبة",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=301",
+   "p": 50.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "طريق الشعر والسفر",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=308",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "في حضرة الغياب",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=350",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    8.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "حرب الخليج - اختراق الجسد العربي",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=142",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "أجمل ما في الارض ان ابقى عليها",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=461",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الأدب الحديث في لبنان- نظرة مغايرة",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=314",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مع شيخ الأدباء في البحرين",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=366",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "عين الناقد -كلام الثقافة في الصحافة العربية",
+   "u": "https://www.elrayyesbooks.com/index.php?route=product/product&product_id=346",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

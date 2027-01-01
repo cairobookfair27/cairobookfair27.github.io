@@ -1,0 +1,202 @@
+{
+ "id": "aspbooks",
+ "name": "الدار العربية للعلوم ناشرون (بيروت)",
+ "books": [
+  {
+   "t": "معزوفة صماء (ورقي غلاف عادي)",
+   "u": "http://www.aspbooks.com/books/bookpage.aspx?id=387968-385225",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "الفئة الفرعية: روايات عربية",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=10&ProductCount=1&subcat=01&trans=0",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "أربعون 40 (ورقي غلاف عادي)",
+   "u": "http://www.aspbooks.com/books/bookpage.aspx?id=316465-306730",
+   "p": 16.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "الفئة الفرعية: علوم إجتماعية",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=21&ProductCount=1",
+   "p": 171.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    171.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفئة الفرعية: زراعة وحيوان",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=09&ProductCount=1",
+   "p": 7.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    7.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الفتى الذي أبصر لون الهواء - رواية للفتيان (ورقي غلاف عادي)",
+   "u": "http://www.aspbooks.com/books/bookpage.aspx?id=206441-178581",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "همس نازف (ورقي غلاف عادي)",
+   "u": "https://www.aspbooks.com/books/bookpage.aspx?id=439500-442767",
+   "p": 13.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    13.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "المستأجرة (ورقي غلاف عادي)",
+   "u": "https://www.aspbooks.com/books/bookpage.aspx?id=439499-442766",
+   "p": 16.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "الفئة الفرعية: لغة",
+   "u": "https://www.aspbooks.com/books/bkbrowse.aspx?category=01&ProductCount=1",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "حرب الكلب الثانية (ورقي غلاف عادي)",
+   "u": "http://www.aspbooks.com/books/bookpage.aspx?id=274088-258970",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  }
+ ],
+ "summary": {
+  "not_found": 6,
+  "ok_text": 4
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

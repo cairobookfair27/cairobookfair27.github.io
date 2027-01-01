@@ -1,0 +1,274 @@
+{
+ "id": "angloegyptian",
+ "name": "مكتبة الأنجلو المصرية",
+ "books": [
+  {
+   "t": "Tom Jones - CLIFS NOTES",
+   "u": "https://www.anglo-egyptian.com/ar/book/5023-tom-jones-clifs-notes?currency=egp",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "THE NEW INTERNATIONAL WEBSTER'S POCKET SPELLING DICTIONARY",
+   "u": "https://www.anglo-egyptian.com/ar/book/6128-the-new-international-webster-s-pocket-spelling-dictionary?currency=egp",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Recruiting Officer ( Anglo )",
+   "u": "https://www.anglo-egyptian.com/ar/book/5498-the-recruiting-officer-anglo?currency=egp",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المدخل الى الكائنات الكائنات الحية والكائنات غير الحية",
+   "u": "https://www.anglo-egyptian.com/ar/book/520-%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D9%83%D8%A7%D8%A6%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A7%D8%A6%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%83%D8%A7%D8%A6%D9%86%D8%A7%D8%AA-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D9%8A%D8%A9?currency=egp",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dictionary Of Law - Blacks",
+   "u": "https://www.anglo-egyptian.com/ar/book/5926-dictionary-of-law-blacks?currency=egp",
+   "p": 700.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    null,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "not_found",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "Lord Of The Flies Notes Coles",
+   "u": "https://www.anglo-egyptian.com/ar/book/4930-lord-of-the-flies-notes-coles?currency=egp",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "From The Pharaohs To The English Neoclassicists ( Anglo )",
+   "u": "https://www.anglo-egyptian.com/ar/book/5206-from-the-pharaohs-to-the-english-neoclassicists-anglo?currency=egp",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "TRANSFORMATIONAL LEADERSHIP IN SPECIAL EDUCATION",
+   "u": "https://www.anglo-egyptian.com/ar/book/6735-transformational-leadership-in-special-education?currency=egp",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "WUTHERING HEIGHTS NOTES COLES",
+   "u": "https://www.anglo-egyptian.com/ar/book/5041-wuthering-heights-notes-coles?currency=egp",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التحليل الاحصائى فى العلوم التربوية",
+   "u": "https://www.anglo-egyptian.com/ar/book/403-%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%89-%D9%81%D9%89-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A%D8%A9?currency=egp",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-30",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 9,
+  "not_found": 1
+ },
+ "out_flags": 1,
+ "parser_differs": 1
+}

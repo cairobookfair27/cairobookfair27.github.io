@@ -1,0 +1,201 @@
+{
+ "id": "austinmacauley",
+ "name": "أوستن ماكولي للنشر (الإمارات)",
+ "books": [
+  {
+   "t": "هرمونات أنثى",
+   "u": "https://austinmacauley.ae/ar/book/هرمونات-أنثى",
+   "p": 30.0,
+   "o": null,
+   "c": "AED",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "خبايا القدر",
+   "u": "https://austinmacauley.ae/ar/book/خبايا-القدر",
+   "p": 30.0,
+   "o": null,
+   "c": "AED",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "شر من كوكب كبلر",
+   "u": "https://austinmacauley.ae/ar/book/شر-من-كوكب-كبلر",
+   "p": 45.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "بنات النرجسية",
+   "u": "https://austinmacauley.ae/ar/book/بنات-النرجسية",
+   "p": 45.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "أخيليس وألوان الطيف",
+   "u": "https://austinmacauley.ae/ar/book/أخيليس-وألوان-الطيف",
+   "p": 45.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "اليوم الأول لآدم في المدرسة",
+   "u": "https://austinmacauley.ae/ar/book/اليوم-الأول-لآدم-في-المدرسة",
+   "p": 35.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    35.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "قصة زعتر",
+   "u": "https://austinmacauley.ae/ar/book/قصة-زعتر",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رحلة هدف: خطوة نحو الإنجاز",
+   "u": "https://austinmacauley.ae/ar/book/رحلة-هدف-خطوة-نحو-الإنجاز",
+   "p": 65.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    65.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رجوع الروح",
+   "u": "https://austinmacauley.ae/ar/book/رجوع-الروح",
+   "p": 45.0,
+   "o": null,
+   "c": "AED",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    45.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "شتاء بغداد ودبي",
+   "u": "https://austinmacauley.ae/ar/book/شتاء-بغداد-ودبي",
+   "p": 40.0,
+   "o": null,
+   "c": "QAR",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    40.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

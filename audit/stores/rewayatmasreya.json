@@ -1,0 +1,332 @@
+{
+ "id": "rewayatmasreya",
+ "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
+ "books": [
+  {
+   "t": "المندوب 6 - كوكتيل 2000",
+   "u": "https://rewayatmasreya.com/products/المندوب-6-كوكتيل-2000",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct",
+   "parser_differs": true
+  },
+  {
+   "t": "الساحر وأنا 47 - فانتازيا",
+   "u": "https://rewayatmasreya.com/products/الساحر-وأنا-فانتازيا-47",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العائد 22 - سلة الروايات",
+   "u": "https://rewayatmasreya.com/products/العائد-22-سلة-الروايات",
+   "p": 80.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     80.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "النصر 80 - ملف المستقبل",
+   "u": "https://rewayatmasreya.com/products/النصر-80-ملف-المستقبل",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     50.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العاصفة 131 - ملف المستقبل",
+   "u": "https://rewayatmasreya.com/products/العاصفة-131-ملف-المستقبل",
+   "p": 75.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     75.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قتال الشوارع 39 - سلة الروايات",
+   "u": "https://rewayatmasreya.com/products/قتال-الشوارع-39-سلة-الروايات",
+   "p": 80.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     80.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحدود 131 - رجل المستحيل",
+   "u": "https://rewayatmasreya.com/products/الحدود-131-سلسلة-رجل-المستحيل",
+   "p": 75.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     75.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حسناء بروكلين -8-مغامرات س",
+   "u": "https://rewayatmasreya.com/products/حسناء-بروكلين-8-مغامرات-س-1",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     60.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "آلة الزمن 35 - سلة الروايات",
+   "u": "https://rewayatmasreya.com/products/آلة-الزمن-35-سلة-الروايات",
+   "p": 80.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    80.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     80.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     80.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "360 عام بعد البعث",
+   "u": "https://rewayatmasreya.com/products/360-عام-بعد-البعث",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "shopify.js",
+     180.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 1
+}

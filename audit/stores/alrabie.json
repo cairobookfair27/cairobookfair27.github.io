@@ -1,0 +1,271 @@
+{
+ "id": "alrabie",
+ "name": "منشورات الربيع",
+ "books": [
+  {
+   "t": "الأندلس.. تاريخ الشتات",
+   "u": "https://alrabiepublication.cloud/books/book-585126",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ملك وامرأة وإله",
+   "u": "https://alrabiepublication.cloud/books/book-585153",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سقوط الإمام",
+   "u": "https://alrabiepublication.cloud/books/book-585151",
+   "p": 298.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    298.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     298.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شغف الرواية",
+   "u": "https://alrabiepublication.cloud/books/book-585119",
+   "p": 298.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    298.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     298.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أحوال مظلوم",
+   "u": "https://alrabiepublication.cloud/books/book-585172",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المدفع",
+   "u": "https://alrabiepublication.cloud/books/book-585101",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     255.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نوت بوك - صعيدي في الجامعة الأمريكية",
+   "u": "https://alrabiepublication.cloud/books/book-1029892",
+   "p": 425.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    425.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     425.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المأساة الإيرانية",
+   "u": "https://alrabiepublication.cloud/books/book-585097",
+   "p": 340.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    340.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     340.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مسرح المسرحيين",
+   "u": "https://alrabiepublication.cloud/books/book-585115",
+   "p": 213.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    213.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     213.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قبل انهيار العالم",
+   "u": "https://alrabiepublication.cloud/books/book-585140",
+   "p": 213.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    213.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     213.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

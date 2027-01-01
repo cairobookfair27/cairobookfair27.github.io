@@ -1,0 +1,271 @@
+{
+ "id": "adambookshop",
+ "name": "مكتبة آدم Adam Bookshop",
+ "books": [
+  {
+   "t": "شغف",
+   "u": "https://adambookshop.com/?product=%d8%b4%d8%ba%d9%81",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Boy and the Boy King",
+   "u": "https://adambookshop.com/?product=the-boy-and-the-boy-king",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Werkstatt B2 – Arbeitsbuch",
+   "u": "https://adambookshop.com/?product=werkstatt-b2-arbeitsbuch",
+   "p": 2140.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2140.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2140.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Anatomy Puzzle – Multi Color",
+   "u": "https://adambookshop.com/?product=anatomy-puzzle-multi-color",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القرد يحتاج لأن ينصت – سلسلة سلوكيات هامة",
+   "u": "https://adambookshop.com/?product=%d8%a7%d9%84%d9%82%d8%b1%d8%af-%d9%8a%d8%ad%d8%aa%d8%a7%d8%ac-%d9%84%d8%a3%d9%86-%d9%8a%d9%86%d8%b5%d8%aa-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d8%b3%d9%84%d9%88%d9%83%d9%8a%d8%a7%d8%aa-%d9%87",
+   "p": 175.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     175.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مولانا",
+   "u": "https://adambookshop.com/?product=%d9%85%d9%88%d9%84%d8%a7%d9%86%d8%a7",
+   "p": 420.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    420.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     420.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Murderous Maths: Key To The Universe",
+   "u": "https://adambookshop.com/?product=murderous-maths-key-to-the-universe",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Practical Encyclopedia of WATERCOLOUR",
+   "u": "https://adambookshop.com/?product=the-practical-encyclopedia-of-watercolour",
+   "p": 1875.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1875.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1875.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Wisdom of Naguib Mahfouz",
+   "u": "https://adambookshop.com/?product=the-wisdom-of-naguib-mahfouz",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "السجيل (عاصف سليل الطين والنار)",
+   "u": "https://adambookshop.com/?product=%d8%a7%d9%84%d8%b3%d8%ac%d9%8a%d9%84-%d8%b9%d8%a7%d8%b5%d9%81-%d8%b3%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%b7%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d9%86%d8%a7%d8%b1",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

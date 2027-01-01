@@ -1,0 +1,265 @@
+{
+ "id": "mahrousaeg",
+ "name": "المحروسة للنشر والمعلومات الصحفية والبحوث",
+ "books": [
+  {
+   "t": "ظهور البراعم (جن الحافى ج3)",
+   "u": "https://www.mahrousaeg.com/product/3-mutli",
+   "p": 225.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     225.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دوس على القمح بالأقدام (جن الحافى ج2)",
+   "u": "https://www.mahrousaeg.com/product/2-4kayb",
+   "p": 225.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     225.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قرن من الإسلام وأصول الحكم",
+   "u": "https://www.mahrousaeg.com/product/krn-mn-alaslam-oasol-alhkm",
+   "p": 335.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    335.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     335.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ظهور الصغير جن (جن الحافى ج1)",
+   "u": "https://www.mahrousaeg.com/product/1-e7r75",
+   "p": 225.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     225.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "استخدام الذكاء الاصطناعي كمُعالجِ نفسي",
+   "u": "https://www.mahrousaeg.com/product/astkhdam-althkaaa-alastnaaay-kmaaalg-nfsy",
+   "p": 365.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    365.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     365.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زمن وحياة ميرفت جاد",
+   "u": "https://www.mahrousaeg.com/product/zmn-ohya-myrft-gad",
+   "p": 290.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    290.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     290.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كلُّ غد",
+   "u": "https://www.mahrousaeg.com/product/kl-ghd",
+   "p": 440.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    440.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     440.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تحولات - ثلاثية امرأة في الظل 2",
+   "u": "https://www.mahrousaeg.com/product/tholat-thlathy-amra-fy-althl-2",
+   "p": 305.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    305.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     305.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كل الكتب بحسب السنة",
+   "u": "https://www.mahrousaeg.com/products/by_year",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "وجه الكلب السعيد",
+   "u": "https://www.mahrousaeg.com/product/ogh-alklb-alsaayd",
+   "p": 160.0,
+   "o": null,
+   "c": "LE",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     160.0,
+     "LE",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 9,
+  "ok_text": 1
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,451 @@
+{
+ "id": "noonpublishing",
+ "name": "ن للنشر والتوزيع",
+ "books": [
+  {
+   "t": "العش الفارغ",
+   "u": "https://www.noonpublishing.com/product/%d8%a7%d9%84%d8%b9%d8%b4-%d8%a7%d9%84%d9%81%d8%a7%d8%b1%d8%ba/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كيف تعتني بحيوانك الأليف",
+   "u": "https://www.noonpublishing.com/product/%d9%83%d9%8a%d9%81-%d8%aa%d8%b9%d8%aa%d9%86%d9%8a-%d8%a8%d8%ad%d9%8a%d9%88%d8%a7%d9%86%d9%83-%d8%a7%d9%84%d8%a3%d9%84%d9%8a%d9%81/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حياة مثالية للموت",
+   "u": "https://www.noonpublishing.com/product/%d8%ad%d9%8a%d8%a7%d8%a9-%d9%85%d8%ab%d8%a7%d9%84%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d9%88%d8%aa/",
+   "p": 225.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     225.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     225.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     225.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     225.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العابر",
+   "u": "https://www.noonpublishing.com/product/%d8%a7%d9%84%d8%b9%d8%a7%d8%a8%d8%b1/",
+   "p": 140.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    140.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     140.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     140.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     140.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     140.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الصفقة الاخيرة",
+   "u": "https://www.noonpublishing.com/product/%d8%a7%d9%84%d8%b5%d9%81%d9%82%d8%a9-%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9/",
+   "p": 160.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    160.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     160.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     160.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سكان الليل",
+   "u": "https://www.noonpublishing.com/product/%d8%b3%d9%83%d8%a7%d9%86-%d8%a7%d9%84%d9%84%d9%8a%d9%84/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كابوس",
+   "u": "https://www.noonpublishing.com/product/%d9%83%d8%a7%d8%a8%d9%88%d8%b3/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ستانلي",
+   "u": "https://www.noonpublishing.com/product/%d8%b3%d8%aa%d8%a7%d9%86%d9%84%d9%8a/",
+   "p": 220.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    220.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     220.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     220.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     220.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     220.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مدينه الموا",
+   "u": "https://www.noonpublishing.com/product/%d9%85%d8%af%d9%8a%d9%86%d9%87-%d8%a7%d9%84%d9%85%d9%88%d8%a7/",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الابن الاكبر للسيد روجر",
+   "u": "https://www.noonpublishing.com/product/%d8%a7%d9%84%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d8%a7%d9%83%d8%a8%d8%b1-%d9%84%d9%84%d8%b3%d9%8a%d8%af-%d8%b1%d9%88%d8%ac%d8%b1/",
+   "p": 190.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    190.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     190.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     190.0,
+     "EGP",
+     true
+    ],
+    [
+     "json-ld",
+     190.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     190.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,211 @@
+{
+ "id": "allprints",
+ "name": "شركة المطبوعات للتوزيع والنشر",
+ "books": [
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1025&page_no=1",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1019&page_no=1",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/GetNewlyCatBooks",
+   "p": 18.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1033&page_no=1",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1019",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1024&page_no=1",
+   "p": 23.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1029&page_no=1",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1035&page_no=1",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1031&page_no=1",
+   "p": 15.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قائمة المشتريات",
+   "u": "https://all-prints.com/Book/ArabicBooks?c=1021&page_no=1",
+   "p": 9.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

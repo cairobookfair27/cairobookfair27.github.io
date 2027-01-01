@@ -1,0 +1,331 @@
+{
+ "id": "imamupress",
+ "name": "جامعة الإمام محمد بن سعود",
+ "books": [
+  {
+   "t": "محمد بل والدولة الصكتية في عهده",
+   "u": "https://imampublishing.imamu.edu.sa/products/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D9%83%D8%AA%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D9%87%D8%AF%D9%87",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التحريم الشرعي والتجريم القانوني",
+   "u": "https://imampublishing.imamu.edu.sa/products/%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المدن الذكية",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+   "p": 26.45,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    26.45,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     26.45,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     26.45,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اللغة والتعلم والإعاقة في تعليم الأطفال الصغار ثنائيي اللغة",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D8%B5%D8%BA%D8%A7%D8%B1-%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9",
+   "p": 39.1,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    39.1,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     39.1,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     39.1,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الضمانات الدستورية للقاضي",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%82%D8%A7%D8%B6%D9%8A",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مجموعة رسائل في التوحيد والإيمان",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D9%85%D9%80%D8%AC%D9%80%D9%85%D9%80%D9%88%D8%B9%D9%80%D8%A9-%D8%B1%D8%B3%D9%80%D8%A7%D8%A6%D9%80%D9%84-%D9%81%D9%80%D9%8A-%D8%A7%D9%84%D9%80%D8%AA%D9%80%D9%88%D8%AD%D9%80%D9%8A%D9%80%D8%AF-%D9%88%D8%A7%D9%84%D8%A5%D9%8A%D9%80%D9%85%D9%80%D8%A7%D9%86",
+   "p": 6.32,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.32,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     12.65,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أحكام تغير الوصف الجرمي للجرائم المتجددة وأثره في العقاب",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%AC%D8%B1%D9%85%D9%8A-%D9%84%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9-%D9%88%D8%A3%D8%AB%D8%B1%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%A8",
+   "p": 69.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    69.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     69.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     69.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الشركات الوقفية والشركات غير الربحية",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%82%D9%81%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D8%A8%D8%AD%D9%8A%D8%A9",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     23.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حياة الشيخ محمد بن إبراهيم آل الشيخ وآثاره (غلاف ورقي)",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A2%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%88%D8%A2%D8%AB%D8%A7%D8%B1%D9%87",
+   "p": 19.55,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.55,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.55,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     19.55,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "وقت الفراغ وشغله في مدينة الرياض - دراسة ميدانية",
+   "u": "https://imampublishing.imamu.edu.sa/en/products/%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%BA-%D9%88%D8%B4%D8%BA%D9%84%D9%87-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "p": 26.45,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    26.45,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     26.45,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     26.45,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

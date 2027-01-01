@@ -1,0 +1,331 @@
+{
+ "id": "daralhadarah",
+ "name": "دار الحضارة للنشر والتوزيع (السعودية)",
+ "books": [
+  {
+   "t": "1000 questions and 4000 answers",
+   "u": "https://daralhadarah.net/en/1000-questions-and-4000-answers/p1988410704",
+   "p": 10.72,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.72,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.72,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.72,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1000 سؤال و3000إجابة",
+   "u": "https://daralhadarah.net/ar/1000-سؤال-و3000إجابة/p122967726",
+   "p": 10.72,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.72,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.72,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.72,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "500 طريقة تجعل أبناءك يعشقون الصلاة M2 - كتب الغير",
+   "u": "https://daralhadarah.net/ar/500-طريقة-تجعل-أبناءك-يعشقون-الصلاة-m2-كتب-الغير/p361836828",
+   "p": 15.32,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    15.32,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.32,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     15.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1000 سؤال وجواب في علم الأعشاب",
+   "u": "https://daralhadarah.net/ar/1000-سؤال-وجواب-في-علم-الأعشاب/p941299777",
+   "p": 9.19,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    9.19,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.19,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     9.19,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "500 ways make your children love prayer M2 - other people's books",
+   "u": "https://daralhadarah.net/en/500-ways-make-your-children-love-prayer-m2-other-people-s-books/p361836828",
+   "p": 15.32,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    15.32,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.32,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     15.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "1000 questions and 3000 answers",
+   "u": "https://daralhadarah.net/en/1000-questions-and-3000-answers/p122967726",
+   "p": 10.72,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.72,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.72,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.72,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 days of happiness - Zaat for chains",
+   "u": "https://daralhadarah.net/en/100-days-of-happiness-zaat-for-chains/p1807550698",
+   "p": 19.91,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    19.91,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.91,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     19.91,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 story and story – Dar Al Maarefa - Dar Al Maarefa",
+   "u": "https://daralhadarah.net/en/100-story-and-story-dar-al-maarefa-dar-al-maarefa/p2006989993",
+   "p": 4.59,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    4.59,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.59,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     4.59,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 questions and answers in fundamentals of Tafsir",
+   "u": "https://daralhadarah.net/en/100-questions-and-answers-in-fundamentals-of-tafsir/p1991546283",
+   "p": 6.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 قصة وقصة – دار المعرفة - دار المعرفة",
+   "u": "https://daralhadarah.net/ar/100-قصة-وقصة-دار-المعرفة-دار-المعرفة/p2006989993",
+   "p": 4.59,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    4.59,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.59,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     4.59,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

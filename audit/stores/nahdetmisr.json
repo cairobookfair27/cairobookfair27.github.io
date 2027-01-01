@@ -1,0 +1,331 @@
+{
+ "id": "nahdetmisr",
+ "name": "دار نهضة مصر للنشر",
+ "books": [
+  {
+   "t": "المقامات السعدنيةالمصرية",
+   "u": "https://nahdetmisrbookstore.com/ar/c010907110030p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بئر واحدة",
+   "u": "https://nahdetmisrbookstore.com/ar/c03070720085p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البحار مندى",
+   "u": "https://nahdetmisrbookstore.com/ar/c010914120018p",
+   "p": 120.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     120.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محمد ( ص ) أعظم الخالدين",
+   "u": "https://nahdetmisrbookstore.com/ar/c010303110065p",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اللعب غريزة منظمة",
+   "u": "https://nahdetmisrbookstore.com/ar/c010914120033p",
+   "p": 75.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     75.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مبدعى الإنترنت آبل",
+   "u": "https://nahdetmisrbookstore.com/ar/مبدعى-الإنترنت-آبل",
+   "p": 85.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    85.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     85.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     85.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مهارات مهنية مهارات التنظيم",
+   "u": "https://nahdetmisrbookstore.com/ar/c010705120024p",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     60.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     60.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سر الصحراء الكبرى",
+   "u": "https://nahdetmisrbookstore.com/ar/c011099120304p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ما وراء الصورة..نظرات نقدية لأفلام",
+   "u": "https://nahdetmisrbookstore.com/ar/c010820120418p",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     170.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المحميات الطبيعية",
+   "u": "https://nahdetmisrbookstore.com/ar/c01079920044p",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

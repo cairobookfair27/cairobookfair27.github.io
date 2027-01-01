@@ -1,0 +1,331 @@
+{
+ "id": "ibnaljawzi",
+ "name": "دار ابن الجوزي",
+ "books": [
+  {
+   "t": "اجابة الدعوة وشروطها",
+   "u": "https://ibnaljawzi.com/NeGlYn",
+   "p": 3.06,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.06,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.06,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الكوكب الساطع نظم جمع الجوامع (متن)",
+   "u": "https://ibnaljawzi.com/mABPBN",
+   "p": 3.06,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.06,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.06,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "متى يشرع رمي الجمار في أيام التشريق",
+   "u": "https://ibnaljawzi.com/XoKgdn",
+   "p": 5.21,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.21,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.21,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.21,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صحيح الوابل الصيب من الكلم الطيب مجلد",
+   "u": "https://ibnaljawzi.com/ARglrY",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تفسير القرآن الكريم سورة الأنعام لابن عثيمين ( صافي )",
+   "u": "https://ibnaljawzi.com/NeGlvG",
+   "p": 6.12,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.12,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.12,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     6.12,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الزكاة في العقار",
+   "u": "https://ibnaljawzi.com/mABPYE",
+   "p": 2.76,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.76,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.76,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.76,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حلية طالب العلـم",
+   "u": "https://ibnaljawzi.com/oNwjmG",
+   "p": 3.37,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.37,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.37,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.37,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختصر جامع العلوم والحكم غلاف (صافي)",
+   "u": "https://ibnaljawzi.com/PXoAxV",
+   "p": 5.21,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.21,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.21,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.21,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سلسلة المحاضرات العلمية ( 70 ) اهمية دعوة الشيخ محمد بن عبد الوهاب",
+   "u": "https://ibnaljawzi.com/ExDvZK",
+   "p": 1.22,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.22,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.22,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     1.22,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الفتح والسداد في شرح الزاد 1/ 10",
+   "u": "https://ibnaljawzi.com/DDWqQW",
+   "p": 91.87,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    91.87,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     91.87,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     91.87,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

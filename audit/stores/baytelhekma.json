@@ -1,0 +1,391 @@
+{
+ "id": "baytelhekma",
+ "name": "مجموعة بيت الحكمة للصناعات الثقافية",
+ "books": [
+  {
+   "t": "عمل خالي الجديد",
+   "u": "https://baytelhekma.com/products/عمل-خالي-الجديد3",
+   "p": 235.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    235.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     235.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     235.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     235.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دنيا الاستعراض فى انتظاري",
+   "u": "https://baytelhekma.com/products/دنيا-الاستعراض-فى-انتظاري",
+   "p": 235.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    235.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     235.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     235.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     235.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جثة في حقيبة (ملفات سامح الصيرفي)",
+   "u": "https://baytelhekma.com/products/جثة-في-حقيبة-ملفات-سامح-الصيرفي",
+   "p": 115.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    115.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     115.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     115.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     115.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موسوعة ثقافة وعادات الصين (عربي-صيني)",
+   "u": "https://baytelhekma.com/products/موسوعة-ثقافة-وعادات-الصينعربي-صيني",
+   "p": 500.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    500.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     500.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     500.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     500.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تاريخ ثقافة البخور في الصين",
+   "u": "https://baytelhekma.com/products/تاريخ-ثقافة-البخور-في-الصين",
+   "p": 460.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    460.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     460.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     460.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     460.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حديث كائنات البحر",
+   "u": "https://baytelhekma.com/products/حديث-كائنات-البحر",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     150.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أسير عالم الأساطير",
+   "u": "https://baytelhekma.com/products/أسير-عالم-الأساطير",
+   "p": 145.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    145.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     145.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     145.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     145.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أيام الحاكم",
+   "u": "https://baytelhekma.com/products/أيام-الحاكم",
+   "p": 205.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    205.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     205.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     205.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     205.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البحث عن تينغ تينغ",
+   "u": "https://baytelhekma.com/products/البحث-عن-تينغ-تينغ",
+   "p": 100.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     100.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     100.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الأسرار المعمارية (أسرار المدينة المحرمة)",
+   "u": "https://baytelhekma.com/products/الأسرار-المعماريةأسرار-المدينة-المحرمة",
+   "p": 230.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    230.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     230.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     230.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     230.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

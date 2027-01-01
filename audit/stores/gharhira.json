@@ -1,0 +1,271 @@
+{
+ "id": "gharhira",
+ "name": "دار غار حراء",
+ "books": [
+  {
+   "t": "مصحف التدوين",
+   "u": "https://gharhira.com/product/tadween-mushaf/",
+   "p": 19.8,
+   "o": 22.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.8,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المصحف المفهرس – تقسيم موضوعي – غلاف جلد PU",
+   "u": "https://gharhira.com/product/mufahras-mushaf-pu-leather/",
+   "p": 19.8,
+   "o": 22.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.8,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.8,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف التقسيم الموضوعي – غلاف مخمل",
+   "u": "https://gharhira.com/product/taqseem-mushaf-velvet/",
+   "p": 17.1,
+   "o": 19.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    17.1,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     17.1,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف القيام والتهجد العرضي",
+   "u": "https://gharhira.com/product/qiyam-mushaf-landscape/",
+   "p": 10.35,
+   "o": 11.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.35,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.35,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ختمة كاملة ٣٠ جزءًا في حقيبة",
+   "u": "https://gharhira.com/product/full-khatma-30-juz-in-case/",
+   "p": 15.75,
+   "o": 17.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    15.75,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.75,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف ورق المدينة – غلاف جلد PU",
+   "u": "https://gharhira.com/product/madinah-mushaf-pu-leather/",
+   "p": 8.1,
+   "o": 9.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    8.1,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.1,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف القيام والتهجد – غلاف فني فاخر",
+   "u": "https://gharhira.com/product/qiyam-mushaf-luxury-art-cover/",
+   "p": 12.6,
+   "o": 14.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.6,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.6,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف ورق المدينة – غلاف أسماء الله",
+   "u": "https://gharhira.com/product/madinah-mushaf-asma-allah-cover/",
+   "p": 13.5,
+   "o": 15.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    13.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.5,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أخط مصحفي بيدي",
+   "u": "https://gharhira.com/product/write-my-mushaf-by-hand/",
+   "p": 17.1,
+   "o": 19.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    17.1,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     17.1,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مصحف الحافظ المتقن – غلاف فاخر مقوّى",
+   "u": "https://gharhira.com/product/hafiz-mutqin-mushaf-luxury-hardcover/",
+   "p": 16.65,
+   "o": 18.5,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.65,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

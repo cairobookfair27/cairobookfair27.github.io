@@ -1,0 +1,198 @@
+{
+ "id": "diwan",
+ "name": "ديوان",
+ "books": [
+  {
+   "t": "الجماعة اليهودية في جنوب إفريقيا … دراسة في الجذور التاريخية ليهود جنوب إفريقيا",
+   "u": "https://diwanegypt.com/product/%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%8a%d9%87%d9%88%d8%af%d9%8a%d8%a9-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d8%af%d8%b1%d8%a7/",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ضد المنطق",
+   "u": "https://diwanegypt.com/product/%d8%b6%d8%af-%d8%a7%d9%84%d9%85%d9%86%d8%b7%d9%82%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%85%d9%86-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84/",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ليمون نعناع لغز 3: حرامي الدراجة",
+   "u": "https://diwanegypt.com/product/%d9%84%d9%8a%d9%85%d9%88%d9%86-%d9%86%d8%b9%d9%86%d8%a7%d8%b9-%d9%84%d8%ba%d8%b2-3-%d8%ad%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%ac%d8%a9/",
+   "p": 95.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    95.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "تروفانتس",
+   "u": "https://diwanegypt.com/product/%d8%aa%d8%b1%d9%88%d9%81%d8%a7%d9%86%d8%aa%d8%b3/",
+   "p": 330.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    330.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الأعداد/موسوعة الرياضيات",
+   "u": "https://diwanegypt.com/product/%d8%a7%d9%84%d8%a3%d8%b9%d8%af%d8%a7%d8%af-%d9%85%d9%88%d8%b3%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a7%d8%aa/",
+   "p": 65.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "نظرية التحليل النفسي (مختارات كلاسيكية)",
+   "u": "https://diwanegypt.com/product/%d9%86%d8%b8%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%d8%a7%d8%aa-%d9%83%d9%84%d8%a7%d8%b3%d9%8a%d9%83%d9%8a/",
+   "p": 210.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "Zaat Fi batn AlZe2b — إصدار محدود",
+   "u": "https://diwanegypt.com/product/zaat-fi-batn-alze2b-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d9%85%d8%ad%d8%af%d9%88%d8%af/",
+   "p": 175.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    null,
+    null
+   ],
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": true,
+   "v": "not_found",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "الغارقة",
+   "u": "https://diwanegypt.com/product/%d8%a7%d9%84%d8%ba%d8%a7%d8%b1%d9%82%d8%a9/",
+   "p": 550.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    550.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ميكي والديناصور: حكاياتي الأولى",
+   "u": "https://diwanegypt.com/product/%d9%85%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86%d8%a7%d8%b5%d9%88%d8%b1-%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa%d9%8a-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89/",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سطوح طهران",
+   "u": "https://diwanegypt.com/product/%d8%b3%d8%b7%d9%88%d8%ad-%d8%b7%d9%87%d8%b1%d8%a7%d9%86/",
+   "p": 500.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    500.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 9,
+  "not_found": 1
+ },
+ "out_flags": 1,
+ "parser_differs": 1
+}

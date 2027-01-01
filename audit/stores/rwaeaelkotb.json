@@ -1,0 +1,272 @@
+{
+ "id": "rwaeaelkotb",
+ "name": "دار روائع الكتب",
+ "books": [
+  {
+   "t": "ضوء المصابيح في صلاة التراويح ويليه متن كتب صلاة التراويح",
+   "u": "https://rwaeaelkotb.com/product/%d8%b6%d9%88%d8%a1-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%a8%d9%8a%d8%ad-%d9%81%d9%8a-%d8%b5%d9%84%d8%a7%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d9%88%d9%8a%d8%ad-%d9%88%d9%8a%d9%84%d9%8a%d9%87-%d9%85%d8%aa/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دروس في شرح نواقض الإسلام",
+   "u": "https://rwaeaelkotb.com/product/%d8%af%d8%b1%d9%88%d8%b3-%d9%81%d9%8a-%d8%b4%d8%b1%d8%ad-%d9%86%d9%88%d8%a7%d9%82%d8%b6-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "برنامج روايات",
+   "u": "https://rwaeaelkotb.com/product/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%b1%d9%88%d8%a7%d9%8a%d8%a7%d8%aa/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أحاديث الإيمان",
+   "u": "https://rwaeaelkotb.com/product/%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%a5%d9%8a%d9%85%d8%a7%d9%86/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مفتاح السماء",
+   "u": "https://rwaeaelkotb.com/product/%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1/",
+   "p": 220.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    220.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     220.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "الموقظة",
+   "u": "https://rwaeaelkotb.com/product/%d8%a7%d9%84%d9%85%d9%88%d9%82%d8%b8%d8%a9/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العالم قبل النسوية وبعدها",
+   "u": "https://rwaeaelkotb.com/product/%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d9%86%d8%b3%d9%88%d9%8a%d8%a9-%d9%88%d8%a8%d8%b9%d8%af%d9%87%d8%a7/",
+   "p": 475.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    475.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     475.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحجاب بين تأصيل الفقهاء وإنكار الحداثيين",
+   "u": "https://rwaeaelkotb.com/product/%d8%a7%d9%84%d8%ad%d8%ac%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-%d8%aa%d8%a3%d8%b5%d9%8a%d9%84-%d8%a7%d9%84%d9%81%d9%82%d9%87%d8%a7%d8%a1-%d9%88%d8%a5%d9%86%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%ad%d8%af%d8%a7/",
+   "p": 475.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    475.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     475.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دليل الزوجين فتاوى ونصائح وتوجيهات وتعليقات في النكاح وأحكامه",
+   "u": "https://rwaeaelkotb.com/product/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%b2%d9%88%d8%ac%d9%8a%d9%86-%d9%81%d8%aa%d8%a7%d9%88%d9%89-%d9%88%d9%86%d8%b5%d8%a7%d8%a6%d8%ad-%d9%88%d8%aa%d9%88%d8%ac%d9%8a%d9%87%d8%a7%d8%aa-%d9%88%d8%aa/",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فضائل القران",
+   "u": "https://rwaeaelkotb.com/product/%d9%81%d8%b6%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86/",
+   "p": 600.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    600.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     600.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 1,
+ "parser_differs": 0
+}

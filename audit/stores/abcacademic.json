@@ -1,0 +1,391 @@
+{
+ "id": "abcacademic",
+ "name": "المكتبة الأكاديمية",
+ "books": [
+  {
+   "t": "مظلة الإمبراطور",
+   "u": "https://www.abcacademic.com/products/مظلة-الإمبراطور-رواية-من-إيطاليا-و-اليابان",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     450.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Art of the Formula 1 Race Car 2020: 16-Month Calendar - September 2019 through December 2020",
+   "u": "https://www.abcacademic.com/products/the-art-of-the-formula-1-race-car-2020-16-month-calendar-september-2019-through-december-2020",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     450.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الموسوعة العربية لمصطلحات علوم المكتبات والمعلومات والحاسبات (3 مجلدات)",
+   "u": "https://www.abcacademic.com/products/الموسوعة-العربية-لمصطلحات-علوم-المكتبات-والمعلومات-والحاسبات",
+   "p": 900.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    900.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     900.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     900.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     900.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Hidradenitis Suppurativa: A Diagnostic Atlas",
+   "u": "https://www.abcacademic.com/products/hidradenitis-suppurativa-a-diagnostic-atlas",
+   "p": 655.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    655.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     655.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     655.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     655.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Nanomaterials for Sustainable Tribology",
+   "u": "https://www.abcacademic.com/products/nanomaterials-for-sustainable-tribology",
+   "p": 1750.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1750.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1750.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1750.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1750.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Our Dark Incantations",
+   "u": "https://www.abcacademic.com/products/our-dark-incantations",
+   "p": 1580.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1580.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1580.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1580.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1580.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Analysis and Control of Oilwell Drilling Vibrations: A Time-Delay Systems Approach",
+   "u": "https://www.abcacademic.com/products/analysis-and-control-of-oilwell-drilling-vibrations-a-time-delay-systems-approach",
+   "p": 2310.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2310.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2310.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     2310.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     2310.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "UnDoing Buildings: Adaptive Reuse and Cultural Memory",
+   "u": "https://www.abcacademic.com/products/undoing-buildings-adaptive-reuse-and-cultural-memory",
+   "p": 640.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    640.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     640.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     640.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     640.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Investing in Cannabis For Dummies",
+   "u": "https://www.abcacademic.com/products/investing-in-cannabis-for-dummies",
+   "p": 765.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    765.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     765.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     765.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     765.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Data Visualization in Excel: A Guide for Beginners Intermed",
+   "u": "https://www.abcacademic.com/products/data-visualization-in-excel-a-guide-for-beginners-intermed",
+   "p": 800.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    800.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     800.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     800.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     800.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

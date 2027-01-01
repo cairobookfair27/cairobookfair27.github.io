@@ -1,0 +1,271 @@
+{
+ "id": "eabcbooks",
+ "name": "المركز المصري الأمريكي للكتاب",
+ "books": [
+  {
+   "t": "Pigs Make Me Sneeze!-An Elephant and Piggie Book",
+   "u": "https://eabcbooks.com/product/pigs-make-me-sneeze-an-elephant-and-piggie-book/",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    395.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     395.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Business Goals 3 Student’s Book",
+   "u": "https://eabcbooks.com/product/business-goals-3-students-book/",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    395.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     395.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Paperscapes: The Little Mermaid & Other Stories",
+   "u": "https://eabcbooks.com/product/paperscapes-the-little-mermaid-other-stories/",
+   "p": 1195.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1195.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1195.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Deep Powder, Deep Trouble (X Games Xtreme Mysteries, 1)",
+   "u": "https://eabcbooks.com/product/deep-powder-deep-trouble-x-games-xtreme-mysteries-1/",
+   "p": 100.0,
+   "o": 160.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    100.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     100.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Daily Language Review, Grade 8 Actvities",
+   "u": "https://eabcbooks.com/product/daily-language-review-grade-8-actvities/",
+   "p": 1250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1250.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Campbell Push & Pull: Busy Football",
+   "u": "https://eabcbooks.com/product/campbell-push-pull-busy-football/",
+   "p": 695.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    695.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     695.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "It Happened One Summer (Belinger Sisters 1)",
+   "u": "https://eabcbooks.com/product/it-happened-one-summer-belinger-sisters-1/",
+   "p": 1595.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1595.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1595.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Kristy and the Snobs:  (The Baby-Sitters Club)",
+   "u": "https://eabcbooks.com/product/kristy-and-the-snobs-a-graphic-novel-the-baby-sitters-club/",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The War with Hannibal",
+   "u": "https://eabcbooks.com/product/the-war-with-hannibal-2/",
+   "p": 895.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    895.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     895.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "BetrayedRomAdultABC",
+   "u": "https://eabcbooks.com/product/betrayed/",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

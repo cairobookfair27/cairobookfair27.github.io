@@ -1,0 +1,391 @@
+{
+ "id": "diamondpub",
+ "name": "دايموند للنشر والتوزيع",
+ "books": [
+  {
+   "t": "Tom Gates 12: Tom Gates: Family, Friends and Furry Creatures (PB) (NE)",
+   "u": "https://diamond-pub.com/products/tom-gates-12-tom-gates-family-friends-and-furry-creatures-pb-ne",
+   "p": 686.0,
+   "o": 857.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    686.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     686.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     686.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     686.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "You Choose: A new story every time – what will YOU choose?",
+   "u": "https://diamond-pub.com/products/you-choose-a-new-story-every-time-what-will-you-choose",
+   "p": 686.0,
+   "o": 857.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    686.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     686.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     686.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     686.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Ten Minutes to Bed: Little Dinosaur",
+   "u": "https://diamond-pub.com/products/ten-minutes-to-bed-little-dinosaur",
+   "p": 599.0,
+   "o": 749.0,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    599.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     599.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     599.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     599.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Our World in Numbers Planet Earth",
+   "u": "https://diamond-pub.com/products/our-world-in-numbers-planet-earth",
+   "p": 1414.0,
+   "o": 1767.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1414.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1414.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     1414.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1414.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Hard Times",
+   "u": "https://diamond-pub.com/products/hard-times",
+   "p": 736.0,
+   "o": 920.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    736.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     736.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     736.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     736.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Drat that Cat!",
+   "u": "https://diamond-pub.com/products/drat-that-cat",
+   "p": 648.0,
+   "o": 810.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    648.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     648.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     648.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     648.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Three Wishes",
+   "u": "https://diamond-pub.com/products/three-wishes",
+   "p": 828.0,
+   "o": 1035.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    828.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     828.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     828.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     828.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Primal Intelligence: Unlock Your Inner Edge Over AI",
+   "u": "https://diamond-pub.com/products/primal-intelligence-unlock-your-inner-edge-over-ai-9781035412587",
+   "p": 1091.0,
+   "o": 1364.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1091.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1091.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     1091.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     1091.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Shadow of the Gods",
+   "u": "https://diamond-pub.com/products/the-shadow-of-the-gods",
+   "p": 815.0,
+   "o": 1019.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    815.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     815.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     815.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     815.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "100 Children's Wordsearches: Sports (Puzzles, Crosswords and Wordsearches)",
+   "u": "https://diamond-pub.com/products/100-childrens-wordsearches-sports-puzzles-crosswords-and-wordsearches",
+   "p": 428.0,
+   "o": 535.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    428.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     428.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     428.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     428.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,271 @@
+{
+ "id": "afaq",
+ "name": "آفاق للنشر والتوزيع",
+ "books": [
+  {
+   "t": "دراماتيكا أو الشعرية العقلانية: إتقان أدوات الفن الدرامي",
+   "u": "https://afaqpublishinghouse.com/product/%d8%af%d8%b1%d8%a7%d9%85%d8%a7%d8%aa%d9%8a%d9%83%d8%a7-%d8%a3%d9%88-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d9%84%d8%a7%d9%86%d9%8a%d8%a9-%d8%a5%d8%aa%d9%82%d8%a7%d9%86/",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الترجمة الكاملة لموسيقى عبد الوهاب في شوارع القاهرة",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%88%d9%87%d8%a7%d8%a8-%d9%81%d9%8a/",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فلسفة العش: الفلسفة بوصفها فنًا والفن بوصفه فلسفة",
+   "u": "https://afaqpublishinghouse.com/product/%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d8%b4-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d8%a8%d9%88%d8%b5%d9%81%d9%87%d8%a7-%d9%81%d9%86%d9%8b%d8%a7-%d9%88%d8%a7%d9%84%d9%81%d9%86-%d8%a8/",
+   "p": 675.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    675.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     675.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التطور الخالق",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1-%d8%a7%d9%84%d8%ae%d8%a7%d9%84%d9%82/",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رجال الرب: حكاية مدينة ستارجورود",
+   "u": "https://afaqpublishinghouse.com/product/%d8%b1%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d8%a8-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%b3%d8%aa%d8%a7%d8%b1%d8%ac%d9%88%d8%b1%d9%88%d8%af/",
+   "p": 720.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    720.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     720.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الرجل الخفي",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a7%d9%84%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d8%ae%d9%81%d9%8a/",
+   "p": 315.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    315.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     315.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "طلاب الليل",
+   "u": "https://afaqpublishinghouse.com/product/%d8%b7%d9%84%d8%a7%d8%a8-%d8%a7%d9%84%d9%84%d9%8a%d9%84/",
+   "p": 360.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     360.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أمسيات قرب قرية ديكانكا",
+   "u": "https://afaqpublishinghouse.com/product/%d8%a3%d9%85%d8%b3%d9%8a%d8%a7%d8%aa-%d9%82%d8%b1%d8%a8-%d9%82%d8%b1%d9%8a%d8%a9-%d8%af%d9%8a%d9%83%d8%a7%d9%86%d9%83%d8%a7/",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تاريخ العالم الغربي",
+   "u": "https://afaqpublishinghouse.com/product/%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%ba%d8%b1%d8%a8%d9%8a/",
+   "p": 540.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    540.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     540.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لماذا العلم؟ طريق الأفكار الكبرى إلى المعارف الأولية العلمية",
+   "u": "https://afaqpublishinghouse.com/product/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d8%9f-%d8%b7%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d8%a3%d9%81%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d8%a5%d9%84%d9%89-%d8%a7/",
+   "p": 540.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    540.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     540.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

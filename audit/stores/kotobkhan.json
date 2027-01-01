@@ -1,0 +1,121 @@
+{
+ "id": "kotobkhan",
+ "name": "الكتب خان للنشر والتوزيع",
+ "books": [
+  {
+   "t": "The Year of The Dragon",
+   "u": "https://kotobkhan.com/publications/literature/arabic-novel/the-year-of-the-dragon/",
+   "p": 6.4,
+   "o": 8.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×2"
+  },
+  {
+   "t": "There Where The River Ends",
+   "u": "https://kotobkhan.com/publications/literature/arabic-novel/there-where-the-river-ends/",
+   "p": 6.4,
+   "o": 8.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×4"
+  },
+  {
+   "t": "ناهد",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d8%b1%d9%88%d8%a7%d9%8a%d8%a9/%d9%86%d8%a7%d9%87%d8%af/",
+   "p": 6.0,
+   "o": 7.2,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×6"
+  },
+  {
+   "t": "الستة الكبار – مختارات من شعر الرومانسيين الإنجليز",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d8%a3%d8%af%d8%a8-%d9%85%d8%aa%d8%b1%d8%ac%d9%85/%d8%a7%d9%84%d8%b3%d8%aa%d8%a9-%d8%a7%d9%84%d9%83%d8%a8%d8%a7%d8%b1/",
+   "p": 14.4,
+   "o": 16.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×8"
+  },
+  {
+   "t": "إفلات الأصابع",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d8%b1%d9%88%d8%a7%d9%8a%d8%a9/%d8%a5%d9%81%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b5%d8%a7%d8%a8%d8%b9/",
+   "p": 8.0,
+   "o": 9.6,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×10"
+  },
+  {
+   "t": "Tales of Youssef Tadrous",
+   "u": "https://kotobkhan.com/publications/literature/arabic-novel/tales-of-youssef-tadrous/",
+   "p": 9.6,
+   "o": 12.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×12"
+  },
+  {
+   "t": "The Law of Heredity",
+   "u": "https://kotobkhan.com/publications/literature/arabic-novel/the-law-of-heredity/",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×14"
+  },
+  {
+   "t": "هناك حيث ينتهي النهر",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d8%b1%d9%88%d8%a7%d9%8a%d8%a9/%d9%87%d9%86%d8%a7%d9%83-%d8%ad%d9%8a%d8%ab-%d9%8a%d9%86%d8%aa%d9%87%d9%8a-%d8%a7%d9%84%d9%86%d9%87%d8%b1/",
+   "p": 6.4,
+   "o": 8.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×16"
+  },
+  {
+   "t": "حكايات المعادي",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d9%82%d8%b5%d8%b5%d9%8a%d8%a9/%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%8a/",
+   "p": 4.8,
+   "o": 6.4,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×18"
+  },
+  {
+   "t": "ما تبقى من الليل",
+   "u": "https://kotobkhan.com/publications/%d8%a3%d8%af%d8%a8-ar/%d8%a3%d8%af%d8%a8-%d9%85%d8%aa%d8%b1%d8%ac%d9%85/%d9%85%d8%a7-%d8%aa%d8%a8%d9%82%d9%89-%d9%85%d9%86-%d8%a7%d9%84%d9%84%d9%8a%d9%84/",
+   "p": 12.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 503×20"
+  }
+ ],
+ "summary": {
+  "fetch_fail": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

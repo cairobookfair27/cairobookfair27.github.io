@@ -1,0 +1,271 @@
+{
+ "id": "darlayan",
+ "name": "ليان للنشر والتوزيع",
+ "books": [
+  {
+   "t": "الحسين بن علي",
+   "u": "https://layanpub.com/product/%d8%a7%d9%84%d8%ad%d8%b3%d9%8a%d9%86-%d8%a8%d9%86-%d8%b9%d9%84%d9%8a/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الصديقة بنت الصديق",
+   "u": "https://layanpub.com/product/%d8%a7%d9%84%d8%b5%d8%af%d9%8a%d9%82%d8%a9-%d8%a8%d9%86%d8%aa-%d8%a7%d9%84%d8%b5%d8%af%d9%8a%d9%82/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رأيت العالم من الجانبين",
+   "u": "https://layanpub.com/product/%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ac/",
+   "p": 150.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "وصايا الحبيب",
+   "u": "https://layanpub.com/product/%d9%88%d8%b5%d8%a7%d9%8a%d8%a7-%d8%a7%d9%84%d8%ad%d8%a8%d9%8a%d8%a8/",
+   "p": 150.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "دراسات سيكولوجية",
+   "u": "https://layanpub.com/product/%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%b3%d9%8a%d9%83%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a9/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "جرم صغير",
+   "u": "https://layanpub.com/product/%d8%ac%d8%b1%d9%85-%d8%b5%d8%ba%d9%8a%d8%b1/",
+   "p": 50.0,
+   "o": 120.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مولد النور",
+   "u": "https://layanpub.com/product/%d9%85%d9%88%d9%84%d8%af-%d8%a7%d9%84%d9%86%d9%88%d8%b1/",
+   "p": 120.0,
+   "o": 170.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الشيخان",
+   "u": "https://layanpub.com/product/%d8%a7%d9%84%d8%b4%d9%8a%d8%ae%d8%a7%d9%86-2/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "مبادئ التحليل النفسي",
+   "u": "https://layanpub.com/product/%d9%85%d8%a8%d8%a7%d8%af%d8%a6-%d8%a7%d9%84%d8%aa%d8%ad%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "عبقرية الإمام علي",
+   "u": "https://layanpub.com/product/%d8%b9%d8%a8%d9%82%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%b9%d9%84%d9%8a/",
+   "p": 60.0,
+   "o": 100.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [
+    [
+     "json-ld",
+     null,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

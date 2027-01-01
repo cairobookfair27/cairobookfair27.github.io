@@ -1,0 +1,139 @@
+{
+ "id": "keshbelia",
+ "name": "دار كنوز إشبيليا",
+ "books": [
+  {
+   "t": "200 قصة من حياة أمير المؤمنين عمر",
+   "u": "https://keshbelia.com/ar/200-قصة-من-حياة-أمير-المؤمنين-عمر/p312484338",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "200 stories from the life of Commander of the Faithful Omar",
+   "u": "https://keshbelia.com/en/200-stories-from-the-life-of-commander-of-the-faithful-omar/p312484338",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "167 stories from the life of Al-Hajjaj bin Yusuf Al-Thaqafi",
+   "u": "https://keshbelia.com/en/167-stories-from-the-life-of-al-hajjaj-bin-yusuf-al-thaqafi/p2070402279",
+   "p": 5.06,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    5.06,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.06,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     5.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "167 قصة من حياة الحجاج بن يوسف الثقفي",
+   "u": "https://keshbelia.com/ar/167-قصة-من-حياة-الحجاج-بن-يوسف-الثقفي/p2070402279",
+   "p": 5.06,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    5.06,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.06,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     5.06,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 4
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,271 @@
+{
+ "id": "islamibook",
+ "name": "المكتبة الإسلامية",
+ "books": [
+  {
+   "t": "مصحف بقراءة يعقوب",
+   "u": "https://islamibook.org/shop/%d9%85%d8%b5%d8%ad%d9%81-%d8%a8%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d9%8a%d8%b9%d9%82%d9%88%d8%a8/",
+   "p": 185.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    185.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     185.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بستان الواعظين ورياض السامعين – ابن الجوزي",
+   "u": "https://islamibook.org/shop/bustan-alwaeizin-wariad-alsaamiein/",
+   "p": 185.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    185.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     185.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوابل الصيب من الكلم الطيب لابن القيم",
+   "u": "https://islamibook.org/shop/alwabil-alsiyib-min-alkalm-altayib-liabn-alqayam/",
+   "p": 125.0,
+   "o": 150.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     125.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جراب مصحف مقاس 17 × 24 سم",
+   "u": "https://islamibook.org/shop/%d8%ac%d8%b1%d8%a7%d8%a8-%d9%85%d8%b5%d8%ad%d9%81-%d9%85%d9%82%d8%a7%d8%b3-17-x-24-%d8%b3%d9%85/",
+   "p": 85.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    85.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     85.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كحل الاثمد الحرمين",
+   "u": "https://islamibook.org/shop/kahal-alaithmid-alharamayn/",
+   "p": 125.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    125.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     125.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حقيبة رمضان 🌙",
+   "u": "https://islamibook.org/shop/ramadan-package/",
+   "p": 199.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    199.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     199.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "توزيعات رمضان اذكار الصباح والمساء مقاس  7 × 11",
+   "u": "https://islamibook.org/shop/%d8%aa%d9%88%d8%b2%d9%8a%d8%b9%d8%a7%d8%aa-%d8%b1%d9%85%d8%b6%d8%a7%d9%86-%d8%a7%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad-%d9%88%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%a1-%d9%85%d9%82-2/",
+   "p": 1.5,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1.5,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختصر صحيح البخاري",
+   "u": "https://islamibook.org/shop/%d9%85%d8%ae%d8%aa%d8%b5%d8%b1-%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a/",
+   "p": 230.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    230.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     230.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أعمال القلوب – محمد صالح المنجد",
+   "u": "https://islamibook.org/shop/aemal-alqulub-muhamad-salih-almunjid/",
+   "p": 675.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    675.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     675.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كحل الاثمد الفيروز",
+   "u": "https://islamibook.org/shop/kahal-alathmad-alfayruz/",
+   "p": 135.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    135.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     135.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

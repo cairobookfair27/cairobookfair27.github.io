@@ -1,0 +1,331 @@
+{
+ "id": "darelahram",
+ "name": "دار الأهرامات للإصدارات القانونية",
+ "books": [
+  {
+   "t": "الإثبات الجنائي وأثر الأدلة العلمية والإلكترونية في اقتناع القاضي",
+   "u": "https://www.darelahram.com/books/%D8%A7%D9%84%D8%A7%D8%AB%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D9%88%D8%A7%D8%AB%D8%B1-%D8%A7%D9%84%D8%A7%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%82%D8%AA%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A",
+   "p": 850.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    850.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     850.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     850.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قانون الخدمة المدنية وقانون العمل - الجزء الثاني",
+   "u": "https://www.darelahram.com/books/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A",
+   "p": 850.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    850.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     850.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     850.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إستظهار القصد في القتل العمد",
+   "u": "https://www.darelahram.com/books/%D8%A7%D8%B3%D8%AA%D8%B8%D9%87%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%AA%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%AF",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القانون الجنائي الدستوري",
+   "u": "https://www.darelahram.com/books/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ابراهيم الهلباوي بك - النجم الذي هوى",
+   "u": "https://www.darelahram.com/books/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D9%87%D9%84%D8%A8%D8%A7%D9%88%D9%8A-%D8%A8%D9%83-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D9%87%D9%88%D9%89",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     350.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحيازة المدنية وحمايتها الجنائية في ضوء الفقه والقضاء",
+   "u": "https://www.darelahram.com/books/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D9%81%D9%82%D9%87-%D9%88%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1",
+   "p": 750.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    750.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     750.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     750.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "بناء الأحكام المدنية وضوابط تسبيبها وفقاً لأحدث أحكام محكمة النقض",
+   "u": "https://www.darelahram.com/books/%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%AA%D8%B3%D8%A8%D9%8A%D8%A8%D9%87%D8%A7-%D9%88%D9%81%D9%82%D8%A7-%D9%84%D8%A7%D8%AD%D8%AF%D8%AB-%D8%A7%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D8%B6",
+   "p": 450.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    450.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     450.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     450.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "علم النفس الجنائي علماً وعملاً",
+   "u": "https://www.darelahram.com/books/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%B9%D9%84%D9%85%D8%A7-%D9%88%D8%B9%D9%85%D9%84%D8%A7",
+   "p": 850.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    850.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     850.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     850.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عقد البيع (المشكلات العمليه والدعاوى والدفوع)",
+   "u": "https://www.darelahram.com/books/%D8%B9%D9%82%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D9%87-%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D9%88%D9%89-%D9%88%D8%A7%D9%84%D8%AF%D9%81%D9%88%D8%B9",
+   "p": 750.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    750.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     750.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     750.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تقنين المرافعات في ضوء الفقه والقضاء",
+   "u": "https://www.darelahram.com/books/%D8%AA%D9%82%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%81%D8%B9%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D9%81%D9%82%D9%87-%D9%88%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1",
+   "p": 1600.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1600.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1600.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     1600.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

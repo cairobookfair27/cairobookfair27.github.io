@@ -1,0 +1,391 @@
+{
+ "id": "altadwen",
+ "name": "دار التدوين العربي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "زائر منتصف الليل",
+   "u": "https://altadwenalaraby.com/products/زائر-منتصف-الليل",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     240.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     240.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "إنهم يأتون ليلاً",
+   "u": "https://altadwenalaraby.com/products/إنهم-يأتون-ليلاً",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     240.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     240.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "استرد حياتك من الإنترنت – ديمون زهاريادس – ترجمة محمد الصفتي",
+   "u": "https://altadwenalaraby.com/products/استرد-حياتك-من-الإنترنت-ديمون-زهاريادس-ترجمة-محمد-الصفتي",
+   "p": 260.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    260.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     260.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     260.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     260.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البشموري",
+   "u": "https://altadwenalaraby.com/products/البشموري",
+   "p": 390.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    390.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     390.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     390.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     390.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تحكم في أصوات عقلك – جون أكاف – عمر فتحي",
+   "u": "https://altadwenalaraby.com/products/تحكم-في-أصوات-عقلك-جون-أكاف-عمر-فتحي",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    395.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     395.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     395.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     395.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختصر تفسير الأحلام",
+   "u": "https://altadwenalaraby.com/products/مختصر-تفسير-الأحلام",
+   "p": 310.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    310.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     310.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     310.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     310.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شوق المستهام",
+   "u": "https://altadwenalaraby.com/products/شوق-المستهام",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     180.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قضية فتاة كابرس",
+   "u": "https://altadwenalaraby.com/products/قضية-فتاة-كابرس",
+   "p": 295.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    295.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     295.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     295.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     295.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شمس منتصف الليل",
+   "u": "https://altadwenalaraby.com/products/شمس-منتصف-الليل",
+   "p": 240.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     240.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     240.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     240.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مفاتيح التوازن الخمسة",
+   "u": "https://altadwenalaraby.com/products/مفاتيح-التوازن-الخمسة",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     250.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

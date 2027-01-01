@@ -1,0 +1,331 @@
+{
+ "id": "hbkupress",
+ "name": "دار جامعة حمد بن خليفة للنشر (قطر)",
+ "books": [
+  {
+   "t": "Dani and the red suitcase",
+   "u": "https://hbkupress.com/products/dani-and-the-red-suitcase-english",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "My Grandmother, My Sunshine",
+   "u": "https://hbkupress.com/products/my-grandmother-my-sunshine-arabic",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Gift",
+   "u": "https://hbkupress.com/products/the-gift",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     30.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Strange Trader",
+   "u": "https://hbkupress.com/products/the-strange-trader-arabic",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     30.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Prince and the Pauper",
+   "u": "https://hbkupress.com/products/the-prince-and-the-pauper-arabic",
+   "p": 20.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     20.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     20.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "A Series of Praise: I'm Thankful for My Mom",
+   "u": "https://hbkupress.com/products/a-series-of-praise-im-thankful-for-my-mom",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Super Spaceship",
+   "u": "https://hbkupress.com/products/the-super-spaceship",
+   "p": 25.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     25.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Discover and Learn Series: The Sugar",
+   "u": "https://hbkupress.com/products/discover-and-learn-series-the-egg-arabic",
+   "p": 40.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     40.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Science and Islam",
+   "u": "https://hbkupress.com/products/science-and-islam-arabic",
+   "p": 50.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     50.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Stray Spear",
+   "u": "https://hbkupress.com/products/the-stray-spear",
+   "p": 30.0,
+   "o": null,
+   "c": "QAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "QAR",
+     true
+    ],
+    [
+     "shopify.js",
+     30.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

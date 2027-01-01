@@ -1,0 +1,331 @@
+{
+ "id": "darathar",
+ "name": "دار أثر للنشر والتوزيع (السعودية)",
+ "books": [
+  {
+   "t": "شرفة على العدم",
+   "u": "https://darathar.net/VwlGOx",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نوم المسافات الطويلة - زياد العطية",
+   "u": "https://darathar.net/RAGAgoo",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مذكرات عاشقة - علي السلمان",
+   "u": "https://darathar.net/zPYBOG",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جماليات اللغة والبيان والإعجاز القرآني: في جزء قد سمع",
+   "u": "https://darathar.net/AzjolvZ",
+   "p": 40.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     40.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كونيكا 19",
+   "u": "https://darathar.net/QbaaEx",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "يكاد زيتها يضئ",
+   "u": "https://darathar.net/mQdQYgo",
+   "p": 25.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     25.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الديتوكس - أسامة الملا",
+   "u": "https://darathar.net/nEYOAgv",
+   "p": 30.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    30.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     30.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     30.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كتاب الحرف الحزينة - ميغيل مالدونادو",
+   "u": "https://darathar.net/neBBeD",
+   "p": 25.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     25.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كيف تبدأ الكتابة ومتى تتوقف - فسوافا شمبورسكا",
+   "u": "https://darathar.net/zoorWBK",
+   "p": 35.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     35.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حديث الروائيين",
+   "u": "https://darathar.net/qeyyzN",
+   "p": 25.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    25.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     25.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     25.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

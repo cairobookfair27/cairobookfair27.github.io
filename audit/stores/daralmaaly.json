@@ -1,0 +1,331 @@
+{
+ "id": "daralmaaly",
+ "name": "مكتبة المعالي",
+ "books": [
+  {
+   "t": "شرح نزهة النظر في توضيح نخبة الفكر",
+   "u": "https://daralma3aly.com/product/shrh-nzha-al-nzr-fi-tudih-nkhba-al-fkr/",
+   "p": 250.0,
+   "o": 275.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الجلسات الندية",
+   "u": "https://daralma3aly.com/product/al-jlsat-al-ndia/",
+   "p": 250.0,
+   "o": 275.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الملخص الفقهى للشيخ الفوزان",
+   "u": "https://daralma3aly.com/product/al-mlkhs-al-fqha-llshikh-al-fuzan/",
+   "p": 300.0,
+   "o": 325.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "زاد على طريق العمل التربوي",
+   "u": "https://daralma3aly.com/product/zad-ala-triq-al-aml-al-trbui/",
+   "p": 70.0,
+   "o": 80.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     70.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     70.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التركيز لــ مشعل الفلاحى",
+   "u": "https://daralma3aly.com/product/al-trkiz-l-mshal-al-flaha/",
+   "p": 350.0,
+   "o": 400.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     350.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "النحو الواضح في قواعد اللغة العربية – المرحلة الثانوية",
+   "u": "https://daralma3aly.com/product/al-nhu-al-wadh-fi-quaad-al-lgha-al-arbia-al-mrhla-al-thanuia/",
+   "p": 300.0,
+   "o": 325.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "متن تحفة الأطفال ومتن المقدمة الجزرية المقاس الكبير طبعة عمار",
+   "u": "https://daralma3aly.com/product/mtn-thfa-al-atfal-wmtn-al-mqdma-al-jzria-al-mqas-al-kbir-tbaa-amar-2/",
+   "p": 20.0,
+   "o": 25.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     20.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     20.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تهذيب مدارج السالكين",
+   "u": "https://daralma3aly.com/product/thdhib-mdarj-al-salkin/",
+   "p": 250.0,
+   "o": 275.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "متن تحفة الأطفال ومتن المقدمة الجزرية المقاس الوسط",
+   "u": "https://daralma3aly.com/product/mtn-thfa-al-atfal-wmtn-al-mqdma-al-jzria-al-mqas-al-wst/",
+   "p": 12.0,
+   "o": 14.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     12.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "شرح القواعد الحسان في تفسير القرآن",
+   "u": "https://daralma3aly.com/product/shrh-al-quaad-al-hsan-fi-tfsir-al-qran/",
+   "p": 225.0,
+   "o": 250.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    225.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     225.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     225.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

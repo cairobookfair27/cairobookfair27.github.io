@@ -1,0 +1,242 @@
+{
+ "id": "takweenkw",
+ "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
+ "books": [
+  {
+   "t": "غلاف كتاب أخضر",
+   "u": "https://takweenkw.com/book/162864/single",
+   "p": 4.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": null,
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "شانتال أكرمان عبقرية الهامش",
+   "u": "https://takweenkw.com/book/162912/single",
+   "p": 4.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": null,
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "حقيبة قماشية بتصميم توتورو - لون زيتي مع حمالة كتف",
+   "u": "https://takweenkw.com/book/106534/single",
+   "p": 10.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": null,
+   "struct": [],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "not_found"
+  },
+  {
+   "t": "ذكريات العمل الوطني والقومي",
+   "u": "https://takweenkw.com/book/84166/single",
+   "p": 11.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    11.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.0,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "المؤامرة",
+   "u": "https://takweenkw.com/book/162874/single",
+   "p": 5.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الحكواتية",
+   "u": "https://takweenkw.com/book/159749/single",
+   "p": 4.5,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    4.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.5,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محاضرة في المطر",
+   "u": "https://takweenkw.com/book/64836/single",
+   "p": 2.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    2.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.0,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "البستانيون الجنوب شرقا حيث الأشجار",
+   "u": "https://takweenkw.com/book/159744/single",
+   "p": 6.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    6.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.0,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "العبيد الوجهاء في الخليج",
+   "u": "https://takweenkw.com/book/159740/single",
+   "p": 2.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    2.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.0,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حكاية الإرسالية العربية",
+   "u": "https://takweenkw.com/book/162883/single",
+   "p": 8.0,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    8.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     8.0,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "not_found": 3,
+  "ok_struct": 7
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

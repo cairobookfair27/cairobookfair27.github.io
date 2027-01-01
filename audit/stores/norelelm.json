@@ -1,0 +1,201 @@
+{
+ "id": "norelelm",
+ "name": "مكتبة نور العلم",
+ "books": [
+  {
+   "t": "انظر داخل عالمنا",
+   "u": "https://norelelm.com/product/anthr-dakhl-aaalmna-mvqI59",
+   "p": 780.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    780.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "انظر داخل الطعام",
+   "u": "https://norelelm.com/product/anthr-dakhl-altaaam-f0EZnV",
+   "p": 780.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    780.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "هو على هين",
+   "u": "https://norelelm.com/product/ho-aal-hyn-M7eMk0",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "انظر داخل جسمك",
+   "u": "https://norelelm.com/product/anthr-dakhl-gsmk-BLnp8y",
+   "p": 1.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "التربية الايجابية - السنوات الثلاثة الاولى",
+   "u": "https://norelelm.com/product/altrby-alaygaby-alsnoat-althlath-alaol-izA92Y",
+   "p": 395.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    395.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "انظر داخل الاليات المتحركة",
+   "u": "https://norelelm.com/product/anthr-dakhl-alalyat-almthrk-tt0r6c",
+   "p": 780.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    780.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "فن التعافي",
+   "u": "https://norelelm.com/product/fn-altaaafy-cl3zYE",
+   "p": 260.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    260.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "رائد الاعمال",
+   "u": "https://norelelm.com/product/rayd-alaaamal-QkEXz7",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "انظر داخل المزرعة",
+   "u": "https://norelelm.com/product/anthr-dakhl-almzraa-pnJbJm",
+   "p": 1.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "خطة مثالية للميزانية الشخصية",
+   "u": "https://norelelm.com/product/kht-mthaly-llmyzany-alshkhsy-cUeaST",
+   "p": 280.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    280.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

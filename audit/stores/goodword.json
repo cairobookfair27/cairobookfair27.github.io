@@ -1,0 +1,373 @@
+{
+ "id": "goodword",
+ "name": "Goodword Books",
+ "books": [
+  {
+   "t": "The Gardens of Saba",
+   "u": "https://www.goodword.net/products/the-gardens-of-saba-pb",
+   "p": 0.9,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    0.9,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.9,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     0.9,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     0.9,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The King Helps Out",
+   "u": "https://www.goodword.net/products/the-king-helps-out-pb",
+   "p": 0.9,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    0.9,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.9,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     0.9,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     0.9,
+     null,
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Angel and the Three Men",
+   "u": "https://www.goodword.net/products/the-angel-and-the-three-men-hb",
+   "p": 0.9,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    0.9,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.9,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     0.9,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     0.9,
+     null,
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Prophet of Peace: Teachings of the Prophet Muhammad",
+   "u": "https://www.goodword.net/products/the-prophet-of-peace-teachings-of-the-prophet-muhammad",
+   "p": 3.9,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    3.9,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.9,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     3.9,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     3.9,
+     null,
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Dawat-e-Islam",
+   "u": "https://www.goodword.net/products/dawat-e-islam",
+   "p": 0.97,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    0.97,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     0.97,
+     "USD",
+     false
+    ],
+    [
+     "og",
+     0.97,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     0.97,
+     null,
+     false
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Prophet Ibrahim: Inspiring Quran Stories to Thank Allah for His Blessings",
+   "u": "https://www.goodword.net/products/prophet-ibrahim-inspiring-quran-stories-to-thank-allah-for-his-blessings",
+   "p": 2.36,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.36,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     2.36,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     2.36,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Goodword Arabic Writing Book -4",
+   "u": "https://www.goodword.net/products/goodword-arabic-writing-book-4",
+   "p": 2.1,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.1,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.1,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.1,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     2.1,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Al-Quran Al-Kareem (Arabic – Uthmani Script), Size: 17 × 24 cm PVC Hardcover",
+   "u": "https://www.goodword.net/products/al-quran-al-kareem-arabic-uthmani-script-size-17-24-cm-pvc-hardcover-1",
+   "p": 13.1,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    13.1,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     13.1,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     13.1,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "The Birth of Prophet Muhammad Board Book - Arabic",
+   "u": "https://www.goodword.net/products/the-birth-of-prophet-muhammad-board-book-arabic-1",
+   "p": 2.4,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.4,
+    null
+   ],
+   "struct": [
+    [
+     "og",
+     2.4,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     2.4,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Quran Activity Book for Kids",
+   "u": "https://www.goodword.net/products/quran-activity-book-for-kids",
+   "p": 2.4,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.4,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.4,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.4,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     2.4,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

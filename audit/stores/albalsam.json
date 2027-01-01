@@ -1,0 +1,392 @@
+{
+ "id": "albalsam",
+ "name": "شركة دار البلسم للنشر والتوزيع",
+ "books": [
+  {
+   "t": "مصيدة الضوء",
+   "u": "https://al-balsam.com/products/مصيدة-الضوء",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    510.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     510.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     510.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct",
+   "parser_differs": true
+  },
+  {
+   "t": "All the Battles - A Novel",
+   "u": "https://al-balsam.com/products/all-the-battles-a-novel",
+   "p": 300.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     300.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     300.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     300.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أين أنت - سلسلة ياسمين الصغيرة",
+   "u": "https://al-balsam.com/products/أين-أنت-سلسلة-ياسمين-الصغيرة",
+   "p": 390.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    390.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     390.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     390.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     390.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التمساحة تقترض المال - سلسلة الأموال هامة",
+   "u": "https://al-balsam.com/products/التمساحة-تقترض-المال-سلسلة-الأموال-هامة",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     200.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نموك مع اليوغا",
+   "u": "https://al-balsam.com/products/نموك-مع-اليوغا",
+   "p": 655.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    655.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     655.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     655.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     655.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تصفح الإنترنت بأمان - سلسلة البرمجة للمبتدئين",
+   "u": "https://al-balsam.com/products/تصفح-الانترنت-بامان-سلسلة-البرمجة-للمبتدئين",
+   "p": 150.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    150.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     150.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     150.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     150.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Forever - Hardcover",
+   "u": "https://al-balsam.com/products/forever-hardcover",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2026-12-30",
+   "parser": [
+    130.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     130.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     130.0,
+     null,
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ذات الشعر الذهبي والدببة الثلاثة - سلسلة مكتبة الناشئة",
+   "u": "https://al-balsam.com/products/ذات-الشعر-الذهبي-والدببة-الثلاثة-سلسلة-مكتبة-الناشئة",
+   "p": 90.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     90.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     90.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "صغار ولكن أبطال - سلسلة أطفالنا وفلسطين",
+   "u": "https://al-balsam.com/products/صغار-ولكن-أبطال-سلسلة-أطفالنا-وفلسطين",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     180.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     180.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "عجيب واختراعه المدهش",
+   "u": "https://al-balsam.com/products/عجيب-واختراعه-المدهش",
+   "p": 480.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    480.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     480.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     480.0,
+     "EGP",
+     null
+    ],
+    [
+     "shopify.js",
+     480.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 1
+}

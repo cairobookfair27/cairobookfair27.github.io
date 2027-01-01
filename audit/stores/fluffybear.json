@@ -1,0 +1,331 @@
+{
+ "id": "fluffybear",
+ "name": "شركة فلافي بيير للتوزيع",
+ "books": [
+  {
+   "t": "Philae Temple",
+   "u": "https://fluffy-bear.com/product/philae-temple/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     400.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Ahmed Ibn Tulun – 500 pcs",
+   "u": "https://fluffy-bear.com/product/ahmed-ibn-tulun-500-pcs/",
+   "p": 400.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    400.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     400.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     400.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Philae Temple",
+   "u": "https://fluffy-bear.com/product/philae-temple-4/",
+   "p": 75.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     75.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ABC Fish Puzzle",
+   "u": "https://fluffy-bear.com/product/abc-fish-puzzle/",
+   "p": 145.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    145.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     145.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     145.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "King Tutankhamun",
+   "u": "https://fluffy-bear.com/product/king-tutankhamun-2/",
+   "p": 500.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    500.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     500.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     500.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Color Phobia",
+   "u": "https://fluffy-bear.com/product/color-phobia/",
+   "p": 250.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    250.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     250.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     250.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Numbers, Colors &Shapes",
+   "u": "https://fluffy-bear.com/product/numbers-colors-shapes/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     200.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     200.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Zodiac",
+   "u": "https://fluffy-bear.com/product/zodiac/",
+   "p": 350.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "EGP",
+     false
+    ],
+    [
+     "og",
+     350.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "El-Leila El-Kbira",
+   "u": "https://fluffy-bear.com/product/el-leila-el-kbira-13/",
+   "p": 50.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "David Roberts Collection",
+   "u": "https://fluffy-bear.com/product/david-roberts-collection/",
+   "p": 650.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    650.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     650.0,
+     "EGP",
+     true
+    ],
+    [
+     "og",
+     650.0,
+     "EGP",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

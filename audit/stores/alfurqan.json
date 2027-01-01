@@ -1,0 +1,121 @@
+{
+ "id": "alfurqan",
+ "name": "مؤسسة الفرقان للتراث الإسلامي",
+ "books": [
+  {
+   "t": "The conservation and preservation of Islamic Manuscripts",
+   "u": "https://al-furqan.com/publications/various-contributors-various-contributors-edited-ibrahim-chabbouh-various-contributors-edited-ibrahim-chabbouh-conservation-and-preservation-islamic-manuscripts-proceedings-third-conference-al-furqan-9781873992302/",
+   "p": 18.21,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×2"
+  },
+  {
+   "t": "The Objectives of Sharīʿah: Principles and Concepts",
+   "u": "https://al-furqan.com/publications/the-objectives-of-shari%ca%bfah-principles-and-concepts-9781905650415/",
+   "p": 18.21,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×4"
+  },
+  {
+   "t": "Catalogue of the Arabic, Turkish, Persian & Bosnian Manuscripts in The Historical Archive Sarajevo",
+   "u": "https://al-furqan.com/publications/catalogue-of-the-arabic-turkish-persian-bosnian-manuscripts-in-the-historical-archive-sarajevo-9781788146647/",
+   "p": 48.96,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×6"
+  },
+  {
+   "t": "Studies in the Philosophy of Islamic Law",
+   "u": "https://al-furqan.com/publications/compiled-various-contributors-edited-mohamed-s-el-awa-compiled-various-contributors-edited-mohamed-s-el-awa-compiled-various-contributors-edited-mohamed-s-el-awa-compiled-various-contributors-edited-m-9781905650033/",
+   "p": 24.08,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×8"
+  },
+  {
+   "t": "Al-Rawḍah al-Firdawsiyyah wa’l-Ḥaḍrah al-Qudsiyyah",
+   "u": "https://al-furqan.com/publications/al-raw%e1%b8%8dah-al-firdawsiyyah-wal-%e1%b8%a5a%e1%b8%8drah-al-qudsiyyah-9781905122349/",
+   "p": 48.57,
+   "o": null,
+   "c": "GBP",
+   "st": false,
+   "d": "2026-12-30",
+   "v": "fetch_fail",
+   "why": "HTTP 404×10"
+  },
+  {
+   "t": "Ruʾā wa-Naẓarāt Ḥawla Muḥāḍarat al-Shaykh Aḥmad Zakī Yamānī",
+   "u": "https://al-furqan.com/publications/ru%ca%bea-wa-na%e1%ba%93arat-%e1%b8%a5awla-mu%e1%b8%a5a%e1%b8%8darat-al-shaykh-a%e1%b8%a5mad-zaki-yamani-9781788148849/",
+   "p": 3.73,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×12"
+  },
+  {
+   "t": "Studies in the History of Damascus in Honour of Yusuf Ibish",
+   "u": "https://al-furqan.com/publications/various-contributors-edited-al-furq-n-islamic-heritage-foundation-various-contributors-edited-al-furq-n-islamic-heritage-foundation-various-contributors-edited-al-furq-n-islamic-heritage-foundation-s-9781905122004/",
+   "p": 24.29,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×14"
+  },
+  {
+   "t": "Editing Manuscripts in the Field of Ḥadīth and Its Sciences and Biographies",
+   "u": "https://al-furqan.com/publications/editing-manuscripts-in-the-field-of-%e1%b8%a5adith-and-its-sciences-and-biographies-9781905122608/",
+   "p": 18.21,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×16"
+  },
+  {
+   "t": "Encyclopedia of Makkah Al-Mukarramah and Al-Madīnah Al-Munawwarah Vol 3",
+   "u": "https://al-furqan.com/publications/encyclopedia-of-makkah-al-mukarramah-and-al-madinah-al-munawwarah-7-9781905122189/",
+   "p": 48.16,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×18"
+  },
+  {
+   "t": "Al-Tamhīd limā fī al-Muwaṭṭaʾ min al-Maʿānī al-Asānīd",
+   "u": "https://al-furqan.com/publications/al-tamhid-lima-fi-al-muwa%e1%b9%ad%e1%b9%ada%ca%be-min-al-ma%ca%bfani-al-asanid-2-9781788145855/",
+   "p": 273.23,
+   "o": null,
+   "c": "GBP",
+   "st": true,
+   "d": "2027-01-01",
+   "v": "fetch_fail",
+   "why": "HTTP 404×20"
+  }
+ ],
+ "summary": {
+  "fetch_fail": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,212 @@
+{
+ "id": "easyt",
+ "name": "المركز المصري لتبسيط العلوم - إيزي توتريالز",
+ "books": [
+  {
+   "t": "تعلم وتحدث الألبانية بسهولة",
+   "u": "https://easyt.online/books/learn-and-speak-albanian-easily/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تعلم وتحدث اليونانية بسهولة",
+   "u": "https://easyt.online/books/learn-and-speak-greek-easily/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "دليل استخدام أدوات الذكاء الاصطناعي",
+   "u": "https://easyt.online/books/guide-to-using-ai-tools/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "هندسة الأنسجة",
+   "u": "https://easyt.online/books/tissue-engineering/about",
+   "p": 6.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     6.99,
+     "USD",
+     true
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سيو اليوتيوب: تصدر نتائج البحث من أول فيديو",
+   "u": "https://easyt.online/p/youtube-seo",
+   "p": 4.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "المونتاج باستخدام كاب كات: احترف استخدام كاب كات لمونتاج",
+   "u": "https://easyt.online/p/capcut",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "اللغة الانجليزية للأطفال المستوى الأول: الحروف والأرقام",
+   "u": "https://easyt.online/p/english-language-for-children",
+   "p": 25.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "إدارة المشاريع باحترافية باستخدام ClickUP",
+   "u": "https://easyt.online/p/professional-project-management",
+   "p": 13.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كتابة الاسكريبت الشامل: تعلم فن كتابة الاسكريبتات",
+   "u": "https://easyt.online/p/comprehensive-script-writing",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "إدارة الأداء ومؤشرات الأداء الرئيسية: تعرف على أدوات التطوير",
+   "u": "https://easyt.online/p/kpis",
+   "p": 14.0,
+   "o": null,
+   "c": "SAR",
+   "st": null,
+   "d": "2026-12-30",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_struct": 4,
+  "ok_text": 6
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,391 @@
+{
+ "id": "maarefpublisher",
+ "name": "دار المعارف (بيروت)",
+ "books": [
+  {
+   "t": "شخصيات لامعة  ستيفن هاوكنغ",
+   "u": "https://daralmaarefpublisher.com/products/شخصيات-لامعة-ستيفن-هاوكنغ",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Petite Pensee sur la gentillesse",
+   "u": "https://daralmaarefpublisher.com/products/petite-pensee-sur-la-gentillesse",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Farm Maze",
+   "u": "https://daralmaarefpublisher.com/products/farm-maze",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     20.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     20.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     20.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Disney Princess: Can You Spot It? - Spot It! Disney",
+   "u": "https://daralmaarefpublisher.com/products/disney-princess-can-you-spot-it-spot-it-disney-1",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     10.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أسماء الله الحسنى - ربي المصور",
+   "u": "https://daralmaarefpublisher.com/products/أسماء-الله-الحسنى-ربي-المصور",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القصص العالمية للناشئة (عربي  فرنسي)  اوليفر تويست",
+   "u": "https://daralmaarefpublisher.com/products/القصص-العالمية-للناشئة-عربي-فرنسي-اوليفر-تويست",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     5.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Habitats Board book",
+   "u": "https://daralmaarefpublisher.com/products/habitats-board-book",
+   "p": 7.5,
+   "o": 15.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.5,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.5,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     7.5,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "5-minute Tales for Bedtime | Magical Stories",
+   "u": "https://daralmaarefpublisher.com/products/5-minute-tales-for-bedtime-magical-stories",
+   "p": 9.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     9.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Tiny Thoughts on obedience",
+   "u": "https://daralmaarefpublisher.com/products/tiny-thoughts-on-obedience",
+   "p": 4.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     4.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     4.0,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     4.0,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Mes premières ardoises de Noël",
+   "u": "https://daralmaarefpublisher.com/products/mes-premieres-ardoises-de-noel",
+   "p": 7.5,
+   "o": 15.0,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.5,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.5,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.5,
+     "USD",
+     null
+    ],
+    [
+     "shopify.js",
+     7.5,
+     null,
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

@@ -1,0 +1,211 @@
+{
+ "id": "ketapstore",
+ "name": "دار كتاب للنشر والتوزيع",
+ "books": [
+  {
+   "t": "الكلاب السوداء",
+   "u": "https://ketapstore.com/public/product/277/The%20Black%20Dogs",
+   "p": 200.0,
+   "o": 240.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "قبل الزهايمر",
+   "u": "https://ketapstore.com/public/product/295/Before%20Alzheimer%E2%80%99s",
+   "p": 200.0,
+   "o": 240.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "القمر المكتمل",
+   "u": "https://ketapstore.com/public/product/205/The%20Full%20%20Moon",
+   "p": 392.0,
+   "o": 490.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    490.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "المحقق الصغير لغز الهاتف",
+   "u": "https://ketapstore.com/public/product/422/The%20Phone%20Puzzle",
+   "p": 100.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الجريمة لغز سر غرفة العزل",
+   "u": "https://ketapstore.com/public/product/421/The%20Secret%20of%20the%20Isolation%20Room.",
+   "p": 150.0,
+   "o": 300.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    300.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الغريب",
+   "u": "https://ketapstore.com/public/product/329/the%20stranger",
+   "p": 280.0,
+   "o": 320.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    320.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "اكاذيب صغيرة لحياة كبيرة",
+   "u": "https://ketapstore.com/public/product/230/Small%20Lies%20for%20a%20Big%20Life",
+   "p": 300.0,
+   "o": 360.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    360.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "سلسلة الف ليلة وليلة",
+   "u": "https://ketapstore.com/public/product/107/One%20Thousand%20and%20One%20Nights%20Series",
+   "p": 500.0,
+   "o": 1000.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    1000.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "The Haunted Bookshop",
+   "u": "https://ketapstore.com/public/product/374/The%20Haunted%20Bookshop",
+   "p": 272.0,
+   "o": 340.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    340.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "كيف تكسب الأصدقاء",
+   "u": "https://ketapstore.com/public/product/196/How%20to%20Win%20Friends",
+   "p": 240.0,
+   "o": 288.0,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    288.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 10
+}

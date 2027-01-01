@@ -1,0 +1,271 @@
+{
+ "id": "darmasar",
+ "name": "دار مسار للنشر والتوزيع (الكويت)",
+ "books": [
+  {
+   "t": "أوتار الرنين",
+   "u": "https://darmasar.com.kw/books/%D8%A3%D9%88%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%86%D9%8A%D9%86",
+   "p": 2.93,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.93,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.93,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مذكرة قرين",
+   "u": "https://darmasar.com.kw/books/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%82%D8%B1%D9%8A%D9%86",
+   "p": 2.93,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.93,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.93,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جريمة السوسن",
+   "u": "https://darmasar.com.kw/books/%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B3%D9%86",
+   "p": 2.28,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.28,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.28,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "جريمة على لوح الشطرنج",
+   "u": "https://darmasar.com.kw/books/%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D9%84%D9%88%D8%AD-%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC",
+   "p": 2.93,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.93,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.93,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "رحلة التاسعة والنصف",
+   "u": "https://darmasar.com.kw/books/%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81",
+   "p": 2.28,
+   "o": null,
+   "c": "KWD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    2.28,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.28,
+     "KWD",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "خلايا الزمرد الجزء الثاني",
+   "u": "https://darmasar.com.kw/books/%D8%AE%D9%84%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D9%85%D8%B1%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A",
+   "p": 3.58,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.58,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.58,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ما وراء الظل",
+   "u": "https://darmasar.com.kw/books/%D9%85%D8%A7-%D9%88%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B8%D9%84",
+   "p": 2.28,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.28,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.28,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الإنترنت المظلم",
+   "u": "https://darmasar.com.kw/books/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A7%D9%84%D9%85%D8%B8%D9%84%D9%85",
+   "p": 2.93,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.93,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.93,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "آسر ورحلة الخناجر",
+   "u": "https://darmasar.com.kw/books/%D8%A2%D8%B3%D8%B1-%D9%88%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D9%86%D8%A7%D8%AC%D8%B1",
+   "p": 2.93,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.93,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.93,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لست المخطئ",
+   "u": "https://darmasar.com.kw/books/%D9%84%D8%B3%D8%AA-%D8%A7%D9%84%D9%85%D8%AE%D8%B7%D8%A6",
+   "p": 3.25,
+   "o": null,
+   "c": "KWD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.25,
+     "KWD",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

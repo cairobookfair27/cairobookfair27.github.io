@@ -1,0 +1,277 @@
+{
+ "id": "faslapub",
+ "name": "دار فاصلة للنشر والتوزيع",
+ "books": [
+  {
+   "t": "اللعبه الأكثر خطورة",
+   "u": "https://faslapub.com/product/%d8%a7%d9%84%d9%84%d8%b9%d8%a8%d9%87-%d8%a7%d9%84%d8%a3%d9%83%d8%ab%d8%b1-%d8%ae%d8%b7%d9%88%d8%b1%d8%a9/",
+   "p": 90.0,
+   "o": 120.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "مناجاة أرواح",
+   "u": "https://faslapub.com/product/%d9%85%d9%86%d8%a7%d8%ac%d8%a7%d8%a9-%d8%a3%d8%b1%d9%88%d8%a7%d8%ad/",
+   "p": 90.0,
+   "o": 200.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     90.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "شارلوك هولمز – ج4",
+   "u": "https://faslapub.com/product/%d8%b4%d8%a7%d8%b1%d9%84%d9%88%d9%83-%d9%87%d9%88%d9%84%d9%85%d8%b2-%d8%ac4/",
+   "p": 120.0,
+   "o": 160.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    120.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     120.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الأنفس الميتة",
+   "u": "https://faslapub.com/product/%d8%a7%d9%84%d8%a3%d9%86%d9%81%d8%b3-%d8%a7%d9%84%d9%85%d9%8a%d8%aa%d8%a9/",
+   "p": 99.0,
+   "o": 420.0,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    99.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     99.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "حكاية الأرض",
+   "u": "https://faslapub.com/product/%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1%d8%b6/",
+   "p": 170.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    170.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     170.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "سماهاني",
+   "u": "https://faslapub.com/product/%d8%b3%d9%85%d8%a7%d9%87%d8%a7%d9%86%d9%8a/",
+   "p": 340.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    340.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     340.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "أدولف هتلر",
+   "u": "https://faslapub.com/product/%d8%a3%d8%af%d9%88%d9%84%d9%81-%d9%87%d8%aa%d9%84%d8%b1/",
+   "p": 180.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    180.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     180.0,
+     "EGP",
+     false
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct",
+   "out_flag": true
+  },
+  {
+   "t": "صلاة عالقة في مسجد صبيحة",
+   "u": "https://faslapub.com/product/%d8%b5%d9%84%d8%a7%d8%a9-%d8%b9%d8%a7%d9%84%d9%82%d8%a9-%d9%81%d9%8a-%d9%85%d8%b3%d8%ac%d8%af-%d8%b5%d8%a8%d9%8a%d8%ad%d8%a9/",
+   "p": 130.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    130.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     130.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اللامرئيون",
+   "u": "https://faslapub.com/product/%d8%a7%d9%84%d9%84%d8%a7%d9%85%d8%b1%d8%a6%d9%8a%d9%88%d9%86/",
+   "p": 140.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    140.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     140.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فيلادلفيا",
+   "u": "https://faslapub.com/product/%d9%81%d9%8a%d9%84%d8%a7%d8%af%d9%84%d9%81%d9%8a%d8%a7/",
+   "p": 210.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    210.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     210.0,
+     "EGP",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 6,
+ "parser_differs": 0
+}

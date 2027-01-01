@@ -1,0 +1,271 @@
+{
+ "id": "jarir",
+ "name": "مكتبة جرير (السعودية)",
+ "books": [
+  {
+   "t": "هيا نبدا رحلة الحروف ج 1 شركة سفير - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-288014.html",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مراسلات فى التجارةوادارةالاعمال منذر سرحان - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-290016.html",
+   "p": 23.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    23.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     23.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حقيقة الخديعة دان براون - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-273997.html",
+   "p": 37.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    37.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     37.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مقدمة ابن خلدون مجلد كرتون عبدالرحمن محمد ابن خلدون - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-60195.html",
+   "p": 44.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    44.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     44.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "فضل علماءالمسلمين علىالحضارةالا عزالدين فراج - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-42925.html",
+   "p": 59.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    59.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     59.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اخبار الاذكياء أبي الفرج عبدالرحمن بن الجوزي - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-225367.html",
+   "p": 22.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    22.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     22.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الانجليزية للتجارة وادارة الاعمال كتابان +3 سى دى فى علبة بيت اللغات - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-263077.html",
+   "p": 105.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    105.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     105.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "طرائف النساء رضا ديب عواضة - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-58148.html",
+   "p": 34.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    34.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     34.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "علم المعانى عبدالعزيز عتيق - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-265034.html",
+   "p": 18.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    18.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     18.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الرفيق المجهول سلسلة المكتبة الخضراء للاطفال - مكتبة جرير السعودية",
+   "u": "https://www.jarir.com/arabic-books-41259.html",
+   "p": 12.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    12.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     12.0,
+     "SAR",
+     true
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

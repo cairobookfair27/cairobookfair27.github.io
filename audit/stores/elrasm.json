@@ -1,0 +1,206 @@
+{
+ "id": "elrasm",
+ "name": "دار الرسم بالكلمات",
+ "books": [
+  {
+   "t": "الشياطين تحضر ليلا",
+   "u": "https://elrasm-blkalemat.com/product/%d8%a7%d9%84%d8%b4%d9%8a%d8%a7%d8%b7%d9%8a%d9%86-%d8%aa%d8%ad%d8%b6%d8%b1-%d9%84%d9%8a%d9%84%d8%a7/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "قصة الاسلاف",
+   "u": "https://elrasm-blkalemat.com/product/%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%a7%d8%b3%d9%84%d8%a7%d9%81/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "كوابيس قبل النوم 1",
+   "u": "https://elrasm-blkalemat.com/product/%d9%83%d9%88%d8%a7%d8%a8%d9%8a%d8%b3-%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d9%86%d9%88%d9%85-1/",
+   "p": 8.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    4.8,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "يوم التريفيدات",
+   "u": "https://elrasm-blkalemat.com/product/%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%aa%d8%b1%d9%8a%d9%81%d9%8a%d8%af%d8%a7%d8%aa/",
+   "p": 6.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.6,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "تذكرة للجحيم | سلسلة ميكي في ارض المنبوذين الجزء الاول",
+   "u": "https://elrasm-blkalemat.com/product/%d8%aa%d8%b0%d9%83%d8%b1%d8%a9-%d9%84%d9%84%d8%ac%d8%ad%d9%8a%d9%85-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d9%85%d9%8a%d9%83%d9%8a-%d9%81%d9%8a-%d8%a7%d8%b1%d8%b6-%d8%a7%d9%84%d9%85%d9%86%d8%a8%d9%88%d8%b0/",
+   "p": 5.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "مقتل روجر اكرويد",
+   "u": "https://elrasm-blkalemat.com/product/%d9%85%d9%82%d8%aa%d9%84-%d8%b1%d9%88%d8%ac%d8%b1-%d8%a7%d9%83%d8%b1%d9%88%d9%8a%d8%af/",
+   "p": 5.25,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "حرف الراء",
+   "u": "https://elrasm-blkalemat.com/product/%d8%ad%d8%b1%d9%81-%d8%a7%d9%84%d8%b1%d8%a7%d8%a1/",
+   "p": 10.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    6.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  },
+  {
+   "t": "رقصة الثعلب الأبيض",
+   "u": "https://elrasm-blkalemat.com/product/%d8%b1%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%ab%d8%b9%d9%84%d8%a8-%d8%a7%d9%84%d8%a3%d8%a8%d9%8a%d8%b6/",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "ما تيجي نتطلق",
+   "u": "https://elrasm-blkalemat.com/product/%d9%85%d8%a7-%d8%aa%d9%8a%d8%ac%d9%8a-%d9%86%d8%aa%d8%b7%d9%84%d9%82/",
+   "p": 1.58,
+   "o": null,
+   "c": "USD",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "إن عاد",
+   "u": "https://elrasm-blkalemat.com/product/%d8%a5%d9%86-%d8%b9%d8%a7%d8%af/",
+   "p": 1.89,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1.13,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_text",
+   "out_flag": true,
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 7,
+ "parser_differs": 7
+}

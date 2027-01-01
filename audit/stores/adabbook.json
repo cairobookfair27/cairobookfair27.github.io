@@ -1,0 +1,338 @@
+{
+ "id": "adabbook",
+ "name": "مركز الأدب العربي للنشر والتوزيع",
+ "books": [
+  {
+   "t": "لم القدر يهاجمنا ؟!",
+   "u": "https://adab-book.com/products/%D9%84%D9%85-%D8%A7%D9%84%D9%82%D8%AF%D8%B1-%D9%8A%D9%87%D8%A7%D8%AC%D9%85%D9%86%D8%A7",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قلب ودم",
+   "u": "https://adab-book.com/products/%D9%82%D9%84%D8%A8-%D9%88%D8%AF%D9%85",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "وحيد في الظلام",
+   "u": "https://adab-book.com/products/%D9%88%D8%AD%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B8%D9%84%D8%A7%D9%85",
+   "p": 710.76,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    13.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.32,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     13.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "حكايات القيوط",
+   "u": "https://adab-book.com/products/%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%B7",
+   "p": 568.6,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-30",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "مسعود حكيم",
+   "u": "https://adab-book.com/products/%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%85",
+   "p": 272.91,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    5.11,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.11,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     8.52,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "نصفي المتهالك",
+   "u": "https://adab-book.com/products/%D9%86%D8%B5%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D8%A7%D9%84%D9%83",
+   "p": 810.26,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    15.18,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.18,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     15.18,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "يا فاطمة انه فنيق الوطن",
+   "u": "https://adab-book.com/products/%D9%8A%D8%A7-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D8%A7%D9%86%D9%87-%D9%81%D9%86%D9%8A%D9%82-%D8%A7%D9%84%D9%88%D8%B7%D9%86",
+   "p": 497.53,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    9.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.32,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  },
+  {
+   "t": "هيا بنا لنعرف الكثير",
+   "u": "https://adab-book.com/products/%D9%87%D9%8A%D8%A7-%D8%A8%D9%86%D8%A7-%D9%84%D9%86%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%83%D8%AB%D9%8A%D8%B1",
+   "p": 5.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قصة سلمى",
+   "u": "https://adab-book.com/products/%D9%82%D8%B5%D8%A9-%D8%B3%D9%84%D9%85%D9%89",
+   "p": 3.0,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.0,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "لعنة العروش",
+   "u": "https://adab-book.com/products/%D9%84%D8%B9%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B4",
+   "p": 852.91,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2026-12-30",
+   "parser": [
+    15.98,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     15.98,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     15.98,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_fx",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_struct": 4,
+  "ok_fx": 6
+ },
+ "out_flags": 0,
+ "parser_differs": 6
+}

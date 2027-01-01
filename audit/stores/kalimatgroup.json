@@ -1,0 +1,331 @@
+{
+ "id": "kalimatgroup",
+ "name": "مجموعة كلمات (الإمارات)",
+ "books": [
+  {
+   "t": "Why Fernando Doesn't Want to Grow Up?",
+   "u": "https://kalimatgroup.ae/en/product/why-fernando-doesn-t-want-to-grow-up",
+   "p": 50.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Adorable Ahmad",
+   "u": "https://kalimatgroup.ae/en/product/adorable-ahmad",
+   "p": 50.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Sky Painter",
+   "u": "https://kalimatgroup.ae/en/product/sky-painter",
+   "p": 45.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Levelled Reader - Intermediate Level",
+   "u": "https://kalimatgroup.ae/en/product/intermediate-level",
+   "p": 350.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    350.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     350.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     350.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "هدية لي (انجليزي)",
+   "u": "https://kalimatgroup.ae/ar/product/a-present-for-me-english",
+   "p": 35.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    35.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     35.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     35.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Your Guide to the Sharjah Classic Cars Museum",
+   "u": "https://kalimatgroup.ae/en/product/your-guide-to-the-sharjah-classic-cars-museum",
+   "p": 40.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     40.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "Revelations of Poets",
+   "u": "https://kalimatgroup.ae/en/product/revelations-of-poets",
+   "p": 29.25,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    29.25,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     29.25,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     29.25,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "A User's Guide to Neglectful Parenting 4",
+   "u": "https://kalimatgroup.ae/en/product/a-user-s-guide-to-neglectful-parenting-4",
+   "p": 29.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    29.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     29.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     29.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "ابتسم للصورة (انجليزي)",
+   "u": "https://kalimatgroup.ae/ar/product/smile-for-the-camera-english",
+   "p": 50.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    50.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     50.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     50.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "قلم ملالا العجيب",
+   "u": "https://kalimatgroup.ae/ar/product/malala-s-magic-pencil",
+   "p": 40.0,
+   "o": null,
+   "c": "AED",
+   "st": true,
+   "d": "2026-12-31",
+   "parser": [
+    40.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     40.0,
+     "AED",
+     true
+    ],
+    [
+     "og",
+     40.0,
+     "AED",
+     null
+    ]
+   ],
+   "in_main": false,
+   "in_page": false,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

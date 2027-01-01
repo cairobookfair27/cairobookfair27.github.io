@@ -1,0 +1,205 @@
+{
+ "id": "arabgroup",
+ "name": "المجموعة العربية للتدريب والنشر",
+ "books": [
+  {
+   "t": "نظرية التدريب (التحول من افكار ومبادئ التدريب الي واقعه الملموس)",
+   "u": "https://arabgroup.net.eg/fronts/book/1243",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    260.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "مهارات التكيف مع ظروف العمل  + CD",
+   "u": "https://arabgroup.net.eg/fronts/book/1271",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": null,
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كيف تكتب ورقة بحثية رائعة",
+   "u": "https://arabgroup.net.eg/fronts/book/1345",
+   "p": 235.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    220.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الادارة الفعالة للموارد البشرية ( دليل المدير المتميز )",
+   "u": "https://arabgroup.net.eg/fronts/book/1410",
+   "p": 270.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    270.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الإدارة الناجحة: تسليط الضوء على الدلالات الخطيرة وتوقع المشكلات قبل حدوثها",
+   "u": "https://arabgroup.net.eg/fronts/book/1403",
+   "p": 290.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    240.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "طرق واساليب البحث العلمي واهم ركائزه",
+   "u": "https://arabgroup.net.eg/fronts/book/1193",
+   "p": 275.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    220.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الدراسات الاعلامية: الإنتاج الإعلامي",
+   "u": "https://arabgroup.net.eg/fronts/book/1336",
+   "p": 260.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    265.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "الخدمة الاجتماعية في المجال المدرسي",
+   "u": "https://arabgroup.net.eg/fronts/book/1395",
+   "p": 255.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    255.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "الالعاب والمباريات التدريبية لتطوير مهنة التدريب",
+   "u": "https://arabgroup.net.eg/fronts/book/1185",
+   "p": 260.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    285.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  },
+  {
+   "t": "التفكير الابتكارى والابداعى",
+   "u": "https://arabgroup.net.eg/fronts/book/1233",
+   "p": 220.0,
+   "o": null,
+   "c": "EGP",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    285.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text",
+   "parser_differs": true
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 7
+}

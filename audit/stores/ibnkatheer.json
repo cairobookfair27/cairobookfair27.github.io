@@ -1,0 +1,201 @@
+{
+ "id": "ibnkatheer",
+ "name": "دار ابن كثير",
+ "books": [
+  {
+   "t": "| اللغة العربية | الأساس في علم النحو",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/13/932/الأساس-في-علم-النحو",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| التاريخ | التاريخ الباهر في الدولة الأتابكية بالموصل",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/15/914/التاريخ-الباهر-في-الدولة-الأتابكية-بالموصل",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| دراسات | الخلافة – الدولة القادمة",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/21/954/الخلافة-الدولة-القادمة",
+   "p": 14.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    14.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| دراسات | القرآنيون جذورهم وأفكارهم وآثارهم على الأمة الإسلامية",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/21/926/القرآنيون-جذورهم-وأفكارهم-وآثارهم-على-الأمة-الإسلامية",
+   "p": 11.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| دراسات | نبي الله صالح عليه السلام وأسباب زوال حضارة قوم ثمود",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/21/908/نبي-الله-صالح-عليه-السلام-وأسباب-زوال-حضارة-قوم-ثمود",
+   "p": 13.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    13.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| اللغة العربية | الكافية لابن الحاجب مع الوافية في معرفة ما الكافية",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/13/938/الكافية-لابن-الحاجب-مع-الوافية-في-معرفة-ما-الكافية",
+   "p": 20.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    20.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| دراسات | نبيا الله اسحاق ويعقوب عليهما السلام",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/21/936/نبيا-الله-اسحاق-ويعقوب-عليهما-السلام",
+   "p": 13.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    13.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| الفقه | خارطة النظر الفقهي تأصيلاً وتنزيلاً  1-4",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/11/947/خارطة-النظر-الفقهي-تأصيلا-وتنزيلا-1-4",
+   "p": 70.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2027-01-01",
+   "parser": [
+    70.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| الأدب | ديوان محمد إقبال الأعمال الكاملة 1-2",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/5/120/ديوان-محمد-إقبال-الأعمال-الكاملة-1-2",
+   "p": 33.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    33.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "| التراجم | شذرات الذهب في أخبار من ذهب 1-11",
+   "u": "https://www.ibn-katheer.com/Book/detBooks/4/145/شذرات-الذهب-في-أخبار-من-ذهب-1-11",
+   "p": 200.0,
+   "o": null,
+   "c": "USD",
+   "st": null,
+   "d": "2026-12-31",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

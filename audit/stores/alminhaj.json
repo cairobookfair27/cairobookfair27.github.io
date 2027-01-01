@@ -1,0 +1,331 @@
+{
+ "id": "alminhaj",
+ "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
+ "books": [
+  {
+   "t": "شرح المقدمة الحضرمية",
+   "u": "https://alminhaj.com/vvxzOy",
+   "p": 69.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    69.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     69.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     69.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "محدث الحرمين الشريفين الإمام العلامة السيد محمد المنتصر بالله الكتاني وجهوده في خدمة الثقافة الإسلامية",
+   "u": "https://alminhaj.com/ePmneex",
+   "p": 69.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    69.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     69.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     69.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختار الأحاديث النبوية والحكم المحمدية ، ويليه :  تمييز الأحاديث الضعيفة والموضوعة",
+   "u": "https://alminhaj.com/ZaXjnp",
+   "p": 69.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    69.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     69.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     69.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نكت الفصول في بيان الأصول",
+   "u": "https://alminhaj.com/GqKOqRP",
+   "p": 75.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    75.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     75.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     75.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الزهر اللطيف في مسالك التأليف",
+   "u": "https://alminhaj.com/azqyojl",
+   "p": 45.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "خلاصة الدلائل 1/4",
+   "u": "https://alminhaj.com/qGqvGgV",
+   "p": 264.99,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    264.99,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     264.99,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     264.99,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التكميل شرح أصول البزدوي 1/6",
+   "u": "https://alminhaj.com/pAWpwdj",
+   "p": 500.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    500.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     500.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     500.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "طبقات الشعراء",
+   "u": "https://alminhaj.com/ABAjmae",
+   "p": 45.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    45.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     45.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     45.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "حوارات القرن 1/3",
+   "u": "https://alminhaj.com/KRyaooq",
+   "p": 500.0,
+   "o": null,
+   "c": "SAR",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    500.0,
+    false
+   ],
+   "struct": [
+    [
+     "json-ld",
+     500.0,
+     "SAR",
+     false
+    ],
+    [
+     "og",
+     500.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": true,
+   "v": "ok_struct"
+  },
+  {
+   "t": "موسوعة العلامة المحدث الصديق الغماري 1/19",
+   "u": "https://alminhaj.com/NArgjvq",
+   "p": 1725.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    1725.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     1725.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     1725.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

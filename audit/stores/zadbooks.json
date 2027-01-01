@@ -1,0 +1,331 @@
+{
+ "id": "zadbooks",
+ "name": "مجموعة زاد للنشر",
+ "books": [
+  {
+   "t": "أدرك أهلك قبل أن يحترقوا",
+   "u": "https://zad-books.com/ar/rRrGKw",
+   "p": 2.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "كيف تقرأ كتابا",
+   "u": "https://zad-books.com/ar/ZqoqYy",
+   "p": 2.13,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.13,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.13,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.13,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "THE PILGRIM'S PROVISION",
+   "u": "https://zad-books.com/ar/RvjoGv",
+   "p": 2.66,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    2.66,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     2.66,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     2.66,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "HOW HE TREATED THEM",
+   "u": "https://zad-books.com/ar/EXxZAZ",
+   "p": 10.65,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    10.65,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     10.65,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     10.65,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "تفسير سورة النساء",
+   "u": "https://zad-books.com/ar/RvnBlq",
+   "p": 13.31,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    13.31,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     13.31,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     13.31,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "اترك أثرًا قبل الرحيل",
+   "u": "https://zad-books.com/ar/WzdwVR",
+   "p": 3.2,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    3.2,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     3.2,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     3.2,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الأربعون في الاستعاذات النبوية",
+   "u": "https://zad-books.com/ar/PDXAOr",
+   "p": 9.32,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.32,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.32,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     9.32,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مجلة سراج ونور للأطفال",
+   "u": "https://zad-books.com/ar/YbpXam",
+   "p": 5.33,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    5.33,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     5.33,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     5.33,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سلسة زاد العلمية المستوى الأول 7 كتب باللغة العربية",
+   "u": "https://zad-books.com/ar/vANAYE",
+   "p": 39.94,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    39.94,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     39.94,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     39.94,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الأربعون في عظمة رب العالمين",
+   "u": "https://zad-books.com/ar/azoagX",
+   "p": 7.99,
+   "o": null,
+   "c": "USD",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    7.99,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     7.99,
+     "USD",
+     true
+    ],
+    [
+     "og",
+     7.99,
+     "USD",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

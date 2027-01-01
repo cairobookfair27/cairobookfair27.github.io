@@ -1,0 +1,201 @@
+{
+ "id": "alrewaq",
+ "name": "الرواق للنشر والتوزيع",
+ "books": [
+  {
+   "t": "دم الخلفاء",
+   "u": "https://alrewaqpublishing.com/product/%d8%af%d9%85-%d8%a7%d9%84%d8%ae%d9%84%d9%81%d8%a7%d8%a1/",
+   "p": 115.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    115.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "هيبتا",
+   "u": "https://alrewaqpublishing.com/product/%d9%87%d9%8a%d8%a8%d8%aa%d8%a7/",
+   "p": 115.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    115.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "العاديات",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d8%b9%d8%a7%d8%af%d9%8a%d8%a7%d8%aa/",
+   "p": 90.0,
+   "o": null,
+   "c": "EGP",
+   "st": false,
+   "d": "2027-01-01",
+   "parser": [
+    90.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": true,
+   "v": "ok_text"
+  },
+  {
+   "t": "الى ان ننسى",
+   "u": "https://alrewaqpublishing.com/product/%d8%a7%d9%84%d9%89-%d8%a7%d9%86-%d9%86%d9%86%d8%b3%d9%89/",
+   "p": 95.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    95.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "سلطانة وثلاث ملكات",
+   "u": "https://alrewaqpublishing.com/product/%d8%b3%d9%84%d8%b7%d8%a7%d9%86%d8%a9-%d9%88%d8%ab%d9%84%d8%a7%d8%ab-%d9%85%d9%84%d9%83%d8%a7%d8%aa/",
+   "p": 470.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    470.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "حدث في الشتاء الماضي",
+   "u": "https://alrewaqpublishing.com/product/%d8%ad%d8%af%d8%ab-%d9%81%d9%8a-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%a7%d8%b6%d9%8a/",
+   "p": 60.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    60.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "للضرورة القصوى",
+   "u": "https://alrewaqpublishing.com/product/%d9%84%d9%84%d8%b6%d8%b1%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%88%d9%89/",
+   "p": 140.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    140.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "كايا",
+   "u": "https://alrewaqpublishing.com/product/%d9%83%d8%a7%d9%8a%d8%a7/",
+   "p": 200.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    200.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "إلى الله",
+   "u": "https://alrewaqpublishing.com/product/%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%84%d9%87/",
+   "p": 145.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    145.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  },
+  {
+   "t": "ذلك الصغير في أعماقي",
+   "u": "https://alrewaqpublishing.com/product/%d8%b0%d9%84%d9%83-%d8%a7%d9%84%d8%b5%d8%ba%d9%8a%d8%b1-%d9%81%d9%8a-%d8%a7%d8%b9%d9%85%d8%a7%d9%82%d9%8a/",
+   "p": 175.0,
+   "o": null,
+   "c": "EGP",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    175.0,
+    null
+   ],
+   "struct": [],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": true,
+   "page_out": false,
+   "v": "ok_text"
+  }
+ ],
+ "summary": {
+  "ok_text": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}

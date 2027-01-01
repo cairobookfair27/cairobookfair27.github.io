@@ -1,0 +1,331 @@
+{
+ "id": "dartaybaa",
+ "name": "دار طيبة",
+ "books": [
+  {
+   "t": "المفاضلة بين القراءات المتواترة",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%B6%D9%84%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%A7%D8%AA%D8%B1%D8%A9/p819957543",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القصة النبوية وأثرها في تعزيز الأخلاق",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D8%AB%D8%B1%D9%87%D8%A7-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82/p793059839",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الثمرة الرائقة في علم العربية",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D8%AB%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A6%D9%82%D8%A9-%D9%81%D9%8A-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/p1209468054",
+   "p": 9.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    9.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     9.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     9.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "التشيع الفلسفي",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D8%B9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D9%8A/p551368779",
+   "p": 43.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "أصول التفسير - سؤال وجوال -",
+   "u": "https://dartaybaa.com/%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%B3%D8%A4%D8%A7%D9%84-%D9%88%D8%AC%D9%88%D8%A7%D9%84/p453722097",
+   "p": 19.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    19.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     19.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     19.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "نظرات أصولية بثمرات فقهية",
+   "u": "https://dartaybaa.com/%D9%86%D8%B8%D8%B1%D8%A7%D8%AA-%D8%A3%D8%B5%D9%88%D9%84%D9%8A%D8%A9-%D8%A8%D8%AB%D9%85%D8%B1%D8%A7%D8%AA-%D9%81%D9%82%D9%87%D9%8A%D8%A9/p1613381952",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "سقوط الحق في نظام المرافعات الشرعية",
+   "u": "https://dartaybaa.com/%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%AD%D9%82-%D9%81%D9%8A-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%81%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9/p1001600239",
+   "p": 16.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    16.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     16.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     16.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "مختصر البلغة في أصول الفقه",
+   "u": "https://dartaybaa.com/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%A7%D9%84%D8%A8%D9%84%D8%BA%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%81%D9%82%D9%87/p1274789620",
+   "p": 11.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     11.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "القراءآت القرآنية ( تاريخها ، ثبوتها ، حجيتها ، ..... )",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A2%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87%D8%A7-%D8%8C-%D8%AB%D8%A8%D9%88%D8%AA%D9%87%D8%A7-%D8%8C-%D8%AD%D8%AC%D9%8A%D8%AA%D9%87%D8%A7-%D8%8C/p1217181237",
+   "p": 43.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    43.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     43.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     43.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  },
+  {
+   "t": "الوجيز في أحكام الصيام",
+   "u": "https://dartaybaa.com/%D8%A7%D9%84%D9%88%D8%AC%D9%8A%D8%B2-%D9%81%D9%8A-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85/p46349011",
+   "p": 11.0,
+   "o": null,
+   "c": "SAR",
+   "st": true,
+   "d": "2027-01-01",
+   "parser": [
+    11.0,
+    true
+   ],
+   "struct": [
+    [
+     "json-ld",
+     11.0,
+     "SAR",
+     true
+    ],
+    [
+     "og",
+     11.0,
+     "SAR",
+     null
+    ]
+   ],
+   "in_main": true,
+   "in_page": true,
+   "related_cut": false,
+   "page_out": false,
+   "v": "ok_struct"
+  }
+ ],
+ "summary": {
+  "ok_struct": 10
+ },
+ "out_flags": 0,
+ "parser_differs": 0
+}
