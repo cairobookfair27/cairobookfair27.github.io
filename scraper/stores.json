@@ -150,7 +150,8 @@
     "publishers": [
       "المحروسة للنشر والمعلومات الصحفية والبحوث"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "/product/[^/]+/?$"
   },
   {
     "id": "sonocairo",
@@ -423,7 +424,8 @@
     "publishers": [
       "دار الساقي (بيروت)"
     ],
-    "currency": "USD"
+    "currency": "USD",
+    "product_rx": "/book/\\d+"
   },
   {
     "id": "caus",
@@ -1267,7 +1269,8 @@
       "دار النشر بجامعة الإمام محمد بن سعود الإسلامية (السعودية)"
     ],
     "shop": true,
-    "currency": "SAR"
+    "currency": "SAR",
+    "product_rx": "/products/[^/]+/?$"
   },
   {
     "id": "almarefa-eg",
