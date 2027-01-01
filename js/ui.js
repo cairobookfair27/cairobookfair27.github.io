@@ -19,8 +19,8 @@ css.textContent=`
 .today .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .today .btn{min-height:44px;background:#fff;color:#0b3d45;border:0;border-radius:12px;padding:8px 14px;font:inherit;font-weight:800;cursor:pointer}
 .today .nx{background:rgba(0,0,0,.22);border-radius:12px;padding:8px 10px;margin-top:8px}
-#asst-fab{transition:transform .25s ease,opacity .25s ease}
-#asst-fab.away{transform:translateY(90px);opacity:0;pointer-events:none}
+#asst-fab{transition:transform .25s ease,visibility .25s}
+#asst-fab.away{transform:translateY(90px);visibility:hidden;pointer-events:none}
 @media (prefers-reduced-motion:reduce){#asst-fab{transition:none}}
 `;
 document.head.appendChild(css);

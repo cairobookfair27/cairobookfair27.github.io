@@ -17,8 +17,8 @@ const css=`
 #asst header .rd-mwrap{display:flex}
 #asst-fab svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 4px rgba(0,0,0,.28))}
 #asst-fab:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
-#asst-fab .bub{position:absolute;bottom:46px;inset-inline-start:34px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0b6b7b);border-radius:14px;border-end-start-radius:4px;padding:4px 9px;font:inherit;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
-#asst-fab.talk .bub,#asst-fab:hover .bub,#asst-fab:focus-visible .bub{opacity:1;transform:none}
+#asst-fab .bub{position:absolute;bottom:46px;inset-inline-start:34px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0b6b7b);border-radius:14px;border-end-start-radius:4px;padding:4px 9px;font:inherit;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);visibility:hidden;transform:translateY(6px) scale(.9);transition:visibility .25s,transform .25s;pointer-events:none}
+#asst-fab.talk .bub,#asst-fab:hover .bub,#asst-fab:focus-visible .bub{visibility:visible;transform:none}
 #asst-fab .rd-all{transform-origin:30px 76px;animation:rd-bob 3.2s ease-in-out infinite}
 #asst-fab .rd-head{transform-origin:30px 30px;transition:transform .3s}
 #asst-fab:hover .rd-head,#asst-fab.talk .rd-head{transform:rotate(-8deg)}
