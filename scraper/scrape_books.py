@@ -21,7 +21,7 @@
 السكربت مهذب: طلب واحد كل ثانية تقريبًا لكل موقع، ويحترم robots.txt.
 """
 import argparse, html as _html, json, re, sys, time, urllib.robotparser, zlib
-from urllib.parse import urljoin, urlparse, unquote
+from urllib.parse import urljoin, urlparse, unquote, quote
 from xml.etree import ElementTree as ET
 
 try:
@@ -299,6 +299,9 @@ def wq(st):
     return f"&category={c}" if c else ""
 
 
+WOO_CATS = {}   # تصنيفات كل متجر ووكومرس اللي اتجابت في التشغيلة دي
+
+
 def woo_book_cats(st, http):
     """أرقام تصنيف «الكتب» وكل التصنيفات اللي تحته (من الـ Store API) علشان نسيب الكتب بس في المتاجر المختلطة."""
     slug = st.get("books_cat")
@@ -312,6 +315,7 @@ def woo_book_cats(st, http):
         if not isinstance(items, list) or not items: break
         for c in items: cats[c.get("id")] = c
         if len(items) < 100: break
+    if cats: WOO_CATS[st["id"]] = cats                          # بنستخدمها تاني في كشف قسم المعرض من غير طلبات زيادة
     keep = {i for i, c in cats.items() if str(c.get("slug", "")).lower() == slug.lower() or str(c.get("name", "")).strip().lower() == slug.lower()}
     if not keep: log(f"   مالقيتش تصنيف «{slug}»، هنفلتر بالاسم"); return None
     grow = True
@@ -818,6 +822,87 @@ def popular(st, http, kind):
         if ranks: store_[st["id"]] = ranks; log(f"   {label}: {len(ranks)} كتاب")
 
 
+# ---------- قسم المعرض / إصدارات 2027 اللي المتجر نفسه عامله ----------
+FAIR = {}       # متجر ← (روابط الكتب اللي في أقسام المعرض، الكشف خلص كله؟)
+FAIR_SRC = {}   # متجر ← أسماء الأقسام
+FAIR_RX = re.compile(r"معرض|(?<![\d٠-٩])(?:2027|٢٠٢٧)(?![\d٠-٩])|book[\s_-]?fair|cibf", re.I)
+Y27 = re.compile(r"(?<![\d٠-٩])(?:2027|٢٠٢٧)(?![\d٠-٩])")
+# سنة قديمة من غير 2027، أو معرض في بلد تاني من غير القاهرة، أو أجندات وتقويم: مش قسم معرضنا
+OLD_Y = re.compile(r"(?<![\d٠-٩])(?:20[01]\d|202[0-6]|٢٠[٠١][٠-٩]|٢٠٢[٠-٦])(?![\d٠-٩])")
+OTHER_FAIR = re.compile(r"الرياض|الشارقة|أبو ?ظبي|الكويت|عمّ?ان|الدوحة|مسقط|جدة|بيروت|تونس|الجزائر|الرباط|بغداد|أربيل|البحرين|riyadh|sharjah|abu ?dhabi|kuwait|amman|doha|muscat|jeddah|beirut|tunis|algiers|rabat|baghdad|frankfurt|london|istanbul", re.I)
+FAIR_NB = re.compile(r"تقويم|نتيجة|أجند|بلانر|calendar|agenda|planner|diary|notebook", re.I)
+FAIR_YES = re.compile(Y27.pattern + r"|القاهرة|cairo|cibf", re.I)   # للترتيب: الأقسام دي الأول
+FAIR_BIG = 1000   # قسم فيه أكتر من كده غالبًا «كل الكتب» مش قسم معرض، فبنسيبه
+
+
+def fair_name(*xs):
+    t = " ".join(_html.unescape(unquote(str(x or ""))) for x in xs)
+    if not FAIR_RX.search(t) or FAIR_NB.search(t): return False
+    if OLD_Y.search(t) and not Y27.search(t): return False
+    return not OTHER_FAIR.search(t) or bool(re.search(r"القاهرة|cairo|cibf", t, re.I))
+
+
+def fair_detect(st, http, kind):
+    """أقسام المتجر اللي اسمها عن المعرض أو إصدارات 2027: بحد أقصى 3 أقسام وصفحتين لكل قسم (حوالي 9 طلبات)، وفي وقت المتجر بس."""
+    late = lambda: time.time() - http.t0 > BUDGET
+    if late(): return
+    hits, names, ok = set(), [], True
+    try:
+        if kind == "Shopify":
+            cols = []
+            for page in (1, 2):
+                r = http.get(urljoin(st["base"], f"/collections.json?limit=250&page={page}"))
+                if not r: ok = False; break
+                items = (r.json() or {}).get("collections") or []
+                cols += items
+                if len(items) < 250: break
+            pick = [c for c in cols if fair_name(c.get("title"), c.get("handle")) and 0 < int(c.get("products_count") or 1) <= FAIR_BIG]
+            pick.sort(key=lambda c: not FAIR_YES.search(str(c.get("title")) + str(c.get("handle"))))   # اللي فيه 2027 أو القاهرة الأول
+            for c in pick[:3]:
+                n0 = len(hits)
+                for page in (1, 2):
+                    if late(): ok = False; break
+                    r = http.get(urljoin(st["base"], f"/collections/{quote(str(c.get('handle', '')), safe='')}/products.json?limit=250&page={page}"))
+                    if not r: ok = False; break
+                    ps = (r.json() or {}).get("products") or []
+                    hits.update(urljoin(st["base"], "/products/" + p.get("handle", "")) for p in ps if p.get("handle"))
+                    if len(ps) < 250: break
+                if len(hits) > n0: names.append(str(c.get("title") or c.get("handle"))[:80])
+        else:
+            cats = WOO_CATS.get(st["id"])
+            if cats is None:                                      # المتجر مالوش books_cat، فبنجيب القايمة هنا (3 صفحات بالكتير)
+                cats = {}
+                for page in (1, 2, 3):
+                    r = http.get(wapi(st, f"/wp-json/wc/store/v1/products/categories?per_page=100&page={page}"))
+                    if not r: ok = False; break
+                    items = r.json()
+                    if not isinstance(items, list): ok = False; break
+                    for c in items: cats[c.get("id")] = c
+                    if len(items) < 100: break
+            wc = str(st.get("woo_category") or "")
+            pick = [c for c in cats.values() if fair_name(c.get("name"), c.get("slug")) and 0 < int(c.get("count") or 1) <= FAIR_BIG]
+            pick.sort(key=lambda c: not FAIR_YES.search(str(c.get("name")) + str(c.get("slug"))))
+            for c in pick[:3]:
+                n0 = len(hits)
+                for page in (1, 2):
+                    if late(): ok = False; break
+                    r = http.get(wapi(st, f"/wp-json/wc/store/v1/products?category={c.get('id')}&per_page=100&page={page}"))
+                    if not r: ok = False; break
+                    ps = r.json()
+                    if not isinstance(ps, list): ok = False; break
+                    for p in ps:
+                        if not isinstance(p, dict) or not p.get("permalink"): continue
+                        # woo_category: بنعلّم بس الكتب اللي في قسم المتجر اللي بنسحب منه (بنفلتر هنا بدل category مكرر في الرابط)
+                        if wc and not any(wc in (str(k.get("id")), str(k.get("slug"))) for k in p.get("categories") or []): continue
+                        hits.add(p["permalink"])
+                    if len(ps) < 100: break
+                if len(hits) > n0: names.append(_html.unescape(str(c.get("name") or c.get("slug")))[:80])
+    except (ValueError, TypeError, AttributeError) as e:
+        log("   مقدرتش أقرا أقسام المعرض:", e); ok = False
+    FAIR[st["id"]] = (hits, ok); FAIR_SRC[st["id"]] = names
+    if hits: log(f"   قسم المعرض: {'، '.join(names)} ({len(hits)} كتاب)")
+
+
 SAMPLES = {}
 KNOWN = set()   # المتاجر اللي ليها كتب محفوظة من تشغيلات قبل كده
 def page_hint(u, html):
@@ -877,6 +962,7 @@ def scrape(st, mx):
         res = fn(st, http, mx)
         if res:
             popular(st, http, name)
+            fair_detect(st, http, name)
             log(f"   تم بطريقة {name}: {len(res)} كتاب"); return res
     urls = sitemap_urls(st, http, mx)
     if not urls or st.get("start"):
@@ -961,15 +1047,20 @@ def main():
         except Exception: pass
     today = time.strftime("%Y-%m-%d")
     cutoff = time.strftime("%Y-%m-%d", time.gmtime(time.time() - a.keep_days * 86400))
-    prev = {}
+    prev, top = {}, {}
     if os.path.exists(a.out):
         try:
-            for x in json.load(open(a.out, encoding="utf-8")).get("books", []): prev.setdefault(x["s"], []).append(x)
-        except Exception: pass
+            top = json.load(open(a.out, encoding="utf-8"))
+            for x in top.get("books", []): prev.setdefault(x["s"], []).append(x)
+        except Exception: top = {}
+    f0 = top.get("f0") or today                                   # يوم ما بدأنا نسجّل «أول ظهور»: بيتكتب مرة واحدة ومابيتغيرش
+    fair_prev = top.get("fair_src") if isinstance(top.get("fair_src"), dict) else {}
+    top = None
     KNOWN.update(k for k, v in prev.items() if v)
     got, report = {}, {}
+    mprev = {("m|" + x["t"] + "|" + x.get("a", "") + "|" + str(x["p"])): x.get("f") for v in prev.values() for x in v if x.get("m") and x.get("f")}
     def save():
-        uniq = {}
+        uniq, fair_src = {}, {}
         for st in stores:                                          # الكتب القديمة + الجديدة، والجديد بيحدّث سعر القديم
             prx = re.compile(st["product_rx"]) if st.get("product_rx") else None
             if st.get("reset") and STATE.setdefault(st["id"], {}).get("reset") != st["reset"]:
@@ -979,13 +1070,24 @@ def main():
                 if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
                 if st.get("arabic_only") and not AR.search(x.get("t", "")): continue   # متجر بنعرض منه الكتب العربية بس (زي ديوان)
                 if st.get("url_param") and not x["u"].endswith("?" + st["url_param"]): continue   # النسخ التانية من نفس الكتاب (عملة تانية)
-                x.setdefault("d", today)
+                x.setdefault("d", today); x.setdefault("f", today)          # f: أول يوم شفنا فيه الكتاب ده في المتجر ده
                 if keep_old(x["d"], full_day(STATE.get(st["id"], {})), cutoff): uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
                 if st.get("arabic_only") and not AR.search(x.get("t", "")): continue
                 o = uniq.get((x["s"], x["u"]))
                 if not x.get("a") and o and o.get("a"): x["a"] = o["a"]      # السحب الجديد مالقاش مؤلف: نسيب المؤلف اللي كان محفوظ
+                x["f"] = (o or {}).get("f") or x.get("f") or today           # أول ظهور بيفضل زي ما هو
+                if o and o.get("fair"): x["fair"] = 1                        # علامة المعرض بتفضل لحد ما الكشف يقول غير كده
                 x["d"] = today; uniq[(x["s"], x["u"])] = x
+            if st["id"] in FAIR:                                     # قسم المعرض من المتجر نفسه في التشغيلة دي
+                hits, ok = FAIR[st["id"]]
+                for (sid, u), x in uniq.items():
+                    if sid != st["id"]: continue
+                    if u in hits: x["fair"] = 1
+                    elif ok: x.pop("fair", None)                           # الكشف خلص كله والكتاب مابقاش في القسم
+                names = list(FAIR_SRC.get(st["id"]) or []) if ok else list(dict.fromkeys(list(fair_prev.get(st["id"]) or []) + list(FAIR_SRC.get(st["id"]) or [])))
+                if names: fair_src[st["id"]] = names
+            elif fair_prev.get(st["id"]): fair_src[st["id"]] = fair_prev[st["id"]]
             for key, src in (("pop", POP), ("new", NEW)):            # الترتيب الجديد بيحل محل القديم
                 if st["id"] not in src: continue
                 for (sid, u), x in uniq.items():
@@ -993,9 +1095,11 @@ def main():
                         rk = src[st["id"]].get(u)
                         if rk: x[key] = rk
                         else: x.pop(key, None)
-        for x in manual_books(stores): uniq[(x["s"], "m|" + x["t"] + "|" + x.get("a", "") + "|" + str(x["p"]))] = x   # قوائم الأسعار اليدوية من الدور
+        for x in manual_books(stores):                              # قوائم الأسعار اليدوية من الدور
+            k = "m|" + x["t"] + "|" + x.get("a", "") + "|" + str(x["p"]); x["f"] = mprev.get(k) or today; uniq[(x["s"], k)] = x
         data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "rates": RATES,
                 "stores": [{k: s[k] for k in ("id", "name", "base", "publishers", "shop") if k in s} for s in stores],
+                "f0": f0, "fair_src": fair_src,
                 "books": list(uniq.values())}
         tmp = a.out + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

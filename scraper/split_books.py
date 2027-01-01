@@ -40,7 +40,10 @@ def slim(b):
     b = dict(b)
     for k, dv in (("o", None), ("a", ""), ("pub", ""), ("st", True), ("c", "EGP"), ("m", None)):
         if k in b and (b[k] == dv or b[k] is None): del b[k]
+    if b.get("f") and F0 and b["f"] <= F0: del b["f"]           # f قبل/يوم بداية التسجيل مالوش معنى (كل الكتب القديمة)، فبنوفّر حجمه
+    if not b.get("fair"): b.pop("fair", None)
     return b
+F0 = str(d.get("f0") or "")
 by = {}
 for b in books:
     s = str(b.get("s", ""))
