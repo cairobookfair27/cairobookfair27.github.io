@@ -74,6 +74,17 @@ def main():
         extra = [u for u in a.urls.split() if urlparse(u).netloc.replace("www.", "") == host][:8]
         for k, u in enumerate(extra + cand[:a.pages]):
             get(u, f"page{k}.html")
+        sa = st.get("salla_api")                                    # متاجر سلة اللي كتبها بتتحمّل بجافاسكريبت: نفس طلب صفحة المتجر في متصفح الزائر
+        if sa:
+            try:
+                ar = SB.S.get("https://api.salla.dev/robots.txt", timeout=20)
+                save(d, "api-robots.txt", f"# HTTP {ar.status_code}\n" + ar.text[:20000])
+            except Exception as e: save(d, "api-robots.txt", f"# خطأ: {type(e).__name__}: {e}")
+            ah = SB.Polite("https://api.salla.dev")
+            for n, u in enumerate(SB.salla_api_urls(sa)[:2]):
+                r = ah.get(u, headers=SB.salla_api_headers(sa, st))
+                meta["fetched"].append({"url": u, "ok": r is not None, "status": getattr(r, "status_code", None), "why": ah.summary()})
+                if r is not None: save(d, f"api{n}.json", r.text[:300000])
         save(d, "meta.json", json.dumps(meta, ensure_ascii=False, indent=1))
         print("   ", json.dumps({x["url"][-60:]: x["status"] or x["why"] for x in meta["fetched"]}, ensure_ascii=False)[:600], flush=True)
 

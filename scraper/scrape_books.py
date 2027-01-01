@@ -711,6 +711,15 @@ PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p|product-page)/|
 SALLA_PROD = re.compile(r"/p\d{5,}/?$")
 SALLA_SHORT = re.compile(r"^/(?:[a-z]{2}/)?(?!(?:offers|brands|blogs?|cart|search|login|wishlist|orders|profile|landing|pages|categories|products|reviews|faqs|contact|about)/?$)[A-Za-z0-9]{5,8}/?$", re.I)   # sitemap بس: كود من 5-8 حروف (زي /ar/XzwKEz أو /ar/zapzyx)، من غير صفحات سلة الثابتة
 SALLA_TXT = re.compile(r"https?:(?:\\?/){2}[^\s\"'<>]+?/p\d{5,}(?![\d\w])")   # روابط منتجات جوه JSON-LD أو scripts (متاجر سلة الجديدة مفيهاش <a> للمنتجات)
+# سلة بالـAPI («salla_api» في stores.json): متاجر سلة الجديدة صفحاتها مافيهاش الكتب، الصفحة بتجيبها بجافاسكريبت من api.salla.dev.
+# بنطلب نفس الطلب اللي صفحة المتجر بتعمله في متصفح أي زائر، بهويتنا الحقيقية، وبنحترم robots.txt بتاع api.salla.dev، وطلب في الثانية.
+# {"store": <رقم المتجر من twilight::init>, "source": "categories", "value": [<رقم القسم>]}
+SALLA_API = "https://api.salla.dev/store/v1/products"
+def salla_api_urls(sa, pages=1):
+    vals = "&".join(f"source_value[]={v}" for v in sa.get("value", []))
+    return [f"{SALLA_API}?source={sa.get('source', 'categories')}&{vals}&page={n}" for n in range(1, pages + 2)]
+def salla_api_headers(sa, st):
+    return {"Store-Identifier": str(sa["store"]), "Accept-Language": "ar", "Currency": st.get("currency", "SAR"), "Accept": "application/json"}
 def is_salla(st): return st.get("platform") == "salla"
 
 
