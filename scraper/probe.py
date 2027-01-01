@@ -26,6 +26,7 @@ def main():
     ap.add_argument("--stores", default="scraper/stores.json")
     ap.add_argument("--out", default="probe_out")
     ap.add_argument("--pages", type=int, default=4)
+    ap.add_argument("--urls", default="", help="روابط بعينها نجيبها كمان (مفصولة بمسافة)، على دومين المتجر بس")
     a = ap.parse_args()
     S = {s["id"]: s for s in json.load(open(a.stores, encoding="utf-8"))}
     for sid in [x.strip() for x in a.ids.split(",") if x.strip()]:
@@ -70,7 +71,8 @@ def main():
         host = urlparse(base).netloc.replace("www.", "")
         cand = [u for u in dict.fromkeys(links) if urlparse(u).netloc.replace("www.", "") == host and LINK_HINT.search(u) and not BAD_HINT.search(u)]
         meta["candidates"] = cand[:40]
-        for k, u in enumerate(cand[:a.pages]):
+        extra = [u for u in a.urls.split() if urlparse(u).netloc.replace("www.", "") == host][:8]
+        for k, u in enumerate(extra + cand[:a.pages]):
             get(u, f"page{k}.html")
         save(d, "meta.json", json.dumps(meta, ensure_ascii=False, indent=1))
         print("   ", json.dumps({x["url"][-60:]: x["status"] or x["why"] for x in meta["fetched"]}, ensure_ascii=False)[:600], flush=True)

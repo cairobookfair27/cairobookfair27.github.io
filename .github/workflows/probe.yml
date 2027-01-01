@@ -8,6 +8,10 @@ on:
       ids:
         description: "أسماء المتاجر من stores.json، مفصولة بفاصلة"
         required: true
+      urls:
+        description: "روابط بعينها نجيبها كمان (مفصولة بمسافة، على دومين المتجر بس)"
+        required: false
+        default: ""
       tls:
         description: "دومينات نفحص شهادتها (مفصولة بمسافة)"
         required: false
@@ -29,7 +33,8 @@ jobs:
       - name: العينات
         env:
           IDS: ${{ inputs.ids }}
-        run: timeout 25m python scraper/probe.py --ids "$IDS" --out probe || true
+          URLS: ${{ inputs.urls }}
+        run: timeout 25m python scraper/probe.py --ids "$IDS" --urls "$URLS" --out probe || true
       - name: شهادات الأمان
         env:
           TLS: ${{ inputs.tls }}
