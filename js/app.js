@@ -515,7 +515,7 @@ function renderPub(p){
   <div class="mini" data-go="hall-${p.hall}-${p.stand}"><div class="stage" id="mstage"><svg viewBox="${VB(p.hall).join(' ')}">${hallSVG(p.hall,{text:true,cls:c=>c===p.stand?'sel':'mute'})}</svg></div></div>
   ${mates.length?`<p class="sm">معاها على نفس الجناح: ${mates.map(m=>`<a href="#pub-${m.id}">${esc(m.name)}</a>`).join('، ')}</p>`:''}
   <div class="shop">`;
-  if(!ss.length&&p.links&&p.links.web) h+=`<div class="none">🌐 الدار ليها موقع، بس أسعار كتبها لسه مش متحمّلة في الدليل. تقدر تضيف موقعها لسكربت الأسعار (stores.json).</div>`;
+  if(!ss.length&&p.links&&p.links.web) h+=`<div class="none">🌐 الدار ليها موقع رسمي، بس أسعار كتبها لسه مش موجودة في الدليل.</div>`;
   else if(!ss.length) h+=`<div class="none">🏷️ <b>جناح المعرض فقط</b>: مفيش متجر أونلاين متسجل للدار دي في الدليل. ممكن تلاقي كتبها في متاجر تانية من صفحة <a href="#prices">الأسعار</a>.</div>`;
   else for(const s of ss){
     const bs=BOOKS.filter(b=>b.s===s.id), cat=CATALOG.filter(b=>b.s===s.id), offers=bs.filter(b=>b.o&&b.o>b.p).sort((a,b)=>(b.o-b.p)/b.o-(a.o-a.p)/a.o);

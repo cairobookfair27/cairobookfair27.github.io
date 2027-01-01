@@ -141,6 +141,9 @@ try:
         wait_until(sp, "!document.getElementById('splash')", 8)
         check(not sp.evaluate("!!document.getElementById('splash')"), "شاشة البداية بتختفي بعد ما الموقع يحمّل")
         sp.close()
+        # مفيش أي حاجة من الشغل الداخلي قدام الزائر (قرار عمر): لا صفحة حالة ولا أسماء ملفات ولا سكريبتات
+        txt = pg.evaluate("document.body.innerHTML")
+        check("status.html" not in txt and "stores.json" not in pg.evaluate("document.body.innerText"), "مفيش لينك لصفحة الحالة ولا أسماء ملفات قدام الزائر")
         pg.evaluate("location.hash='new'"); pg.wait_for_timeout(600)
         check(pg.evaluate("!/[٠-٩]\\s*·|·\\s*[٠-٩]/.test(document.querySelector('.view.on').innerText)"), "مفيش نقطة «·» جنب رقم عربي (بتتقري صفر)")
         check(pg.locator(".nr-d1 summary .nr-cnt").count() > 0, "إصدارات 2027: عدد الكتب في شارة لوحده")
