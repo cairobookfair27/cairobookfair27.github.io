@@ -1,0 +1,178 @@
+{
+ "note": "الدورة 22: القوايم القصيرة لشباب الكتاب اتعلنت 15-12-2026، والجوايز بتتوزّع في يناير 2027 (السنة هنا 2027 زي باقي الدورات: سنة إعلان الفايزين).",
+ "prizes": [
+  {
+   "prize_id": "sawiris",
+   "prize": "جائزة ساويرس الثقافية",
+   "url": "https://sawirisfoundation.org",
+   "country": "مصر",
+   "entries": [
+    {
+     "year": 2027,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "ألعاب وحشية",
+     "author": "ماجد وهيب",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "بياض على مد البصر",
+     "author": "محمد عبد الرازق",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "ندّاهة أصيل",
+     "author": "دينا شحات",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "فوق رأسي سحابة",
+     "author": "دعاء إبراهيم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "رواية - شباب الكتاب",
+     "genre": "novel",
+     "stage": "shortlist",
+     "title": "بيت القاضي",
+     "author": "محمود عادل طه",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "أبناء نوت وأساطير أخرى",
+     "author": "محمد جمال",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "معجم المفردات العادية",
+     "author": "أحمد شوقي علي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "فتيات الكروشيه",
+     "author": "جيلان الشمسي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "على مقام التجريب",
+     "author": "أحمد الصادق",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "مجموعة قصصية - شباب الكتاب",
+     "genre": "story",
+     "stage": "shortlist",
+     "title": "تقرير عن بوسي كات",
+     "author": "محمد عبد الجواد",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "سيناريو - شباب الكتاب",
+     "genre": "screenplay",
+     "stage": "shortlist",
+     "title": "بلوهول",
+     "author": "شادي سامي فرحات",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "سيناريو - شباب الكتاب",
+     "genre": "screenplay",
+     "stage": "shortlist",
+     "title": "تحت الأنقاض",
+     "author": "صالح الدين محمد وصفي",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "سيناريو - شباب الكتاب",
+     "genre": "screenplay",
+     "stage": "shortlist",
+     "title": "أنا وحبيبي وجمجمة طليقي",
+     "author": "بيشوي يوسف",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "سيناريو - شباب الكتاب",
+     "genre": "screenplay",
+     "stage": "shortlist",
+     "title": "يونيكورن",
+     "author": "طاهر المعتز بالله",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    },
+    {
+     "year": 2027,
+     "category": "سيناريو - شباب الكتاب",
+     "genre": "screenplay",
+     "stage": "shortlist",
+     "title": "الديوك",
+     "author": "رغدة كرم",
+     "publisher": "",
+     "country": "مصر",
+     "source": "https://www.shorouknews.com/news/view.aspx?cdate=15122026&id=678f1cb0-ea56-4763-8513-32365a3ac786"
+    }
+   ]
+  }
+ ]
+}
