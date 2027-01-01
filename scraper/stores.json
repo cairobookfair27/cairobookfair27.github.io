@@ -1537,7 +1537,7 @@
     ],
     "shop": true,
     "currency": "AED",
-    "product_rx": "/product/"
+    "product_rx": "/product/[^/?#]+/?$"
   },
   {
     "id": "adabsa",
