@@ -81,6 +81,14 @@ def _tmain(rt):
     return re.sub(r'\s+by\s+.*$', '', rt).replace('…', '').strip()
 
 
+# دور تاني غير التأليف مكتوب في خانة المؤلف: بنشيل من أول «ترجمة/تحقيق/…» لآخر الاسم، ولو الاسم بادئ بيه يبقى مفيش مؤلف
+ROLE_RX = re.compile(r"(?:\s*[-–—_،,|/(]\s*|\s+|_)(?:ب?ترجم(?:ة|ه)|تعريب|تحقيق|تقديم|مراجعة|تدقيق|إعداد|اعداد|رسوم|translated)(?=[\s:_\-،,.)]|$).*$", re.I)
+ROLE_START = re.compile(r"^\s*(?:ب?ترجم(?:ة|ه)|تعريب|تحقيق|تقديم|مراجعة|تدقيق|إعداد|اعداد|رسوم)(?:\s|[:_-]|$)")
+def strip_roles(a):
+    a = str(a or '').strip()
+    if ROLE_START.match(a): return ''
+    return ROLE_RX.sub('', a).strip(' -–—_:،,')
+
 def fill(books, stores=None, use_author_books=True):
     """بيعدّل books في مكانها (الحقل "a") ويرجّع إحصائية."""
     stores = stores or []
@@ -146,6 +154,9 @@ def fill(books, stores=None, use_author_books=True):
 
     st = Counter()
     for b in books:
+        if b.get('a'):                                   # «فلوبير - ترجمة: نجيب محفوظ» ← «فلوبير»، و«تحقيق فلان» مش مؤلف
+            c = strip_roles(b['a'])
+            if c != b['a']: b['a'] = c; st['roles'] += 1
         if b.get('a') and (len(akey(b['a'])) < 2 or BAD_AU.search(str(b['a']))):   # «-» أو «بدون مؤلف» مكان المؤلف
             b['a'] = ''; st['junk'] += 1
         if b.get('a'):
