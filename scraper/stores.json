@@ -1341,14 +1341,5 @@
     ],
     "shop": true,
     "currency": "USD"
-  },
-  {
-    "id": "nama",
-    "name": "مركز نماء للبحوث والدراسات",
-    "base": "https://nama-store.com",
-    "publishers": [
-      "نماء للبحوث والدراسات"
-    ],
-    "shop": true
   }
 ]
