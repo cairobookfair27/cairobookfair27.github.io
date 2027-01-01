@@ -398,6 +398,8 @@ def parse_product(st, url, html):
                     if stock is False: return None
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
+    x = dokuzsoft_product(st, url, soup) if st.get("platform") == "dokuzsoft" else None   # منصة Dokuzsoft التركية (زي الدار الشامية)
+    if x: return x
     x = json_in_scripts(st, url, soup)
     if x:
         if not x["a"]: x["a"] = author_in_page(soup, st)[:150]
@@ -554,6 +556,67 @@ def is_link(st, u):
     return bool(PRODUCT_HINT.search(p.path))
 
 
+DOKUZ_JS = re.compile(r"window\.(GENERATED_\w+)\s*=\s*")
+
+
+def dokuzsoft_product(st, url, soup):
+    """منصة Dokuzsoft (dokuzyazilim): الصفحة تطبيق JS، والبيانات في سكريبت فيه window.GENERATED_XXX = {...}.
+    بنقرا الـJSON ده، وبناخد بس العنصر اللي الـslug بتاعه هو نفس آخر جزء في الرابط (علشان مانخدش كتاب مقترح)،
+    والعملة من GENERATED_CURRENCIES (زي 365845 = TL)."""
+    slug = unquote(urlparse(url).path.rstrip("/").split("/")[-1])
+    if not slug: return None
+    blobs, dec = {}, json.JSONDecoder()
+    for tag in soup.find_all("script"):
+        txt = tag.string or ""
+        if "GENERATED_" not in txt or len(txt) > 5_000_000: continue
+        for m in DOKUZ_JS.finditer(txt):
+            try: blobs[m.group(1)], _ = dec.raw_decode(txt, m.end())
+            except ValueError: continue
+    if not blobs: return None
+    curs = blobs.get("GENERATED_CURRENCIES"); curs = curs if isinstance(curs, list) else list(curs.values()) if isinstance(curs, dict) else []
+    cmap = {c.get("id"): ("TRY" if str(c.get("iso_code") or c.get("code") or "").upper() in ("TL", "TRY") else str(c.get("iso_code") or c.get("code") or "").upper() or None) for c in curs if isinstance(c, dict)}
+    opt = blobs.get("GENERATED_OPTIONS") if isinstance(blobs.get("GENERATED_OPTIONS"), dict) else {}
+    sale_id, list_id = opt.get("sale_price"), opt.get("list_price")
+    def own(d):                                                     # العنصر نفسه (أو ترجمته) الـslug بتاعه هو الرابط
+        for t in [d] + [x for x in (d.get("translations") or []) if isinstance(x, dict)]:
+            for k in ("slug", "url", "post_slug"):
+                v = t.get(k)
+                if isinstance(v, str) and v.strip("/") and (v.strip("/") == slug or v.rstrip("/").endswith("/" + slug)): return t
+        return None
+    def price_of(d):
+        pk = next((k for k in PRICE_KEYS if d.get(k) not in (None, "", 0) and not isinstance(d.get(k), (dict, list)) and num(d.get(k))), None)
+        if pk:
+            old = next((num(d[k]) for k in OLD_KEYS if d.get(k) not in (None, "") and not isinstance(d.get(k), (dict, list))), None)
+            return num(d[pk]) / MINOR.get(pk, 1), old, cmap.get(d.get("currency_id"))
+        ps = d.get("prices"); ps = list(ps.values()) if isinstance(ps, dict) else ps if isinstance(ps, list) else []
+        got = {}
+        for e in ps:
+            if not isinstance(e, dict): continue
+            v = next((num(e[k]) for k in ("value", "price", "amount") if e.get(k) not in (None, "") and not isinstance(e.get(k), (dict, list))), None)
+            if not v: continue
+            ids = {e.get(k) for k in ("price_id", "field_id", "type_id", "option_id", "id")}
+            kind = "sale" if sale_id in ids else "list" if list_id in ids else "other"
+            got.setdefault(kind, (v, cmap.get(e.get("currency_id"))))
+        sale, lst = got.get("sale"), got.get("list") or got.get("other")
+        if sale: return sale[0], (lst[0] if lst else None), sale[1]
+        if lst: return lst[0], None, lst[1]
+        return None, None, None
+    for name_, data in blobs.items():
+        if name_ in ("GENERATED_CURRENCIES", "GENERATED_OPTIONS", "GENERATED_THEME", "GENERATED_PAGES"): continue
+        stack = [data]
+        while stack:
+            d = stack.pop()
+            if isinstance(d, list): stack.extend(d[:2000]); continue
+            if not isinstance(d, dict): continue
+            t = own(d)
+            if t is not None:
+                name = next((x[k] for x in (t, d) for k in NAME_KEYS if isinstance(x.get(k), str) and x[k].strip()), None)
+                price, old, cur = price_of(d)
+                if name and price: return rec(st["id"], name, url, price, old, "", "", None, cur=cur)
+            stack.extend(v for v in d.values() if isinstance(v, (dict, list)))
+    return None
+
+
 IMG = re.compile(r"\.(jpe?g|png|webp|gif|svg|pdf|mp4|zip)$|/wp-content/uploads/", re.I)
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p|product-page)/|/\d{3,}", re.I)   # product-page: متاجر Wix
 # منصة سلة ("platform": "salla" في stores.json): صفحة المنتج شكلها /<slug>/p123 أو /-/p123 أو /ar/<slug>/p123،
@@ -617,6 +680,9 @@ def sm_locs(raw):
         return [x for x in out if x[1]] or None
 
 
+DOKUZ_HINT = re.compile(r"/(?:[a-z]{2}/)?(?:urun|product)/[^/]+/?$", re.I)   # Dokuzsoft: صفحة المنتج /urun/<slug> (وبالإنجليزي /product/<slug>)
+
+
 def sitemap_urls(st, http, mx):
     guess = [urljoin(st["base"], "/sitemap.xml"), urljoin(st["base"], "/sitemap_index.xml")]
     robots = getattr(http, "sitemaps", []) or []
@@ -650,6 +716,8 @@ def sitemap_urls(st, http, mx):
             elif "image" in tag: continue
             elif own_rx:
                 if own_rx.search(u) and not IMG.search(urlparse(u).path): urls.append(u)
+            elif st.get("platform") == "dokuzsoft":
+                if DOKUZ_HINT.search(urlparse(u).path): urls.append(u)          # Dokuzsoft: /urun/<slug>
             elif is_salla(st):
                 pth = urlparse(u).path
                 if SALLA_PROD.search(pth) or SALLA_SHORT.match(pth): urls.append(u)   # سلة: المنتجات بس
