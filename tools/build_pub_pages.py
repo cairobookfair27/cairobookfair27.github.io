@@ -52,7 +52,7 @@ for p in P:
 @media (prefers-color-scheme:dark){{html:not([data-theme]) body{{background:#1d2528;color:#e3e9eb}}html:not([data-theme]) .bd,html:not([data-theme]) .b{{background:#283237;border-color:#3a484e;color:#e3e9eb}}html:not([data-theme]) .sm{{color:#a2b0b5}}html:not([data-theme]) .h{{background:#116b7a}}}}
 html[data-theme=dark] body{{background:#1d2528;color:#e3e9eb}}html[data-theme=dark] .bd,html[data-theme=dark] .b{{background:#283237;border-color:#3a484e;color:#e3e9eb}}html[data-theme=dark] .sm{{color:#a2b0b5}}html[data-theme=dark] .h{{background:#116b7a}}
 html[data-theme=soft] body{{background:#e7e2d4}}</style>
-</head><body><div class="h"><a href="../">📚 دليلك لمعرض القاهرة للكتاب 2027</a></div><main class="w">
+</head><body><div class="h"><a href="../">🧭 بوصلة المعرض · دليل غير رسمي لمعرض القاهرة للكتاب 2027</a></div><main class="w">
 <h1>{e(name)}</h1>
 <div><span class="bd">قاعة {hall}</span><span class="bd" dir="ltr">{e(stand)}</span>{f'<span class="bd">{p["area"]} م²</span>' if p.get("area") else ""}{f'<span class="bd">{e(p["country"])}</span>' if p.get("country") else ""}</div>
 <a class="go" href="{e(app)}">🗺️ افتح الدار على خريطة القاعة</a>

@@ -25,7 +25,7 @@
   const render=()=>{
     const n=`<p class="onb-n" aria-hidden="true">الخطوة ${['١','٢','٣'][step-1]} من ٣</p>`;
     const skip='<button class="btn g onb-skip" data-onb="skip">تخطّي</button>';
-    if(step===1)dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">أهلاً بيك في دليلك للمعرض 👋</h3><p style="margin:0">دليل غير رسمي بيساعدك تلاقي مكان الدار اللي بتدوّر عليها، وتشوف الأسعار المنشورة على مواقع الدور والمتاجر. هنسألك سؤال واحد بس وتبدأ.</p><div class="onb-f"><button class="btn" data-onb="next">يلا نبدأ</button>${skip}</div>`;
+    if(step===1)dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">أهلاً بيك في بوصلة المعرض 🧭</h3><p style="margin:0">دليل غير رسمي بيساعدك تلاقي مكان الدار اللي بتدوّر عليها، وتشوف الأسعار المنشورة على مواقع الدور والمتاجر. هنسألك سؤال واحد بس وتبدأ.</p><div class="onb-f"><button class="btn" data-onb="next">يلا نبدأ</button>${skip}</div>`;
     else if(step===2)dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">بتدوّر على إيه؟</h3><div class="onb-l" role="group" aria-label="اختار واحد">${CH.map(c=>`<button class="btn g" data-pick="${c.k}">${c.e} ${c.t}</button>`).join('')}</div><div class="onb-f">${skip}</div>`;
     else dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">نصيحة قبل ما تمشي 💡</h3><p class="onb-tip" style="margin:0">النت جوه المعرض ممكن يبقى ضعيف. نزّل التطبيق على موبايلك وحمّل الأسعار مرة واحدة، وهتشتغل بعد كده من غير نت.</p><div class="onb-f"><button class="btn ok" data-onb="go">${pick&&pick.k==='kids'?'وريني كتب الأطفال':'يلا نبدأ'}</button><button class="btn g" data-onb="install"${$('installbar')&&!$('installbar').hidden?'':' hidden'}>📲 طريقة تثبيت التطبيق</button><button class="btn g" data-onb="offline">📥 تحميل الأسعار من غير نت</button></div>`;
     const t=$('onb-t');if(t)t.focus();

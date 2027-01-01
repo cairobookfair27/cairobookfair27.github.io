@@ -1,6 +1,6 @@
 {
- "name": "معرض القاهرة الدولي للكتاب 27",
- "short_name": "معرض القاهرة الدولي للكتاب 27",
+ "name": "بوصلة المعرض · دليل غير رسمي لمعرض القاهرة للكتاب 2027",
+ "short_name": "بوصلة المعرض",
  "description": "خرائط القاعات وأماكن دور النشر وجولتك ومقارنة أسعار الكتب",
  "lang": "ar",
  "dir": "rtl",
@@ -23,10 +23,16 @@
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-maskable-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  },
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
   }
  ],
  "id": "/"
