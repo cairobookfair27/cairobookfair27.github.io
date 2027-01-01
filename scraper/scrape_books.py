@@ -97,9 +97,12 @@ class Polite:
 def num(x):
     if x is None: return None
     if isinstance(x, (int, float)): return float(x)
-    s = str(x).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789."))
+    s = str(x).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬", "0123456789.,"))
     m = re.search(r"\d[\d,]*(?:\.\d+)?", s)
-    return float(m.group(0).replace(",", "")) if m else None
+    if not m: return None
+    e = re.match(r"(\d{1,3}(?:\.\d{3})+|\d+),(\d{2})(?![\d,])", s[m.start():])   # فاصلة عشرية («$ 10,00» = 10، مش 1000؛ و«1.250,00» = 1250)
+    if e: return float(e.group(1).replace(".", "") + "." + e.group(2))
+    return float(m.group(0).replace(",", ""))
 
 
 CUR = [("EGP", r"ج\.?\s?م|جني[هة]|EGP|\bL\.?E\b|E£"), ("SAR", r"ر\.?\s?س|ريال سعودي|SAR"), ("AED", r"د\.?\s?إ|درهم|AED"),
@@ -437,7 +440,8 @@ def parse_product(st, url, html):
             ins, dl = box.find("ins") or box.select_one(".price-new"), box.find("del") or box.select_one(".price-old")   # price-new/price-old: OpenCart
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
             h1b = soup.find("h1")
-            near = near_out(h1b, box) if h1b else bool(OUT_TXT.search(" ".join(t.strip() for t in box.find_all_next(string=True, limit=30))))
+            nxt = [t.strip() for t in box.find_all_next(string=True, limit=30) if t.strip()]
+            near = near_out(h1b, box) if h1b else bool(OUT_TXT.search(" ".join(nxt)) or any(OUT_WORD.match(t) for t in nxt))
             if price and near: box_out = True                          # مكتوب «غير متوفر» جنب السعر: بيتسجّل نافد («غير متوفر حاليًا»)
     if not price and not tsel:                                     # جدول فيه «السعر» وجنبه الرقم (زي دار الساقي)
         lab = soup.find(lambda t: t.name in ("th", "td", "dt", "span", "label", "strong", "b") and t.get_text(strip=True).rstrip(":：").strip() in ("السعر", "Price", "سعر الكتاب"))
@@ -504,7 +508,8 @@ def salla_old(html, off):
     return None
 
 
-OUT_TXT = re.compile(r"غير متوفر|غير متاح(?!ة? (?:للشحن|للتوصيل))|نفذت? الكمية|نفدت? الكمية|أخبرني عند التوفر|أعلمني عند توفر|Out of stock|Sold out", re.I)
+OUT_TXT = re.compile(r"غير متوفر|نفذت? الكمية|نفدت? الكمية|أخبرني عند التوفر|أعلمني عند توفر|Out of stock|Sold out", re.I)
+OUT_WORD = re.compile(r"^(?:غير متاحة?|غير متاح حاليًا|غير متاح حاليا)$")   # «غير متاح» لوحدها بس (مش «الاسترجاع غير متاح…»)
 
 
 def near_out(h1, box, after=12):
@@ -520,7 +525,7 @@ def near_out(h1, box, after=12):
         elif left is not None:
             left -= 1
             if left <= 0: break
-    return bool(OUT_TXT.search(" ".join(parts)))
+    return bool(OUT_TXT.search(" ".join(parts))) or any(OUT_WORD.match(t) for t in parts)
 OUT_PAGES = set()   # روابط كتب اتشالت علشان مش متوفرة (علشان السجل يفرّق بين «نفد» و«مالقيناش سعر»)
 CATALOG_PAGES = set()   # صفحات كتب اتسجلت من غير سعر («السعر غير متاح»)، للسجل بس
 OUT_TXT_PAGES = set()   # كتب نافدة حسب نص الصفحة بس (من غير بيانات منظمة): بتتشال زي الأول
