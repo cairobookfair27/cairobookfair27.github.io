@@ -1052,9 +1052,40 @@ def by_pages(st, http, mx, urls):
     return out
 
 
+def salla_api(st, mx):
+    """كتب متجر سلة من api.salla.dev (نفس طلب صفحة المتجر في متصفح الزائر). التقليب بـcursor.next لحد آخر صفحة."""
+    sa = st["salla_api"]; http = Polite("https://api.salla.dev"); http.t0 = time.time()
+    url, out, seen, pages = salla_api_urls(sa)[0], [], set(), 0
+    while url and len(out) < mx and time.time() - http.t0 < BUDGET and pages < 400:
+        if urlparse(url).hostname != "api.salla.dev": break
+        r = http.get(url, headers=salla_api_headers(sa, st)); pages += 1
+        if not r: break
+        try: j = r.json()
+        except ValueError: log("   API سلة: الرد مش JSON"); break
+        items = j.get("data") or []
+        new = 0
+        for p in items:
+            if not isinstance(p, dict) or p.get("type") not in (None, "product", "book", "digital"): continue
+            reg, pr, sale = num(p.get("regular_price")), num(p.get("price")), num(p.get("sale_price"))
+            price = sale if (p.get("is_on_sale") and sale) else pr
+            old = reg if reg and price and reg > price else None
+            stock = False if (p.get("is_out_of_stock") or p.get("is_available") is False) else True
+            x = rec(st["id"], p.get("name"), p.get("url"), price, old, "", "", stock, cur=p.get("currency") or st.get("currency"), catalog=True)
+            if x and x["u"] not in seen: seen.add(x["u"]); out.append(x); new += 1
+        if not new: break                                          # صفحة مكررة أو فاضية: خلصنا
+        url = ((j.get("cursor") or {}).get("next")) or None
+    log(f"   API سلة: {pages} صفحة ← {len(out)} كتاب" + (f" (السبب: {http.summary()})" if http.bad else ""))
+    return out
+
+
 BUDGET = 480
 def scrape(st, mx):
     log(f"\n== {st['name']} ({st['base']})")
+    if st.get("salla_api"):                                       # سلة الجديدة: الكتب من API المنصة (صفحات المتجر مافيهاش كتب)
+        res = salla_api(st, mx)
+        if res: log(f"   تم بطريقة API سلة: {len(res)} كتاب")
+        else: log("   لم أستطع قراءة هذا المتجر (السبب: API سلة مارجعش كتب)")
+        return res
     http = Polite(st["base"]); http.t0 = time.time()
     for name, fn in (("Shopify", shopify), ("WooCommerce", woo)):
         res = fn(st, http, mx)

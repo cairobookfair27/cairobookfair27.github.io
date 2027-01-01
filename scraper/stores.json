@@ -1586,14 +1586,6 @@
     "currency": "SAR",
     "shop": true,
     "platform": "salla",
-    "no_sitemap": true,
-    "start": [
-      "https://hayat-publishing.com/ar/%D9%85%D9%86%D8%B4%D9%88%D8%B1%D8%A7%D8%AA-%D8%AD%D9%8A%D8%A7%D8%A9/c1267130385"
-    ],
-    "link_rx": "^/ar/[^/]+/p\\d{5,}/?$",
-    "page_rx": "/c1267130385/?\\?page=\\d+$",
-    "follow_rx": "/c1267130385/?(?:\\?page=\\d+)?$",
-    "skip": "صفحات القوايم مفيهاش كتب: سلة بتحمّلها بجافاسكريبت من api.salla.dev، ومفيش sitemap (404). مستني قرار عمر في طريقة السحب",
     "salla_api": {
       "store": 877229618,
       "source": "categories",
