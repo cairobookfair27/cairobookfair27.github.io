@@ -8,6 +8,7 @@
   2) data/new-releases.json: إصدارات الدار، على متاجر الدار نفسها بس.
   3) نفس العنوان في متجر تاني كاتب المؤلف.
   4) data/awards.json: كتب الجوايز.
+  4ب) data/author-books.json: قوايم كتب الكتّاب من أبجد وجودريدز (tools/build_author_books.py).
   5) tools/goodreads_src/candidates.jsonl: نتايج بحث جودريدز المحفوظة («العنوان by المؤلف» و«Author of العنوان»).
 المصادر اللي بالعنوان بس (3-5) بتتاخد لو العنوان مميز (كلمتين و7 حروف على الأقل،
 ومايبدأش بكلمة زي شرح/تفسير/ديوان)، وكل المصادر متفقة على كاتب واحد. ولو مختلفين، الكتاب بيفضل من غير مؤلف.
@@ -19,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GENERIC = re.compile(r'^(شرح|مختصر|حاشيه|تفسير|ديوان|مجموعه|كتاب|قصص|حكايات|مذكرات|اعمال|الاعمال|تاريخ|معجم|قاموس|دليل|موسوعه|مقدمه|مدخل|اصول|مبادي|فقه|سيره|تحقيق|رساله|رسائل|سلسله|المجموعه|ملخص|الف ليله|اختبارات|تدريبات|كراسه|منهج|the complete|complete|a guide|guide|introduction|dictionary|history of|the history|the art of|stories|tales|collected|selected|poems)\b')
 AR_RX = re.compile(r'[\u0600-\u06FF]')
 # اسم ناشر أو جهة مش مؤلف (زي clean_author في scrape_books.py)
-BAD_AU = re.compile(r'(?:^|\s)(?:ال)?(?:دار|مكتبة|مكتبات|للنشر|النشر|للطباعة|والتوزيع|مؤسسة|مركز|شركة|منشورات|مجموعة|مؤلفين|غير\s+معروف|متنوع|روايات|سلسلة|وزارة|هيئة|جامعة)(?:\s|$)|publish|press\b|books?\b|\bpty\b|\bltd\b|\binc\b|\bteam\b|series\b|collection\b|various|unknown|anonymous|editors?\b|staff\b|https?:|www\.|\d{3,}', re.I)
+BAD_AU = re.compile(r'(?:^|\s)(?:ال)?(?:دار|مكتبة|مكتبات|للنشر|النشر|للطباعة|والتوزيع|مؤسسة|مركز|شركة|منشورات|مجموعة|مؤلفين|بدون\s+مؤلف|غير\s+معروف|مجهول|متنوع|روايات|سلسلة|وزارة|هيئة|جامعة)(?:\s|$)|publish|press\b|books?\b|\bpty\b|\bltd\b|\binc\b|\bteam\b|series\b|collection\b|various|unknown|anonymous|editors?\b|staff\b|https?:|www\.|\d{3,}', re.I)
 
 
 def an(s):
@@ -80,7 +81,7 @@ def _tmain(rt):
     return re.sub(r'\s+by\s+.*$', '', rt).replace('…', '').strip()
 
 
-def fill(books, stores=None):
+def fill(books, stores=None, use_author_books=True):
     """بيعدّل books في مكانها (الحقل "a") ويرجّع إحصائية."""
     stores = stores or []
     st_pubs = {s.get('id'): {an(p) for p in (s.get('publishers') or [])} for s in stores}
@@ -111,6 +112,12 @@ def fill(books, stores=None):
     for x in man.get('books', []) if isinstance(man, dict) else []:
         a = str(x.get('a') or '').strip(); k = tkey(x.get('t'))
         if a and k: manual.setdefault((x.get('s') or '', k), a)
+    ab = defaultdict(dict)               # قوايم كتب الكتّاب (data/author-books.json): عنوان ← {مفتاح الاسم: الاسم}
+    if use_author_books:
+        for a, v in ((_load('data/author-books.json', {}) or {}).get('authors') or {}).items():
+            for t in v.get('books') or []:
+                for k in tkeys(t):
+                    if distinct(k): ab[k].setdefault(akey(a), a)
     rel = _load('data/new-releases.json', {})
     for pub, v in (rel.get('pubs') or {}).items() if isinstance(rel, dict) else []:
         sids = [s for s, ps in st_pubs.items() if an(pub) in ps]
@@ -139,7 +146,7 @@ def fill(books, stores=None):
 
     st = Counter()
     for b in books:
-        if b.get('a') and len(akey(b['a'])) < 2:                # «-» أو «..» مكان المؤلف
+        if b.get('a') and (len(akey(b['a'])) < 2 or BAD_AU.search(str(b['a']))):   # «-» أو «بدون مؤلف» مكان المؤلف
             b['a'] = ''; st['junk'] += 1
         if b.get('a'):
             n = show(b['a'])
@@ -151,6 +158,10 @@ def fill(books, stores=None):
         for k in ([] if a else tkeys(b.get('t'))):
             a = scoped.get((s, k)) or ''
             if a: st['store'] += 1; break
+        if not a:
+            for k in tkeys(b.get('t')):
+                c = ab.get(k)
+                if c and all(same_author(list(c)[0], z) for z in c): a = list(c.values())[0]; st['author_books'] += 1; break
         if not a:
             for k in tkeys(b.get('t')):
                 a = resolve(k)
