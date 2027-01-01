@@ -24,3 +24,6 @@ jobs:
         run: python tests/test_data.py
       - name: اختبار الموقع بمتصفح موبايل
         run: python tests/test_site.py
+      - name: إمكانية الوصول (axe-core، تقرير غير مانع لحد ما نخلّص المخالفات الحالية)
+        continue-on-error: true
+        run: npm install --no-save axe-core@4.10.2 && python tests/test_a11y.py
