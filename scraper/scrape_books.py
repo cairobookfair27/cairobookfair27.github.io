@@ -382,7 +382,7 @@ def parse_product(st, url, html):
                     if isinstance(br, dict): br = br.get("name", "")
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
-                    if price: return rec(st["id"], d.get("name"), url, price, None, au or author_in_page(soup, st), br, stock, cur=off.get("priceCurrency"))
+                    if price: return rec(st["id"], d.get("name"), url, price, salla_old(html, off), au or author_in_page(soup, st), br, stock, cur=off.get("priceCurrency"))
                     if stock is False: return None
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
@@ -418,6 +418,19 @@ def parse_product(st, url, html):
     x = rec(st["id"], title, url, price, old, au or author_in_page(soup, st), br, cur=cur) if price else None
     if x and from_text: FROM_TEXT.add(url)
     return x
+
+
+SALLA_RX = re.compile(r"cdn\.salla\.(?:sa|network)|cdn\.files\.salla\.network|<salla-")
+
+
+def salla_old(html, off):
+    """متاجر «سلة»: السعر قبل الخصم في JSON-LD جوه offers.priceSpecification بنوع StrikethroughPrice
+    (زي دار أثر: price 10 والمشطوب 20). بيشتغل على صفحات سلة بس، وأي متجر تاني يفضل زي ما هو (None)."""
+    if not SALLA_RX.search(html[:400000]): return None
+    ps = off.get("priceSpecification")
+    for s in (ps if isinstance(ps, list) else [ps]):
+        if isinstance(s, dict) and "Strikethrough" in str(s.get("priceType", "")): return num(s.get("price"))
+    return None
 
 
 OUT_TXT = re.compile(r"غير متوفر|نفذت? الكمية|نفدت? الكمية|أخبرني عند التوفر|Out of stock|Sold out", re.I)
