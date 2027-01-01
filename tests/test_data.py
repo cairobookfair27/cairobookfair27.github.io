@@ -79,6 +79,32 @@ for nm, v in PBK.items():
     ts = [it.get("t", "").strip() for it in v.get("items", [])]
     check(all(ts) and len(ts) == len(set(ts)), f"كتب الدور: كل كتب «{nm}» ليها عنوان ومفيش تكرار")
 
+# العملة: مفيش متجر أسعاره (بالجنيه) 8 أضعاف نفس الكتب في متاجر الجنيه أو أكتر (زي ديير لما اتسجلت دولار بدل جنيه)
+import re as _re, statistics as _stat
+_BK = []
+_bdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "books")
+for _f in os.listdir(_bdir):
+    if _f.endswith(".json"): _BK += json.load(open(os.path.join(_bdir, _f), encoding="utf-8"))
+_IX = json.load(open(os.path.join(_bdir, "..", "books-index.json"), encoding="utf-8"))
+_FX = {"USD": 54.2, "SAR": 14.45, "AED": 14.76, "QAR": 14.89, "KWD": 176.5, "JOD": 76.4, "OMR": 140.8, "BHD": 143.8, "TRY": 1.2, "LYD": 9.8, "GBP": 68.5, "EUR": 58.5, "INR": 0.63}
+_FX.update(_IX.get("rates") or {})
+_eg = lambda b: b["p"] * (1 if (b.get("c") or "EGP") in ("EGP", "LE") else _FX.get(b.get("c"), 1))
+def _tk(t):
+    t = _re.sub(r"\(.*?\)|\[.*?\]", "", str(t)); t = _re.sub("[إأآا]", "ا", t).replace("ى", "ي").replace("ة", "ه")
+    return " ".join(_re.sub(r"[^\w\s]", " ", t).split())
+_egpk = {}
+for b in _BK:
+    if b.get("p") and (b.get("c") or "EGP") in ("EGP", "LE"): _egpk.setdefault(_tk(b["t"]), []).append((b["s"], b["p"]))
+_rat = {}
+for b in _BK:
+    if not b.get("p"): continue
+    k = _tk(b["t"]); o = [p for s, p in _egpk.get(k, []) if s != b["s"]]
+    if len(k) >= 6 and o: _rat.setdefault(b["s"], []).append(_eg(b) / _stat.median(o))
+_badcur = sorted(s for s, v in _rat.items() if len(v) >= 3 and _stat.median(v) >= 8)
+check(not _badcur, f"العملة: أسعار المتاجر دي 8 أضعاف نفس الكتب في متاجر تانية (غالبًا العملة غلط): {_badcur}")
+_ay = [b for b in _BK if b.get("s") == "deerbooks" and b["t"].strip() == "أنا يوسف"]
+check(all(b.get("a") == "آية سمير" and _eg(b) < 1000 for b in _ay), "«أنا يوسف» عند ديير: لآية سمير وسعرها بالجنيه")
+
 # إصدارات 2027: اسم الدار لازم يكون مطابق للجداول الرسمية، وكل كتاب ليه عنوان
 try:
     NR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "new-releases.json"), encoding="utf-8")).get("pubs", {})

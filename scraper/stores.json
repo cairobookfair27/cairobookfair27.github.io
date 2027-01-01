@@ -622,7 +622,9 @@
     "base": "https://deer-books.com",
     "publishers": [
       "ديير للطباعة والنشر والتوزيع"
-    ]
+    ],
+    "currency": "EGP",
+    "force_currency": true
   },
   {
     "id": "adabbook",

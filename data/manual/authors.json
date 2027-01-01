@@ -1,6 +1,7 @@
 {
 "note": "كتب اتأكدنا من مؤلفها من مصدر منشور (صفحة الكاتب عند دار نشر أو مكتبة أو أبجد). بيقراه scraper/fill_authors.py، وبيغلب أي مصدر تاني. العنوان لازم يطابق عنوان المتجر كله (بعد التطبيع)، ولو فيه \"s\" بيتطبق على المتجر ده بس.",
 "books": [
+{"t": "أنا يوسف", "a": "آية سمير", "s": "deerbooks", "src": "https://deer-books.com/product/%d8%a3%d9%86%d8%a7-%d9%8a%d9%88%d8%b3%d9%81/", "note": "غلاف الكتاب وصفحته على موقع ديير. مش رواية أيمن العتوم اللي بنفس الاسم"},
 {"t": "حديث نفس", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
 {"t": "الحب والخوف", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
 {"t": "فلسفة الأسرة", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},

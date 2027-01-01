@@ -16,6 +16,18 @@ def _ok(b):
     p = b.get("p")
     return bool(b.get("t")) and ((p is None and bool(b.get("u"))) or (isinstance(p, (int, float)) and 0 < p <= 200000))
 books = [b for b in books_all if _ok(b)]
+# المتاجر اللي عملتها ثابتة ومعروفة (force_currency في stores.json): العملة بتتطبق على كل كتبها، حتى اللي اتسحبت قبل الإعداد
+# (زي ديير: الموقع بيعرض «EGP 270,00» والسحب القديم كان مسجّلها دولار، فالسعر بقى ~14 ألف جنيه)
+try:
+    _S = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "stores.json"), encoding="utf-8"))
+    _FC = {s["id"]: s["currency"] for s in _S if s.get("force_currency") and s.get("currency")}
+    _nfc = 0
+    for i, b in enumerate(books):
+        c = _FC.get(b.get("s"))
+        if c and (b.get("c") or "EGP") != c: books[i] = dict(b, c=c); _nfc += 1
+    print(f"force_currency: صلّحنا عملة {_nfc} كتاب")
+except Exception as e:
+    print("force_currency: skipped:", e)
 # منتجات مش كتب (اشتراكات، بازل بعدد قطع، أجندات، أدوات مكتبية بماركتها): nonbook.py، في ملفات الموقع بس
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +53,37 @@ try:
     print(f"authors: {_n0} -> {sum(1 for b in books if b.get('a'))}", dict(_st))
 except Exception as e:                                     # لو حصل أي خطأ، الملفات تطلع زي الأول
     print("authors: fill skipped:", e)
+# أسعار غلط واضحة (طلب عمر بعد «أنا يوسف» عند ديير): السعر بيتشال والموقع بيكتب «السعر غير متاح، اتأكد من الجناح»
+#  (أ) نفس العنوان عند متاجر تانية، والسعر هنا (بالجنيه) 8 أضعاف متوسطهم أو أكتر وفوق 2000 جنيه
+#  (ب) السعر فوق 10 آلاف جنيه و50 ضعف متوسط أسعار المتجر نفسه، والعنوان مش مجموعة مجلدات أو أجزاء
+try:
+    import statistics
+    _FX = {"USD": 54.2, "SAR": 14.45, "AED": 14.76, "QAR": 14.89, "KWD": 176.5, "JOD": 76.4, "OMR": 140.8, "BHD": 143.8, "TRY": 1.2, "LYD": 9.8, "GBP": 68.5, "EUR": 58.5, "INR": 0.63}
+    _FX.update(d.get("rates") or {})
+    _egp = lambda b: b["p"] * (1 if (b.get("c") or "EGP") in ("EGP", "LE") else _FX.get(b.get("c"), 1))
+    def _k(t):
+        t = re.sub(r"\(.*?\)|\[.*?\]", "", str(t)); t = re.sub("[إأآا]", "ا", t); t = t.replace("ى", "ي").replace("ة", "ه")
+        return " ".join(re.sub(r"[^\w\s]", " ", t).split())
+    _SET = re.compile(r"مجلد|مجلدات|أجزاء|اجزاء|جزء|\d+\s*[-/]\s*\d+|collection|box|set|pack|volumes?", re.I)
+    _byk, _bys = {}, {}
+    for b in books:
+        if isinstance(b.get("p"), (int, float)) and b["p"] > 0:
+            _byk.setdefault(_k(b["t"]), []).append(b); _bys.setdefault(b.get("s"), []).append(_egp(b))
+    _med = {s: statistics.median(v) for s, v in _bys.items()}
+    _bad = 0
+    for i, b in enumerate(books):
+        if not (isinstance(b.get("p"), (int, float)) and b["p"] > 0): continue
+        e, kk = _egp(b), _k(b["t"])
+        oth = [_egp(x) for x in _byk.get(kk, []) if x.get("s") != b.get("s")]
+        a = len(kk) >= 6 and oth and e > 2000 and e >= 8 * statistics.median(oth)
+        bb = e > 10000 and e > 50 * _med.get(b.get("s"), e) and not _SET.search(str(b["t"]))
+        if a or bb:
+            books[i] = dict(b, p=None); books[i].pop("o", None); _bad += 1
+    print(f"prices: شلنا {_bad} سعر غلط واضح")
+except Exception as e:
+    print("prices: check skipped:", e)
+
+
 def slim(b):
     """بيشيل الحقول الفاضية أو الافتراضية عشان الملفات تبقى أخف (الموقع بيفترض: عملة EGP، متوفر، من غير خصم)."""
     b = dict(b)

@@ -138,11 +138,18 @@ def fill(books, stores=None, use_author_books=True):
         add(it.get('t'), it.get('a'))
     for r in _load('tools/goodreads_src/candidates.jsonl', []):
         if r.get('a'): add(r.get('t'), r['a'])
+        # نتايج البحث بتجيب كتب تانية مالهاش علاقة بالعنوان اللي اتدوّر عليه (بحث «رأيت يوسف» جاب «أنا يوسف» لأيمن العتوم،
+        # واتحط غلط على «أنا يوسف» لآية سمير عند ديير). النتيجة اللي عنوانها كلمتين أو أقل (عناوين بتتكرر بين كتب مختلفة)
+        # بناخدها بس لو هي نفس العنوان اللي اتدوّر عليه، والعناوين الأطول بناخدها زي الأول
+        qk = set(tkeys(r.get('t')))
+        short = lambda t: len(tkey(t).split()) <= 2
         for x in r.get('books') or []:
-            rt = str(x.get('title', '')); add(_tmain(rt), _byauth(rt))
+            rt = str(x.get('title', ''))
+            if qk and short(_tmain(rt)) and not (set(tkeys(_tmain(rt))) & qk): continue
+            add(_tmain(rt), _byauth(rt))
         for x in r.get('authors') or []:
             m = re.match(r'^(.*?)\s*\((?:Author|Editor) of (.+)\)\s*$', str(x.get('title', '')))
-            if m: add(m.group(2), m.group(1))
+            if m and (not qk or not short(m.group(2)) or set(tkeys(m.group(2))) & qk): add(m.group(2), m.group(1))
 
     def resolve(k):
         names = title.get(k)
