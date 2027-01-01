@@ -507,7 +507,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
 
 <style>
 .nav{position:fixed;bottom:0;inset-inline:0;z-index:30;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
-.nav button{flex:1;min-width:0;border:0;background:none;cursor:pointer;padding:4px 1px;border-radius:12px;font-size:11px;line-height:1.3;font-weight:700;color:var(--mute)}
+.nav button{flex:1;min-width:0;border:0;background:none;cursor:pointer;padding:4px 1px;border-radius:12px;font-size:11px;line-height:1.25;font-weight:700;color:var(--mute);overflow-wrap:anywhere;text-wrap:balance}
 .nav button .i{display:block;font-size:20px;line-height:1.2}
 .nav button[aria-current=true]{color:var(--acc);background:var(--acc2)}
 .toast{position:fixed;top:74px;left:50%;transform:translateX(-50%);background:#1f2a2e;color:#fff;border-radius:12px;padding:8px 16px;font-size:14px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
@@ -526,10 +526,10 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 <p class="foot" id="copy">أنشأه: عمر أسامة. © 2026، جميع الحقوق محفوظة للكود والتصميم. البيانات متاحة للاستخدام غير التجاري مع ذكر المصدر، وأسماء الكتب وأسعارها ملك المتاجر ودور النشر.</p>
 <nav class="nav">
   <button data-go="home"><span class="i">🏠</span>الرئيسية</button>
-  <button data-go="halls" aria-label="القاعات ودور النشر"><span class="i">🗺️</span>القاعات</button>
+  <button data-go="halls"><span class="i">🗺️</span>القاعات ودور النشر</button>
   <button data-go="tour"><span class="i">🧭</span>جولتي <span id="nav-tc"></span></button>
   <button data-go="mybooks"><span class="i">📒</span>قائمتي <span id="nav-wc"></span></button>
-  <button data-go="prices" aria-label="الكتب وأسعارها"><span class="i">💸</span>الأسعار</button>
+  <button data-go="prices"><span class="i">💸</span>الكتب وأسعارها</button>
 </nav>
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div id="bload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span> بحمّل الأسعار…</div>
