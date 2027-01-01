@@ -18,6 +18,13 @@ try:
     print(f"nonbook: شلنا {_nb - len(books)} منتج مش كتاب")
 except Exception as e:
     print("nonbook: skipped:", e)
+# التكرار الحقيقي (نفس الصفحة بلغتين، أو المتجر كاتب المنتج مرتين بنفس السعر): dedupe.py، في ملفات الموقع بس
+try:
+    import dedupe
+    books, _gone = dedupe.dedupe(books)
+    print(f"dedupe: شلنا {sum(_gone.values())} نسخة مكررة", dict(sorted(_gone.items(), key=lambda x: -x[1])[:6]))
+except Exception as e:
+    print("dedupe: skipped:", e)
 # المؤلف الناقص من المصادر الموثوقة (fill_authors.py)، في ملفات الموقع بس
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
