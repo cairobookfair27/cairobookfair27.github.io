@@ -393,6 +393,7 @@ def parse_product(st, url, html):
                     if isinstance(br, dict): br = br.get("name", "")
                     av = str(off.get("availability", ""))
                     stock = None if not av else ("InStock" in av or "PreOrder" in av)
+                    if stock is False: OUT_PAGES.add(url)                 # للسجل بس: الصفحة اتشالت علشان الكتاب نفد
                     if price: return rec(st["id"], d.get("name"), url, price, salla_old(html, off), au or author_in_page(soup, st), br, stock, cur=off.get("priceCurrency"))
                     if stock is False: return None
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
@@ -423,7 +424,7 @@ def parse_product(st, url, html):
     from_text = False
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
         price, old, box = text_price(h1, CUR_WORD if tsel else CUR_TXT); from_text = bool(price)
-        if price and near_out(h1, box): return None                # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
+        if price and near_out(h1, box): OUT_PAGES.add(url); return None               # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     au, br = (ld[1], ld[2]) if ld else ("", "")
@@ -462,6 +463,7 @@ def near_out(h1, box, after=12):
             left -= 1
             if left <= 0: break
     return bool(OUT_TXT.search(" ".join(parts)))
+OUT_PAGES = set()   # روابط كتب اتشالت علشان مش متوفرة (علشان السجل يفرّق بين «نفد» و«مالقيناش سعر»)
 FROM_TEXT = set()   # روابط الكتب اللي سعرها جه من النص المكتوب (مش من بيانات منظمة)
 PRICE_TXT = re.compile(r"^\s*[^\d٠-٩]{0,16}[\d٠-٩][\d٠-٩,]*(?:[.٫][\d٠-٩]+)?\s*[^\d٠-٩]{0,14}$")
 _lat = lambda a: (r"(?<![A-Za-z])" if a[:1].isascii() and a[:1].isalpha() else "") + a + (r"(?![A-Za-z])" if a.rstrip("?.\\b")[-1:].isascii() and a.rstrip("?.\\b")[-1:].isalpha() else "")
@@ -665,12 +667,15 @@ CARD = "li.product, div.product, .product-item, .product-card, .grid-product, .p
 def cards(st, base_url, soup):
     """يقرا الكتب والأسعار من صفحة القايمة مباشرة (أسرع من فتح كل كتاب)."""
     out = []
-    for c in soup.select(st.get("card") or CARD):                  # card: شكل كارت الكتاب لو مختلف (زي OpenCart: .product-thumb)
+    for c in soup.select(st.get("card") or CARD):                  # card: شكل كارت الكتاب لو مختلف (زي OpenCart وأراب جروب: .product-thumb)
         a = next((a for a in c.find_all("a", href=True) if PRODUCT_HINT.search(urlparse(urljoin(base_url, a["href"])).path)
                   or (st.get("link_full") and is_link(st, clean_url(st, urljoin(base_url, a["href"]))))), None)
         if not a: continue
         t = c.select_one("h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name")
         title = (t.get_text(" ", strip=True) if t else "") or a.get("title") or a.get_text(" ", strip=True)
+        if not title and st.get("card"):                           # أول رابط صورة من غير نص: العنوان في رابط تاني لنفس الكتاب أو في alt الصورة
+            title = next((y.get_text(" ", strip=True) for y in c.find_all("a", href=True) if y["href"] == a["href"] and y.get_text(strip=True)), "")
+            im = a.find("img"); title = title or (im.get("alt") or im.get("title") or "" if im else "")
         pb = c.select_one(".price, .product-price, .price-item, [class*=price]")
         if not pb: continue
         ins, dl = pb.find("ins") or pb.select_one(".price-new"), pb.find("del") or pb.select_one(".price-old")   # price-new/price-old: OpenCart
@@ -758,7 +763,8 @@ def page_hint(u, html):
     near = re.sub(r"\s+", " ", txt[max(0, m.start() - 40):m.end() + 15]) if m else "-"
     og = (soup.find("meta", attrs={"property": "og:type"}) or {}).get("content", "-")
     return (f"{u} | {len(html)} حرف | h1: {(h1.get_text(' ', strip=True)[:40] if h1 else 'مفيش')} | JSON-LD: {','.join(lds[:5]) or 'مفيش'}"
-            f" | og:type: {og} | عملة في النص: {len(CUR_TXT.findall(txt))} ({near[:80]}) | غير متوفر: {'أيوه' if OUT_TXT.search(txt) else 'لأ'}")
+            f" | og:type: {og} | عملة في النص: {len(CUR_TXT.findall(txt))} ({near[:80]}) | غير متوفر: {'أيوه' if OUT_TXT.search(txt) else 'لأ'} (في الصفحة كلها)"
+            f" | الكتاب نفسه مش متوفر: {'أيوه' if u in OUT_PAGES else 'لأ'}")
 def by_pages(st, http, mx, urls):
     out = []
     sst = STATE.setdefault(st["id"], {}); k = int(sst.get("idx") or 0) % max(1, len(urls))
@@ -777,6 +783,8 @@ def by_pages(st, http, mx, urls):
             elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
         if i % 25 == 0: log(f"   صفحات: {i}/{len(urls)} ← {len(out)} كتاب")
     else: done = len(urls)
+    nout = sum(1 for u in urls[:done] if u in OUT_PAGES)
+    if nout: log(f"   منهم {nout} صفحة فيها سعر بس الكتاب مش متوفر (مابنسحبش الكتب النافدة)")
     if not out and SAMPLES.get(st["id"]): log("   شكل أول صفحة: " + page_hint(*SAMPLES[st["id"]][0]))
     ft = [x for x in out if x["u"] in FROM_TEXT]                   # لو أغلب الأسعار اللي من النص رقم واحد، يبقى مش سعر الكتاب (شحن/تقييم…)
     if len(ft) >= 10:

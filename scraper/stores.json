@@ -690,7 +690,8 @@
     ],
     "start": [
       "https://alrabiepublication.cloud/books"
-    ]
+    ],
+    "product_rx": "^https://alrabiepublication\\.cloud/books/book-\\d+$"
   },
   {
     "id": "darelrawy",
@@ -1044,6 +1045,7 @@
     ],
     "product_rx": "/fronts/book/\\d+",
     "currency": "EGP",
+    "card": ".product-thumb",
     "cards_only": true
   },
   {
@@ -1333,6 +1335,7 @@
     "id": "shorouk-com",
     "name": "دار الشروق للنشر",
     "base": "https://www.shorouk.com",
+    "skip": "موقع الدار مفيهوش أسعار خالص، والبيع أونلاين من «مكتبات الشروق» (shorouk) اللي بنسحب منه",
     "publishers": [
       "دار الشروق للنشر"
     ],
