@@ -111,3 +111,30 @@ out = {"note": "قوايم الجوايز العربية من مواقعها ا�
        "years": YEARS, "prizes": prizes, "items": items}
 json.dump(out, open(os.path.join(ROOT, "data/awards.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(items), "عمل،", sum(1 for x in items if x.get("pid")), "مربوط بدار في المعرض؛ اتشال:", dropped)
+
+# جوايز دور النشر نفسها (أفضل ناشر في المعارض، والشيخ زايد «النشر والتقنيات») ← data/pub_awards.json، مربوطة بالدار في المعرض
+PA = json.load(open(os.path.join(SRC, "intl", "publisher_awards.json")))
+PNAME = {"zayed_pub": "الشيخ زايد · النشر والتقنيات", "cairo_fair_pub": "معرض القاهرة · أفضل ناشر", "sharjah_fair_pub": "معرض الشارقة · جوايز الناشرين", "abudhabi_fair_pub": "معرض أبوظبي · تكريم رواد النشر", "riyadh_fair_pub": "معرض الرياض · التميّز في النشر", "other": "جوايز ناشرين تانية"}
+PFIX = {"كلمات": "مجموعة كلمات (الإمارات)"}   # الشيخ زايد 2017: مجموعة كلمات الإماراتية
+BYID = {p["id"]: p["name"] for p in PUBS}
+pa = []
+for a in PA["awards"]:
+    ids = sorted(BYNAME.get(PFIX[a["publisher"]], [])) if a.get("publisher") in PFIX else match(a.get("publisher", ""))
+    if not ids or len({BYID[i] for i in ids}) > 1: continue          # اسم بيطابق أكتر من دار مختلفة: مانحطّش الجايزة على الغلط
+    x = {"pid": ids, "p": a["prize_id"], "pn": PNAME.get(a["prize_id"], a.get("prize", "")), "y": int(a["year"]), "st": a["stage"], "pub": a["publisher"]}
+    if a.get("category"): x["cat"] = a["category"]
+    if a.get("source"): x["src"] = a["source"]
+    pa.append(x)
+pa.sort(key=lambda x: (-x["y"], x["p"]))
+json.dump({"note": "جوايز اتدّت لدور النشر نفسها، كل واحدة بمصدرها (src). pid = الدار في المعرض.", "awards": pa}, open(os.path.join(ROOT, "data/pub_awards.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+print(len(pa), "جايزة ناشر مربوطة بدار في المعرض من", len(PA["awards"]))
+
+# كتّاب عالميين خدوا جوايز كبيرة (نوبل، بوكر الدولية، بوكر، جونكور، بوليتزر) بأساميهم العربي زي ما الدور بتكتبها ← data/intl_authors.json
+IA = json.load(open(os.path.join(SRC, "intl", "intl_authors.json")))
+ia = []
+for a in IA["authors"]:
+    ar = [n for n in a.get("ar", []) if n and len(norm(n)) >= 4]
+    if not ar: continue
+    ia.append({"en": a["name_en"], "ar": ar, "h": [{"p": h["prize"], "y": int(h["year"]), "st": h["stage"], "w": h.get("work_ar") or h.get("work_en") or ""} for h in a.get("honors", [])], "src": a.get("ar_source", "")})
+json.dump({"note": "أسامي الكتّاب بالعربي من مصادرها (src). h = الجوايز: nobel/intl_booker/booker/goncourt/pulitzer.", "authors": ia}, open(os.path.join(ROOT, "data/intl_authors.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+print(len(ia), "كاتب عالمي ليه اسم عربي")

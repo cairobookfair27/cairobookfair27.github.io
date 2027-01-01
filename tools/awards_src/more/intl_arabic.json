@@ -1,0 +1,311 @@
+{
+ "prizes": [
+  {
+   "prize_id": "intl_booker",
+   "prize": "جائزة بوكر الدولية",
+   "url": "",
+   "country": "دولية",
+   "entries": [
+    {
+     "year": 2019,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "سيدات القمر",
+     "author": "جوخة الحارثي",
+     "translator": "مارلين بوث",
+     "publisher": "دار الآداب",
+     "source": "https://abjjad.com/book/2169995942/%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%85%D8%B1/2722004993"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "genre": "novel",
+     "stage": "longlist",
+     "title": "نكات للمسلحين",
+     "author": "مازن معروف",
+     "translator": "جوناثان رايت",
+     "publisher": "",
+     "source": "https://al-ain.com/article/man-booker-international-prize-2019"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "genre": "novel",
+     "stage": "longlist",
+     "title": "تفصيل ثانوي",
+     "author": "عدنية شبلي",
+     "translator": "Elisabeth Jaquette",
+     "publisher": "",
+     "source": "https://www.noonpost.com/244193/"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "genre": "novel",
+     "stage": "longlist",
+     "title": "سفر الاختفاء",
+     "author": "ابتسام عازم",
+     "translator": "Sinan Antoon",
+     "publisher": "",
+     "source": "https://www.majalla.com/node/324709"
+    }
+   ]
+  },
+  {
+   "prize_id": "intl_banipal",
+   "prize": "جائزة سيف غباش بانيبال للترجمة الأدبية",
+   "url": "",
+   "country": "دولية",
+   "entries": [
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "ساق البامبو",
+     "author": "سعود السنعوسي",
+     "translator": "جوناثان رايت",
+     "publisher": "",
+     "source": "https://www.aljazeera.net/culture/2017/1/11/%d8%ac%d9%88%d9%86%d8%a7%d8%ab%d8%a7%d9%86-%d8%b1%d8%a7%d9%8a%d8%aa-%d9%8a%d9%81%d9%88%d8%b2-%d8%a8%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%b3%d9%8a%d9%81-%d8%ba%d8%a8%d8%a7%d8%b4"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "كتاب الأمان",
+     "author": "ياسر عبد الحافظ",
+     "translator": "Robin Moger",
+     "publisher": "",
+     "source": "https://www.aljarida.com/articles/1462432430314662300"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "الموت عمل شاق",
+     "author": "خالد خليفة",
+     "translator": "ليري برايس",
+     "publisher": "",
+     "source": "https://al-ain.com/article/arabic-novel-american-national-book-award"
+    },
+    {
+     "year": 2020,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "مخمل",
+     "author": "حزامة حبايب",
+     "translator": "كاي هايكينن",
+     "publisher": "",
+     "source": "https://al-fanarmedia.org/ar/2022/02/%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%b3%d9%8a%d9%81-%d8%ba%d8%a8%d8%a7%d8%b4-%d8%a8%d8%a7%d9%86%d9%8a%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d9%8a%d8%a9/"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "شغف",
+     "author": "رشا عدلي",
+     "translator": "سارة عناني",
+     "publisher": "",
+     "source": "https://al-fanarmedia.org/ar/2022/02/%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%b3%d9%8a%d9%81-%d8%ba%d8%a8%d8%a7%d8%b4-%d8%a8%d8%a7%d9%86%d9%8a%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%af%d8%a8%d9%8a%d8%a9/"
+    },
+    {
+     "year": 2022,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "إفلات الأصابع",
+     "author": "محمد خير",
+     "translator": "روبن موجر",
+     "publisher": "الكتب خان",
+     "source": "https://www.youm7.com/6000345"
+    },
+    {
+     "year": 2022,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "قيام وانهيار الصاد شين",
+     "author": "حمدي أبو جليل",
+     "translator": "همفري ديفيز",
+     "publisher": "",
+     "source": "https://www.youm7.com/6000443"
+    },
+    {
+     "year": 2023,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "مستر نون",
+     "author": "نجوى بركات",
+     "translator": "Luke Leafgren",
+     "publisher": "",
+     "source": "https://www.omandaily.om/ampArticle/1015878"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "genre": "other",
+     "stage": "winner",
+     "title": "جوع العسل",
+     "author": "زهران القاسمي",
+     "translator": "مارلين بوث",
+     "publisher": "",
+     "source": "https://www.omandaily.om/ampArticle/1194177"
+    }
+   ]
+  },
+  {
+   "prize_id": "intl_ima",
+   "prize": "جائزة الأدب العربي (معهد العالم العربي، باريس)",
+   "url": "",
+   "country": "دولية",
+   "entries": [
+    {
+     "year": 2015,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "شريد المنازل",
+     "author": "جبّور الدويهي",
+     "translator": "",
+     "publisher": "",
+     "source": "https://www.albawabhnews.com/2733955"
+    },
+    {
+     "year": 2016,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "طشاري",
+     "author": "إنعام كجه جي",
+     "translator": "",
+     "publisher": "",
+     "source": "https://www.albayan.ae/five-senses/culture/2016-09-10-1.2713225"
+    },
+    {
+     "year": 2017,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "وحدها شجرة الرمان",
+     "author": "سنان أنطون",
+     "translator": "",
+     "publisher": "",
+     "source": "https://www.albawabhnews.com/2733955"
+    },
+    {
+     "year": 2019,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "في غرفة العنكبوت",
+     "author": "محمد عبد النبي",
+     "translator": "",
+     "publisher": "دار العين",
+     "source": "https://www.alquds.co.uk/?p=1737218"
+    },
+    {
+     "year": 2020,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "الجنقو مسامير الأرض",
+     "author": "عبدالعزيز بركة ساكن",
+     "translator": "كزافييه لوفان",
+     "publisher": "",
+     "source": "https://asharq.com/culture/63973/%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D8%B1%D9%83%D8%A9-%D9%8A%D9%81%D9%88%D8%B2/"
+    },
+    {
+     "year": 2021,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "سيدات القمر",
+     "author": "جوخة الحارثي",
+     "translator": "خالد عثمان",
+     "publisher": "دار الآداب",
+     "source": "https://al-fanarmedia.org/ar/2021/11/%d8%ac%d9%88%d8%ae%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d8%b1%d8%ab%d9%8a/"
+    },
+    {
+     "year": 2024,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "نازلة دار الأكابر",
+     "author": "أميرة غنيم",
+     "translator": "Souad Labbize",
+     "publisher": "",
+     "source": "https://www.awras.com/?p=118542"
+    },
+    {
+     "year": 2025,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "حكاية جدار",
+     "author": "ناصر أبو سرور",
+     "translator": "ستيفاني دوجول",
+     "publisher": "دار الآداب",
+     "source": "https://www.alaraby.co.uk/culture/%D9%86%D8%A7%D8%B5%D8%B1-%D8%A3%D8%A8%D9%88-%D8%B3%D8%B1%D9%88%D8%B1-%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D9%80%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D8%AF%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-2025"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "genre": "novel",
+     "stage": "winner",
+     "title": "هوارية",
+     "author": "إنعام بيوض",
+     "translator": "لطفي نية",
+     "publisher": "دار ميم",
+     "source": "https://www.awras.com/%d9%87%d9%88%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%aa%d9%88%d9%8a%d8%ac-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9/"
+    }
+   ]
+  },
+  {
+   "prize_id": "intl_nba",
+   "prize": "جائزة الكتاب الوطني الأمريكية للأدب المترجم",
+   "url": "",
+   "country": "دولية",
+   "entries": [
+    {
+     "year": 2019,
+     "category": "",
+     "genre": "other",
+     "stage": "shortlist",
+     "title": "الموت عمل شاق",
+     "author": "خالد خليفة",
+     "translator": "ليري برايس",
+     "publisher": "",
+     "source": "https://www.npr.org/2019/10/08/768004308/here-are-the-finalists-for-the-2019-national-book-awards"
+    },
+    {
+     "year": 2020,
+     "category": "",
+     "genre": "other",
+     "stage": "shortlist",
+     "title": "تفصيل ثانوي",
+     "author": "عدنية شبلي",
+     "translator": "Elisabeth Jaquette",
+     "publisher": "",
+     "source": "https://arablit.org/2020/10/06/works-by-adania-shibli-jonas-hassen-khemiri-are-2020-national-book-awards-finalists/"
+    },
+    {
+     "year": 2026,
+     "category": "",
+     "genre": "other",
+     "stage": "shortlist",
+     "title": "ذاكرة النقصان: روايات أهل غزة عن الإبادة",
+     "author": "سمر يزبك",
+     "translator": "ليري برايس",
+     "publisher": "دار الآداب",
+     "source": "https://www.annahar.com/culture/348015/فلسطين-بصوتين-على-قائمة-national-book-award-من-شهادات-غزة-إلى-الحب-تحت-الاحتلال"
+    }
+   ]
+  }
+ ]
+}
