@@ -812,8 +812,9 @@ def cards(st, base_url, soup):
         a = next((a for a in c.find_all("a", href=True) if PRODUCT_HINT.search(urlparse(urljoin(base_url, a["href"])).path)
                   or (st.get("link_full") and is_link(st, clean_url(st, urljoin(base_url, a["href"]))))), None)
         if not a: continue
-        t = c.select_one("h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name, .single-product-details a[href]")
+        t = c.select_one(st.get("card_title") or "h2, h3, h4, .woocommerce-loop-product__title, .product-title, .title, .name, .single-product-details a[href]")   # card_title: مكان العنوان لو الـh2 فيه حاجة تانية (زي شركة المطبوعات: h2 = المؤلف)
         title = (t.get_text(" ", strip=True) if t else "") or a.get("title") or a.get_text(" ", strip=True)
+        if st.get("card_title"): title = " : ".join(y.get_text(" ", strip=True) for y in c.select(st["card_title"]) if y.get_text(strip=True)) or title   # العنوان + العنوان الفرعي
         if not title and st.get("card"):                           # أول رابط صورة من غير نص: العنوان في رابط تاني لنفس الكتاب أو في alt الصورة
             title = next((y.get_text(" ", strip=True) for y in c.find_all("a", href=True) if y["href"] == a["href"] and y.get_text(strip=True)), "")
             im = a.find("img"); title = title or (im.get("alt") or im.get("title") or "" if im else "")

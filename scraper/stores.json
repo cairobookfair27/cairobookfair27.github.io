@@ -1396,7 +1396,20 @@
       "شركة المطبوعات للتوزيع والنشر (بيروت)"
     ],
     "shop": true,
-    "currency": "USD"
+    "currency": "USD",
+    "start": [
+      "https://all-prints.com/Book/ArabicBooks",
+      "https://all-prints.com/Book/GetNewlyCatBooks",
+      "https://all-prints.com/Book/GetAllSoldBooks",
+      "https://all-prints.com/Book/GetDistributeBooks"
+    ],
+    "follow_rx": "/Book/(?:ArabicBooks|GetNewlyCatBooks|GetAllSoldBooks|GetDistributeBooks)\\?",
+    "link_rx": "/Book/BookADetails\\?b=",
+    "link_full": true,
+    "product_rx": "/Book/BookADetails\\?b=",
+    "card": ".mbook-box",
+    "card_title": ".mbook-title h1, .mbook-title h3",
+    "cards_only": true
   },
   {
     "id": "stephan",
