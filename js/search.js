@@ -35,9 +35,10 @@ function loadTitles(){if(TT||TTp)return TTp;TTp=fetch('data/search-titles.json')
 function bookIndex(){
   if(!BOOKS.length&&TT){if(BI&&bLen===-1)return;bLen=-1;
     BI=TT.t.map(t=>({t,T:{t:toks(t),n:''}}));BI.forEach(v=>v.T.n=v.T.t.join(' '));AI=TT.a.map(([a,n])=>({a,n,T:prep(a)}));return}
-  if(BI&&bLen===BOOKS.length)return;
-  bLen=BOOKS.length;const seen=new Map(),au=new Map();
-  for(const b of BOOKS){if(!seen.has(b._k))seen.set(b._k,{t:b.t,T:{t:toks(b.t),n:''}});if(b.a){const k=norm(b.a);if(k&&!au.has(k))au.set(k,{a:b.a,n:0,T:prep(b.a)});if(k)au.get(k).n++}}
+  const CB=typeof CATALOG!=='undefined'?CATALOG:[];           // ومعاهم الكتب اللي من غير سعر أو نافدة (بتظهر في البحث بملاحظة)
+  if(BI&&bLen===BOOKS.length+CB.length)return;
+  bLen=BOOKS.length+CB.length;const seen=new Map(),au=new Map();
+  for(const b of BOOKS.concat(CB)){if(!seen.has(b._k))seen.set(b._k,{t:b.t,T:{t:toks(b.t),n:''}});if(b.a){const k=norm(b.a);if(k&&!au.has(k))au.set(k,{a:b.a,n:0,T:prep(b.a)});if(k)au.get(k).n++}}
   for(const v of seen.values())v.T.n=v.T.t.join(' ');
   BI=[...seen.values()];AI=[...au.values()];
 }

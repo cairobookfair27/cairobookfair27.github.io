@@ -646,7 +646,7 @@ function saveWish(){store.set('wish',wish);const nc=$('nav-wc');if(nc)nc.textCon
 // كتب من غير سعر أونلاين (إصدارات 2027 من releases.js، وقوايم كتب الدور من pubbooks.js)
 // كتاب من غير سعر أو نافد في متجر الدار (CATALOG): قائمتي بتعرض مكان الدار و«السعر غير متاح»
 window.catInfo=k=>{const g=!GROUPS.has(k)&&CGROUPS.get(k);if(!g)return null;const b=g[0],s=storeOf(b.s);
-  return{it:{t:b.t,a:b.a||''},pubs:fairPubs(g),label:`📚 على موقع ${s.name}`,price:g.some(x=>x.st===false)?'غير متوفر حاليًا على موقع الدار، اتأكد من الجناح':'السعر غير متاح، اتأكد من الجناح'}};
+  return{it:{t:b.t,a:b.a||''},pubs:fairPubs(g),label:`📚 على موقع ${esc(s.name)}`,price:g.some(x=>x.st===false)?'غير متوفر حاليًا على موقع الدار، اتأكد من الجناح':'السعر غير متاح، اتأكد من الجناح'}};
 window.extInfo=k=>(window.nrInfo&&window.nrInfo(k))||(window.pbInfo&&window.pbInfo(k))||window.catInfo(k)||null;
 function renderWish(){
   const nc=$('nav-wc'); if(nc) nc.textContent=wish.length?`(${wish.length})`:'';
