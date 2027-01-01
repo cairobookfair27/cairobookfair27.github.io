@@ -408,6 +408,14 @@ def parse_product(st, url, html):
                     if stock is False:                                      # نافد ومن غير سعر: بيتسجّل «غير متوفر»
                         return rec(st["id"], d.get("name"), url, None, None, au or author_in_page(soup, st), br, False, cur=off.get("priceCurrency"), catalog=True)
                     ld = ld or (d.get("name"), au, br)                # JSON-LD من غير سعر (زي الربيع): نكمّل ندوّر على السعر في الصفحة
+    # ld_only: المتجر بيكتب سعر الكتاب في JSON-LD دايمًا، فلو مفيش سعر هناك (زي بيت الكتب: 0 للكتاب «غير متاح»)
+    # مانكمّلش ندوّر في الصفحة، لأن أول سعر تحت العنوان بيبقى سعر كتاب تاني من «كتب مشابهة». بيتسجّل «السعر غير متاح».
+    if st.get("ld_only") and ld and isinstance(ld[0], str) and ld[0].strip():
+        box = soup.select_one(st.get("ld_box") or ".single-product-details")          # بيانات الكتاب نفسه (من غير «كتب مشابهة»)
+        out = False if box and re.search(r"غير متاحة?|أعلمني عند توفر", box.get_text(" ")) else None   # «غير متاح» = نافد («غير متوفر حاليًا»)
+        x = rec(st["id"], ld[0], url, None, None, ld[1] or author_in_page(soup, st), ld[2], out, catalog=True)
+        if x: CATALOG_PAGES.add(url)
+        return x
     # بديل: بيانات JSON جوه الصفحة (مواقع Next.js / Nuxt وغيرها)
     x = dokuzsoft_product(st, url, soup) if st.get("platform") == "dokuzsoft" else None   # منصة Dokuzsoft التركية (زي الدار الشامية)
     if x: return x
