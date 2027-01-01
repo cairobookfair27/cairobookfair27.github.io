@@ -49,10 +49,26 @@ def next_pages(soup, url):
     return out
 
 
+def find_search(http, base):
+    """رابط البحث من فورم البحث في الصفحة الرئيسية لأبجد نفسها (GET بس)، بدل ما نخمّنه. بيرجع شكل الرابط فيه {q} أو None."""
+    r = http.get(urljoin(base, "/"))
+    if r is None: return None
+    soup = BeautifulSoup(r.text, "html.parser")
+    for f in soup.find_all("form"):
+        if (f.get("method") or "get").lower() != "get": continue
+        inp = f.find("input", attrs={"type": "search"}) or next((i for i in f.find_all("input", attrs={"name": True})
+                  if (i.get("type") or "text").lower() in ("text", "search") and re.search(r"q|search|keyword|term|query|بحث", i["name"] + " " + (i.get("placeholder") or ""), re.I)), None)
+        if inp is None or not inp.get("name"): continue
+        act = urljoin(base, f.get("action") or "/")
+        extra = "".join(f"&{quote(i['name'])}={quote(i.get('value') or '')}" for i in f.find_all("input", attrs={"type": "hidden", "name": True}))
+        return act + ("&" if "?" in act else "?") + quote(inp["name"]) + "={q}" + extra
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="https://www.abjjad.com")
-    ap.add_argument("--search", default="/search?q={q}", help="شكل رابط البحث في أبجد")
+    ap.add_argument("--search", default="auto", help="شكل رابط البحث في أبجد ({q} مكان الاسم)، أو auto = من فورم البحث في الصفحة الرئيسية")
     ap.add_argument("--budget", type=int, default=600, help="ثواني")
     ap.add_argument("--max-search", type=int, default=60)
     ap.add_argument("--src", default=SRC)
@@ -100,12 +116,15 @@ def main():
     except (OSError, ValueError): queue = []
     known = {F.akey(n) for n in pages.values() if n}
     n = 0; misses = 0
-    for name in queue:
+    search = a.search if a.search != "auto" else find_search(http, a.base)
+    SB.log(f"أبجد: رابط البحث: {search or 'مالقيناش فورم بحث، هنكمّل بالصفحات المعروفة بس'}")
+    tried = []; results_seen = {}                                   # لو نتايج البحث هي هي مهما كان الاسم، يبقى البحث مش شغال
+    for name in ([] if not search else queue):
         if stop or n >= a.max_search or time.time() - t0 > a.budget: break
         k = F.akey(name)
         if k in known or time.time() - state["searched"].get(name, 0) < 30 * 86400: continue
-        n += 1; state["searched"][name] = time.time()
-        r = http.get(urljoin(a.base, a.search.format(q=quote(name))))
+        n += 1; state["searched"][name] = time.time(); tried.append(name)
+        r = http.get(urljoin(a.base, search.format(q=quote(name))))
         if r is None:
             why = http.summary()
             if "robots" in why or "HTTP 404" in why or "HTTP 403" in why or "HTTP 429" in why:
@@ -123,6 +142,12 @@ def main():
                 u = urljoin(a.base, x["href"].split("?")[0].rstrip("/"))
                 u = u if u.endswith("/books") else u + "/books"
                 if u not in hits: hits.append(u)
+        sig = tuple(sorted({AUTH_RX.search(x["href"]).group(1) for x in soup.find_all("a", href=True) if AUTH_RX.search(x["href"])}))
+        results_seen[sig] = results_seen.get(sig, 0) + 1
+        if n >= 5 and len(results_seen) == 1:
+            SB.log("أبجد: نتايج البحث هي هي مهما كان الاسم، يعني البحث مش شغال بالشكل ده. وقفنا البحث"); 
+            for nm in tried: state["searched"].pop(nm, None)
+            break
         if not hits and misses < 5:
             misses += 1; SB.log(f"   {name}: مالقيتش صفحة بنفس الاسم بالظبط" + (f" (الكتّاب في النتايج: {' | '.join(seen_names)})" if seen_names else " (مفيش كتّاب في النتايج)"))
         for u in hits[:2]:                                # لو فيه اتنين بنفس الاسم: build_author_books بيختار اللي كتبه في المتاجر
