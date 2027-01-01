@@ -121,7 +121,13 @@
       "دار نهضة مصر للنشر",
       "شركة نهضة مصر للصحافة والإعلام"
     ],
-    "shop": true
+    "shop": true,
+    "currency": "EGP",
+    "sitemaps": [
+      "/sitemap_ar.xml"
+    ],
+    "product_rx": "^https://nahdetmisrbookstore\\.com/ar/(?!pages/|products?/|terms-and-conditions|privacy-policy|cookie-policy|categories/|category/|brands?/|search|cart|account|login)[^/?#]+/?$",
+    "reset": "2027-01-01"
   },
   {
     "id": "daralsalam",
