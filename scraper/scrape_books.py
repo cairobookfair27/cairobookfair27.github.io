@@ -149,7 +149,7 @@ AU_LABEL = r"(?:اسم\s+ال?مؤل[ّ]?فة?|ال?مؤل[ّ]?فة?|المؤل�
 AU_TAG = re.compile(r"^\s*" + AU_LABEL + r"\s*[:：_|\-–]\s*(.{2,120}?)\s*$", re.I)            # وسم زي «تأليف: جورج أريون» أو author:Name
 AU_TXT = re.compile(r"(?<![\w\u0600-\u06FF])(?<!عن )(?<!عن ال)" + AU_LABEL + r"\s*[:：]\s*([^\n\r|]{2,120})", re.I)   # «اسم المؤلف : أحمد مراد» في الوصف
 AU_STOP = re.compile(r"\s*(?:[|؛;•]|\s[-–]\s|(?<!\w)(?:ال)?(?:مترجم|ترجمة|تعريب|الناشر|دار النشر|الرسوم|رسوم|رسم|تحقيق|مراجعة|تقديم|عدد الصفحات|الصفحات|سنة النشر|الطبعة|ISBN|Publisher|Translat\w*|Illustrat\w*|Pages)(?!\w)\s*[:：]?).*$", re.I)
-AU_BAD = re.compile(r"(?:^|\s)(?:ال)?(?:دار|مكتبة|مكتبات|للنشر|النشر|للطباعة|والتوزيع|مؤسسة|مركز|شركة|منشورات|مجموعة\s+مؤلفين|مؤلفين|غير\s+معروف|متنوع|متنوعة|روايات|سلسلة|قصص)(?:\s|$)|publish|press\b|books?\b|\bteam\b|series\b|collection\b|various|unknown|my store|\bltd\b|\binc\b|https?:|www\.", re.I)
+AU_BAD = re.compile(r"(?:^|\s)(?:ال)?(?:دار|مكتبة|مكتبات|للنشر|النشر|للطباعة|والتوزيع|مؤسسة|مركز|شركة|منشورات|مجموعة\s+مؤلفين|مؤلفين|المؤلفون|الرسامين|الرسامون|غير\s+معروف|متنوع|متنوعة|روايات|سلسلة|قصص)(?:\s|$)|publish|press\b|books?\b|\bteam\b|series\b|collection\b|various|unknown|my store|\bltd\b|\binc\b|https?:|www\.", re.I)
 AU_ATTR = re.compile(r"author|writer|mualef|moalef|muallif|almualif|al-?mo?allif|كاتب|مؤلف|تأليف|%d9%85%d8%a4%d9%84%d9%81|%d9%83%d8%a7%d8%aa%d8%a8|%d8%aa%d8%a3%d9%84%d9%8a%d9%81", re.I)
 AU_NOT = re.compile(r"translat|ترجم|مترجم|illustrat|رسوم|رسام|publisher|ناشر|نشر|%d8%aa%d8%b1%d8%ac%d9%85", re.I)
 
