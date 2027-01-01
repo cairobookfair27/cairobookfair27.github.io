@@ -96,7 +96,7 @@ function renderAwards(){
   else if(!PRICE)computePrices();
   const all=(AW.items||[]).map((it,i)=>[it,i]);
   const years=[...new Set(all.map(([x])=>x.y))].sort((a,b)=>b-a);
-  const nq=norm(f.q),L=all.filter(([x,i])=>(!nq||norm(x.t+' '+x.a+' '+(x.pub||'')).includes(nq))&&(!f.p.length||f.p.includes(x.p))&&(!f.g.length||f.g.includes(x.g))&&(!f.c.length||f.c.includes(PC[x.p]))&&(!f.st.length||f.st.includes(x.st))&&(!f.y.length||f.y.includes(x.y))&&(!f.fair||fairOf(x,i))&&(!f.price||(PRICE&&PRICE.has(i))));
+  const nq=norm(f.q),L=all.filter(([x,i])=>(!window.awExtraFilter||awExtraFilter(x,i))&&(!nq||norm(x.t+' '+x.a+' '+(x.pub||'')).includes(nq))&&(!f.p.length||f.p.includes(x.p))&&(!f.g.length||f.g.includes(x.g))&&(!f.c.length||f.c.includes(PC[x.p]))&&(!f.st.length||f.st.includes(x.st))&&(!f.y.length||f.y.includes(x.y))&&(!f.fair||fairOf(x,i))&&(!f.price||(PRICE&&PRICE.has(i))));
   const nf=all.filter(([x,i])=>fairOf(x,i)).length,np=PRICE?PRICE.size:0;
   let h=`<h2>🏆 كتب الجوايز</h2><p class="lead">الكتب اللي وصلت القوايم الطويلة والقصيرة أو فازت في ${AW.prizes.length.toLocaleString('ar-EG')} جايزة مصرية وعربية (رواية، قصة، شعر، مسرح، أطفال، دراسات، ترجمة…) من ${years[years.length-1]||2017} لـ ${years[0]||2026}: ${all.length.toLocaleString('ar-EG')} عمل، منهم ${nf.toLocaleString('ar-EG')} موجودين في المعرض (عند الدار الأصلية أو دار أو مكتبة تانية)${booksReady?'':' (بنحسب المكتبات…)'}${PRICE?' و'+np.toLocaleString('ar-EG')+' ليهم سعر أونلاين':''}.</p>`;
   h+=`<input class="aw-q" id="aw-q" type="search" placeholder="دوّر باسم الكتاب أو المؤلف أو الدار" autocomplete="off" aria-label="دوّر في كتب الجوايز" value="${esc(f.q)}">`;
@@ -121,7 +121,8 @@ function renderAwards(){
 }
 window.renderAwards=renderAwards;
 /* لـ awards-plus.js: القوايم والأماكن والأسعار */
-window.AWX={ready:()=>!!AW,items:()=>(AW&&AW.items)||[],load,key,toks,lbl,SHORT,STG,ORD,byKey:k=>BYKEY.get(k)||[],byPub:id=>BYPUB.get(id)||[],bySell:id=>BYSELL.get(id)||[],
+window.awSetFilter=o=>{f={p:[],st:[],y:[],g:[],c:[],fair:false,price:false,q:'',...o};lim=60;if(curView==='awards')renderAwards();else go('awards')};
+window.AWX={ready:()=>!!AW,live:()=>(AW&&AW.live)||[],items:()=>(AW&&AW.items)||[],load,key,toks,lbl,SHORT,STG,ORD,byKey:k=>BYKEY.get(k)||[],byPub:id=>BYPUB.get(id)||[],bySell:id=>BYSELL.get(id)||[],
   ensure:()=>{if(AW&&booksReady&&!PRICE)computePrices();return !!PRICE},sell:i=>(SELL&&SELL.get(i))||[],price:i=>PRICE&&PRICE.get(i),last:()=>LAST,rerender:()=>{if(curView==='awards')renderAwards()}};
 
 document.addEventListener('click',e=>{

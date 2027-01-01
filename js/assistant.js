@@ -330,6 +330,7 @@ async function reply(raw){
     return 'الخرايط الرسمية اللي عندنا فيها القاعات والأجنحة والأبواب بس، ومفيهاش أماكن الخدمات (الحمامات والأكل والمصلى…). اسأل أي حد من المنظمين أو اتبع اليافطات جوه المعرض.';
   if(/رشح|رشحلي|ترشيح|اقترح|اقترحلي|اختارلي|اختار لي|ميزاني|عندي \d+|معايا \d+|اشتري ايه|اقرا ايه/.test(t))
     return 'عندي أداتين تساعدك تختار من غير ما أميل لدار على حساب التانية:<div class="btns"><button class="ic" data-asfn="openWheel">🎡 اختارلي كتاب (بميزانية)</button><button class="ic" data-asfn="openPick">🎲 رشّح لي كتاب (بالتصنيف)</button></div>';
+  if(window.asstAwards){const r=await window.asstAwards(raw,t);if(r)return r}   // كتب الجوايز (awards-plus.js)
   if(/تهت|توهت|انا فين|مش عارف انا فين/.test(t)&&!standCodes(raw).length)
     return 'ولا يهمك 🙂 قولي إنت واقف عند جناح كام (الرقم مكتوب على الجناح، زي B12)، وأنا أقولك مين حواليك وأقرب باب. أو افتح الأداة دي:<div class="btns"><button class="ic" data-asfn="openHere">📍 أنا واقف عند جناح…</button></div>';
   if(/قارن سعر الجناح|سعر الجناح|ارخص من الاونلاين|السعر في الجناح/.test(t))

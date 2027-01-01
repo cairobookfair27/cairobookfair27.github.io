@@ -109,7 +109,8 @@ for path in FILES:
 items.sort(key=lambda x: (-x["y"], x["p"], x.get("cat", ""), ORDER[x["st"]], x.get("r", 9), x["t"]))
 YEARS = [min(x["y"] for x in items), max(x["y"] for x in items)]
 out = {"note": "قوايم الجوايز العربية من مواقعها الرسمية والصحافة، كل عمل بمصدره (src). stage: winner/shortlist/longlist، وكل عمل مكتوب مرة واحدة في السنة بأعلى مرحلة وصلها. g = النوع.",
-       "years": YEARS, "prizes": prizes, "items": items}
+       "years": YEARS, "prizes": prizes, "items": items,
+       "live": [{"p": x["prize_id"], "y": int(x["year"]), "status": x.get("status", ""), "next": x.get("next", ""), "src": x.get("source", "")} for x in json.load(open(os.path.join(SRC, "live.json")))["live"]]}   # دورات لسه شغالة
 json.dump(out, open(os.path.join(ROOT, "data/awards.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(items), "عمل،", sum(1 for x in items if x.get("pid")), "مربوط بدار في المعرض؛ اتشال:", dropped)
 
