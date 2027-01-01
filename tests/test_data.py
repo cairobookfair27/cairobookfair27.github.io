@@ -54,6 +54,16 @@ for sid, n in idx["counts"].items():
         check(bad == 0, f"{sid}: {bad} كتاب برابط غريب أو سعر مش منطقي")
 check(sum(idx["counts"].values()) > 1000, "عدد الكتب قليل جدًا")
 
+# الدار اللي ليها أكتر من جناح: أي لينك (موقع أو فيسبوك) عند جناح لازم يكون عند كل أجنحتها (python tools/sync_links.py بيكمّلها)
+from collections import defaultdict
+_by = defaultdict(list)
+for p in pubs:
+    if p.get("name"): _by[(p["name"], p.get("country") or "")].append(p)
+for (nm, _), L in _by.items():
+    for k in ("web", "fb"):
+        have = [p for p in L if (p.get("links") or {}).get(k)]
+        check(not have or len(have) == len(L), f"«{nm}»: لينك {k} ناقص في جناح من أجنحتها (شغّل tools/sync_links.py)")
+
 # إصدارات 2027: اسم الدار لازم يكون مطابق للجداول الرسمية، وكل كتاب ليه عنوان
 try:
     NR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "new-releases.json"), encoding="utf-8")).get("pubs", {})
