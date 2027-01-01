@@ -17,7 +17,7 @@ const css=`
 #asst header .rd-mwrap{display:flex}
 #asst-fab svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 4px rgba(0,0,0,.28))}
 #asst-fab:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
-#asst-fab .bub{position:absolute;bottom:46px;inset-inline-start:34px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0d7a8c);border-radius:14px;border-end-start-radius:4px;padding:4px 9px;font:inherit;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
+#asst-fab .bub{position:absolute;bottom:46px;inset-inline-start:34px;white-space:nowrap;background:var(--card,#fff);color:var(--ink,#1f2a2e);border:2px solid var(--acc,#0b6b7b);border-radius:14px;border-end-start-radius:4px;padding:4px 9px;font:inherit;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none}
 #asst-fab.talk .bub,#asst-fab:hover .bub,#asst-fab:focus-visible .bub{opacity:1;transform:none}
 #asst-fab .rd-all{transform-origin:30px 76px;animation:rd-bob 3.2s ease-in-out infinite}
 #asst-fab .rd-head{transform-origin:30px 30px;transition:transform .3s}
@@ -38,12 +38,12 @@ const css=`
 body.asst-open #asst-fab{display:none}
 #asst{position:fixed;z-index:41;inset-inline:8px;bottom:calc(70px + env(safe-area-inset-bottom));max-width:460px;margin-inline-end:auto;height:min(72vh,620px);background:var(--card,#fff);color:var(--ink,#1f2a2e);border:1px solid var(--line,#ddd);border-radius:18px;box-shadow:0 14px 44px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
 body.asst-open #asst{display:flex}
-#asst header{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--acc,#0d7a8c);color:#fff}
+#asst header{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--acc,#0b6b7b);color:#fff}
 #asst header b{flex:1;font-size:16px}
 #asst header button{background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:10px;min-width:40px;min-height:40px;font-size:18px;cursor:pointer}
 #asst-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain}
 #asst .m{max-width:88%;padding:9px 12px;border-radius:14px;line-height:1.65;font-size:15px;overflow-wrap:anywhere}
-#asst .m.u{align-self:flex-end;background:var(--acc,#0d7a8c);color:#fff;border-end-end-radius:4px}
+#asst .m.u{align-self:flex-end;background:var(--acc,#0b6b7b);color:#fff;border-end-end-radius:4px}
 #asst .m.b{align-self:flex-start;background:var(--bg,#f3f6f7);border:1px solid var(--line,#e2e8ea);border-end-start-radius:4px}
 #asst .m.b .sub{font-size:13px;opacity:.8}
 #asst .m.b ul{margin:4px 0;padding-inline-start:18px}
@@ -54,9 +54,9 @@ body.asst-open #asst{display:flex}
 #asst .asst-chips button{white-space:nowrap;flex:none}
 #asst form{display:flex;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line,#e2e8ea)}
 #asst input{flex:1;min-width:0;font:inherit;font-size:16px;border:1px solid var(--line,#ccd);border-radius:12px;padding:10px 12px;background:var(--bg,#fff);color:inherit}
-#asst form button{border:0;border-radius:12px;background:var(--acc,#0d7a8c);color:#fff;font:inherit;font-weight:800;padding:0 16px;min-height:44px;cursor:pointer}
+#asst form button{border:0;border-radius:12px;background:var(--acc,#0b6b7b);color:#fff;font:inherit;font-weight:800;padding:0 16px;min-height:44px;cursor:pointer}
 #asst #asst-mic{padding:0 12px;font-size:20px;background:var(--acc2,#e3f2f4);color:var(--ink,#1f2a2e);border:1px solid var(--line,#ccd)}#asst #asst-mic.rec{background:#c62828;color:#fff;border-color:#c62828}
-#asst header #asst-say[aria-pressed=true]{background:#fff;color:var(--acc,#0d7a8c)}
+#asst header #asst-say[aria-pressed=true]{background:#fff;color:var(--acc,#0b6b7b)}
 #asst .m.b .rd{font:inherit;font-size:12.5px;border:1px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;border-radius:99px;padding:4px 10px;min-height:32px;margin-top:6px;cursor:pointer}
 #asst .typing{opacity:.7;font-style:italic}
 `;

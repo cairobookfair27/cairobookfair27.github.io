@@ -8,10 +8,10 @@
   css.textContent='.bgt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0}'+
   '.bgt label{display:block;font-weight:700;margin-bottom:4px}.bgt input{width:100%;box-sizing:border-box;min-height:44px;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg,#fff);color:inherit}'+
   '.bgt .bl{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:3px 0;font-size:14px}.bgt .bl b{font-size:16px}'+
-  '.bgt .bar{height:12px;border-radius:8px;background:var(--line);overflow:hidden;margin:8px 0 4px}.bgt .bar i{display:block;height:100%;background:#2f8a4a;transition:width .2s}.bgt .bar.over i{background:#c0392b}'+
-  '.bgt .msg{font-weight:800;font-size:15px;margin-top:4px}.bgt .msg.over{color:#c0392b}.bgt .msg.ok{color:#2f8a4a}'+
+  '.bgt .bar{height:12px;border-radius:8px;background:var(--line);overflow:hidden;margin:8px 0 4px}.bgt .bar i{display:block;height:100%;background:#287a40;transition:width .2s}.bgt .bar.over i{background:#c0392b}'+
+  '.bgt .msg{font-weight:800;font-size:15px;margin-top:4px}.bgt .msg.over{color:#c0392b}.bgt .msg.ok{color:#287a40}'+
   '.wgrp{margin:10px 0 0}.wgrp h3{font-size:15px;margin:8px 0 2px}.wbought{min-height:44px;min-width:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit;font:inherit;font-size:14px;cursor:pointer}'+
-  '.wbought[aria-pressed=true]{background:#2f8a4a;border-color:#2f8a4a;color:#fff;font-weight:700}.wrow.done b{text-decoration:line-through;opacity:.75}';
+  '.wbought[aria-pressed=true]{background:#287a40;border-color:#287a40;color:#fff;font-weight:700}.wrow.done b{text-decoration:line-through;opacity:.75}';
   document.head.appendChild(css);
   const num=v=>{const s=String(v||'').replace(/[٠-٩]/g,d=>AR.indexOf(d)).replace(/[٫,]/g,'.').replace(/[،\s]/g,'').replace(/[^0-9.]/g,'');const n=parseFloat(s);return isFinite(n)&&n>0?n:0};
   const money=n=>'حوالي '+fmt(Math.round(n*100)/100);
