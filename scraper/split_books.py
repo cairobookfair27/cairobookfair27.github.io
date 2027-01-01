@@ -20,7 +20,7 @@ books = [b for b in books_all if _ok(b)]
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import nonbook
-    _nb = len(books); books = [b for b in books if not nonbook.not_book(b.get("t"))]
+    _nb = len(books); books = [b for b in books if not nonbook.not_book(b.get("t"), b.get("u"))]
     print(f"nonbook: شلنا {_nb - len(books)} منتج مش كتاب")
 except Exception as e:
     print("nonbook: skipped:", e)

@@ -24,9 +24,14 @@ SOFT = re.compile(
 BOOK_WORD = re.compile(r"\b(?:books?|bks|storybooks?|board\s+book|workbook|skill\s+sharpeners|klutz|atlas)\b|كتاب|كتب|ورق\s*م|غلاف|مجلد", re.I)
 
 
-def not_book(title):
+# تبرعات وإعلانات المتجر نفسه (ساعات بتيجي منتجات بسعر صفر): من الرابط أو العنوان
+DONATE_URL = re.compile(r"donat|تبرع|%d8%aa%d8%a8%d8%b1%d8%b9", re.I)
+NOTICE = re.compile(r"^\s*(?:تبرع|تبرّع)(?:\s|$)|متواجدون\s+في\s+الجناح|^\s*معرض\s+\S+.*\bللكتاب\b.*\d{4}", re.I)
+
+
+def not_book(title, url=""):
     t = str(title or "")
-    return bool(HARD.search(t) or (SOFT.search(t) and not BOOK_WORD.search(t)))
+    return bool(HARD.search(t) or NOTICE.search(t) or DONATE_URL.search(str(url or "")) or (SOFT.search(t) and not BOOK_WORD.search(t)))
 
 
 if __name__ == "__main__":
