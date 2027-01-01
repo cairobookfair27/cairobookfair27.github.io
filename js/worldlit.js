@@ -33,6 +33,8 @@ function sellers(w){const L=copies(w),m=new Map();L.forEach(b=>storeStands(b.s).
 const pubStands=w=>(w.pub||[]).flatMap(p=>(p.id||[]).map(id=>BYID[id]).filter(Boolean));
 const inFair=w=>pubStands(w).length>0||sellers(w).length>0;
 const wkey=w=>{const g=GROUPS.get(w._k);return g&&copies(w).some(b=>g.includes(b))?w._k:'wl:'+w._k};
+// للملفات التانية (js/worldlit-plus.js: الاختصار والشارات وصفحة الدار)
+window.WLX={load,ready:()=>!!WL,works,countries,copies,sellers,pubStands,label,flag,bkey,toks,distinct};
 window.wlInfo=function(k){if(!WL||!String(k).startsWith('wl:'))return null;const w=works().find(x=>'wl:'+x._k===k);
   return w?{it:{t:w.t,a:w.a},pubs:[...new Map([...pubStands(w),...sellers(w)].map(p=>[p.id,p])).values()],label:'🌍 '+label(w.c),price:'اسأل عليه في الجناح'}:null};
 

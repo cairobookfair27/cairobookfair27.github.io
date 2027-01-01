@@ -144,6 +144,10 @@ try:
         # مفيش أي حاجة من الشغل الداخلي قدام الزائر (قرار عمر): لا صفحة حالة ولا أسماء ملفات ولا سكريبتات
         txt = pg.evaluate("document.body.innerHTML")
         check("status.html" not in txt and "stores.json" not in pg.evaluate("document.body.innerText"), "مفيش لينك لصفحة الحالة ولا أسماء ملفات قدام الزائر")
+        # أدب من حول العالم في كل الصفحات زي كتب الجوايز (js/worldlit-plus.js)
+        for v in ["halls", "list", "tour", "mybooks", "prices"]:
+            pg.evaluate("h=>location.hash=h", v); pg.wait_for_timeout(250)
+            check(pg.locator(".view.on .wl-chip").count() == 1, f"أدب من حول العالم: اختصار في {v}")
         pg.evaluate("location.hash='new'"); pg.wait_for_timeout(600)
         check(pg.evaluate("!/[٠-٩]\\s*·|·\\s*[٠-٩]/.test(document.querySelector('.view.on').innerText)"), "مفيش نقطة «·» جنب رقم عربي (بتتقري صفر)")
         check(pg.locator(".nr-d1 summary .nr-cnt").count() > 0, "إصدارات 2027: عدد الكتب في شارة لوحده")
