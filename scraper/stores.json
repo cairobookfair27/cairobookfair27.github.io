@@ -1506,14 +1506,26 @@
     "publishers": [
       "دار ابن حزم للطباعة والنشر والتوزيع (بيروت)"
     ],
-    "shop": false,
+    "shop": true,
+    "currency": "USD",
     "start": [
-      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=7"
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=2",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=4",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=5",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=7",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=9",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=10",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=11",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=15",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=16",
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=17",
+      "https://www.daribnhazm.com/arabic/books/lastaddedbooks.aspx",
+      "https://www.daribnhazm.com/arabic/books/ABooks.aspx?catID=1"
     ],
-    "follow_rx": "(?i)/arabic/books/displaybooks\\.aspx\\?",
+    "follow_rx": "(?i)/arabic/books/(?:displaybooks|lastaddedbooks|abooks)\\.aspx\\?",
     "link_rx": "(?i)/arabic/books/showbook\\.aspx\\?bookid=\\d+",
     "link_full": true,
     "product_rx": "(?i)/arabic/books/showbook\\.aspx\\?bookid=\\d+",
-    "catalog": "موقع الدار فيه صفحة لكل كتاب، ومش واضح إن فيه بيع أونلاين"
+    "title_sel": "#BodyContent_titlebook"
   }
 ]

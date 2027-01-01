@@ -87,7 +87,7 @@
     "مكتبة تنمية": {
       "status": "added",
       "url": "https://tanmiabooks.com",
-      "note": "البحث جوه الدومين طلّع صفحات /product/ (WooCommerce)، اتضاف tanmia",
+      "note": "البحث جوه الدومين طلّع صفحات /product/ (WooCommerce)، اتضاف tanmia؛ الفحص (probe-53150015710): Cloudflare بيرجّع HTTP 526 (شهادة السيرفر الأصلي بايظة)، مشكلة عندهم. robots بيسمح للبوتات العامة",
       "date": "2027-01-01"
     },
     "سما للنشر والتوزيع": {
@@ -913,9 +913,9 @@
       "date": "2026-12-31"
     },
     "دار ابن حزم للطباعة والنشر والتوزيع (بيروت)": {
-      "status": "catalog",
+      "status": "added",
       "url": "https://www.daribnhazm.com",
-      "note": "صفحة لكل كتاب ShowBook.aspx?bookid=، اتضاف ibnhazm ككتالوج، مستني الفحص",
+      "note": "متجر بأسعار بالدولار وسلة (ShowBook.aspx?bookid=)، العنوان في #BodyContent_titlebook؛ اتجرّب على عينة الفحص probe-53150015710 وطلع السعر صح. الموقع بطيء (ReadTimeout في الرئيسية)",
       "date": "2027-01-01"
     },
     "دار كنوز المعرفة للنشر والتوزيع (الأردن)": {
