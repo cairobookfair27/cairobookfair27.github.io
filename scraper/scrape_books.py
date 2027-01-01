@@ -20,7 +20,7 @@
 
 السكربت مهذب: طلب واحد كل ثانية تقريبًا لكل موقع، ويحترم robots.txt.
 """
-import argparse, json, re, sys, time, urllib.robotparser
+import argparse, html as _html, json, re, sys, time, urllib.robotparser, zlib
 from urllib.parse import urljoin, urlparse, unquote
 from xml.etree import ElementTree as ET
 
@@ -61,11 +61,13 @@ def log(*a):
 
 class Polite:
     def __init__(self, base):
-        self.last = 0; self.bad = {}; self.diag = {}
+        self.last = 0; self.bad = {}; self.diag = {}; self.sitemaps = []
         self.rp = urllib.robotparser.RobotFileParser()
         try:
             r = S.get(urljoin(base, "/robots.txt"), timeout=20)
-            if r.status_code == 200: self.rp.parse(r.text.splitlines())
+            if r.status_code == 200:
+                self.rp.parse(r.text.splitlines())
+                self.sitemaps = [u.strip() for u in (self.rp.site_maps() or []) if u and u.strip()]   # سطور «Sitemap:» في robots.txt
             elif r.status_code >= 500: self.rp.disallow_all = True; log(f"   robots.txt رجع {r.status_code}")
             else: self.rp = None          # زي جوجل: لو robots.txt مش موجود يبقى مفيش قيود
         except requests.RequestException:
@@ -523,26 +525,84 @@ SALLA_TXT = re.compile(r"https?:(?:\\?/){2}[^\s\"'<>]+?/p\d{5,}(?![\d\w])")   # 
 def is_salla(st): return st.get("platform") == "salla"
 
 
+def same_site(url, base_url):
+    """نفس شرط rec(): الرابط على دومين المتجر أو دومين فرعي منه."""
+    try: h = (urlparse(url).hostname or "").lower(); b = (urlparse(base_url).hostname or "").lower()
+    except ValueError: return False
+    if b.startswith("www."): b = b[4:]
+    return bool(h and b) and (h == b or h.endswith("." + b) or b.endswith("." + h))
+
+
+SM_MAX = 20 * 1024 * 1024     # حد أقصى للـsitemap بعد فك الضغط (حماية من ملف ضغط ضخم)
+SM_ENT = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)")
+SM_LOC = re.compile(r"<((?:\w+:)?loc)\b[^>]*>\s*(?:<!\[CDATA\[)?\s*(.*?)\s*(?:\]\]>)?\s*</(?:\w+:)?loc>", re.I | re.S)
+
+
+def sm_unzip(raw):
+    """يفك gzip لو المحتوى مضغوط فعلًا (بنبص على أول بايتين، مش على الاسم ولا الـheader)."""
+    if raw[:2] != b"\x1f\x8b": return raw
+    try: return zlib.decompressobj(16 + zlib.MAX_WBITS).decompress(raw, SM_MAX)
+    except zlib.error: return b""
+
+
+def sm_text(raw):
+    """نص XML نضيف: من غير BOM ولا أي حاجة قبل أول وسم، ومن غير سطر <?xml ...?> (علشان ET يقرا النص كما هو)."""
+    enc = "utf-8"
+    for bom, e in ((b"\xef\xbb\xbf", "utf-8-sig"), (b"\xff\xfe", "utf-16"), (b"\xfe\xff", "utf-16")):
+        if raw.startswith(bom): enc = e; break
+    else:
+        m = re.search(rb"<\?xml[^>]*encoding=[\"']([\w.-]+)", raw[:500])
+        if m: enc = m.group(1).decode("ascii", "ignore")
+    try: t = raw.decode(enc, "replace")
+    except LookupError: t = raw.decode("utf-8", "replace")
+    t = t.lstrip("\ufeff")
+    i = t.find("<?xml")
+    if i >= 0:
+        j = t.find("?>", i); t = t[j + 2:] if j > 0 else t[i:]
+    else:
+        i = min([j for j in (t.find("<urlset"), t.find("<sitemapindex")) if j >= 0] or [max(t.find("<"), 0)]); t = t[i:]
+    return t.strip()
+
+
+def sm_locs(raw):
+    """روابط <loc> من الـsitemap: [(tag, url)]. السليم بيتقرا زي الأول بالظبط؛ البايظ بنصلّحه، ولو لسه بايظ بنرجع لـregex. None لو مفيش ولا رابط."""
+    raw = sm_unzip(raw)
+    if not raw: return None
+    def pick(root): return [(e.tag, e.text.strip()) for e in root.iter() if isinstance(e.tag, str) and e.tag.endswith("loc") and e.text and e.text.strip()]
+    try: return pick(ET.fromstring(raw))
+    except ET.ParseError: pass
+    t = sm_text(raw)
+    try: return pick(ET.fromstring(SM_ENT.sub("&amp;", t)))
+    except ET.ParseError:
+        out = [(m.group(1), _html.unescape(m.group(2)).strip()) for m in SM_LOC.finditer(t)]          # image:loc بيفضل باسمه علشان نستبعده
+        return [x for x in out if x[1]] or None
+
+
 def sitemap_urls(st, http, mx):
-    seen, urls, queue = set(), [], [urljoin(st["base"], "/sitemap.xml"), urljoin(st["base"], "/sitemap_index.xml")]
+    guess = [urljoin(st["base"], "/sitemap.xml"), urljoin(st["base"], "/sitemap_index.xml")]
+    robots = getattr(http, "sitemaps", []) or []
+    foreign = [u for u in robots if not same_site(u, st["base"])]
+    if foreign: http.diag["sm_foreign"] = sorted({urlparse(u).hostname or u for u in foreign})[:3]
+    queue = list(dict.fromkeys([u for u in robots if same_site(u, st["base"])][:3] + guess))   # اللي في robots.txt الأول (أول 3 بس علشان الوقت)، بعدين التخمين
+    seen, urls = set(), []
     while queue and len(urls) < mx:
         sm = queue.pop(0)
         if sm in seen: continue
         seen.add(sm)
         r = http.get(sm)
         if not r: continue
-        try: root = ET.fromstring(r.content)
-        except ET.ParseError: http.diag["sm_bad"] = http.diag.get("sm_bad", 0) + 1; continue
+        locs = sm_locs(r.content)
+        if locs is None: http.diag["sm_bad"] = http.diag.get("sm_bad", 0) + 1; continue
         http.diag["sm"] = http.diag.get("sm", 0) + 1
-        for loc in root.iter():
-            if not loc.tag.endswith("loc") or not loc.text: continue
-            u = loc.text.strip()
+        for tag, u in locs:
             http.diag["locs"] = http.diag.get("locs", 0) + 1
             ex = http.diag.setdefault("ex", [])
-            if len(ex) < 3 and not u.endswith(".xml"): ex.append(unquote(urlparse(u).path)[:60])
-            if u.endswith(".xml") or "sitemap" in u.lower():
-                if re.search(r"product|book|item|sitemap(_index)?\.xml$|sitemap-\d", u, re.I): queue.append(u)
-            elif "image" in loc.tag: continue
+            is_sm = re.search(r"\.xml(\.gz)?$", u, re.I)
+            if len(ex) < 3 and not is_sm: ex.append(unquote(urlparse(u).path)[:60])
+            if not same_site(u, st["base"]): continue                    # rec() بيرفض أي رابط برا دومين المتجر، فمنتعبش نفسنا
+            if is_sm or "sitemap" in u.lower():
+                if re.search(r"product|book|item|sitemap(_index)?\.xml(\.gz)?$|sitemap-\d", u, re.I): queue.append(u)
+            elif "image" in tag: continue
             elif is_salla(st):
                 pth = urlparse(u).path
                 if SALLA_PROD.search(pth) or SALLA_SHORT.match(pth): urls.append(u)   # سلة: المنتجات بس
@@ -706,7 +766,7 @@ def scrape(st, mx):
     log(f"   روابط منتجات: {len(urls)}")
     if not urls and http.diag:                                     # علشان نعرف ليه مالقيناش صفحات كتب
         d = http.diag
-        log(f"   تشخيص: sitemap اتقرا {d.get('sm', 0)} (بايظ {d.get('sm_bad', 0)})، فيه {d.get('locs', 0)} رابط، أمثلة: {' | '.join(d.get('ex', []))}")
+        log(f"   تشخيص: sitemap اتقرا {d.get('sm', 0)} (بايظ {d.get('sm_bad', 0)})، فيه {d.get('locs', 0)} رابط، أمثلة: {' | '.join(d.get('ex', []))}" + (f"، sitemap في robots.txt على دومين تاني واتساب: {' | '.join(d['sm_foreign'])}" if d.get('sm_foreign') else ""))
     res = by_pages(st, http, mx, urls)
     if res: log(f"   تم: {len(res)} كتاب")
     else: log("   لم أستطع قراءة هذا المتجر" + (f" (السبب: {http.summary()})" if http.bad else ""))
