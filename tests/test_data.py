@@ -51,7 +51,11 @@ for sid, n in idx["counts"].items():
             if b.get("m"): h = base   # قوائم أسعار يدوية من الدار (بدون رابط)
             if base and not (h == base or h.endswith("." + base) or base.endswith("." + h)): bad += 1
             if not (0 < float(b.get("p", 0)) <= 200000) or not b.get("t"): bad += 1
+            if "f" in b and not re.fullmatch(r"\d{4}-\d\d-\d\d", str(b["f"])): bad += 1   # أول ظهور
+            if "fair" in b and b["fair"] != 1: bad += 1                                     # قسم المعرض
         check(bad == 0, f"{sid}: {bad} كتاب برابط غريب أو سعر مش منطقي")
+check(not idx.get("f0") or re.fullmatch(r"\d{4}-\d\d-\d\d", str(idx["f0"])), "f0 مش تاريخ")
+check(isinstance(idx.get("fair_src", {}), dict), "fair_src مش قاموس")
 check(sum(idx["counts"].values()) > 1000, "عدد الكتب قليل جدًا")
 
 # الدار اللي ليها أكتر من جناح: أي لينك (موقع أو فيسبوك) عند جناح لازم يكون عند كل أجنحتها (python tools/sync_links.py بيكمّلها)
