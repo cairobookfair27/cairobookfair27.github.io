@@ -207,4 +207,6 @@ $('mic-top').onclick=voiceCommand;
 $('mic-pq').onclick=()=>listen(t=>{const q=t.replace(/[.،؟?]+$/,'');$('pq').value=q;searchBooks(q);setTimeout(()=>speak(clean(($('pres').innerText||'').slice(0,320))),400)});
 applyTheme(false);
 apply();
+// لمساعد المعرض (assistant.js): نفس القراءة بالصوت والتعرّف على الصوت ولوحة «بسمعك» اللي بتظهر الكلام وهو بيتقال
+window.a11yVoice={speak,listen,stop:()=>{spkTok++;try{SS&&SS.cancel()}catch(_){}},canListen:!!SR,canSpeak:!!SS,clean};
 })();

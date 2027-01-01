@@ -55,6 +55,9 @@ body.asst-open #asst{display:flex}
 #asst form{display:flex;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line,#e2e8ea)}
 #asst input{flex:1;min-width:0;font:inherit;font-size:16px;border:1px solid var(--line,#ccd);border-radius:12px;padding:10px 12px;background:var(--bg,#fff);color:inherit}
 #asst form button{border:0;border-radius:12px;background:var(--acc,#0d7a8c);color:#fff;font:inherit;font-weight:800;padding:0 16px;min-height:44px;cursor:pointer}
+#asst #asst-mic{padding:0 12px;font-size:20px;background:var(--acc2,#e3f2f4);color:var(--ink,#1f2a2e);border:1px solid var(--line,#ccd)}#asst #asst-mic.rec{background:#c62828;color:#fff;border-color:#c62828}
+#asst header #asst-say[aria-pressed=true]{background:#fff;color:var(--acc,#0d7a8c)}
+#asst .m.b .rd{font:inherit;font-size:12.5px;border:1px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;border-radius:99px;padding:4px 10px;min-height:32px;margin-top:6px;cursor:pointer}
 #asst .typing{opacity:.7;font-style:italic}
 `;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
@@ -126,10 +129,10 @@ document.body.appendChild(fab);
 
 const box=document.createElement('section');
 box.id='asst';box.setAttribute('role','dialog');box.setAttribute('aria-label',TITLE());
-box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b id="asst-title">${TITLE()}</b><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
+box.innerHTML=`<header><span class="rd-mwrap">${READER(true)}</span><b id="asst-title">${TITLE()}</b><button type="button" id="asst-say" aria-pressed="false" aria-label="اقرأ الردود بصوت عالي" title="اقرأ الردود بصوت">🔈</button><button type="button" id="asst-clear" aria-label="ابدأ محادثة جديدة" title="محادثة جديدة">🧹</button><button type="button" id="asst-x" aria-label="اقفل المساعد">✕</button></header>
 <div id="asst-log" role="log" aria-live="polite"></div>
 <div class="asst-chips" id="asst-chips"></div>
-<form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اكتب اسم دار، أو كتاب، أو رقم جناح…" aria-label="اكتب سؤالك"><button type="submit">ابعت</button></form>`;
+<form id="asst-f" autocomplete="off"><input id="asst-q" type="text" enterkeyhint="send" maxlength="200" placeholder="اكتب اسم دار، أو كتاب، أو رقم جناح…" aria-label="اكتب سؤالك"><button type="button" id="asst-mic" aria-label="اسأل بصوتك" title="اسأل بصوتك">🎤</button><button type="submit">ابعت</button></form>`;
 document.body.appendChild(box);
 
 const log=box.querySelector('#asst-log'),q=box.querySelector('#asst-q'),chips=box.querySelector('#asst-chips');
@@ -160,7 +163,7 @@ function add(cls,html){const d=document.createElement('div');d.className='m '+cl
 function hello(){log.innerHTML='';renderChips();add('b',`أهلاً بيك 👋 أنا ${TITLE()}. أقدر أقولك:<ul><li>📍 الدار أو الجناح فين، وتروحله إزاي من أقرب باب</li><li>💸 سعر كتاب أونلاين، وتلاقيه عند أنهي جناح</li><li>🏛️ كل قاعة فيها إيه</li><li>🧭 أضيف دار لجولتك</li><li>ℹ️ المواعيد والتذاكر وإزاي تروح المعرض</li></ul><span class="sub">بردّ من بيانات الدليل بس، والأسئلة مابتخرجش من موبايلك.</span>`)}
 let started=false;
 function open(){document.body.classList.add('asst-open');if(!started){started=true;hello()}else renderChips();setTimeout(()=>q.focus(),50)}
-function close(){document.body.classList.remove('asst-open');fab.focus()}
+function close(){document.body.classList.remove('asst-open');try{window.a11yVoice&&a11yVoice.stop()}catch(_){}fab.focus()}
 fab.onclick=open;
 /* العينين بتبص ناحية الصباع/الماوس، والفقاعة بتسلّم مرة في الزيارة */
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -333,11 +336,25 @@ async function reply(raw){
 }
 
 let busy=false;
-async function ask(){
+/* الصوت (طلب عمر): 🎤 يسأل بصوته (نفس لوحة «بسمعك» اللي بتظهر الكلام مكتوب وهو بيتقال، للصم كمان)،
+   والرد بيتقري بصوت لو السؤال اتسأل بالصوت، أو لو «🔈 اقرأ الردود» شغال، أو بزرار «🔊 اسمع الرد» تحت كل رد. */
+const V=()=>window.a11yVoice;
+let sayOn=!!store.get('asst_say',false);
+const sayBtn=box.querySelector('#asst-say'),mic=box.querySelector('#asst-mic');
+function syncSay(){sayBtn.setAttribute('aria-pressed',String(sayOn));sayBtn.textContent=sayOn?'🔊':'🔈';sayBtn.setAttribute('aria-label',sayOn?'وقّف قراءة الردود بالصوت':'اقرأ الردود بصوت عالي')}
+syncSay();
+function speakable(d){const c=d.cloneNode(true);c.querySelectorAll('button,.rd,svg').forEach(x=>x.remove());return (V()?V().clean:String)(c.innerText||c.textContent||'').slice(0,900)}
+function readMsg(d){const v=V();if(!v||!v.canSpeak){toast('جهازك مش بيدعم القراءة بالصوت');return}v.speak(speakable(d))}
+sayBtn.addEventListener('click',()=>{sayOn=!sayOn;store.set('asst_say',sayOn);syncSay();if(!sayOn&&V())V().stop();toast(sayOn?'🔊 هقرأ الردود بصوت عالي':'🔈 وقفت قراءة الردود')});
+mic.addEventListener('click',()=>{const v=V();if(!v||!v.canListen){toast('المتصفح ده مش بيدعم التعرف على الصوت. جرّب Chrome');return}
+  if(busy)return;mic.classList.add('rec');v.listen(txt=>{mic.classList.remove('rec');q.value=txt;ask(true)});setTimeout(()=>mic.classList.remove('rec'),12000)});
+async function ask(byVoice){
   const v=q.value.trim();if(!v||busy)return;
   busy=true;q.value='';add('u',esc(v));
   let h;try{h=await reply(v)}catch(e){h='حصلت مشكلة وأنا بدوّر. جرّب تاني.'}
-  add('b',h);busy=false;
+  const d=add('b',h);busy=false;
+  if(V()&&V().canSpeak){const r=document.createElement('button');r.type='button';r.className='rd';r.textContent='🔊 اسمع الرد';r.setAttribute('aria-label','اسمع الرد بصوت');r.onclick=()=>readMsg(d);d.appendChild(r)}
+  if(byVoice===true||sayOn)readMsg(d);
 }
 box.querySelector('#asst-f').addEventListener('submit',e=>{e.preventDefault();ask()});
 box.addEventListener('click',e=>{
