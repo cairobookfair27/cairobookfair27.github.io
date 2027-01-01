@@ -44,7 +44,8 @@ window.renderNew=function(){
   const v=$('v-new');if(!v)return;
   if(!NR){v.innerHTML='<h2 class="t">🆕 إصدارات 2027</h2><div class="empty">بيحمّل…</div>';return}
   const list=Object.entries(NR).filter(([name,x])=>x.items.length&&pubsNamed(name).length);
-  let h=`<h2 class="t">🆕 إصدارات 2027</h2><p class="sm">الجديد عند دور النشر زي ما الدور نفسها أعلنت عنه. كل كتاب ليه مكان داره في المعرض، وسعره لو منشور على موقعها الرسمي.</p>`;
+  for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}   // ترتيب الدور عشوائي كل مرة عشان مفيش دار تتقدم على دار (قرار عمر)
+  let h=`<h2 class="t">🆕 إصدارات 2027</h2><p class="sm">الجديد عند دور النشر زي ما الدور نفسها أعلنت عنه. كل كتاب ليه مكان داره في المعرض، وسعره لو منشور على موقعها الرسمي. ترتيب الدور بيتغيّر عشوائي كل مرة.</p>`;
   if(!list.length)h+='<div class="empty">لسه مفيش إصدارات متسجلة.</div>';
   for(const [name,x] of list){const ps=pubsNamed(name);
     h+=`<div class="sec nr-pub"><a href="#pub-${ps[0].id}">${esc(name)}</a> <span class="sm">· ${where(ps)}</span></div>`+x.items.map(it=>card(ps[0],name,it)).join('')}
