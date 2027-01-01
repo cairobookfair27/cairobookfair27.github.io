@@ -300,6 +300,10 @@ try:
         pg.click("#asst-say"); check(pg.get_attribute("#asst-say","aria-pressed")=="true", "المساعد: «اقرأ الردود» بيتشغل")
         pg.click("#asst-say"); check(pg.get_attribute("#asst-say","aria-pressed")=="false", "المساعد: «اقرأ الردود» بيتقفل")
         pg.click("#asst-x"); pg.wait_for_timeout(200)
+        # الخصوصية: الخط من الموقع نفسه، ومفيش ولا طلب لـGoogle Fonts
+        check(not any("fonts.googleapis" in r or "fonts.gstatic" in r for r in reqs), "مفيش طلبات لـGoogle Fonts")
+        check(any("/fonts/cairo-arabic" in r for r in reqs), "خط Cairo بيتحمّل من الموقع نفسه")
+        check(pg.evaluate("document.fonts.check('700 16px Cairo','قاعة')"), "خط Cairo اتحمّل فعلًا")
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")
