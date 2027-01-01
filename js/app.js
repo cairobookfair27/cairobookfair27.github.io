@@ -604,7 +604,7 @@ function grAuthor(a){a=grA(a);if(!a)return '';const k=norm(a),id=GRAU.get(k);
   const u=id?GR+'author/show/'+id:GR+'search?q='+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author';
   return `<button class="gr" type="button" data-gra="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(a)} على جودريدز" title="${id?'صفحة الكاتب على جودريدز':'ابحث عن الكاتب على جودريدز'}">📗<span>جودريدز</span></button>`}
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n`+(priced(b)?`💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)`:`🏢 على موقع ${storeOf(b.s).name} · ${b.st===false?'غير متوفر حاليًا':'السعر غير متاح'}، اتأكد من الجناح`)+`${b.u?'\n'+b.u:''}`)}
-// الناشر الأصلي (طلب عمر): لو الكتاب عند أكتر من متجر، متجر الدار اللي نشرته بيظهر الأول بسعره،
+// الناشر الأصلي: لو الكتاب عند أكتر من متجر، متجر الدار اللي نشرته بيظهر الأول بسعره،
 // والباقي ورا السهم من الأرخص للأغلى. الدار الأصلية = متجر اسم داره (أو اسمه) هو نفس «الناشر» المكتوب على الكتاب
 // في أي متجر (b.pub)، بعد شيل الكلام العام زي دار/للنشر/والتوزيع. «مكتبات/للمكتبات» مابتتشالش، عشان سلسلة المكتبات ماتتحسبش ناشر.
 const PUB_STOP=new Set(['دار','الدار','للنشر','النشر','نشر','والنشر','و','والتوزيع','التوزيع','للتوزيع','وتوزيع','توزيع','للطباعه','الطباعه','والطباعه','طباعه','شركه','مؤسسه','ش','م','publishing','publishers','publisher','house','press','dar','el','al','the','and']);
