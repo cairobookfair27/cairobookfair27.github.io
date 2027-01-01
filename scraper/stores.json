@@ -1559,7 +1559,7 @@
     ],
     "shop": true,
     "currency": "QAR",
-    "product_rx": "roza\\.qa/product/\\d+/?$"
+    "product_rx": "roza\\.qa/product/[^/?#]+/?$"
   },
   {
     "id": "daraljundi",
