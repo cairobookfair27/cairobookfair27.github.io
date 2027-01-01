@@ -57,7 +57,8 @@ function facBox(){let b=$('fac-hall');if(!b){b=document.createElement('div');b.i
 function facHall(){
   facReady.then(()=>{
     const b=facBox(),g=FAC.filter(f=>f.hall===H);
-    b.hidden=!g.length; if(g.length)b.innerHTML='<b>مرافق القاعة '+H+'</b>'+facList(g);
+    // لو مفيش بيانات مرافق للقاعة دي، بنقولها صراحة بدل ما نسيب الزائر يفتكر إن مفيش مرافق
+    b.hidden=false; b.innerHTML=g.length?'<b>مرافق القاعة '+H+'</b>'+facList(g):'<b>مرافق القاعة '+H+'</b><p class="sm" style="margin:6px 0 0">لا توجد معلومات متوفرة لدينا عن أماكن المصليات ودورات المياه والمطاعم في القاعة دي. هتلاقيها من لافتات التوجيه جوه القاعات.</p>';
   });
 }
 function facMarks(){

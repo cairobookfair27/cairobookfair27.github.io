@@ -54,6 +54,13 @@ function plan(){
   return _cv;
 }
 window.planOrder=()=>plan().order.map(({p,i})=>({p,i}));
+// ترتيب أي مجموعة أجنحة بنفس خوارزمية الجولة (قاعة بقاعة، وجوه القاعة أقصر مسار من أنسب باب): بيرجّع ids مرتبة. بيستخدمها ترتيب قائمتي.
+window.routeOrder=ids=>{
+  const ps=[...new Set(ids)].map(id=>BYID[id]).filter(p=>p&&!p.zone);
+  let hs=[...new Set(ps.map(p=>p.hall))].sort((a,b)=>a-b);
+  const si=hs.indexOf(PL.startHall); if(si>0)hs=hs.slice(si).concat(hs.slice(0,si));
+  return hs.flatMap(h=>orderHall(h,ps.filter(p=>p.hall===h)).seq.map(p=>p.id));
+};
 
 // كتب قايمتك اللي ممكن تلاقيها عند الدار دي
 function wishAt(p){
