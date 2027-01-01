@@ -1,0 +1,42 @@
+name: تحميل خط Cairo جوه الموقع
+# الخط بقى بيتحمّل من الموقع نفسه بدل Google Fonts (قرار عمر: الخصوصية أولًا، مفيش IP زائر يروح لجوجل).
+# الـworkflow ده بيجيب ملفات الخط الرسمية (@fontsource/cairo، ترخيص SIL OFL 1.1) ويحطها في fonts/.
+# بيشتغل لوحده لما الملف ده يتعدّل، أو يدوي من Actions.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fonts.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fonts
+  cancel-in-progress: false
+jobs:
+  fonts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: تحميل ملفات الخط
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/f && cd /tmp/f
+          npm pack @fontsource/cairo@5 --silent > name.txt
+          tar xzf "$(cat name.txt)"
+          cd "$GITHUB_WORKSPACE"
+          mkdir -p fonts
+          for s in arabic latin; do for w in 400 600 700 800; do
+            cp "/tmp/f/package/files/cairo-$s-$w-normal.woff2" "fonts/cairo-$s-$w.woff2"
+          done; done
+          cp /tmp/f/package/LICENSE fonts/LICENSE-OFL.txt
+          node -e "console.log(require('/tmp/f/package/package.json').version)" > fonts/VERSION
+          ls -la fonts
+      - name: حفظ الخط في الموقع
+        run: |
+          git config user.name "fonts-bot"
+          git config user.email "fonts-bot@users.noreply.github.com"
+          git add fonts
+          if git diff --cached --quiet; then echo "مفيش تغيير"; exit 0; fi
+          git commit -m "الخط: ملفات Cairo جوه الموقع (@fontsource/cairo $(cat fonts/VERSION))"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
