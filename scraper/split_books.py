@@ -10,6 +10,14 @@ d = json.load(open(SRC, encoding="utf-8"))
 books_all = d.get("books", [])
 # الموقع أصلًا بيتجاهل أي كتاب من غير سعر صالح، فمفيش داعي نحمّله للزوار
 books = [b for b in books_all if isinstance(b.get("p"), (int, float)) and 0 < b["p"] <= 200000 and b.get("t")]
+# منتجات مش كتب (اشتراكات، بازل بعدد قطع، أجندات، أدوات مكتبية بماركتها): nonbook.py، في ملفات الموقع بس
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import nonbook
+    _nb = len(books); books = [b for b in books if not nonbook.not_book(b.get("t"))]
+    print(f"nonbook: شلنا {_nb - len(books)} منتج مش كتاب")
+except Exception as e:
+    print("nonbook: skipped:", e)
 # المؤلف الناقص من المصادر الموثوقة (fill_authors.py)، في ملفات الموقع بس
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
