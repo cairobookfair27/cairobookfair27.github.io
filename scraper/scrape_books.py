@@ -426,7 +426,7 @@ def parse_product(st, url, html):
     # بديل: وسوم og / product
     g = lambda p: (soup.find("meta", attrs={"property": p}) or {}).get("content")
     price = num(g("product:price:amount") or g("og:price:amount"))
-    old = box = None
+    old = box = None; box_out = False
     if not price:
         ip = soup.find(attrs={"itemprop": "price"})
         if ip: price = num(ip.get("content") or ip.get_text())
@@ -436,6 +436,9 @@ def parse_product(st, url, html):
         if box:
             ins, dl = box.find("ins") or box.select_one(".price-new"), box.find("del") or box.select_one(".price-old")   # price-new/price-old: OpenCart
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
+            h1b = soup.find("h1")
+            near = near_out(h1b, box) if h1b else bool(OUT_TXT.search(" ".join(t.strip() for t in box.find_all_next(string=True, limit=30))))
+            if price and near: box_out = True                          # مكتوب «غير متوفر» جنب السعر: بيتسجّل نافد («غير متوفر حاليًا»)
     if not price and not tsel:                                     # جدول فيه «السعر» وجنبه الرقم (زي دار الساقي)
         lab = soup.find(lambda t: t.name in ("th", "td", "dt", "span", "label", "strong", "b") and t.get_text(strip=True).rstrip(":：").strip() in ("السعر", "Price", "سعر الكتاب"))
         if lab:
@@ -449,7 +452,7 @@ def parse_product(st, url, html):
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     au, br = (ld[1], ld[2]) if ld else ("", "")
-    x = rec(st["id"], title, url, price, old, au or author_in_page(soup, st), br, cur=cur) if price else None
+    x = rec(st["id"], title, url, price, old, au or author_in_page(soup, st), br, False if box_out else None, cur=cur) if price else None
     if x and from_text: FROM_TEXT.add(url)
     if not x:                                                       # صفحة كتاب صريحة من غير سعر منشور: بتتسجّل «السعر غير متاح»
         ogt = str(g("og:type") or "").lower()
@@ -501,7 +504,7 @@ def salla_old(html, off):
     return None
 
 
-OUT_TXT = re.compile(r"غير متوفر|نفذت? الكمية|نفدت? الكمية|أخبرني عند التوفر|Out of stock|Sold out", re.I)
+OUT_TXT = re.compile(r"غير متوفر|غير متاح(?!ة? (?:للشحن|للتوصيل))|نفذت? الكمية|نفدت? الكمية|أخبرني عند التوفر|أعلمني عند توفر|Out of stock|Sold out", re.I)
 
 
 def near_out(h1, box, after=12):
