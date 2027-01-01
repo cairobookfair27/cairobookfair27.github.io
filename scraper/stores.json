@@ -1488,5 +1488,32 @@
       "/sitemap-livres.xml?p=45"
     ],
     "skip": "أغلب كتب المكتبة أجنبي (حوالي 888 ألف رابط في الـsitemap)، ومفيش قسم عربي نسحب منه لوحده، فالسحب مابيوصلش للعربي"
+  },
+  {
+    "id": "tanmia",
+    "name": "مكتبة تنمية",
+    "base": "https://tanmiabooks.com",
+    "publishers": [
+      "مكتبة تنمية"
+    ],
+    "shop": true,
+    "product_rx": "/product/"
+  },
+  {
+    "id": "ibnhazm",
+    "name": "دار ابن حزم (بيروت)",
+    "base": "https://www.daribnhazm.com",
+    "publishers": [
+      "دار ابن حزم للطباعة والنشر والتوزيع (بيروت)"
+    ],
+    "shop": false,
+    "start": [
+      "https://www.daribnhazm.com/Arabic/books/displaybooks.aspx?scatid=7"
+    ],
+    "follow_rx": "(?i)/arabic/books/displaybooks\\.aspx\\?",
+    "link_rx": "(?i)/arabic/books/showbook\\.aspx\\?bookid=\\d+",
+    "link_full": true,
+    "product_rx": "(?i)/arabic/books/showbook\\.aspx\\?bookid=\\d+",
+    "catalog": "موقع الدار فيه صفحة لكل كتاب، ومش واضح إن فيه بيع أونلاين"
   }
 ]
