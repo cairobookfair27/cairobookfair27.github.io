@@ -1,0 +1,39 @@
+name: تشخيص ديوان (مؤقت)
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          UA="cibf27-guide-bot (+https://cairobookfair27.github.io)"
+          B=https://diwanegypt.com
+          g(){ echo; echo "### $1"; curl -sS -m 30 -A "$UA" -D /tmp/h -o /tmp/b "$1"; grep -iE "^HTTP|x-wp-total|x-wp-totalpages|content-type|link:" /tmp/h; head -c ${2:-600} /tmp/b; echo; sleep 2; }
+          g $B/robots.txt 1500
+          g "$B/wp-json/wc/store/v1/products?per_page=1" 300
+          g "$B/wp-json/wc/store/v1/products?per_page=1&stock_status=outofstock" 300
+          g "$B/wp-json/wc/store/v1/products?per_page=1&stock_status=instock" 300
+          g "$B/wp-json/wc/store/v1/products?per_page=100&page=21" 200
+          g "$B/wp-json/wc/store/v1/products/categories?per_page=100" 100
+          python3 - <<'P'
+          import json,subprocess
+          r=subprocess.run(["curl","-sS","-m","30","-A","cibf27-guide-bot","https://diwanegypt.com/wp-json/wc/store/v1/products/categories?per_page=100"],capture_output=True,text=True).stdout
+          try:
+            for c in json.loads(r): print(c.get("id"),c.get("parent"),c.get("slug"),c.get("name"),c.get("count"))
+          except Exception as e: print("ERR",e,r[:300])
+          P
+          g "$B/wp-json/wp/v2/taxonomies" 1500
+          g "$B/browse/%d9%83%d8%aa%d8%a8-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/" 0
+          python3 - <<'P'
+          import re
+          s=open('/tmp/b',encoding='utf-8',errors='ignore').read()
+          print('len',len(s))
+          for k in ['woocommerce','wp-json','admin-ajax','algolia','elementor','jet-','shopify','page/2','paged','load more','infinite','data-product_id','products_per_page']:
+            print(k, s.lower().count(k))
+          i=s.find('data-product_id'); print(s[max(0,i-1500):i+800] if i>0 else s[20000:22500])
+          print([m for m in re.findall(r'href="([^"]+)"',s) if 'page' in m][:10])
+          P
+          g "$B/product-sitemap.xml" 800
+          g "$B/sitemap_index.xml" 1500
+          g "$B/wp-sitemap.xml" 1500
