@@ -435,7 +435,7 @@ def parse_product(st, url, html):
         if ip: price = num(ip.get("content") or ip.get_text())
     tsel = st.get("title_sel")                                     # عنوان الكتاب مش في h1 (زي دار الآداب: h2): السعر بيتقري كنص بعده على طول، من غير تخمين الـclass أو «السعر» وجنبها عنصر
     if not price and not tsel:
-        box = price_box(soup)
+        box = price_box(soup, url, st)
         if box:
             ins, dl = box.find("ins") or box.select_one(".price-new"), box.find("del") or box.select_one(".price-old")   # price-new/price-old: OpenCart
             price = num((ins or box).get_text(" ")); old = num(dl.get_text(" ")) if dl else None
@@ -452,7 +452,11 @@ def parse_product(st, url, html):
     from_text = False
     if not price and h1:                                           # آخر حل: أول سعر مكتوب بعملة بعد عنوان الكتاب (زي «315ج.م» أو «220EGP»)
         price, old, box = text_price(h1, CUR_WORD if tsel else CUR_TXT); from_text = bool(price)
-        if price and near_out(h1, box): OUT_TXT_PAGES.add(url); return None           # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)، ومن النص بس فمابنسجّلوش
+        if price and near_out(h1, box):                                  # الكتاب مش متوفر (بنبص جنب السعر بس، مش الصفحة كلها)، ومن النص بس فمابناخدش الرقم ده
+            OUT_TXT_PAGES.add(url)
+            if ld and isinstance(ld[0], str) and ld[0].strip():           # بس الصفحة صفحة كتاب صريحة (JSON-LD): بيتسجّل نافد من غير سعر
+                return rec(st["id"], ld[0], url, None, None, ld[1] or author_in_page(soup, st), ld[2], False, catalog=True)
+            return None
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     au, br = (ld[1], ld[2]) if ld else ("", "")
@@ -474,19 +478,29 @@ NOT_OWN = re.compile(r"related|upsell|up-sells|cross-?sell|similar|recommend|pag
 PRICE_SEL = ".summary .price, .product-info .price, .product__price, .price-box, .product-price, [class*=price]"
 
 
-def price_box(soup):
+def price_box(soup, url=None, st=None):
     """أول صندوق سعر بعد عنوان الكتاب (h1) ومش جوه «كتب مشابهة» أو «اللي قبله/بعده» أو سلايدر.
     (بيت الكتب: الكتاب «غير متاح» مالوش سعر، وأول سعر في الصفحة كان لكتاب في «كتب مشابهة»؛
     قنديل: أول سعر كان للكتاب اللي قبله في أسهم «السابق/القادم».)"""
+    here = unquote(urlparse(url or "").path).rstrip("/")
+    h1 = soup.find("h1")
+    def other_book(p):                                             # كارت لكتاب تاني: فيه رابط صفحة كتاب غير الصفحة دي (زي «كتب أخرى للمؤلف» في الأنجلو)
+        for a in p.find_all("a", href=True, limit=12):
+            u = urljoin(url or "", a["href"]); pth = unquote(urlparse(u).path).rstrip("/")
+            if not pth or pth == here or (url and not same_site(u, url)): continue
+            if (st and st.get("link_rx") and is_link(st, u)) or (st and st.get("product_rx") and re.search(st["product_rx"], u)) or PRODUCT_HINT.search(pth):
+                return True
+        return False
     def own(el):
-        for p in [el] + list(el.parents):
+        for i, p in enumerate([el] + list(el.parents)):
             if p.name in ("body", "html", "[document]"): break
             tag = " ".join(p.get("class") or []) + " " + (p.get("id") or "")
             if NOT_OWN.search(tag) or p.name in ("nav", "aside"): return False
+            if h1 is not None and (p is h1 or h1 in p.descendants): break   # وصلنا لجزء الكتاب نفسه (فيه العنوان)
+            if i <= 6 and url and h1 is not None and other_book(p): return False   # من غير h1 مانعرفش فين جزء الكتاب، فبنكتفي بالـclass
         return True
     cands = [b for b in soup.select(PRICE_SEL) if own(b)]
     if not cands: return None
-    h1 = soup.find("h1")
     if h1:
         after = [b for b in cands if h1 in b.find_all_previous("h1")]
         top = [b for b in after if not any(o is not b and o in b.parents for o in after) and num(b.get_text(" "))]
