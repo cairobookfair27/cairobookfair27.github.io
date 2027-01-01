@@ -505,9 +505,9 @@
       "date": "2026-12-31"
     },
     "دار جامعة الملك سعود للنشر (السعودية)": {
-      "status": "catalog",
+      "status": "unclear",
       "url": "https://ksupress.ksu.edu.sa",
-      "note": "صفحة لكل كتاب /ar/books/<id>/<isbn> من غير سعر؛ مش متأكد فيها JSON-LD/og، هنشوف في السحب أو الفحص",
+      "note": "فيه صفحة لكل كتاب (/ar/books/<id>/<isbn>) من غير سعر، بس الفحص بيّن إن مفيهاش JSON-LD ولا og (Drupal Commerce)، فالسحب مش هيسجلها؛ اتشال من stores.json",
       "date": "2027-01-01"
     },
     "مؤسسة الشيخ محمد بن صالح العثيمين الخيرية (السعودية)": {
@@ -2079,7 +2079,7 @@
     "مكتبة اسطفان ش.م.ل (بيروت)": {
       "status": "added",
       "url": "https://www.librairiestephan.com",
-      "note": "مكتبة بيروتية ليها جناح، متجر بأسعار بالدولار، صفحات /fr/livre/<slug>-<id>/، بناخد الكتب العربي بس (arabic_only)",
+      "note": "مكتبة بيروتية ليها جناح، متجر Drupal Commerce بالدولار، JSON-LD Product/Book، الكتب من sitemap-livres (45 صفحة)، بناخد العربي بس (arabic_only). robots.txt بيسمح",
       "date": "2027-01-01"
     },
     "دار الوليد للنشر (ليبيا)": {

@@ -1391,30 +1391,60 @@
   {
     "id": "stephan",
     "name": "مكتبة اسطفان (بيروت)",
-    "base": "https://www.librairiestephan.com",
+    "base": "https://librairiestephan.com",
     "publishers": [
       "مكتبة اسطفان ش.م.ل (بيروت)"
     ],
     "shop": true,
-    "link_rx": "/livre/[^/]+-\\d+/?$",
     "product_rx": "/livre/[^/]+-\\d+/?$",
     "currency": "USD",
-    "arabic_only": true
-  },
-  {
-    "id": "ksupress",
-    "name": "دار جامعة الملك سعود للنشر",
-    "base": "https://ksupress.ksu.edu.sa",
-    "publishers": [
-      "دار جامعة الملك سعود للنشر (السعودية)"
-    ],
-    "shop": false,
-    "catalog": "موقع الدار بيعرض كتبها بصفحة لكل كتاب من غير أسعار",
-    "start": [
-      "https://ksupress.ksu.edu.sa/en/textbooks",
-      "https://ksupress.ksu.edu.sa/en/classification"
-    ],
-    "link_rx": "^/ar/books/\\d+/\\d+$",
-    "product_rx": "/ar/books/\\d+/\\d+$"
+    "arabic_only": true,
+    "sitemaps": [
+      "/sitemap-livres.xml",
+      "/sitemap-livres.xml?p=2",
+      "/sitemap-livres.xml?p=3",
+      "/sitemap-livres.xml?p=4",
+      "/sitemap-livres.xml?p=5",
+      "/sitemap-livres.xml?p=6",
+      "/sitemap-livres.xml?p=7",
+      "/sitemap-livres.xml?p=8",
+      "/sitemap-livres.xml?p=9",
+      "/sitemap-livres.xml?p=10",
+      "/sitemap-livres.xml?p=11",
+      "/sitemap-livres.xml?p=12",
+      "/sitemap-livres.xml?p=13",
+      "/sitemap-livres.xml?p=14",
+      "/sitemap-livres.xml?p=15",
+      "/sitemap-livres.xml?p=16",
+      "/sitemap-livres.xml?p=17",
+      "/sitemap-livres.xml?p=18",
+      "/sitemap-livres.xml?p=19",
+      "/sitemap-livres.xml?p=20",
+      "/sitemap-livres.xml?p=21",
+      "/sitemap-livres.xml?p=22",
+      "/sitemap-livres.xml?p=23",
+      "/sitemap-livres.xml?p=24",
+      "/sitemap-livres.xml?p=25",
+      "/sitemap-livres.xml?p=26",
+      "/sitemap-livres.xml?p=27",
+      "/sitemap-livres.xml?p=28",
+      "/sitemap-livres.xml?p=29",
+      "/sitemap-livres.xml?p=30",
+      "/sitemap-livres.xml?p=31",
+      "/sitemap-livres.xml?p=32",
+      "/sitemap-livres.xml?p=33",
+      "/sitemap-livres.xml?p=34",
+      "/sitemap-livres.xml?p=35",
+      "/sitemap-livres.xml?p=36",
+      "/sitemap-livres.xml?p=37",
+      "/sitemap-livres.xml?p=38",
+      "/sitemap-livres.xml?p=39",
+      "/sitemap-livres.xml?p=40",
+      "/sitemap-livres.xml?p=41",
+      "/sitemap-livres.xml?p=42",
+      "/sitemap-livres.xml?p=43",
+      "/sitemap-livres.xml?p=44",
+      "/sitemap-livres.xml?p=45"
+    ]
   }
 ]
