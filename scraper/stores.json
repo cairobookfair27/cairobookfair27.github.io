@@ -152,14 +152,6 @@
     ]
   },
   {
-    "id": "arabpa",
-    "name": "اتحاد الناشرين العرب",
-    "base": "https://arab-pa.org",
-    "publishers": [
-      "اتحاد الناشرين العرب"
-    ]
-  },
-  {
     "id": "xnpgbi0eijic",
     "name": "شركة يتخيلون المحدودة للنشر (السعودية)",
     "base": "https://xn--pgbi0eijic.com",
@@ -240,15 +232,6 @@
       "دار الخان للنشر والتوزيع (الكويت)"
     ],
     "currency": "KWD"
-  },
-  {
-    "id": "almutawassit",
-    "name": "منشورات المتوسط (ميلانو)",
-    "base": "https://almutawassit.it",
-    "publishers": [
-      "منشورات المتوسط (ميلانو)"
-    ],
-    "currency": "EUR"
   },
   {
     "id": "darlayan",
@@ -1005,7 +988,8 @@
     "publishers": [
       "شركة أكاديميا إنترناشيونال (بيروت)"
     ],
-    "shop": true
+    "shop": true,
+    "skip": "الموقع نسخة DEMO ثابتة من أرشيف قديم (Wayback Machine Downloader)، الأقسام بتقول «The DEMO version only includes 4 pages» والأسعار قديمة"
   },
   {
     "id": "arabgroup",
@@ -1074,18 +1058,6 @@
     "shop": true,
     "start": [
       "https://daralmaarefpublisher.com/collections/best-sellers"
-    ]
-  },
-  {
-    "id": "daralyamama",
-    "name": "دار اليمامة (سوريا)",
-    "base": "https://www.dar-alymama.com",
-    "publishers": [
-      "دار اليمامة للطباعة والنشر والتوزيع (سوريا)"
-    ],
-    "shop": true,
-    "start": [
-      "https://www.dar-alymama.com/index.php?page=category&category_id=19&lang=ar"
     ]
   },
   {
@@ -1352,18 +1324,6 @@
     "follow_rx": "/books/(category|type)\\.aspx\\?id=",
     "link_rx": "/books/view\\.aspx$",
     "product_rx": "/books/view\\.aspx\\?id="
-  },
-  {
-    "id": "fekra80",
-    "name": "80 فكرة",
-    "base": "https://www.80fekra.com",
-    "publishers": [
-      "80 فكرة"
-    ],
-    "shop": true,
-    "start": [
-      "https://www.80fekra.com/home"
-    ]
   },
   {
     "id": "islamibook",
