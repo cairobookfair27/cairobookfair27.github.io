@@ -28,10 +28,10 @@ CSS.textContent=`.nr-box{margin-top:14px}.nr-it h4{margin:0 0 2px}.nr-sub{font-w
 .nr-card .sm{font-size:12.5px;color:var(--mute);display:block}.nr-pub{margin:16px 0 6px}`;
 CSS.textContent+=`.nr-acc{display:flex;flex-direction:column;gap:8px;margin-top:8px}
 .nr-d1{border:1px solid var(--line);border-radius:14px;background:var(--card)}
-.nr-d1>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:12px 14px;min-height:48px;box-sizing:border-box}
+.nr-d1>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 10px;padding:12px 14px;min-height:48px;box-sizing:border-box}.nr-d1>summary .nr-nm{grid-column:1;grid-row:1}.nr-d1>summary .nr-row{grid-column:1;grid-row:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px}.nr-d1>summary .nr-ar{grid-column:2;grid-row:1/3}
 .nr-d1>summary::-webkit-details-marker{display:none}
 .nr-d1>summary:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;border-radius:14px}
-.nr-nm{font-weight:800;flex:1 1 60%}.nr-meta{font-size:13px;color:var(--mute)}
+.nr-nm{font-weight:800}.nr-meta{font-size:13px;color:var(--mute)}.nr-cnt{font-size:14.5px;font-weight:800;color:var(--ink);background:var(--acc2);border-radius:99px;padding:1px 10px}
 .nr-ar{margin-inline-start:auto;font-size:18px;transition:transform .2s}.nr-d1[open]>summary .nr-ar{transform:rotate(180deg)}
 .nr-d1[open]>summary{border-bottom:1px solid var(--line)}
 .nr-body{padding:8px 12px 12px}.nr-where{margin:4px 0 8px}.nr-close{margin-top:6px}
@@ -52,6 +52,8 @@ window.releaseSearch=function(q){if(!NR)return '';const n=norm(q);if(n.length<2)
   return out.length?'<div class="grp">إصدارات 2027</div>'+out.slice(0,5).map(({it,name,p})=>`<button data-go="pub-${p.id}">🆕 <b>${esc(it.t)}</b><div class="sub">${esc(name)} · قاعة ${p.hall} · جناح <bdi dir="ltr">${esc(p.stand)}</bdi></div></button>`).join(''):''};
 
 let NEW_ORDER=null;const NEW_OPEN=new Set();   // الترتيب العشوائي بيتعمل مرة في كل فتحة للموقع، والمفتوح بيفضل مفتوح لو الصفحة اترسمت تاني (زي لما الأسعار تتحمّل)
+// «وجناح تاني» بدل «(+١)» اللي ممكن تتقري غلط جنب رقم الجناح
+const moreStands=n=>!n?'':n===1?' وجناح تاني':n===2?' وجناحين تانيين':n<=10?` و${n} أجنحة تانية`:` و${n} جناحًا تانيًا`;
 window.renderNew=function(){
   const v=$('v-new');if(!v)return;
   if(!NR){v.innerHTML='<h2 class="t">🆕 إصدارات 2027</h2><div class="empty">بيحمّل…</div>';return}
@@ -62,7 +64,7 @@ window.renderNew=function(){
   if(!list.length){v.innerHTML=h+'<div class="empty">لسه مفيش إصدارات متسجلة.</div>';return}
   h+=`<div class="btns nr-tools"><button type="button" class="ic" data-nrall="1">⬇️ افتح الكل</button><button type="button" class="ic" data-nrall="0">⬆️ اقفل الكل</button></div><div class="nr-acc">`;
   for(const name of NEW_ORDER){const x=NR[name],ps=pubsNamed(name);if(!x||!ps.length)continue;
-    h+=`<details class="nr-d1" data-nr="${esc(name)}"${NEW_OPEN.has(name)?' open':''}><summary><span class="nr-nm">${esc(name)}</span><span class="nr-meta">قاعة ${ps[0].hall} · جناح <bdi dir="ltr">${esc(ps[0].stand)}</bdi>${ps.length>1?` (+${ps.length-1})`:''} · ${cn(x.items.length,'book')}</span><span class="nr-ar" aria-hidden="true">▾</span></summary><div class="nr-body"></div></details>`}
+    h+=`<details class="nr-d1" data-nr="${esc(name)}"${NEW_OPEN.has(name)?' open':''}><summary><span class="nr-nm">${esc(name)}</span><span class="nr-row"><span class="nr-meta">قاعة ${ps[0].hall}، جناح <bdi dir="ltr">${esc(ps[0].stand)}</bdi>${moreStands(ps.length-1)}</span><b class="nr-cnt">${cn(x.items.length,'book')}</b></span><span class="nr-ar" aria-hidden="true">▾</span></summary><div class="nr-body"></div></details>`}
   v.innerHTML=h+'</div>';
   const fill=d=>{const b=d.querySelector('.nr-body');if(b.childElementCount)return;const name=d.dataset.nr,x=NR[name],ps=pubsNamed(name);
     b.innerHTML=`<div class="sm nr-where">📍 ${where(ps)} · <a href="#pub-${ps[0].id}">🏢 صفحة الدار</a></div>`+x.items.map(it=>card(ps[0],name,it)).join('')+`<button type="button" class="ic nr-close">⬆️ اقفل ${esc(name)}</button>`};

@@ -112,18 +112,28 @@ const AR='٠١٢٣٤٥٦٧٨٩';
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','SELECT','CODE','PRE','NOSCRIPT','TITLE']);
 const LAT=/[A-Za-z]/,ARB=/[\u0600-\u06FF]/;
 const NUM=/(^|[^A-Za-z0-9_])([0-9](?:[0-9.,:]*[0-9])?)(?![A-Za-z0-9_])/g;
+// النقطة الوسطانية «·» جنب رقم عربي بتتقري صفر («قاعة ١ · جناح» = «قاعة ١٠ جناح»)، فبتبقى فاصلة «،»
+const DOT_AFTER=/([٠-٩])\s*·\s*/g,DOT_BEFORE=/\s*·\s*(?=[٠-٩])/g;
+const fixDots=t=>t.indexOf('·')<0?t:t.replace(DOT_AFTER,'$1، ').replace(DOT_BEFORE,'، ');
 function conv(t){
-  if(!/[0-9]/.test(t))return t;
+  if(!/[0-9]/.test(t))return fixDots(t);
   if(LAT.test(t)&&!ARB.test(t))return t;                 // نص لاتيني (عنوان إنجليزي مثلاً) بيفضل زي ما هو
-  return t.replace(NUM,(m,p,n)=>p+n.replace(/[0-9]/g,d=>AR[d]).replace(/,(?=[٠-٩])/g,'٬').replace(/\.(?=[٠-٩])/g,'٫'));
+  return fixDots(t.replace(NUM,(m,p,n)=>p+n.replace(/[0-9]/g,d=>AR[d]).replace(/,(?=[٠-٩])/g,'٬').replace(/\.(?=[٠-٩])/g,'٫')));
 }
+// النقطة في أول أو آخر نص والرقم في العنصر اللي جنبه (زي <b>٥</b> · …)
+const sib=(n,dir)=>{const s=dir<0?n.previousSibling:n.nextSibling;return s?s.textContent||'':''};
+function edgeDots(n){let v=n.nodeValue;
+  if(/^\s*·/.test(v)&&/[٠-٩0-9]\s*$/.test(sib(n,-1)))v=v.replace(/^\s*·\s*/,'، ');
+  if(/·\s*$/.test(v)&&/^\s*[٠-٩0-9]/.test(sib(n,1)))v=v.replace(/\s*·\s*$/,'، ');
+  return v}
 window.arDigits=conv;
 function skip(n){const e=n.parentElement;return !e||SKIP.has(e.tagName)||!!e.closest('[data-latin],.url,[contenteditable]')}
 function walk(root){
-  if(root.nodeType===3){if(!skip(root)){const v=conv(root.nodeValue);if(v!==root.nodeValue)root.nodeValue=v}return}
+  const one=n=>{if(skip(n))return;let v=n.nodeValue;if(/[0-9·]/.test(v))v=conv(v);n.nodeValue!==v&&(n.nodeValue=v);if(v.indexOf('·')>=0){const e=edgeDots(n);if(e!==n.nodeValue)n.nodeValue=e}};
+  if(root.nodeType===3){one(root);return}
   if(root.nodeType!==1||SKIP.has(root.tagName))return;
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
-  while((n=w.nextNode())){if(!/[0-9]/.test(n.nodeValue)||skip(n))continue;const v=conv(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}
+  while((n=w.nextNode()))one(n);
 }
 let pend=new Set(),sch=false;
 const flush=()=>{sch=false;const a=[...pend];pend.clear();a.forEach(n=>{if(n.isConnected)walk(n)})};
