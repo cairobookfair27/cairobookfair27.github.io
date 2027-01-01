@@ -596,13 +596,31 @@ function grAuthor(a){a=grA(a);if(!a)return '';const k=norm(a),id=GRAU.get(k);
   const u=id?GR+'author/show/'+id:GR+'search?q='+encodeURIComponent(a)+'&search_type=books&search%5Bfield%5D=author';
   return `<button class="gr" type="button" data-gra="${esc(k)}" data-leave="${esc(u)}" aria-label="${esc(a)} على جودريدز" title="${id?'صفحة الكاتب على جودريدز':'ابحث عن الكاتب على جودريدز'}">📗<span>جودريدز</span></button>`}
 function waLink(g){const b=best(g);return 'https://wa.me/?text='+encodeURIComponent(`📚 ${g[0].t}${g[0].a?' - '+g[0].a:''}\n💸 ${fmt(b.p,b.c)} ${b.m?'حسب قائمة أسعار':'على موقع'} ${storeOf(b.s).name} (السعر ممكن يتغيّر)${b.u?'\n'+b.u:''}`)}
+// الناشر الأصلي (طلب عمر): لو الكتاب عند أكتر من متجر، متجر الدار اللي نشرته بيظهر الأول بسعره،
+// والباقي ورا السهم من الأرخص للأغلى. الدار الأصلية = متجر اسم داره (أو اسمه) هو نفس «الناشر» المكتوب على الكتاب
+// في أي متجر (b.pub)، بعد شيل الكلام العام زي دار/للنشر/والتوزيع. «مكتبات/للمكتبات» مابتتشالش، عشان سلسلة المكتبات ماتتحسبش ناشر.
+const PUB_STOP=new Set(['دار','الدار','للنشر','النشر','نشر','والنشر','و','والتوزيع','التوزيع','للتوزيع','وتوزيع','توزيع','للطباعه','الطباعه','والطباعه','طباعه','شركه','مؤسسه','ش','م','publishing','publishers','publisher','house','press','dar','el','al','the','and']);
+const pcore=x=>norm(String(x||'').replace(/\(.*?\)|\[.*?\]/g,' ').replace(/[-–_.,،]/g,' ')).split(/\s+/).filter(w=>w&&!PUB_STOP.has(w)).join(' ');
+const STORE_CORES=new Map();
+function storeCores(id){if(!STORE_CORES.has(id)){const st=storeOf(id);STORE_CORES.set(id,new Set([st.name,...(st.publishers||[])].map(pcore).filter(Boolean)))}return STORE_CORES.get(id)}
+function origOffer(g){
+  // كل المتاجر اللي كاتبة ناشر لازم تتفق على ناشر واحد (الأسامي اللاتيني بتتساب لو فيه عربي)، وإلا مانحددش ناشر أصلي
+  let gp=new Set(g.map(x=>pcore(x.pub)).filter(c=>c&&c.length>2));const ar=[...gp].filter(c=>/[\u0600-\u06FF]/.test(c));if(ar.length)gp=new Set(ar);
+  if(gp.size!==1)return null;
+  const o=g.filter(x=>{for(const c of storeCores(x.s))if(gp.has(c))return true;return false});
+  if(!o.length||o.length===g.length)return null;          // لو كل النسخ عند الناشر نفسه مفيش داعي للتمييز
+  return o.sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p)[0];
+}
 function groupCard(g){
-  g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); const min=best(g),k=g[0]._k,on=wish.some(w=>w.k===k);
-  g=[min,...g.filter(x=>x!==min)];                       // الأرخص الأول، والباقي ورا سهم
-  const row=b=>offerRow(b,false).replace('<div class="st">',b===min&&g.length>1?'<div class="st"><span class="cheap">الأرخص</span> ':'<div class="st">');
-  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt');
+  g=[...g].sort((a,b)=>(a.st===false)-(b.st===false)||a.p-b.p); let min=best(g);const k=g[0]._k,on=wish.some(w=>w.k===k);
+  const org=g.length>1?origOffer(g):null,head=org||min;
+  if(org&&org.st!==false&&org.p<=min.p)min=org;          // لو سعر الناشر هو الأرخص (أو زيه)، هو اللي بياخد «الأرخص»
+  g=[head,...g.filter(x=>x!==head)];                      // الناشر الأصلي الأول (لو معروف)، وإلا الأرخص؛ والباقي ورا سهم من الأرخص للأغلى
+  const tag=b=>(b===org?'<span class="orig">🏢 الناشر الأصلي</span> ':'')+(b===min&&g.length>1?'<span class="cheap">الأرخص</span> ':'');
+  const row=b=>offerRow(b,false).replace('<div class="st">','<div class="st">'+tag(b));
+  const rest=g.slice(1),n=rest.length.toLocaleString('ar-EG'),lbl=cn(rest.length,'opt')+(org&&min!==org?` · أرخص ${fmt(min.p,min.c)}`:'');
   const more=rest.length?`<button class="moreb" type="button" aria-expanded="false" data-more data-lbl="${lbl}"><span class="ar">▾</span> <span class="ml">${lbl}</span></button><div class="restoffers" hidden>${rest.map(row).join('')}</div>`:'';
-  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)} ${grBook(g[0].t,g[0].a,g.map(x=>x.s))}</h4>${window.awardTag?awardTag(g[0].t,g[0].a):''}${g[0].a?`<div class="au"><button class="aulink" data-author="${esc(g[0].a)}" title="كل كتب ${esc(g[0].a)}">✍️ ${esc(g[0].a)}</button> ${grAuthor(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(min)}${more}</div>`;
+  return `<div class="book"><div class="bh"><div><h4>${esc(g[0].t)} ${grBook(g[0].t,g[0].a,g.map(x=>x.s))}</h4>${window.awardTag?awardTag(g[0].t,g[0].a):''}${g[0].a?`<div class="au"><button class="aulink" data-author="${esc(g[0].a)}" title="كل كتب ${esc(g[0].a)}">✍️ ${esc(g[0].a)}</button> ${grAuthor(g[0].a)}</div>`:''}</div></div><div class="bact">${wishBtn(k,g[0].t,on)}<button class="act" data-leave="${esc(waLink(g))}" aria-label="إرسال إلى واتساب: ${esc(g[0].t)}">💬 إرسال إلى واتساب</button></div>${row(head)}${more}</div>`;
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;
   const r=b.nextElementSibling,open=r.hidden;r.hidden=!open;b.setAttribute('aria-expanded',open);

@@ -320,6 +320,19 @@ try:
         pg.fill(".gs input", "هيراقليط"); pg.wait_for_timeout(500)
         check("كتب الدور" in pg.inner_text("#gdrop"), "البحث العام بيلاقي كتب الدور")
         pg.fill(".gs input", ""); pg.keyboard.press("Escape")
+        # الكتب وأسعارها: الناشر الأصلي الأول، والباقي من الأرخص للأغلى
+        pg.evaluate("location.hash='prices'"); pg.wait_for_selector("#pinfo b", timeout=30000)
+        info = pg.evaluate("""()=>{for(const g of GROUPS.values()){if(g.length<3)continue;const o=origOffer(g);if(!o||o.st===false)continue;const m=best(g);if(m.p<o.p)return {t:g[0].t,o:storeOf(o.s).name,n:g.length}}return null}""")
+        check(bool(info), "فيه كتاب عند ناشره وعند مكتبات أرخص (للاختبار)")
+        if info:
+            html = pg.evaluate("t=>{const g=[...GROUPS.values()].find(g=>g[0].t===t);return groupCard(g)}", info["t"])
+            pg.evaluate("h=>{const d=document.createElement('div');d.id='t-gc';d.innerHTML=h;document.body.appendChild(d)}", html)
+            first = pg.inner_text("#t-gc .book > .offer")
+            check("الناشر الأصلي" in first and info["o"] in first, "كارت الكتاب: الناشر الأصلي بيظهر الأول بسعره")
+            ps = pg.evaluate("""[...document.querySelectorAll('#t-gc .restoffers .offer')].filter(o=>!o.querySelector('.oos')).map(o=>{const p=o.querySelector('.pr').cloneNode(true);p.querySelectorAll('.old,.disc').forEach(x=>x.remove());return +p.textContent.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٬,]/g,'').replace(/[^0-9.]+/g,' ').trim().split(' ')[0]})""")
+            check(all(ps[i] <= ps[i+1] for i in range(len(ps)-1)), "كارت الكتاب: باقي المكتبات من الأرخص للأغلى")
+            check("أرخص" in pg.inner_text("#t-gc .moreb"), "زرار الخيارات بيقول أرخص سعر عند مكتبة تانية")
+            pg.evaluate("document.getElementById('t-gc').remove()")
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")
