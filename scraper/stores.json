@@ -367,7 +367,8 @@
     ],
     "product_rx": "/ar/book/\\d+-",
     "url_param": "currency=egp",
-    "currency": "EGP"
+    "currency": "EGP",
+    "reset": "2027-01-01b"
   },
   {
     "id": "takweenkw",
@@ -444,7 +445,8 @@
     "publishers": [
       "الدار العربية للعلوم ناشرون (بيروت)"
     ],
-    "currency": "USD"
+    "currency": "USD",
+    "reset": "2027-01-01b"
   },
   {
     "id": "daralrafidain",
@@ -639,7 +641,8 @@
     "publishers": [
       "مركز الأدب العربي للنشر والتوزيع"
     ],
-    "product_rx": "^https://adab-book\\.com/products/[^/?#]+$"
+    "product_rx": "^https://adab-book\\.com/products/[^/?#]+$",
+    "reset": "2027-01-01b"
   },
   {
     "id": "alamalkotob",
@@ -1198,7 +1201,22 @@
     "publishers": [
       "دار الضياء للنشر والتوزيع (الكويت)"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "/books/view/\\d+$",
+    "link_rx": "/books/view/\\d+$",
+    "start": [
+      "https://www.daraldeyaa.net/books/15",
+      "https://www.daraldeyaa.net/books/16",
+      "https://www.daraldeyaa.net/books/17",
+      "https://www.daraldeyaa.net/books/18",
+      "https://www.daraldeyaa.net/books/20",
+      "https://www.daraldeyaa.net/books/21",
+      "https://www.daraldeyaa.net/books/22",
+      "https://www.daraldeyaa.net/books/23",
+      "https://www.daraldeyaa.net/books/24",
+      "https://www.daraldeyaa.net/books/25"
+    ],
+    "follow_rx": "/books/\\d+\\s*\\?page=\\d+"
   },
   {
     "id": "daratlas",
