@@ -3,12 +3,13 @@
 بيشتغل جوه split_books.py على الملفات اللي الموقع بيقراها بس، وdata/books.json نفسه مابيتعدلش.
 
 المصادر بالترتيب:
-  1) data/manual/authors.json: كتب اتأكدنا من مؤلفها (بمصدر). لو فيها "s" بتتطبق على المتجر ده بس.
+  1) data/manual/authors.json: كتب اتأكدنا من مؤلفها (بمصدر). بتغلب أي مصدر تاني، والعنوان لازم يطابق عنوان المتجر كله،
+     ولو فيها "s" بتتطبق على المتجر ده بس.
   2) data/new-releases.json: إصدارات الدار، على متاجر الدار نفسها بس.
   3) نفس العنوان في متجر تاني كاتب المؤلف.
   4) data/awards.json: كتب الجوايز.
   5) tools/goodreads_src/candidates.jsonl: نتايج بحث جودريدز المحفوظة («العنوان by المؤلف» و«Author of العنوان»).
-المصادر اللي بالعنوان بس (3-5، و1 من غير متجر) بتتاخد لو العنوان مميز (كلمتين و7 حروف على الأقل،
+المصادر اللي بالعنوان بس (3-5) بتتاخد لو العنوان مميز (كلمتين و7 حروف على الأقل،
 ومايبدأش بكلمة زي شرح/تفسير/ديوان)، وكل المصادر متفقة على كاتب واحد. ولو مختلفين، الكتاب بيفضل من غير مؤلف.
 وكمان اسم الكاتب بيتوحّد (علاء عبدالحميد = علاء عبد الحميد) على أكتر كتابة مستخدمة في المتاجر."""
 import json, os, re
@@ -105,10 +106,11 @@ def fill(books, stores=None):
             elif distinct(k) and (AR_RX.search(a) or not AR_RX.search(k)):   # اسم لاتيني لكتاب عربي مانحطوش
                 title[k].setdefault(akey(a), a)
 
+    manual = {}                          # (متجر أو ""، العنوان كله) ← مؤلف: بيغلب أي مصدر تاني
     man = _load('data/manual/authors.json', {})
     for x in man.get('books', []) if isinstance(man, dict) else []:
-        if x.get('s'): add(x.get('t'), x.get('a'), x['s'])
-        else: add(x.get('t'), x.get('a'))
+        a = str(x.get('a') or '').strip(); k = tkey(x.get('t'))
+        if a and k: manual.setdefault((x.get('s') or '', k), a)
     rel = _load('data/new-releases.json', {})
     for pub, v in (rel.get('pubs') or {}).items() if isinstance(rel, dict) else []:
         sids = [s for s, ps in st_pubs.items() if an(pub) in ps]
@@ -143,8 +145,10 @@ def fill(books, stores=None):
             n = show(b['a'])
             if n != b['a']: b['a'] = n; st['unified'] += 1
             continue
-        s = b.get('s'); a = ''
-        for k in tkeys(b.get('t')):
+        s = b.get('s'); k0 = tkey(b.get('t'))
+        a = manual.get((s, k0)) or manual.get(('', k0)) or ''
+        if a: st['manual'] += 1
+        for k in ([] if a else tkeys(b.get('t'))):
             a = scoped.get((s, k)) or ''
             if a: st['store'] += 1; break
         if not a:

@@ -1,0 +1,19 @@
+{
+"note": "كتب اتأكدنا من مؤلفها من مصدر منشور (صفحة الكاتب عند دار نشر أو مكتبة أو أبجد). بيقراه scraper/fill_authors.py، وبيغلب أي مصدر تاني. العنوان لازم يطابق عنوان المتجر كله (بعد التطبيع)، ولو فيه \"s\" بيتطبق على المتجر ده بس.",
+"books": [
+{"t": "حديث نفس", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "الحب والخوف", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "فلسفة الأسرة", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "فلسفة الأسرة: أفكار في فلسفة الإسلام عن الزواج والارتباط", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "رحلة إلى معرفة الله", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "رحلة إلى معرفة الله: ما بين العقيدة ومحاولات فهم الإله والدين", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "كيف نفهم هذا الدين", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "كيف نفهم هذا الدين؟ تجربة منهجية لفهم الإنسان لهذا الدين", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "كيف وصل إلينا هذا الدين", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "التدين كما أفهمه", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "التدين كما أفهمه: رؤى وتحليلات عن معنى التدين في زماننا", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "أول الفلسفة: كيف فكر أرسطو؟", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "حتى لا تنهار البيوت", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books", "src2": "https://dardawen.com/authors/alaa-abd-elhameed/"},
+{"t": "الطريق إلى العبادة", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"},
+{"t": "الطريق إلى العبادة: تبسيط لأحكام العبادات مع إشارات قلبية", "a": "علاء عبد الحميد", "src": "https://www.abjjad.com/author/2805399573/%D8%B9%D9%84%D8%A7%D8%A1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF/books"}
+]}
