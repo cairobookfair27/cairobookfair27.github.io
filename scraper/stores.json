@@ -425,7 +425,7 @@
       "دار الساقي (بيروت)"
     ],
     "currency": "USD",
-    "product_rx": "/book/\\d+"
+    "product_rx": "/book/[^/]+/?$"
   },
   {
     "id": "caus",
