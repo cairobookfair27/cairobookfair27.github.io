@@ -66,7 +66,7 @@ _by = defaultdict(list)
 for p in pubs:
     if p.get("name"): _by[(p["name"], p.get("country") or "")].append(p)
 for (nm, _), L in _by.items():
-    for k in ("web", "fb"):
+    for k in ("web", "fb", "ig"):
         have = [p for p in L if (p.get("links") or {}).get(k)]
         check(not have or len(have) == len(L), f"«{nm}»: لينك {k} ناقص في جناح من أجنحتها (شغّل tools/sync_links.py)")
 

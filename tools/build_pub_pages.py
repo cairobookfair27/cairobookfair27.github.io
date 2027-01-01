@@ -26,7 +26,7 @@ for p in P:
     mates = [q["name"] for q in P if q["hall"] == hall and q["stand"] == stand and q["id"] != pid]
     L = p.get("links") or {}
     desc = f"{name} في معرض القاهرة الدولي للكتاب 2027: قاعة {hall}، جناح {stand}" + (f" ({p['area']} م²)" if p.get("area") else "") + "."
-    links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك")) if safe(u))
+    links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك"), (L.get("ig"), "📸 إنستجرام")) if safe(u))
     app = f"../#pub-{pid}"
     nr = (NR.get(name) or {}).get("items", [])
     nrh = (f'<h2 style="font-size:18px;margin:18px 0 6px">🆕 إصدارات 2027 ({len(nr)})</h2><p class="sm">حسب {e((NR.get(name) or {}).get("src") or "إعلان الدار")}.</p>' + "".join(
