@@ -220,7 +220,8 @@
     "publishers": [
       "دار أثر للنشر والتوزيع (السعودية)"
     ],
-    "currency": "SAR"
+    "currency": "SAR",
+    "platform": "salla"
   },
   {
     "id": "kalimatgroup",
@@ -495,7 +496,8 @@
     "publishers": [
       "دار المنهاج للنشر والتوزيع - جدة (السعودية)"
     ],
-    "currency": "SAR"
+    "currency": "SAR",
+    "platform": "salla"
   },
   {
     "id": "iiph",
@@ -695,7 +697,14 @@
       "شركة عطاءات العلم للنشر والتوزيع (السعودية)"
     ],
     "currency": "SAR",
-    "shop": true
+    "shop": true,
+    "platform": "salla",
+    "start": [
+      "https://ataat-alalm.com/ar",
+      "https://ataat-alalm.com/ar/%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D9%85-%D8%B1%D8%AD%D9%85%D9%87-%D8%A7%D9%84%D9%84%D9%87/c1253947525"
+    ],
+    "link_rx": "^/ar/[^/]+/p\\d{5,}/?$",
+    "follow_rx": "/ar/[^/?#]+/c\\d{5,}/?(?:\\?page=\\d+)?$"
   },
   {
     "id": "daralfarouk",
@@ -1054,7 +1063,8 @@
     "shop": true,
     "start": [
       "https://zad-books.com/ar"
-    ]
+    ],
+    "platform": "salla"
   },
   {
     "id": "dartaybaa",
@@ -1063,7 +1073,8 @@
     "publishers": [
       "مؤسسة دار طيبة للنشر والتوزيع (السعودية)"
     ],
-    "shop": true
+    "shop": true,
+    "platform": "salla"
   },
   {
     "id": "afaqpub",
@@ -1132,7 +1143,8 @@
       "مكتبة دار ابن الجوزي للنشر والتوزيع (السعودية)"
     ],
     "shop": true,
-    "currency": "SAR"
+    "currency": "SAR",
+    "platform": "salla"
   },
   {
     "id": "alasryaa",

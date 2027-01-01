@@ -502,6 +502,12 @@ def json_in_scripts(st, url, soup):
 
 IMG = re.compile(r"\.(jpe?g|png|webp|gif|svg|pdf|mp4|zip)$|/wp-content/uploads/", re.I)
 PRODUCT_HINT = re.compile(r"/(product|products|book|books|item|p|product-page)/|/\d{3,}", re.I)   # product-page: متاجر Wix
+# منصة سلة ("platform": "salla" في stores.json): صفحة المنتج شكلها /<slug>/p123 أو /-/p123 أو /ar/<slug>/p123،
+# وفي sitemap المنتجات (sitemap-2...) بتيجي كرابط مختصر /ar/XzwKEz. صفحات /p/<اسم> («من نحن» والسياسات) و/category/ و/redirect/ مش منتجات.
+SALLA_PROD = re.compile(r"/p\d{5,}/?$")
+SALLA_SHORT = re.compile(r"^/(?:[a-z]{2}/)?(?!(?:offers|brands|blogs?|cart|search|login|wishlist|orders|profile|landing|pages|categories|products|reviews|faqs|contact|about)/?$)[A-Za-z0-9]{5,8}/?$", re.I)   # sitemap بس: كود من 5-8 حروف (زي /ar/XzwKEz أو /ar/zapzyx)، من غير صفحات سلة الثابتة
+SALLA_TXT = re.compile(r"https?:(?:\\?/){2}[^\s\"'<>]+?/p\d{5,}(?![\d\w])")   # روابط منتجات جوه JSON-LD أو scripts (متاجر سلة الجديدة مفيهاش <a> للمنتجات)
+def is_salla(st): return st.get("platform") == "salla"
 
 
 def sitemap_urls(st, http, mx):
@@ -523,11 +529,15 @@ def sitemap_urls(st, http, mx):
             if len(ex) < 3 and not u.endswith(".xml"): ex.append(unquote(urlparse(u).path)[:60])
             if u.endswith(".xml") or "sitemap" in u.lower():
                 if re.search(r"product|book|item|sitemap(_index)?\.xml$|sitemap-\d", u, re.I): queue.append(u)
-            elif PRODUCT_HINT.search(urlparse(u).path) and not IMG.search(urlparse(u).path) and "image" not in loc.tag:
+            elif "image" in loc.tag: continue
+            elif is_salla(st):
+                pth = urlparse(u).path
+                if SALLA_PROD.search(pth) or SALLA_SHORT.match(pth): urls.append(u)   # سلة: المنتجات بس
+            elif PRODUCT_HINT.search(urlparse(u).path) and not IMG.search(urlparse(u).path):
                 urls.append(u)                                     # من غير الصور والملفات
     if st.get("product_rx"): urls = [u for u in urls if re.search(st["product_rx"], u)]   # صفحات الكتب بس (من غير صفحات المؤلفين والأقسام)
     salla = [u for u in urls if re.search(r"/p\d{4,}(?:$|[/?])", u)]
-    if salla: urls = salla                                              # متاجر سلة: صفحات المنتجات شكلها /اسم-الكتاب/p12345
+    if salla and not is_salla(st): urls = salla                                              # متاجر سلة: صفحات المنتجات شكلها /اسم-الكتاب/p12345
     return urls[:mx]
 
 
@@ -579,7 +589,16 @@ def listing_urls(st, http, mx):
             if urlparse(u).netloc != host: continue
             if re.search(r"[?&]page=\d+|/page/\d+", u) or (st.get("follow_rx") and re.search(st["follow_rx"], u)):
                 if u not in seen and u not in pages: pages.append(u)
-            elif (re.search(st["link_rx"], urlparse(u).path) if st.get("link_rx") else PRODUCT_HINT.search(urlparse(u).path)) and u not in urls and u not in first_pages: urls.append(u)
+            elif (re.search(st["link_rx"], urlparse(u).path) if st.get("link_rx") else (SALLA_PROD if is_salla(st) else PRODUCT_HINT).search(urlparse(u).path)) and u not in urls and u not in first_pages: urls.append(u)
+        if is_salla(st):                                           # سلة: روابط المنتجات اللي في JSON-LD/scripts كمان، ومنتج واحد لكل رقم (الرابط بالعربي وبالـ%XX نفس المنتج)
+            for m in SALLA_TXT.finditer(r.text):
+                u = urljoin(pg, m.group(0).replace("\\/", "/")).split("#")[0]
+                if urlparse(u).netloc == host and re.search(st.get("link_rx") or SALLA_PROD, urlparse(u).path) and u not in urls and u not in first_pages: urls.append(u)
+            pids = set(); keep = []
+            for u in urls:
+                k = SALLA_PROD.search(urlparse(u).path); k = k.group(0).strip("/") if k else u
+                if k not in pids: pids.add(k); keep.append(u)
+            urls = keep
         if len(found) > before and len(seen) % 10 == 0: log(f"   قوايم: {len(seen)} صفحة ← {len(found)} كتاب")
     sst["pending"] = pages[:300]                                 # الصفحات اللي لسه ماوصلنالهاش
     if not pages: sst["full"] = time.time()
@@ -633,6 +652,7 @@ def by_pages(st, http, mx, urls):
             log("   وقت المتجر خلص، كمّلنا للي بعده"); break
         r = http.get(u)
         if r:
+            if is_salla(st) and SALLA_PROD.search(urlparse(r.url).path): u = r.url   # سلة: الرابط المختصر بيحوّل لرابط المنتج الكامل، فبنحفظ الكامل (من غير تكرار)
             x = parse_product(st, u, r.text)
             if x: out.append(x)
             elif len(SAMPLES.setdefault(st["id"], [])) < 2: SAMPLES[st["id"]].append((u, r.text[:400000]))
