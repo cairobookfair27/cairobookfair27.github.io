@@ -492,7 +492,7 @@
 {"id": 491, "name": "دار الرشاد الحديثة (المغرب)", "hall": 3, "stand": "L33", "area": 18, "country": "المغرب", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/Darerrachad"}},
 {"id": 492, "name": "دار الشرق العربي (بيروت)", "hall": 3, "stand": "L34", "area": 18, "country": "لبنان", "tags": ["gen", "arab"]},
 {"id": 493, "name": "دار النهار للنشر والتوزيع (بيروت)", "hall": 3, "stand": "L35", "area": 9, "country": "لبنان", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/DarAnnahar"}},
-{"id": 494, "name": "منشورات حياة للنشر والتوزيع (السعودية)", "hall": 3, "stand": "L36", "area": 9, "country": "السعودية", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/hayatpublishing"}},
+{"id": 494, "name": "منشورات حياة للنشر والتوزيع (السعودية)", "hall": 3, "stand": "L36", "area": 9, "country": "السعودية", "tags": ["gen", "arab"], "links": {"web": "https://hayat-publishing.com", "fb": "https://www.facebook.com/hayatpublishing"}},
 {"id": 495, "name": "دار الدليل للنشر والتوزيع (العراق)", "hall": 3, "stand": "L37", "area": 9, "country": "العراق", "tags": ["gen", "arab"]},
 {"id": 496, "name": "دار التنوير للطباعة والنشر (بيروت)", "hall": 3, "stand": "L38", "area": 18, "country": "لبنان", "tags": ["gen", "arab"], "links": {"fb": "https://www.facebook.com/Daraltanweer"}},
 {"id": 497, "name": "دار الوابل الصيب للإنتاج والتوزيع والنشر", "hall": 4, "stand": "M1", "area": 18, "country": "", "tags": ["gen"], "links": {"fb": "https://www.facebook.com/Dar.Elwabil"}},

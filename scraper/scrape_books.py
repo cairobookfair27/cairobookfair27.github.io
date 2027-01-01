@@ -771,6 +771,7 @@ DOKUZ_HINT = re.compile(r"/(?:[a-z]{2}/)?(?:urun|product)/[^/]+/?$", re.I)   # D
 
 
 def sitemap_urls(st, http, mx):
+    if st.get("no_sitemap"): return []          # المتجر فيه كتب دور تانية: بنسحب من صفحات start/follow_rx بس (زي منشورات حياة)
     guess = [urljoin(st["base"], "/sitemap.xml"), urljoin(st["base"], "/sitemap_index.xml")]
     robots = getattr(http, "sitemaps", []) or []
     foreign = [u for u in robots if not same_site(u, st["base"])]

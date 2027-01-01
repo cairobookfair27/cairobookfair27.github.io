@@ -1575,5 +1575,23 @@
     "link_rx": "^/books/(?!page/)[^/?#]+/?$",
     "product_rx": "daraljundi\\.com/books/(?!page/)[^/?#]+/?$",
     "catalog": "موقع الدار بيعرض صفحة لكل كتاب من غير سعر (og:type book)"
+  },
+  {
+    "id": "hayat",
+    "name": "منشورات حياة للنشر والتوزيع (السعودية)",
+    "base": "https://hayat-publishing.com",
+    "publishers": [
+      "منشورات حياة للنشر والتوزيع (السعودية)"
+    ],
+    "currency": "SAR",
+    "shop": true,
+    "platform": "salla",
+    "no_sitemap": true,
+    "start": [
+      "https://hayat-publishing.com/ar/%D9%85%D9%86%D8%B4%D9%88%D8%B1%D8%A7%D8%AA-%D8%AD%D9%8A%D8%A7%D8%A9/c1267130385"
+    ],
+    "link_rx": "^/ar/[^/]+/p\\d{5,}/?$",
+    "page_rx": "/c1267130385/?\\?page=\\d+$",
+    "follow_rx": "/c1267130385/?(?:\\?page=\\d+)?$"
   }
 ]
