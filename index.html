@@ -31,7 +31,7 @@ html[data-theme=dark] body{font-weight:500;letter-spacing:.01em}
 html,body{margin:0;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 input,select,textarea{font-size:16px}   /* أقل من 16 بيخلّي iOS يعمل زوم أوتوماتيك لما تضغط على الخانة */
 .stores select{max-width:100%;min-width:0;text-overflow:ellipsis}
-body{background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,system-ui,sans-serif;line-height:1.6;padding-bottom:84px}
+body{background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,system-ui,sans-serif;line-height:1.6;padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 button{font:inherit;color:inherit}
 a{color:var(--acc)}
 .wrap{max-width:960px;margin:auto;padding:0 14px}
@@ -91,8 +91,11 @@ a{color:var(--acc)}
 <style>
 .view{display:none;padding-top:14px}
 .view.on{display:block}
-.preset{position:fixed;z-index:29;left:14px;bottom:calc(78px + env(safe-area-inset-bottom));border:0;border-radius:99px;padding:10px 16px;font:inherit;font-weight:800;font-size:14px;background:#c2410c;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
-.preset:active{transform:scale(.96)}
+.preset{display:block;width:100%;min-height:44px;margin:8px 0 0;border:1.5px solid #c2410c;border-radius:12px;padding:8px 16px;font:inherit;font-weight:800;font-size:14px;background:var(--card);color:var(--pre,#b93d0b);cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .preset{--pre:#ff9b73;border-color:#ff9b73}}html[data-theme=dark] .preset{--pre:#ff9b73;border-color:#ff9b73}
+.preset:active{transform:scale(.98)}
+.pnote{margin:0 0 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:13.5px;line-height:1.8}.pnote summary{min-height:44px;padding:10px 12px;cursor:pointer;font-weight:700}.pnote p{margin:0;padding:0 12px 10px}
+
 h2.t{font-size:20px;margin:6px 0 10px}
 .lead{color:var(--mute);margin:-4px 0 14px;font-size:14px}
 .hero{background:linear-gradient(135deg,var(--accb),#0a5866);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
@@ -185,19 +188,21 @@ h2.t{font-size:20px;margin:6px 0 10px}
 </main>
 
 <style>
-.hbar{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
-.hbar button{flex:0 0 auto;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:6px 14px;cursor:pointer;font-weight:700}
+/* القاعات الست كلها ظاهرة في سطر واحد من غير سحب */
+.hbar{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;padding-bottom:6px}
+.hbar button{min-width:0;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:4px 2px;cursor:pointer;font-weight:700;font-size:13px;line-height:1.2}
 .hbar button[aria-current=true]{color:#fff;border-color:transparent}
 .legend{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .legend button{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:3px 12px;cursor:pointer;font-weight:700;direction:ltr}
 .legend button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mapbox{position:relative;overflow:hidden;border-radius:16px;background:var(--card);border:1px solid var(--line);touch-action:none;height:min(72vh,680px);user-select:none}
-.stage{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}.mapbox.mv .stage{will-change:transform}   /* will-change وقت السحب بس، عشان الخريطة ترجع حادة بعد الزوم */
 .stage svg{display:block;width:100%;height:auto;overflow:visible}
 .floor{fill:#f7f5ef;stroke:#c9c3b4;stroke-width:1.5}
 .xtra{opacity:.55;stroke:#fff;stroke-width:.8}
 .st polygon{stroke:#fff;stroke-width:.9;cursor:pointer;transition:filter .12s}
 .st text{text-anchor:middle;font-family:Cairo,Tahoma,sans-serif;pointer-events:none}
+.st .cd0{display:none;font-weight:800}#msvg.hn1 .nb1 .cd,#msvg.hn1 .nb1 .nm,#msvg.hn2 .nb2 .cd,#msvg.hn2 .nb2 .nm,#msvg.hn3 .nb3 .cd,#msvg.hn3 .nb3 .nm{display:none}#msvg.hn1 .nb1 .cd0,#msvg.hn2 .nb2 .cd0,#msvg.hn3 .nb3 .cd0{display:inline}
 .st .cd{font-weight:800;direction:ltr}
 .st .nm{font-weight:600}
 #msvg.z1 .st .nm{display:none}
@@ -473,7 +478,7 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
 </section>
 <section class="view" id="v-prices">
   <h2 class="t">💸 الكتب وأسعارها</h2>
-  <p class="note" role="note" style="margin:0 0 10px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:13.5px;line-height:1.8">ℹ️ كل الأسعار المعروضة على الموقع مأخوذة من المواقع الرسمية لدور النشر والمكتبات وقت آخر تحديث، والأسعار بعملات غير الجنيه متحوّلة بسعر صرف تقريبي. «الأرخص» معناها الأقل سعراً بين الأسعار المأخوذة من هذه المواقع. الأسعار داخل المعرض قابلة للتغيير، فبرجاء التأكد من السعر الحالي من الجناح نفسه.</p>
+  <details class="pnote"><summary>ℹ️ الأسعار من المواقع الرسمية للدور والمكتبات، وممكن تختلف في الجناح</summary><p>كل الأسعار المعروضة على الموقع مأخوذة من المواقع الرسمية لدور النشر والمكتبات وقت آخر تحديث، والأسعار بعملات غير الجنيه متحوّلة بسعر صرف تقريبي. «الأرخص» معناها الأقل سعراً بين الأسعار المأخوذة من هذه المواقع. الأسعار داخل المعرض قابلة للتغيير، فبرجاء التأكد من السعر الحالي من الجناح نفسه.</p></details>
   <form class="psearch" id="pf"><input id="pq" type="search" placeholder="اكتب اسم الكتاب أو المؤلف" autocomplete="off" aria-label="اسم الكتاب أو المؤلف"><button class="btn g" type="button" id="mic-pq" aria-label="ابحث بالصوت">🎤</button><button class="btn" type="submit">بحث</button></form>
   <div id="pres"></div>
   <p class="sm" style="margin:0 0 6px">اختار واحد على الأقل من: الدار أو القاعة أو المجال، وتقدر تجمّع بينهم (مثلاً دار + مجال، أو قاعة + مجال). لو اخترت الدار كتبها بتظهر فوراً والقاعة بتتحط لوحدها، وغير كده دوس «اعرض الكتب» والكتب بتظهر من الموقع الرسمي بأسعارها.</p>
@@ -491,12 +496,12 @@ html.hc{--bg:#000;--card:#000;--ink:#fff;--mute:#f0f0f0;--line:#fff;--acc:#ffd40
   <div class="sortrow"><label for="psort">↕️ رتّب حسب</label><select id="psort"><option value="pop">🔥 الأشهر</option><option value="new">🆕 الأحدث إصدارًا</option><option value="disc">🏷️ أكبر خصم</option><option value="low">⬇️ الأرخص</option><option value="high">⬆️ الأغلى</option><option value="az">🔤 أبجدي</option></select></div>
   <p class="sm" id="psum" aria-live="polite"></p>
   <button class="btn ok" id="pgo" style="width:100%;font-size:16px">🔎 اعرض الكتب</button>
+  <button class="preset" id="preset" type="button" aria-label="امسح كل حاجة وابدأ من الأول">🔄 ابدأ من جديد</button>
   <p class="sm" id="pstale" hidden style="color:var(--hot);font-weight:700">غيّرت الفلاتر. دوس «اعرض الكتب» عشان النتايج تتحدّث.</p>
   <div id="poffers"></div>
   <div id="pwish"></div>
   <div class="datainfo" id="pinfo"></div>
   <div id="offcard"></div>
-  <button class="preset" id="preset" type="button" aria-label="امسح كل حاجة وابدأ من الأول">🔄 ابدأ من جديد</button>
 </section>
 </main>
 
@@ -521,10 +526,10 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 <p class="foot" id="copy">© 2026 عمر أسامة. جميع الحقوق محفوظة للكود والتصميم. البيانات متاحة للاستخدام غير التجاري مع ذكر المصدر، وأسماء الكتب وأسعارها ملك المتاجر ودور النشر.</p>
 <nav class="nav">
   <button data-go="home"><span class="i">🏠</span>الرئيسية</button>
-  <button data-go="halls"><span class="i">🗺️</span>القاعات ودور النشر</button>
+  <button data-go="halls" aria-label="القاعات ودور النشر"><span class="i">🗺️</span>القاعات</button>
   <button data-go="tour"><span class="i">🧭</span>جولتي <span id="nav-tc"></span></button>
   <button data-go="mybooks"><span class="i">📒</span>قائمتي <span id="nav-wc"></span></button>
-  <button data-go="prices"><span class="i">💸</span>الكتب وأسعارها</button>
+  <button data-go="prices" aria-label="الكتب وأسعارها"><span class="i">💸</span>الأسعار</button>
 </nav>
 <dialog id="installdlg" aria-labelledby="inst-t"><h3 id="inst-t" style="margin:0 0 6px">📲 نزّل التطبيق على موبايلك</h3><p class="sm" style="margin:0 0 10px">مفيش تحميل من متجر. الموقع بيتحفظ على شاشتك زي اختصار، ويفتح بعدها زي أي تطبيق.</p><div class="itabs" role="group" aria-label="نوع الموبايل"><button class="tag" id="inst-ios" aria-pressed="false">🍎 آيفون / آيباد</button><button class="tag" id="inst-and" aria-pressed="false">🤖 أندرويد</button></div><button class="btn ok" id="inst-native" hidden style="width:100%;margin:10px 0">✅ ثبّته دلوقتي بضغطة واحدة</button><ol class="isteps" id="inst-steps"></ol><p class="sm" style="margin:8px 0">على الكمبيوتر: دوس على أيقونة التثبيت اللي في شريط العنوان في <bdi dir="ltr">Chrome</bdi> أو <bdi dir="ltr">Edge</bdi>.</p><button class="btn g" id="inst-x" style="width:100%">تمام، إغلاق</button></dialog>
 <div id="bload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span> بحمّل الأسعار…</div>
@@ -545,6 +550,7 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 <script src="js/install.js"></script>
 <script src="js/onboarding.js"></script>
 <script src="js/feedback.js"></script>
-<script src="js/delight.js"></script><script src="js/fun.js"></script><script src="js/assistant.js"></script><script src="js/hours.js"></script><!-- فرفشة: عجلة، بنجو، ملخص زيارتي، ألقاب، اختبار، مفاجآت مستخبية في البحث --><!-- لمسات ودّية: تقدّم الجولة، كمّل من حيث وقفت، حالات الفراغ -->
+<script src="js/delight.js"></script><script src="js/fun.js"></script><script src="js/assistant.js"></script><script src="js/hours.js"></script>
+<script src="js/ui.js"></script><!-- فرفشة: عجلة، بنجو، ملخص زيارتي، ألقاب، اختبار، مفاجآت مستخبية في البحث --><!-- لمسات ودّية: تقدّم الجولة، كمّل من حيث وقفت، حالات الفراغ -->
 </body>
 </html>

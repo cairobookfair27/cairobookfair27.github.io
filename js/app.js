@@ -205,6 +205,9 @@ function apply(){
   const W=bw(),Hh=bh(),sw=W*st.s,sh=W*imgH()/imgW()*st.s;
   st.x=sw<=W?0:Math.min(0,Math.max(st.x,W-sw)); st.y=sh<=Hh?(Hh-sh)/2:Math.min(0,Math.max(st.y,Hh-sh));
   stage.style.width=W+'px'; stage.style.transform=`translate(${st.x}px,${st.y}px) scale(${st.s})`;
+  // الاسم بيظهر بس لما يبقى مقروء (٨ بكسل على الأقل على الشاشة)، وقبلها رقم الجناح لوحده بخط كبير
+  const ms=$('msvg');if(ms){const vb=ms.viewBox.baseVal,r=ms.getBoundingClientRect(),k=vb&&vb.width&&r.width?r.width/vb.width:st.s;   // بكسل لكل وحدة بعد الزوم
+    ms.classList.toggle('hn1',2.2*k<8);ms.classList.toggle('hn2',3*k<8);ms.classList.toggle('hn3',4*k<8)}
   const eff=st.s*W/imgW(), z=eff>=2.2?'z3':eff>=1.15?'z2':'z1';
   if(z!==ZC){const sv=$('msvg');sv.classList.remove('z1','z2','z3');sv.classList.add(z);ZC=z}
 }
@@ -244,7 +247,10 @@ function standSVG(h,code,cls,withText){
     const tot=fs+lines.length*nf*1.18, top=-tot/2;
     let t=`<text class="cd" y="${(top+fs*0.8).toFixed(1)}" font-size="${fs.toFixed(1)}" fill="${ink}">${code}</text>`;
     lines.forEach((l,i)=>t+=`<text class="nm" y="${(top+fs*1.05+nf*(i+0.95)*1.18).toFixed(1)}" font-size="${nf.toFixed(1)}" fill="${ink}">${esc(l)}</text>`);
-    g+=`<g transform="translate(${cx} ${cy})${rot?' rotate(-90)':''}">${t}</g>`;
+    // من بعيد (زوم قليل) بيظهر رقم الجناح لوحده بخط أكبر في النص، والأسامي بتظهر لما تقرّب (.zo على الخريطة)
+    const f0=Math.max(fs,Math.min(hh*0.62,w/(code.length*0.6),13));
+    t+=`<text class="cd0" y="${(f0*0.35).toFixed(1)}" font-size="${f0.toFixed(1)}" fill="${ink}">${code}</text>`;
+    g+=`<g class="lb nb${nf<2.6?1:nf<3.4?2:3}" transform="translate(${cx} ${cy})${rot?' rotate(-90)':''}">${t}</g>`;   // nb1..3: حجم خط الاسم، عشان نعرف من أنهي زوم يبقى مقروء
   }
   return g+'</g>';
 }

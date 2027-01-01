@@ -14,6 +14,10 @@ fails, notes = [], []
 def check(ok, msg):
     (notes if ok else fails).append(("✅ " if ok else "❌ ") + msg)
 
+# الموقع بيعرض الأرقام بالعربي ٠١٢٣ (js/ui.js)، فالنصوص بتتقارن بعد ما نرجّع الأرقام لاتيني
+AD = str.maketrans("٠١٢٣٤٥٦٧٨٩٬٫", "0123456789,.")
+ad = lambda s: (s or "").translate(AD)
+
 def wait_until(pg, expr, timeout=20):
     # wait_for_function بيستخدم eval والـCSP بتاعتنا بتمنعه، فبنسأل بـevaluate كل شوية
     end = time.time() + timeout
@@ -106,7 +110,27 @@ try:
             pg.fill("#asst-q", qq); pg.press("#asst-q", "Enter")
             wait_until(pg, f"document.querySelectorAll('#asst .m.b:not(.typing)').length>{n}&&!document.querySelector('#asst .typing')", 60)
             return pg.locator("#asst .m.b").last.inner_text()
+
+        # الواجهة (js/ui.js): ترتيب الرئيسية، الأرقام العربي، شريط التنقل، الخريطة
+        pg.evaluate("location.hash='home'"); pg.wait_for_timeout(400)
+        order = pg.evaluate("[...document.querySelector('#v-home').children].map(e=>e.id||e.className)")
+        check(order.index("home-halls") < order.index("hcards") < order.index("fun"), "الرئيسية: القاعات فوق الكروت، والفرفشة تحت")
+        check(pg.locator("#v-home .hcards .aw-card").count() == 1, "الرئيسية: كروت الأقسام في شبكة واحدة")
+        check(not any(c in pg.inner_text("#home-halls") for c in "0123456789"), "الأرقام بالعربي في كروت القاعات")
+        check(pg.inner_text(".nav [data-go=prices]").strip().endswith("الأسعار") and pg.get_attribute(".nav [data-go=prices]", "aria-label") == "الكتب وأسعارها", "شريط التنقل: اسم قصير واسم كامل لقارئ الشاشة")
+        pg.evaluate("location.hash='hall-1'"); pg.wait_for_timeout(1200)
+        check(pg.evaluate("document.getElementById('msvg').classList.contains('hn1')"), "الخريطة: من بعيد أرقام الأجنحة بس")
+        check(pg.evaluate("[...document.querySelectorAll('#hbar button')].every(b=>b.getBoundingClientRect().right<=innerWidth+1&&b.getBoundingClientRect().left>=-1)"), "الخريطة: القاعات الست ظاهرة من غير سحب")
+        pg.evaluate("location.hash='prices'"); pg.wait_for_timeout(400)
+        check(pg.evaluate("getComputedStyle(document.getElementById('preset')).position") != "fixed", "الأسعار: «ابدأ من جديد» مش عايم")
+        check(pg.locator("#v-prices details.pnote summary").count() == 1, "الأسعار: الملاحظة بتتفتح وعنوانها فيه إن السعر ممكن يختلف")
         pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300)
+        # زرار المساعد بيختفي وإنت نازل في الصفحة (عشان مايغطيش المحتوى) وبيرجع لما تطلع (js/ui.js)
+        pg.evaluate("scrollTo(0,0)"); pg.wait_for_timeout(250)
+        pg.evaluate("scrollTo(0,1400)"); pg.wait_for_timeout(400)
+        check(pg.evaluate("document.getElementById('asst-fab').classList.contains('away')"), "المساعد: الزرار بيختفي وإنت نازل")
+        pg.evaluate("scrollTo(0,0)"); pg.wait_for_timeout(400)
+        check(not pg.evaluate("document.getElementById('asst-fab').classList.contains('away')"), "المساعد: الزرار بيرجع لما تطلع")
         pg.click("#asst-fab"); pg.wait_for_selector("#asst", state="visible", timeout=5000)
         a = asst("فين دار الشروق؟")
         check("قاعة" in a and "جناح" in a and "الشروق" in a, "المساعد: بيقول الدار فين")
@@ -129,7 +153,7 @@ try:
         check(len(seen) > 1, "المساعد: الأسئلة المقترحة بتتغيّر كل ما يتفتح")
         pg.click("#asst-fab"); pg.wait_for_timeout(150)
         a = asst("إيه الجديد عند دار غراب؟")
-        check("إصدارات 2027" in a and "غراب" in a, "المساعد: بيرد من إصدارات 2027 للدار")
+        check("إصدارات 2027" in ad(a) and "غراب" in a, "المساعد: بيرد من إصدارات 2027 للدار")
         a = asst("وإيه تاني؟")
         check("كمان من إصدارات" in a, "المساعد: بيكمّل على نفس الدار في السؤال اللي بعده")
         a = asst("طب أروحلها إزاي؟")
@@ -266,7 +290,7 @@ try:
         if k.count():
             t = k.get_attribute("data-wish"); k.click(); pg.wait_for_timeout(200)
             pg.evaluate("location.hash='mybooks'"); pg.wait_for_timeout(400)
-            check("إصدار 2027" in pg.inner_text("#mb-list") and "B40" in pg.inner_text("#mb-list"), "قائمتي: إصدار من غير سعر بيعرض مكان الدار")
+            check("إصدار 2027" in ad(pg.inner_text("#mb-list")) and "B40" in pg.inner_text("#mb-list"), "قائمتي: إصدار من غير سعر بيعرض مكان الدار")
             pg.evaluate("k=>{wish=wish.filter(w=>w.k!==k);saveWish();renderWish()}", t)
         pg.evaluate("location.hash='new'"); pg.wait_for_selector("#v-new details.nr-d1", timeout=10000)
         check(pg.locator("#v-new details.nr-d1").count() >= 3 and pg.locator("#v-new details[open]").count() == 0, "صفحة #new: قايمة الدور مقفولة في الأول")
@@ -280,7 +304,7 @@ try:
         check(pg.locator("#v-home .nr-card").count() == 1, "كارت إصدارات 2027 في الرئيسية")
         pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300)
         pg.fill(".gs input", "مناعة إيمانية"); pg.wait_for_timeout(500)
-        check("إصدارات 2027" in pg.inner_text("#gdrop"), "البحث العام بيلاقي إصدارات 2027")
+        check("إصدارات 2027" in ad(pg.inner_text("#gdrop")), "البحث العام بيلاقي إصدارات 2027")
         pg.fill(".gs input", ""); pg.keyboard.press("Escape")
         # مساعد المعرض بالصوت: 🎤 بيسأل بالكلام، والرد بيتقري (بنبدّل الميكروفون والسماعة بنسخة اختبار)
         pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300)
@@ -291,7 +315,7 @@ try:
         n0 = pg.locator("#asst .m.u").count()
         pg.click("#asst-mic")
         wait_until(pg, f"document.querySelectorAll('#asst .m.u').length>{n0}&&window.__spoken.length>0", 20)
-        check("قاعة 2" in pg.locator("#asst .m.u").last.inner_text(), "المساعد: السؤال بالصوت بيظهر مكتوب في الشات")
+        check("قاعة 2" in ad(pg.locator("#asst .m.u").last.inner_text()), "المساعد: السؤال بالصوت بيظهر مكتوب في الشات")
         sp = pg.evaluate("window.__spoken.join(' ')")
         check("قاعة" in sp and "اسمع الرد" not in sp, "المساعد: الرد على سؤال الصوت بيتقري بصوت (من غير نص الزراير)")
         check(pg.locator("#asst .m.b").last.locator(".rd").count() == 1, "المساعد: زرار «🔊 اسمع الرد» تحت الرد")

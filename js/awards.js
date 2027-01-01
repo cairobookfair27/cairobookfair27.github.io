@@ -25,6 +25,7 @@ css.textContent=`.aw-card{display:flex;align-items:center;gap:10px;width:100%;bo
 html[data-theme=dark] .awb{background:#3a3020;color:#f6d77a}@media (prefers-color-scheme:dark){:root:not([data-theme]) .awb{background:#3a3020;color:#f6d77a}}
 .aw-chip{display:flex;align-items:center;gap:8px;width:100%;box-sizing:border-box;min-height:48px;margin:0 0 12px;padding:8px 12px;border:1.5px solid #c99a2e;background:var(--card);color:var(--ink);border-radius:14px;font:inherit;font-weight:700;text-align:right;cursor:pointer}
 .aw-chip .sm{font-weight:400;font-size:12.5px;color:var(--mute)}
+@media (max-width:600px){.aw-chip .sm{display:none}.aw-chip{min-height:44px;width:auto;display:inline-flex;padding:6px 12px}}
 .awm{font-size:13px;margin-inline-start:4px}
 .aw-q{width:100%;box-sizing:border-box;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--card);color:var(--ink);min-height:44px}`;
 document.head.appendChild(css);
