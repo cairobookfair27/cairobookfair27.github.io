@@ -594,6 +594,8 @@ def manual_books(stores, folder=None):
             out.append({"t": r[0].strip(), "a": r[1].strip(), "pub": (st.get("publishers") or [st["name"]])[0], "s": st["id"], "p": p, "c": "EGP", "st": True, "m": 1, "d": date})
     return out
 
+AR = re.compile(r"[\u0600-\u06FF]")
+
 def keep_old(d, fullday, cutoff):
     """الكتاب بيتشال بس لو عدّى عليه أكتر من keep-days وماظهرش، ولفّينا المتجر كله بعد آخر مرة اتشاف فيها
     (يعني اتأكدنا إنه اتشال من موقع الدار). لو موقع الدار وقع أو قفل السحب ومالفّيناش، البيانات القديمة بتفضل زي ما هي."""
@@ -645,10 +647,12 @@ def main():
             for x in prev.get(st["id"], []):
                 if x.get("m"): continue                                    # الكتب اليدوية بتتقرا من data/manual كل مرة
                 if prx and not prx.search(x["u"]): continue                # شيل أي صفحة مش صفحة كتاب
+                if st.get("arabic_only") and not AR.search(x.get("t", "")): continue   # متجر بنعرض منه الكتب العربية بس (زي ديوان)
                 if st.get("url_param") and not x["u"].endswith("?" + st["url_param"]): continue   # النسخ التانية من نفس الكتاب (عملة تانية)
                 x.setdefault("d", today)
                 if keep_old(x["d"], full_day(STATE.get(st["id"], {})), cutoff): uniq[(x["s"], x["u"])] = x
             for x in got.get(st["id"], []):
+                if st.get("arabic_only") and not AR.search(x.get("t", "")): continue
                 x["d"] = today; uniq[(x["s"], x["u"])] = x
             for key, src in (("pop", POP), ("new", NEW)):            # الترتيب الجديد بيحل محل القديم
                 if st["id"] not in src: continue

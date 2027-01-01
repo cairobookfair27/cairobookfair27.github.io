@@ -23,7 +23,8 @@
     "books_cat": "arabic-books",
     "mixed": true,
     "shop": true,
-    "woo_category": "20070"
+    "woo_category": "20070",
+    "arabic_only": true
   },
   {
     "id": "aseer",
