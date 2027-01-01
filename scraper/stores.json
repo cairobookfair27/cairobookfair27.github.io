@@ -631,9 +631,7 @@
     "publishers": [
       "مركز الأدب العربي للنشر والتوزيع"
     ],
-    "start": [
-      "https://adab-book.com/ar-eg/"
-    ]
+    "product_rx": "^https://adab-book\\.com/products/[^/?#]+$"
   },
   {
     "id": "alamalkotob",
@@ -1052,7 +1050,8 @@
       "دار ابن كثير للطباعة والنشر والتوزيع (بيروت)",
       "دار ابن كثير للنشر والتوزيع"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "/Book/detBooks/\\d+/\\d+/"
   },
   {
     "id": "maarefpublisher",
