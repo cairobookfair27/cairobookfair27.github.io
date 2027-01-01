@@ -13,15 +13,20 @@ OUT = os.path.join(ROOT, "data", "world-lit.json")
 REGIONS = [
     ("arab", "الوطن العربي", "🌙", ["eg", "sd", "ly", "tn", "dz", "ma", "mr", "sa", "qa", "om", "ye", "ae", "kw", "bh",
                                   "iq", "sy", "lb", "jo", "ps", "so", "dj", "km"]),
-    ("africa", "أفريقيا", "🌍", ["ng", "cm", "gh", "za", "ke", "sn", "tz", "zw", "et", "ug", "cd", "cg", "mz", "ao", "ml", "gn"]),
-    ("easia", "شرق آسيا", "🏯", ["jp", "cn", "kr", "vn", "id", "ph"]),
-    ("asia", "آسيا", "🕌", ["in", "pk", "af", "ir", "tr"]),
-    ("europe", "أوروبا", "🏰", ["gb", "ie", "fr", "de", "at", "it", "es", "pt", "ru", "pl", "cz", "gr", "se", "no"]),
+    ("africa", "أفريقيا", "🌍", ["ng", "cm", "gh", "za", "ke", "sn", "tz", "zw", "et", "er", "ug", "rw", "cd", "cg", "mz", "ao",
+                              "ml", "gn", "ci", "td", "ss", "bw", "mg", "bf", "bj", "tg", "ne", "zm", "mw", "na", "ls", "sl", "lr", "gm", "cv", "ga"]),
+    ("easia", "شرق آسيا", "🏯", ["jp", "cn", "tw", "kr", "kp", "mn", "vn", "th", "kh", "la", "mm", "my", "sg", "id", "ph"]),
+    ("asia", "آسيا", "🕌", ["in", "pk", "bd", "lk", "np", "af", "ir", "tr", "az", "ge", "am", "kz", "kg", "uz", "tj", "tm"]),
+    ("europe", "أوروبا", "🏰", ["gb", "ie", "fr", "be", "nl", "lu", "ch", "de", "at", "it", "mt", "es", "pt", "ru", "ua", "by",
+                               "pl", "cz", "sk", "hu", "ro", "md", "bg", "rs", "hr", "ba", "si", "me", "mk", "al", "xk", "gr", "cy",
+                               "se", "no", "dk", "fi", "is", "ee", "lv", "lt"]),
     ("namerica", "أمريكا الشمالية", "🗽", ["us", "ca", "mx"]),
-    ("samerica", "أمريكا الوسطى والجنوبية", "🌎", ["cu", "gt", "co", "pe", "cl", "ar", "uy", "br"]),
+    ("samerica", "أمريكا الوسطى والجنوبية والكاريبي", "🌎", ["cu", "do", "ht", "pr", "jm", "tt", "lc", "ag", "bb", "gt", "sv", "hn", "ni",
+                                                          "cr", "pa", "co", "ve", "ec", "pe", "bo", "py", "cl", "ar", "uy", "br"]),
+    ("oceania", "أوقيانوسيا", "🏝️", ["au", "nz", "pg", "fj", "ws"]),
 ]
 FILE_REGION = {"arab1": "arab", "arab2": "arab", "africa": "africa", "europe": "europe"}   # asia وamericas بيتقسموا بالبلد
-MIN = 3   # البلد اللي أعماله الموثقة أقل من كده مابيظهرش (قايمة من عمل أو اتنين مش «أدب البلد»)
+MIN = 1   # قرار عمر: أي بلد ليه ولو عمل واحد مترجم للعربي بمصدر بيظهر
 GENRES = {"novel", "story", "poetry", "drama", "memoir", "other"}
 WHY = {"famous", "award", "classic", "selected"}
 ARABIC = re.compile(r"[\u0600-\u06FF]")
@@ -50,7 +55,7 @@ def main():
             if not cid or not c.get("name"): problems.append(f"{base}: بلد من غير id/اسم"); continue
             rid = where.get(cid) or FILE_REGION.get(base)
             if not rid:
-                rid = "easia" if base == "asia" else "samerica" if base == "americas" else None
+                rid = "asia" if base == "asia" else "samerica" if base == "americas" else None
             if not rid: problems.append(f"{base}/{cid}: منطقة مش معروفة"); continue
             cur = countries.setdefault(cid, {"id": cid, "name": c["name"].strip(), "adj": (c.get("adj") or "").strip(), "r": rid, "works": [], "_k": set()})
             for w in c.get("works") or []:
