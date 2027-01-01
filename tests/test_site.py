@@ -127,6 +127,14 @@ try:
             seen.add(pg.eval_on_selector_all("#asst-chips button", "e=>e.map(x=>x.textContent).join('|')"))
             pg.keyboard.press("Escape"); pg.wait_for_timeout(100)
         check(len(seen) > 1, "المساعد: الأسئلة المقترحة بتتغيّر كل ما يتفتح")
+        pg.click("#asst-fab"); pg.wait_for_timeout(150)
+        a = asst("إيه الجديد عند دار غراب؟")
+        check("إصدارات 2027" in a and "غراب" in a, "المساعد: بيرد من إصدارات 2027 للدار")
+        a = asst("وإيه تاني؟")
+        check("كمان من إصدارات" in a, "المساعد: بيكمّل على نفس الدار في السؤال اللي بعده")
+        a = asst("طب أروحلها إزاي؟")
+        check("غراب" in a and "قاعة" in a, "المساعد: «أروحلها» بيفهم إنها نفس الدار")
+        pg.keyboard.press("Escape"); pg.wait_for_timeout(100)
         # تنبيه مواعيد القفل (js/hours.js) — مسودة لحد ما المواعيد الرسمية تتأكد
         check(pg.locator("#hrs-bar.on").count() == 0, "مواعيد القفل: مفيش تنبيه طول ما المواعيد مش مؤكدة")
         r = pg.evaluate("""async()=>{const c=await fetch('data/fair-hours.json').then(r=>r.json());const S=__fairHours.status;

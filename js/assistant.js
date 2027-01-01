@@ -153,8 +153,9 @@ function chipList(){
   out.push(`قاعة ${1+Math.floor(Math.random()*6)} فيها إيه؟`);
   if(b){out.push(Math.random()<.5||!b.a?`سعر كتاب ${b.t}`:`كتب ${b.a}`)}else out.push(pick(TOOL_Q));
   const p2=randPub();if(p2&&p2!==p)out.push(`ضيف ${p2.name} لجولتي`);
+  const D=NRD();if(D){const rp=Object.keys(D).filter(n=>D[n].items&&D[n].items.length&&pubsByName(n).length);if(rp.length)out.push(`إيه الجديد عند ${pick(rp)}؟`)}
   out.push(pick(INFO_Q));out.push(pick(TOOL_Q.filter(x=>!out.includes(x))));
-  return shuffle([...new Set(out)]).slice(0,6);
+  return shuffle([...new Set(out)]).slice(0,7);
 }
 function renderChips(){chips.innerHTML=chipList().map(c=>`<button type="button" data-asq="${esc(c)}">${esc(c)}</button>`).join('');chips.scrollLeft=0}
 
@@ -196,11 +197,12 @@ const FILL=new Set(('انا انت عايز عاوز عايزه عاوزه مح�
  'هو هي فين وين مكان مكانه موجود موجوده الاقي القي الاقيه القاه القاها اروح اروحلها اوصل اوصلها ازاي ازاى ازي كيف طريق طريقه امشي '+
  'سعر اسعار بكام بكم كام ثمن ارخص تمن كتاب كتب الكتاب الكتب روايه روايات الروايه بتاع بتاعه بتاعت جناح الجناح في فى من علي على الي الى عن مع '+
  'يا ده دي دا دى اللي الي ايه إيه اي إي ايوه طيب بس كده كمان برضه برده عند عندها عندهم بيبيع بيبيعو تبيع يبيع ممكن تقولي ابحث دور دورلي دوّرلي هات '+
- 'للمؤلف مؤلف المؤلف الكاتب كاتب لـ ضيف ضيفلي اضف ضيفي جولتي جولتى جوله للجوله لجولتي').split(' ').map(N));
+ 'للمؤلف مؤلف المؤلف الكاتب كاتب لـ ضيف ضيفلي اضف ضيفي جولتي جولتى جوله للجوله لجولتي '+
+ 'طب طيب يعني ضيفها ضيفهم حطها حطهم عندهم عنده عندكم ليهم بتاعتهم بتاعهم تاني كمان غير كده الدار دي جديد الجديد جديده جديدة اصدار اصدارات الاصدارات اصداراتها اصداراتهم صدر حديثا نزل نزلت نازل هتنزل طالع معرض').split(' ').map(N));
 function entity(raw){
   let t=N(raw).split(' ').filter(Boolean).map(w=>w.length>3&&w[0]==='و'&&FILL.has(w.slice(1))?w.slice(1):w)
     .map(w=>w.startsWith('لل')&&w.length>4?'ال'+w.slice(2):w.startsWith('لدار')?w.slice(1):w.length>4&&w.startsWith('لا')?w.slice(1):w);
-  t=t.filter(w=>!FILL.has(w)&&!/^\d$/.test(w)&&!/^[a-z]\d{1,3}$/.test(w));
+  t=t.filter(w=>!FILL.has(w)&&!/^\d$/.test(w)&&!/^20\d\d$/.test(w)&&!/^[a-z]\d{1,3}$/.test(w));
   return t.join(' ');
 }
 const GEN=new Set(['موسسه','ناشرون','ناشرين','وموزعون','موزعون','للطبع','والنشر','والترجمه','للترجمه','الترجمه','للاستثمارات','الثقافيه','الدوليه','للكتب','الكتب','العربيه'].map(N));
@@ -217,7 +219,7 @@ const pubBtns=p=>`<div class="btns"><button class="ic" data-pub="${p.id}">🗺�
 
 /* ---------- الردود ---------- */
 function answerPub(list,raw){
-  const top=list[0],p=top.p;
+  const top=list[0],p=top.p;ctxPub=p;ctxRelOff=0;
   let h=`<b>${esc(p.name)}</b><br>📍 ${where(p)}${p.country?` · ${esc(p.country)}`:''}`;
   if(p.zone)h+=`<br><span class="sub">جهة رسمية</span>`;
   const from=standCodes(raw).find(s=>s.code!==p.stand||s.h!==p.hall);
@@ -254,18 +256,19 @@ function answerInfo(t){
   return parts.join('<br><br>')+'<div class="btns"><button class="ic" data-go="info">ℹ️ كل معلومات الزيارة</button></div><span class="sub">المعلومات دي من منشورات صحفية وممكن تتغير، فاتأكد من موقع الهيئة.</span>';
 }
 const stemAl=w=>w.replace(/^ال/,'');
-function bookHits(text){
+function bookHits(text,ids){
   const ks=N(text).split(' ').filter(k=>k.length>1);if(!ks.length)return[];
-  let hits=BOOKS.filter(b=>ks.every(k=>b._n.includes(k)));
+  const POOL=ids?BOOKS.filter(b=>ids.has(b.s)):BOOKS;
+  let hits=POOL.filter(b=>ks.every(k=>b._n.includes(k)));
   if(!hits.length){
-    hits=BOOKS.filter(b=>{const w=b._w||(b._w=b._n.split(' ').map(stemAl));return ks.every(k=>{k=stemAl(k);return w.some(x=>x.startsWith(k))})})}
+    hits=POOL.filter(b=>{const w=b._w||(b._w=b._n.split(' ').map(stemAl));return ks.every(k=>{k=stemAl(k);return w.some(x=>x.startsWith(k))})})}
   const groups=new Map();hits.forEach(b=>{if(!groups.has(b._k))groups.set(b._k,[]);groups.get(b._k).push(b)});
   const nq=N(text),rank=g=>g[0]._n.startsWith(nq)?2:g[0]._n.includes(nq)?1:0;
   return [...groups.values()].sort((a,b)=>rank(b)-rank(a)||b.length-a.length||Math.min(...a.map(x=>x.p))-Math.min(...b.map(x=>x.p)));
 }
 function standsOfStore(sid){const ps=storeStands(sid);return ps.length?ps.slice(0,2).map(p=>`<button class="ic" data-pub="${p.id}">📍 ${esc(p.name)} · ${p.hall}/${esc(p.stand)}</button>`).join(' '):'<span class="sub">مالوش جناح مسجل</span>'}
-function answerBooks(text){
-  const gs=bookHits(text);
+function answerBooks(text,ids){
+  const gs=bookHits(text,ids);
   if(!gs.length)return '';
   const shown=gs.slice(0,3).map(g=>{
     const offers=[...g].sort((a,b)=>a.p-b.p),best=offers[0],seen=new Set(),uniq=offers.filter(o=>!seen.has(o.s)&&seen.add(o.s));
@@ -274,6 +277,41 @@ function answerBooks(text){
   }).join('<hr>');
   return (gs.length>3?`لقيت ${cn(gs.length,'book')}. دول أقربهم:<br>`:'')+shown+
     `<div class="btns"><button class="ic" data-asb="${esc(text)}">💸 قارن كل الأسعار</button></div><span class="sub">الأسعار من المواقع الرسمية للدور والمكتبات، واتأكد من السعر في الجناح نفسه.</span>`;
+}
+/* ---------- إصدارات 2027 (من releases.js) + سياق «الدار دي» ---------- */
+let ctxPub=null,ctxRelOff=0;   // آخر دار اتكلمنا عنها، وفين وقفنا في إصداراتها
+const NRD=()=>(window.nrAll&&window.nrAll())||null;
+const relOf=p=>{const D=NRD();return D&&D[p.name]&&D[p.name].items&&D[p.name].items.length?D[p.name]:null};
+const pubsByName=name=>PUBS.filter(p=>!p.zone&&p.name===name).sort((a,b)=>a.hall-b.hall);
+function relLine(p,it){const b=window.nrOnline?window.nrOnline(p,it):null;
+  return `<div class="offer">📖 <b>${esc(it.t)}</b>${it.a?` <span class="sub">— ${esc(it.a)}</span>`:''}${it.d?`<br><span class="sub">${esc(it.d)}</span>`:''}<br>${b?`💸 <b>${fmt(b.p,b.c)}</b> على موقع الدار`:'<span class="sub">💬 السعر لسه مش منشور، اسأل عليه في الجناح.</span>'}</div>`}
+function answerReleases(p,more){
+  ctxPub=p;const v=relOf(p);
+  if(!v){ctxRelOff=0;return `مفيش إصدارات 2027 متسجلة عندي لـ<b>${esc(p.name)}</b> لسه.${pubStores(p).length?' بس الدار ليها كتب بأسعار على موقعها، اسألني عن أي كتاب منها.':''}<div class="btns"><button class="ic" data-pub="${p.id}">🏢 صفحة الدار</button><button class="ic" data-go="new">🆕 كل إصدارات 2027</button></div>`}
+  const from=more?ctxRelOff:0,items=v.items.slice(from,from+5);
+  if(!items.length){ctxRelOff=0;return `ده كل اللي عندي من إصدارات <b>${esc(p.name)}</b> 2027 (${cn(v.items.length,'book')}).<div class="btns"><button class="ic" data-pub="${p.id}">🏢 صفحة الدار</button></div>`}
+  ctxRelOff=from+items.length;
+  let h=from?`كمان من إصدارات <b>${esc(p.name)}</b> 2027:`:`🆕 <b>${esc(p.name)}</b> (${where(p)}) ليها ${cn(v.items.length,'book')} في إصدارات 2027:`;
+  h+=items.map(it=>relLine(p,it)).join('');
+  if(ctxRelOff<v.items.length)h+=`<span class="sub">فيه كمان ${cn(v.items.length-ctxRelOff,'book')}. اسألني «وإيه تاني؟».</span>`;
+  return h+`<div class="btns"><button class="ic" data-pub="${p.id}">🏢 كل إصداراتها في صفحة الدار</button><button class="ic" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button></div><span class="sub">حسب ${esc(v.src||'إعلان الدار')}.</span>`;
+}
+function findReleases(text){
+  const D=NRD();if(!D)return[];const k=N(text);if(k.length<3)return[];const out=[];
+  for(const [name,v] of Object.entries(D)){const ps=pubsByName(name);if(!ps.length)continue;
+    for(const it of v.items||[]){const tt=N(it.t),aa=N(it.a||'');if(tt===k||tt.includes(k)||(tt.length>=4&&k.includes(tt))||(aa&&aa===k))out.push({name,ps,it})}}
+  return out;
+}
+function answerRelHits(hits){
+  ctxPub=hits[0].ps[0];ctxRelOff=0;
+  return hits.slice(0,4).map(({name,ps,it})=>`🆕 من إصدارات 2027 عند <b>${esc(name)}</b> (${ps.map(where).join(' / ')})`+relLine(ps[0],it)+`<div class="btns"><button class="ic" data-pub="${ps[0].id}">🏢 صفحة الدار</button></div>`).join('<hr>')+(hits.length>4?`<span class="sub">وفيه ${cn(hits.length-4,'book')} تانية.</span>`:'');
+}
+function answerRelAll(){
+  const D=NRD();if(!D)return 'الإصدارات لسه بتتحمّل، جرّب تاني كمان ثانية.';
+  const L=Object.entries(D).filter(([n,v])=>v.items&&v.items.length&&pubsByName(n).length);
+  if(!L.length)return 'لسه مفيش إصدارات 2027 متسجلة.';
+  const nb=L.reduce((s,[,v])=>s+v.items.length,0),pick3=shuffle(L).slice(0,4);
+  return `🆕 عندي ${cn(nb,'book')} من إصدارات 2027 عند ${cn(L.length,'dar')}. اسألني عن دار بالاسم، مثلاً:<div class="btns">${pick3.map(([n])=>`<button class="ic" data-asq="${esc('إيه الجديد عند '+n+'؟')}">${esc(n)}</button>`).join('')}<button class="ic" data-go="new">🆕 كل الإصدارات</button></div><span class="sub">الدور دي متختارة عشوائي.</span>`;
 }
 function answerTour(){
   if(!tour.length){const rp=randPub();return `جولتك لسه فاضية. قولي مثلاً «ضيف ${esc(rp?rp.name:'اسم الدار')} لجولتي».<div class="btns"><button class="ic" data-go="tour">🧭 افتح جولتي</button></div>`}
@@ -303,6 +341,30 @@ async function reply(raw){
   // معلومات الزيارة (مواعيد، تذاكر، مواصلات)
   if(!wantBook||/تذكر|تذاكر|الدخول|المعرض/.test(t)){const inf=answerInfo(t);if(inf&&(!ent||ent.split(' ').length<=3||/المعرض/.test(t)))return inf}
 
+  const wantNew=/جديد|اصدار|صدر حديثا|نزلت|هتنزل|جديده/.test(t);
+  const ps0=ent?findPubs(ent):[];
+  const newPub=ps0.length&&ps0[0].s>=2.2;
+
+  // متابعة على نفس الدار: «وعندهم إيه تاني؟»، «طب أروحلها إزاي؟»، «وسعر كتاب كذا عندهم؟»
+  const pron=/عندهم|عندها|عنده|ليهم|بتاعتهم|بتاعها|الدار دي|نفس الدار|اروحلها|اروحلهم|اوصلها|اوصلهم|فينها|فينهم|ضيفها|ضيفهم|حطها|حطهم/.test(t);
+  const follow=pron||/ايه تاني|حاجه تانيه|غير كده/.test(t)||(/^و/.test(t)&&t.split(' ').length<=4);
+  if(ctxPub&&follow&&(pron?!(newPub&&/دار|مكتبه|مؤسسه|شركه|منشورات/.test(t.replace(/الدار دي|نفس الدار/g,''))):!newPub)){
+    const p=ctxPub;
+    if(wantTour){if(!tour.includes(p.id))toggleTour(p.id);return `✓ ضفت <b>${esc(p.name)}</b> (${where(p)}) لجولتك.<div class="btns"><button class="ic" data-go="tour">🧭 افتح جولتي</button></div>`}
+    if(wantPlace)return answerPub([{p,s:9}],raw);
+    if(wantBook&&ent){const msg=add('b typing','⏳ بدوّر في كتب الدار…');try{await ensureBooks()}catch(_){}msg.remove();
+      const ids=new Set(pubStores(p).map(x=>x.id));if(!ids.size)return `<b>${esc(p.name)}</b> مالهاش أسعار أونلاين عندنا. اسأل عليه في الجناح (${where(p)}).`;
+      return answerBooks(ent,ids)||`مالقيتش «${esc(ent)}» في كتب <b>${esc(p.name)}</b> على موقعها.`}
+    if(wantNew||/ايه تاني|حاجه تانيه|غير كده|كمان/.test(t)||!ent)return answerReleases(p,/تاني|تانيه|غير كده|كمان/.test(t));
+  }
+
+  // إصدارات 2027
+  if(wantNew){
+    if(ps0.length&&ps0[0].s>=1.8)return answerReleases(ps0[0].p,false);
+    const rh=ent?findReleases(ent):[];if(rh.length)return answerRelHits(rh);
+    if(!ent||/المعرض|2027/.test(t))return answerRelAll();
+  }
+
   // الجولة
   if(wantTour){
     const ps=ent?findPubs(ent):[];
@@ -312,7 +374,6 @@ async function reply(raw){
 
   // جناح بالكود (A12) أو قاعة برقمها
   const ss=standCodes(raw);
-  const ps0=ent?findPubs(ent):[];
   if(ss.length&&!(ps0.length&&ps0[0].s>=1.8&&(wantPlace||wantDar)))return answerStand(ss,raw);
   const hm=AR_NUM(t).match(/(?:قاعه|القاعه|صاله|هول)\s*(\d)/);
   if(hm&&+hm[1]>=1&&+hm[1]<=6&&(!ent||!ps0.length||ps0[0].s<2.4))return answerHall(+hm[1]);
@@ -323,12 +384,15 @@ async function reply(raw){
   if(!wantBook&&ps0.length&&ps0[0].s>=1.8&&(wantPlace||wantDar))return answerPub(ps0,raw);
 
   // كتب وأسعار
+  const relHits=ent?findReleases(ent):[];
+  if(relHits.length&&!wantPrice)return answerRelHits(relHits);
   if(ent){
     const msg=add('b typing','⏳ بدوّر في الأسعار…');
     try{await ensureBooks()}catch(_){}
     msg.remove();
     const b=answerBooks(ent);
     if(b)return b;
+    if(relHits.length)return answerRelHits(relHits);
     if(ps0.length&&ps0[0].s>=1.8)return answerPub(ps0,raw);
     if(wantBook)return `مالقيتش «${esc(ent)}» في الأسعار اللي عندنا. ممكن الكتاب مش متاح أونلاين، أو مكتوب بشكل تاني. جرّب كلمة واحدة مميزة من العنوان، أو اسم المؤلف.<div class="btns"><button class="ic" data-asb="${esc(ent)}">💸 دوّر في صفحة الأسعار</button></div>`;
   }

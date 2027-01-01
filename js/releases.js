@@ -12,6 +12,7 @@ function online(p,it){
   const L=BOOKS.filter(b=>ids.has(b.s)&&norm(b.t).startsWith(k));
   return L.length?L.reduce((m,x)=>(x.st!==false&&x.p<m.p)||m.st===false?x:m):null;
 }
+window.nrAll=()=>NR;window.nrOnline=(p,it)=>online(p,it);   // للمساعد (assistant.js)
 window.nrInfo=function(k){if(!NR)return null;for(const [name,v] of Object.entries(NR))for(const it of v.items)if(keyOf(name,it.t)===k)return{it,name,pubs:pubsNamed(name)};return null};
 const where=ps=>ps.map(p=>`<a href="#hall-${p.hall}-${p.stand}">قاعة ${p.hall} · جناح <bdi dir="ltr">${esc(p.stand)}</bdi></a>`).join(' / ');
 function card(p,name,it){
