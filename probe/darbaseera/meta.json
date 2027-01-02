@@ -1,0 +1,89 @@
+{
+ "id": "darbaseera",
+ "base": "https://darbaseera.sa",
+ "fetched": [
+  {
+   "url": "https://darbaseera.sa/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darbaseera.sa/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://darbaseera.sa/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darbaseera.sa/sitemap.xml",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://darbaseera.sa/sitemap_index.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darbaseera.sa/sitemap_index.xml",
+   "ctype": "text/html; charset=utf-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://darbaseera.sa/index.php?route=product/product&amp;product_id=75",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darbaseera.sa/index.php?route=product/product&amp;product_id=84",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://darbaseera.sa/index.php?route=product/product&amp;product_id=67",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×3"
+  },
+  {
+   "url": "https://darbaseera.sa/index.php?route=product/product&amp;product_id=106",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×4"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=75",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=84",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=67",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=106",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=73",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=92",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=91",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=93",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=101",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=131",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=130",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=129",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=128",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=127",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=126",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=125",
+  "https://darbaseera.sa/index.php?route=product/product&amp;product_id=124"
+ ]
+}

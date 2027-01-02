@@ -1,0 +1,1482 @@
+<!-- https://darbaseera.sa/sitemap_index.xml -->
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<!--[if IE 8 ]><html dir="rtl" lang="ar" class="ie8"><![endif]-->
+<!--[if IE 9 ]><html dir="rtl" lang="ar" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+	<html
+	dir="rtl" lang="ar"> <!--<![endif]-->
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>دار بصيرة - Dar Baseera Publishing House</title>
+		<base href="https://darbaseera.sa/"/>
+					<meta name="description" content="دار بصيرة - Dar Baseera Publishing House"/>
+				
+		<!--[if IE]>
+									<script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+									<script>
+									    cssVars();
+									</script>
+								<![endif]-->
+
+		<!-- scripts -->
+		<script src="catalog/view/theme/tasawk/lib/jquery/jquery-3.7.0.min.js" type="text/javascript"></script>
+		<script src="catalog/view/theme/tasawk/lib/bootstrap/bootstrap.min.js" type="text/javascript"></script>
+		<script src="catalog/view/theme/tasawk/lib/bootstrap-select/bootstrap-select.min.js" type="text/javascript"></script>
+		<script src="catalog/view/theme/tasawk/lib/sweetalert2/sweetalert2.min.js"></script>
+		<script src="catalog/view/theme/tasawk/lib/swiper/swiper.min.js"></script>
+		<script src="catalog/view/javascript/my_search_quick.js"></script>
+
+		<!-- links -->
+		<link href="catalog/view/theme/tasawk/lib/fontawesome/css/all.min.css" rel="stylesheet" type="text/css"/>
+		<link href="catalog/view/theme/tasawk/lib/bootstrap/bootstrap.css" rel="stylesheet" media="screen"/>
+					<link href="catalog/view/theme/tasawk/lib/bootstrap/bootstrap-rtl.css" rel="stylesheet" media="screen"/>
+				<link href="catalog/view/theme/tasawk/lib/bootstrap-select/bootstrap-select.min.css" rel="stylesheet" media="screen"/>
+		<link href="catalog/view/theme/tasawk/lib/sweetalert2/sweetalert2.min.css" rel="stylesheet">
+		<link href="catalog/view/theme/tasawk/lib/swiper/swiper.min.css" rel="stylesheet">
+		<link href="catalog/view/javascript/my_search_quick.css" rel="stylesheet" type="text/css"/>
+
+		<link href="catalog/view/theme/tasawk/stylesheet/stylesheet.css" rel="stylesheet">
+		<link href="catalog/view/theme/tasawk/stylesheet/filter.css" rel="stylesheet">
+		<link href="catalog/view/theme/tasawk/stylesheet/custom_account_order_list.css" rel="stylesheet">
+		<script>
+			cc = "DZ,BH,EG,IQ,JO,KW,LY,MA,OM,QA,SA,TN,AE";
+window.onlyCountries = cc.split(',');
+		</script>
+					<link href="catalog/view/javascript/intl-tel/intlTelInput.min.css" type="text/css" rel="stylesheet" media="screen"/>
+					<link href="catalog/view/javascript/intl-tel/custom.css" type="text/css" rel="stylesheet" media="screen"/>
+		
+		<script src="catalog/view/javascript/common.js" type="text/javascript"></script>
+
+			<script src="catalog/view/javascript/aramex/jqueryui/jquery-ui.js" type="text/javascript"></script>
+			<script src="catalog/view/javascript/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>			
+			<link href="catalog/view/javascript/aramex/jqueryui/jquery-ui.css" rel="stylesheet">
+
+			
+		<script src="catalog/view/javascript/share_links.js" type="text/javascript"></script>
+
+					<link href="https://darbaseera.sa/image/catalog/favicon.png" rel="icon"/>
+		
+					<script src="catalog/view/javascript/intl-tel/intlTelInput.min.js" type="text/javascript"></script>
+					<script src="catalog/view/javascript/intl-tel/initialize.js" type="text/javascript"></script>
+		
+		
+		<script src="catalog/view/theme/tasawk/js/main.js"></script>
+		<link href="catalog/view/theme/tasawk/css/main.css" rel="stylesheet">
+		<link href="catalog/view/theme/tasawk/css/custom.css" rel="stylesheet">
+	</head>
+	<body class="common-home">
+		<header class="header-section">
+			<div class="container">
+				<div class="header">
+					<a href="https://darbaseera.sa/index.php?route=common/home" class="logo">
+						<img src="https://darbaseera.sa/image/catalog/logo.png" title="دار بصيرة - Dar Baseera Publishing House" alt="دار بصيرة - Dar Baseera Publishing House" class="img-contain"/>
+					</a>
+					<form class="searchbox search-form" autocomplete="off">
+	<div class="search-cont search-content">
+		<input type="search" class="search-input" name="search" value="" placeholder="ابحث باسم الكتاب أو المنتج"/>
+		<button class="search-button search-btn">
+			<i class="far fa-search"></i>
+		</button>
+	</div>
+</form>
+
+					<div class="header-tools">
+						<a role="button" type="button" class="header-icon menu-btn">
+							<i class="fal fa-bars"></i>
+						</a>
+						<div class="header-user header-dropdown">
+	<a role="button" type="button" class="header-icon dropdown-toggle">
+		<i class="fal fa-user"></i>
+	</a>
+	<ul class="dropdown-list">
+					<li>
+				<a href="https://darbaseera.sa/index.php?route=account/login">تسجيل الدخول</a>
+			</li>
+			<li>
+				<a href="https://darbaseera.sa/index.php?route=account/register">تسجيل جديد</a>
+			</li>
+			</ul>
+</div>
+
+						<a href="https://darbaseera.sa/index.php?route=account/wishlist" type="button" class="header-icon header-whishlist">
+							<i class="fal fa-heart"></i>
+						</a>
+						<a role="button" type="button" class="cartbtn header-icon header-cart">
+	<i class="fal fa-shopping-cart"></i>
+	<span class="header-count items-count">0</span>
+</a>
+
+<div class="cartoverlay"></div>
+
+<ul class="cartList" id="cart">
+			<li>
+			<p class="emptytext">
+				<i class="fal fa-shopping-cart emptycart"></i>
+				سلة الشراء فارغة !
+			</p>
+		</li>
+	</ul>
+
+							<form action="https://darbaseera.sa/index.php?route=common/language/language" method="post" enctype="multipart/form-data" class="form-language language-select">
+		<div class="lang-content">
+												<a role="button" type="button" name="en-gb" class="lang-btn language-select">
+						<img src="catalog/language/en-gb/en-gb.png" alt="English" title="English"/>
+						<span>English</span>
+					</a>
+																</div>
+
+		<input type="hidden" name="code" value=""/>
+		<input type="hidden" name="redirect" value="https://darbaseera.sa/index.php?route=common/home"/>
+	</form>
+
+					</div>
+				</div>
+			</div>
+			<div class="overlay"></div>
+			<nav class="main-nav">
+				<div class="nav-head">
+						<form action="https://darbaseera.sa/index.php?route=common/language/language" method="post" enctype="multipart/form-data" class="form-language language-select">
+		<div class="lang-content">
+												<a role="button" type="button" name="en-gb" class="lang-btn language-select">
+						<img src="catalog/language/en-gb/en-gb.png" alt="English" title="English"/>
+						<span>English</span>
+					</a>
+																</div>
+
+		<input type="hidden" name="code" value=""/>
+		<input type="hidden" name="redirect" value="https://darbaseera.sa/index.php?route=common/home"/>
+	</form>
+
+					<a role="button" class="close-btn header-icon">
+						<i class="far fa-times"></i>
+					</a>
+				</div>
+				<ul class="nav-list">
+					<li class="nav-item">
+						<a href="https://darbaseera.sa/index.php?route=common/home" class="nav-link">
+							الرئيسية
+						</a>
+					</li>
+					<li class="nav-item">
+						<a href="index.php?route=information/information&information_id=4" class="nav-link">
+							عن دار بصيرة
+						</a>
+					</li>
+					        <li class="nav-item has-children">
+                <a role="button" class="nav-link">
+                        الكتب
+                        <i class="fal fa-angle-down"></i>
+                </a>
+                <ul class="sub-list">
+                                                        <li class="has-sub-children">
+                                        <a href="https://darbaseera.sa/index.php?route=product/category&amp;path=59" class="sub-nav-link">
+                                                كتب مختصة في تعليم التفكير الفلسفي<i class="fal fa-angle-down"></i>                                        </a>
+                                                                                        <ul class="sub-list-level-2">
+                                                                                                                        <li><a href="https://darbaseera.sa/index.php?route=product/category&amp;path=59_65">سلسلة مقررات ماثيو ليبمان</a></li>
+                                                                                                        </ul>
+                                                                        </li>
+                                                        <li>
+                                        <a href="https://darbaseera.sa/index.php?route=product/category&amp;path=60">
+                                                كتب مصورة                                        </a>
+                                                                        </li>
+                                                        <li>
+                                        <a href="https://darbaseera.sa/index.php?route=product/category&amp;path=61">
+                                                جميع الكتب                                        </a>
+                                                                        </li>
+                                        </ul>
+        </li>
+
+										<li class="nav-item">
+						<a href="index.php?route=information/contact" class="nav-link">
+							اتصل بنا
+						</a>
+					</li>
+				</ul>
+			</nav>
+		</header>
+    <main class="main-section">
+	<div class="main-slider custom-slider">
+		<div class="swiper">
+			<div class="swiper-wrapper">
+									<div class="swiper-slide">
+													<div class="slider-img">
+								<img src="https://darbaseera.sa/image/cache/catalog/banners/-بصيرة-2-1400x500.jpg" alt="books" class="img-cover"/>
+							</div>
+											</div>
+									<div class="swiper-slide">
+													<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=75" class="slider-img">
+								<img src="https://darbaseera.sa/image/cache/catalog/banners/%20الشرغوف١-2-1400x500.jpg" alt="وعد الشرغوف" class="img-cover"/>
+							</a>
+											</div>
+							</div>
+		</div>
+
+		<div class="swiper-button-prev swiper-button">
+			<i class="far fa-arrow-right"></i>
+		</div>
+		<div class="swiper-button-next swiper-button">
+			<i class="far fa-arrow-left"></i>
+		</div>
+		<div class="swiper-pagination"></div>
+	</div>
+</main>
+
+<section class="products-section">
+	<div class="container">
+		<div class="section-head">
+			<h2 class="section-title">الأكثر مبيعاً</h2>
+			<a href="index.php?route=product/bestseller" class="section-link">
+				<i class="fal fa-arrow-left"></i>
+				استكشف المزيد
+			</a>
+		</div>
+		<div class="bestseller-slider custom-slider">
+			<div class="slider-content">
+	<div class="swiper">
+		<div class="swiper-wrapper">
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=84" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20التساؤلات-209x295.jpg" alt="التساؤلات" title="التساؤلات" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=84" title="التساؤلات">
+				التساؤلات
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">40 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('84');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="468" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('84', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=67" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20نفكر_-209x295.jpg" alt="لماذا نفكر ؟" title="لماذا نفكر ؟" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=67" title="لماذا نفكر ؟">
+				لماذا نفكر ؟
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">62 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('67');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="489" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('67', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=106" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/توظيف-التفكير-في-التعليم--209x295.jpg" alt="توظيف التفكير في التعليم" title="توظيف التفكير في التعليم" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=106" title="توظيف التفكير في التعليم">
+				توظيف التفكير في التعليم
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">45 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('106');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="488" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('106', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=73" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20الطفولة-209x295.jpg" alt="فلسفة الطفولة" title="فلسفة الطفولة" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=73" title="فلسفة الطفولة">
+				فلسفة الطفولة
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">35 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('73');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="494" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('73', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=92" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/not%20now%20bernard%201-209x295.jpg" alt="ليس الآن يابرنارد " title="ليس الآن يابرنارد " class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=92" title="ليس الآن يابرنارد ">
+				ليس الآن يابرنارد 
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">49 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('92');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="492" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('92', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=91" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20وطائر-209x295.jpg" alt="تمساح وطائر" title="تمساح وطائر" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=91" title="تمساح وطائر">
+				تمساح وطائر
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">49 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('91');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="494" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('91', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=93" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليست%20قبعتي-209x295.jpg" alt="هذه ليست قبعتي " title="هذه ليست قبعتي " class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=93" title="هذه ليست قبعتي ">
+				هذه ليست قبعتي 
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">55 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('93');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="493" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('93', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=101" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/2-2-209x295.jpg" alt="قَد تَكُونُ تُفاحةً" title="قَد تَكُونُ تُفاحةً" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=101" title="قَد تَكُونُ تُفاحةً">
+				قَد تَكُونُ تُفاحةً
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">58 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('101');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="492" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('101', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+					</div>
+	</div>
+	<div class="swiper-button-prev swiper-button">
+		<i class="far fa-arrow-right"></i>
+	</div>
+	<div class="swiper-button-next swiper-button">
+		<i class="far fa-arrow-left"></i>
+	</div>
+</div>
+
+<div class="swiper-pagination"></div>
+
+		</div>
+	</div>
+</section>
+
+<section class="products-section">
+	<div class="container">
+		<div class="section-head">
+			<h2 class="section-title">أحدث الإصدارات</h2>
+			<a href="index.php?route=product/allproduct" class="section-link">
+				<i class="fal fa-arrow-left"></i>
+				استكشف المزيد
+			</a>
+		</div>
+		<div class="lattest-slider custom-slider">
+			<div class="slider-content">
+	<div class="swiper">
+		<div class="swiper-wrapper">
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=131" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/التنشئة%20على%20الفلسفة%20/التنشئة%20في%20الفلسفة-209x295.jpg" alt="التنشئة على الفلسفة" title="التنشئة على الفلسفة" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=131" title="التنشئة على الفلسفة">
+				التنشئة على الفلسفة
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">55 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('131');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="500" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('131', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=130" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/الدليل%20الدولي%20/الدليل%20الدولي%20لأبحاث_-209x295.jpg" alt="الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال " title="الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال " class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=130" title="الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال ">
+				الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال 
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">55 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('130');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="448" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('130', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=129" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/بشارة%20ومجد-209x295.jpg" alt="التفكير في العالم" title="التفكير في العالم" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=129" title="التفكير في العالم">
+				التفكير في العالم
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">168 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('129');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="100" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('129', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=128" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/مستشفى-209x295.jpg" alt="التفكير في ما حولنا" title="التفكير في ما حولنا" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=128" title="التفكير في ما حولنا">
+				التفكير في ما حولنا
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">93 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('128');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="99" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('128', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=127" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/ايلاف-209x295.jpg" alt="مجموعة التفكير في التفكير" title="مجموعة التفكير في التفكير" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=127" title="مجموعة التفكير في التفكير">
+				مجموعة التفكير في التفكير
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">135 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('127');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="100" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('127', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=126" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/نبيه-209x295.jpg" alt="مجموعة التفكير في الأفعال" title="مجموعة التفكير في الأفعال" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=126" title="مجموعة التفكير في الأفعال">
+				مجموعة التفكير في الأفعال
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">125 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('126');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="100" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('126', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=125" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/جنان%20copy-3-209x295.jpg" alt="مجموعة التفكير في المعنى " title="مجموعة التفكير في المعنى " class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=125" title="مجموعة التفكير في المعنى ">
+				مجموعة التفكير في المعنى 
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">165 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('125');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="99" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('125', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=124" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/مبارك-209x295.jpg" alt="مجموعة التفكير الاجتماعي" title="مجموعة التفكير الاجتماعي" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=124" title="مجموعة التفكير الاجتماعي">
+				مجموعة التفكير الاجتماعي
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">168 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('124');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="100" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('124', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							<div class="product-label new">
+				أحدث الإصدارات 
+			</div>
+					</div>
+</div>
+
+				</div>
+					</div>
+	</div>
+	<div class="swiper-button-prev swiper-button">
+		<i class="far fa-arrow-right"></i>
+	</div>
+	<div class="swiper-button-next swiper-button">
+		<i class="far fa-arrow-left"></i>
+	</div>
+</div>
+
+<div class="swiper-pagination"></div>
+
+		</div>
+	</div>
+</section>
+
+
+<section class="banners-section">
+	<div class="container">
+		<div class="banners-slider custom-slider">
+			<div class="slider-content">
+				<div class="swiper">
+					<div class="swiper-wrapper">
+											</div>
+				</div>
+			</div>
+
+			<div class="swiper-pagination"></div>
+
+		</div>
+	</div>
+</section>
+
+<section class="products-section">
+	<div class="container">
+		<div class="section-head">
+			<h2 class="section-title">جميع الكتب</h2>
+			<a href="https://darbaseera.sa/index.php?route=product/category&amp;path=61" class="section-link">
+				<i class="fal fa-arrow-left"></i>
+				استكشف المزيد
+			</a>
+		</div>
+		<div class="products-1-slider custom-slider">
+			<div class="slider-content">
+	<div class="swiper">
+		<div class="swiper-wrapper">
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=131" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/التنشئة%20على%20الفلسفة%20/التنشئة%20في%20الفلسفة-209x295.jpg" alt="التنشئة على الفلسفة" title="التنشئة على الفلسفة" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=131" title="التنشئة على الفلسفة">
+				التنشئة على الفلسفة
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">55 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('131');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('131', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=130" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/الدليل%20الدولي%20/الدليل%20الدولي%20لأبحاث_-209x295.jpg" alt="الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال " title="الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال " class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=130" title="الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال ">
+				الدليل الدولي لأبحاث القرائية والتعلم والثقافة لدى الأطفال 
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">55 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('130');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('130', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=129" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/بشارة%20ومجد-209x295.jpg" alt="التفكير في العالم" title="التفكير في العالم" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=129" title="التفكير في العالم">
+				التفكير في العالم
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">168 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('129');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('129', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=128" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/مستشفى-209x295.jpg" alt="التفكير في ما حولنا" title="التفكير في ما حولنا" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=128" title="التفكير في ما حولنا">
+				التفكير في ما حولنا
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">93 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('128');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('128', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=127" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/ايلاف-209x295.jpg" alt="مجموعة التفكير في التفكير" title="مجموعة التفكير في التفكير" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=127" title="مجموعة التفكير في التفكير">
+				مجموعة التفكير في التفكير
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">135 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('127');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('127', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=126" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/نبيه-209x295.jpg" alt="مجموعة التفكير في الأفعال" title="مجموعة التفكير في الأفعال" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=126" title="مجموعة التفكير في الأفعال">
+				مجموعة التفكير في الأفعال
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">125 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('126');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('126', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=125" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/جنان%20copy-3-209x295.jpg" alt="مجموعة التفكير في المعنى " title="مجموعة التفكير في المعنى " class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=125" title="مجموعة التفكير في المعنى ">
+				مجموعة التفكير في المعنى 
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">165 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('125');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('125', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+							<div class="swiper-slide">
+					<div class="product-box product-item">
+	<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=124" class="product-img">
+		<img src="https://darbaseera.sa/image/cache/catalog/%20ليبمان%20/الكتابين%20/مبارك-209x295.jpg" alt="مجموعة التفكير الاجتماعي" title="مجموعة التفكير الاجتماعي" class="img-cover"/>
+	</a>
+	<div class="product-info">
+		<h3 class="product-title">
+			<a href="https://darbaseera.sa/index.php?route=product/product&amp;product_id=124" title="مجموعة التفكير الاجتماعي">
+				مجموعة التفكير الاجتماعي
+			</a>
+		</h3>
+					<div class="product-price">
+									<span class="current-price">168 <svg class="curreny_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124.14 1256.39" width="16" height="16">
+                    <path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/>
+                    <path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/>
+                </svg></span>
+							</div>
+				<div class="products-tools">
+			<button class="product-wishlist" onclick="wishlist.add('124');">
+				<i class="fal fa-heart"></i>
+			</button>
+			<div class="product-item-qty ">
+				<a role="button" class="product-item-qty-control qty-plus">
+					<i class="fal fa-plus"></i>
+				</a>
+				<a role="button" class="product-item-qty-control qty-minus">
+					<i class="fal fa-minus"></i>
+				</a>
+				<input type="number" disabled class="product-item-qty-input" value="1" data-max="" data-min="1">
+			</div>
+							<button type="button" class="product-cart" onclick="cart.add('124', $(this).parents('.product-item').find('.product-item-qty-input').val());">
+					<i class="fal fa-shopping-cart"></i>
+					اضافة للسلة
+				</button>
+					</div>
+	</div>
+	<div class="product-labels">
+							</div>
+</div>
+
+				</div>
+					</div>
+	</div>
+	<div class="swiper-button-prev swiper-button">
+		<i class="far fa-arrow-right"></i>
+	</div>
+	<div class="swiper-button-next swiper-button">
+		<i class="far fa-arrow-left"></i>
+	</div>
+</div>
+
+<div class="swiper-pagination"></div>
+
+		</div>
+	</div>
+</section>
+
+
+<script>
+    let products1Swiper = new Swiper(".products-1-slider .swiper", {
+        breakpoints: {
+      0: {
+        slidesPerView: 2,
+        spaceBetween: 15,
+        loop: true,
+      },
+      480: {
+        slidesPerView: 2,
+        spaceBetween: 75,
+      },
+      560: {
+        slidesPerView: 3,
+        spaceBetween: 15,
+      },
+      768: {
+        slidesPerView: 4,
+        spaceBetween: 15,
+        loop: false,
+      },
+      992: {
+        slidesPerView: 5,
+        spaceBetween: 30,
+      },
+      1200: {
+        slidesPerView: 6,
+        spaceBetween: 30,
+      },
+        },
+        navigation: {
+          nextEl: ".products-1-slider .swiper-button-next",
+          prevEl: ".products-1-slider .swiper-button-prev",
+        },
+        pagination: {
+          el: ".products-1-slider .swiper-pagination",
+          clickable: true,
+        },
+    });
+</script>
+
+    
+<footer class="footer-section">
+	<div class="footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-3 col-md-2 col-sm-4">
+					<div class="footer-logo">
+						<img src="https://darbaseera.sa/image/catalog/logo.png" class="img-contain" alt="store"/>
+					</div>
+					<a href="https://eauthenticate.saudibusiness.gov.sa/certificate-details/0000189068" target="_blank" class="saudi-icon">
+						<img src="catalog/view/theme/tasawk/images/saudi.svg" class="img-contain" alt="saudi-icon" />
+					</a>
+				</div>
+				<div class="col-lg-3 col-md-3 col-sm-4">
+					<div class="footer-menu">
+						<h3 class="footer-title">روابط سريعة</h3>
+						<ul class="footer-list">
+																																		<li>
+											<a href="https://darbaseera.sa/index.php?route=information/information&amp;information_id=4">عن دار بصيرة</a>
+										</li>
+																																				<li>
+											<a href="https://baseera.com.sa/" target="_blank">عن معهد بصيرة</a>
+										</li>
+																																				<li>
+											<a href="https://darbaseera.sa/index.php?route=information/information&amp;information_id=5">سياسة الاستبدال والاسترجاع</a>
+										</li>
+																															<li>
+								<a href="https://darbaseera.sa/index.php?route=information/contact">اتصل بنا</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-3 col-sm-4">
+					<div class="footer-socials">
+						<h3 class="footer-title">تابعنا على</h3>
+						<div class="socials">
+			<a href="https://www.linkedin.com/company/baseerat-alafkar/" target="_blank" class="social">
+			<i class="social_channel fab fa-linkedin"></i>
+		</a>
+			<a href="https://youtube.com/@baseera_jed?si=FGtLnYeHRfomUo5p" target="_blank" class="social">
+			<i class="social_channel fab fa-youtube"></i>
+		</a>
+			<a href="https://www.instagram.com/baseera.jed/" target="_blank" class="social">
+			<i class="social_channel fab fa-instagram"></i>
+		</a>
+			<a href="https://twitter.com/baseera_jed?lang=en" target="_blank" class="social">
+			<i class="social_channel fab fa-twitter"></i>
+		</a>
+			<a href="https://www.facebook.com/baseera.jed/" target="_blank" class="social">
+			<i class="social_channel fab fa-facebook"></i>
+		</a>
+	</div>
+
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-xs-12">
+					<div class="footer-payments">
+						<h3 class="footer-title">طرق الدفع والشحن</h3>
+						<div class="payments">
+							<img src="catalog/view/theme/tasawk/images/payments.png" class="img-contain" alt="طرق الدفع والشحن"/>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container">
+		<div class="last-footer">
+			<p class="copyrights">
+				©
+				دار بصيرة للنشر والتوزيع
+				2027
+			</p>
+			<p class="copyrights">
+				تطوير
+				<a href="https://tasawk.com.sa" target="_blank">
+					<img src="catalog/view/theme/tasawk/images/tasawk.png" alt="Tasawk"/>
+					تسوق لتقنية المعلومات
+				</a>
+			</p>
+		</div>
+	</div>
+</footer>
+<button class="toTop">
+	<i class="fal fa-arrow-up toTop-icon"></i>
+</button>
+</body></html>

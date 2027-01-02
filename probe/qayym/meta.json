@@ -1,0 +1,157 @@
+{
+ "id": "qayym",
+ "base": "https://qayym.net",
+ "fetched": [
+  {
+   "url": "https://qayym.net/",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/wp-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/wp-sitemap-posts-bookory-breadcrumb-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/wp-sitemap-posts-bookory-breadcrumb-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/wp-sitemap-posts-bookory-breadcrumb-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/wp-sitemap-posts-bookory-breadcrumb-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://qayym.net/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://qayym.net/product/erth-eltawaheen/",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/product/erth-eltawaheen/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://qayym.net/product/zombi/",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/product/zombi/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://qayym.net/product/men-ayna-abdaa/",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/product/men-ayna-abdaa/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://qayym.net/product/el3eesha/",
+   "ok": true,
+   "status": 200,
+   "final": "https://qayym.net/product/el3eesha/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://qayym.net/product/erth-eltawaheen/",
+  "https://qayym.net/product/zombi/",
+  "https://qayym.net/product/men-ayna-abdaa/",
+  "https://qayym.net/product/el3eesha/",
+  "https://qayym.net/product/el3arees/",
+  "https://qayym.net/product/noqta-fawq-alnass/",
+  "https://qayym.net/product/salem-omara/",
+  "https://qayym.net/product/product-line/",
+  "https://qayym.net/product/omniao-ghosty/",
+  "https://qayym.net/product/002/",
+  "https://qayym.net/product/003/",
+  "https://qayym.net/product/004/",
+  "https://qayym.net/product/005/",
+  "https://qayym.net/product/006/",
+  "https://qayym.net/product/007/",
+  "https://qayym.net/product/008/",
+  "https://qayym.net/product/009/",
+  "https://qayym.net/product/%d8%a7%d9%84%d9%86%d9%81%d8%b3-%d9%88%d8%a7%d9%84%d9%82%d9%84%d8%a8/",
+  "https://qayym.net/product/011/",
+  "https://qayym.net/product/012/",
+  "https://qayym.net/product/013/",
+  "https://qayym.net/product/014/",
+  "https://qayym.net/product/015/",
+  "https://qayym.net/product/016/",
+  "https://qayym.net/product/017/",
+  "https://qayym.net/product/018/",
+  "https://qayym.net/product/019/",
+  "https://qayym.net/product/020/",
+  "https://qayym.net/product/021/",
+  "https://qayym.net/product/022/",
+  "https://qayym.net/product/023/",
+  "https://qayym.net/product/024/",
+  "https://qayym.net/product/025/",
+  "https://qayym.net/product/026/",
+  "https://qayym.net/product/027/",
+  "https://qayym.net/product/001/",
+  "https://qayym.net/product/027-2/",
+  "https://qayym.net/product/028/",
+  "https://qayym.net/product/029/",
+  "https://qayym.net/product/030/"
+ ]
+}
