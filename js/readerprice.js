@@ -7,7 +7,7 @@
 'use strict';
 if(typeof store==='undefined'||typeof groupCard!=='function')return;
 // لينك النموذج وأرقام الخانات (entry.<رقم>) من «الحصول على رابط معبأ مسبقًا» في جوجل فورمز. النافذة مابتظهرش للزوار لحد ما يتملوا كلهم.
-const RP={form:'',e:{k:'',t:'',a:'',pub:'',stand:'',p:'',d:''}};
+const RP={form:'https://docs.google.com/forms/d/e/1FAIpQLSenWjLgFRa2kFmTTd7LAB58nYWXby9Znx-zWV0TvgvLlahY8w/viewform',e:{k:'entry.1887156556',t:'entry.905670872',a:'entry.1335523783',pub:'entry.1143687944',stand:'entry.143493954',p:'entry.373889364',d:'entry.1372419079'}};
 const FORM_OK=/^https:\/\/docs\.google\.com\/forms\/d\/e\/[\w-]+\/viewform$/.test(RP.form)&&Object.values(RP.e).every(v=>/^entry\.\d+$/.test(v));
 const PREVIEW=/[?&]rp=preview\b/.test(location.search);
 const AR='٠١٢٣٤٥٦٧٨٩';
