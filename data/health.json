@@ -1,6 +1,6 @@
 {
- "books_generated": "2027-01-02T08:19:17+0000",
- "total": 147999,
+ "books_generated": "2027-01-02T08:59:41+0000",
+ "total": 148308,
  "priceless": 3423,
  "stores": {
   "abcacademic": {
@@ -155,10 +155,10 @@
    "peak": 1
   },
   "alminhaj": {
-   "count": 923,
+   "count": 1101,
    "last_seen": "2027-01-02",
    "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
-   "peak": 923
+   "peak": 1101
   },
   "alrabie": {
    "count": 156,
@@ -453,10 +453,10 @@
    "peak": 0
   },
   "darlayan": {
-   "count": 115,
+   "count": 137,
    "last_seen": "2027-01-02",
    "name": "ليان للنشر والتوزيع",
-   "peak": 115
+   "peak": 137
   },
   "darmasar": {
    "count": 36,
@@ -723,10 +723,10 @@
    "peak": 0
   },
   "jaleis": {
-   "count": 642,
+   "count": 751,
    "last_seen": "2027-01-02",
    "name": "جليس للنشر والتوزيع",
-   "peak": 642
+   "peak": 751
   },
   "jarir": {
    "count": 3535,
@@ -1054,5 +1054,5 @@
  "problems": [
   "اختبار سلامة البيانات فشل:\n```\n❌ فشل 1 فحص:\n - متجر base مش https: daraljadeed\n```"
  ],
- "generated": "2027-01-02T08:20:32Z"
+ "generated": "2027-01-02T09:00:56Z"
 }
