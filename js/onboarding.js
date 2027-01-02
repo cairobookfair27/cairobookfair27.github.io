@@ -17,7 +17,8 @@
   document.body.appendChild(dlg);
   const CH=[
     {k:'book',e:'📖',t:'كتاب معيّن',h:'prices'},
-    {k:'pub',e:'🏪',t:'دار نشر معيّنة',h:'prices'},
+    {k:'pub',e:'🏪',t:'دار نشر معيّنة',h:'halls'},   // الدار: صفحتها ومكانها على الخريطة (من البحث اللي فوق)، مش الأسعار
+    {k:'hall',e:'🗺️',t:'قاعة أو جناح معيّن',h:'halls'},
     {k:'tour',e:'🚶',t:'أتفرّج وأعمل جولة',h:'tour'},
     {k:'kids',e:'🧒',t:'كتب لأطفالي',h:'prices'}
   ];
@@ -27,7 +28,7 @@
     const skip='<button class="btn g onb-skip" data-onb="skip">تخطّي</button>';
     if(step===1)dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">أهلاً بيك في بوصلة المعرض 🧭</h3><p style="margin:0">دليل غير رسمي بيساعدك تلاقي مكان الدار اللي بتدوّر عليها، وتشوف الأسعار المنشورة على مواقع الدور والمتاجر. هنسألك سؤال واحد بس وتبدأ.</p><div class="onb-f"><button class="btn" data-onb="next">يلا نبدأ</button>${skip}</div>`;
     else if(step===2)dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">بتدوّر على إيه؟</h3><div class="onb-l" role="group" aria-label="اختار واحد">${CH.map(c=>`<button class="btn g" data-pick="${c.k}">${c.e} ${c.t}</button>`).join('')}</div><div class="onb-f">${skip}</div>`;
-    else dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">نصيحة قبل ما تمشي 💡</h3><p class="onb-tip" style="margin:0">النت جوه المعرض ممكن يبقى ضعيف. نزّل التطبيق على موبايلك وحمّل الأسعار مرة واحدة، وهتشتغل بعد كده من غير نت.</p><div class="onb-f"><button class="btn ok" data-onb="go">${pick&&pick.k==='kids'?'وريني كتب الأطفال':'يلا نبدأ'}</button><button class="btn g" data-onb="install"${$('installbar')&&!$('installbar').hidden?'':' hidden'}>📲 طريقة تثبيت التطبيق</button><button class="btn g" data-onb="offline">📥 تحميل الأسعار من غير نت</button></div>`;
+    else dlg.innerHTML=`${n}<h3 id="onb-t" tabindex="-1">نصيحة قبل ما تمشي 💡</h3><p class="onb-tip" style="margin:0">النت جوه المعرض ممكن يبقى ضعيف. نزّل التطبيق على موبايلك وحمّل الأسعار مرة واحدة، وهتشتغل بعد كده من غير نت.</p><div class="onb-f"><button class="btn ok" data-onb="go">${pick&&pick.k==='kids'?'وريني كتب الأطفال':pick&&pick.k==='pub'?'دوّر على الدار':pick&&pick.k==='hall'?'وريني القاعات':pick&&pick.k==='book'?'دوّر على الكتاب':'يلا نبدأ'}</button><button class="btn g" data-onb="install"${$('installbar')&&!$('installbar').hidden?'':' hidden'}>📲 طريقة تثبيت التطبيق</button><button class="btn g" data-onb="offline">📥 تحميل الأسعار من غير نت</button></div>`;
     const t=$('onb-t');if(t)t.focus();
   };
   const finish=()=>{mark();try{dlg.close()}catch(_){dlg.removeAttribute('open')}
@@ -36,7 +37,7 @@
   function navigate(c){
     if(location.hash==='#'+c.h)dispatchEvent(new HashChangeEvent('hashchange'));else location.hash=c.h;
     if(c.k==='book')wait(()=>{const q=$('pq');if(q&&q.offsetParent){q.focus();return 1}});
-    else if(c.k==='pub')wait(()=>{const q=$('pstq');if(q&&q.offsetParent){q.focus();return 1}});
+    else if(c.k==='pub'){let ok=0;wait(()=>{const q=$('gq');if(!q||!q.getClientRects().length||curView!=='halls')return 0;if(document.activeElement===q&&++ok>=3)return 1;if(document.activeElement!==q){ok=0;q.focus()}return 0})}   // بنستنى الفوكس يفضل على الخانة شوية، لأن a11yShown بيحط الفوكس على عنوان الصفحة بعد ما تفتح   // البحث العام: اسم الدار بيفتح صفحتها، ورقم الجناح بيفتح الخريطة
     else if(c.k==='kids')wait(()=>{const b=document.querySelector('#pfields [data-fld="kids"]');if(b&&b.offsetParent){if(b.getAttribute('aria-pressed')!=='true')b.click();b.focus();return 1}},40);
     if(c.k==='kids')setTimeout(()=>{if(!document.querySelector('#pfields [data-fld="kids"]'))location.hash='list'},6500);
   }
