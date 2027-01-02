@@ -1,6 +1,6 @@
 {
- "books_generated": "2027-01-02T02:21:53+0000",
- "total": 142905,
+ "books_generated": "2027-01-02T03:00:35+0000",
+ "total": 143614,
  "priceless": 3096,
  "stores": {
   "abcacademic": {
@@ -125,10 +125,10 @@
    "peak": 243
   },
   "almahmoud": {
-   "count": 0,
-   "last_seen": "",
+   "count": 502,
+   "last_seen": "2027-01-02",
    "name": "مركز المحمود لتوزيع الكتب القانونية",
-   "peak": 0
+   "peak": 502
   },
   "almarefa-eg": {
    "count": 471,
@@ -179,10 +179,10 @@
    "peak": 376
   },
   "amjadintl": {
-   "count": 0,
-   "last_seen": "",
+   "count": 207,
+   "last_seen": "2027-01-02",
    "name": "دار أمجاد الدولية للنشر والتوزيع",
-   "peak": 0
+   "peak": 207
   },
   "angloegyptian": {
    "count": 1548,
@@ -1022,7 +1022,7 @@
   },
   "wahetalkotob": {
    "count": 268,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "واحة الكتب للنشر والتوزيع",
    "peak": 268
   },
@@ -1046,5 +1046,5 @@
   }
  },
  "problems": [],
- "generated": "2027-01-02T02:50:56Z"
+ "generated": "2027-01-02T03:01:36Z"
 }
