@@ -1,5 +1,5 @@
 {
- "books_generated": "2027-01-02T09:40:07+0000",
+ "books_generated": "2027-01-02T10:20:23+0000",
  "total": 148308,
  "priceless": 3423,
  "stores": {
@@ -1051,8 +1051,6 @@
    "peak": 61
   }
  },
- "problems": [
-  "اختبار سلامة البيانات فشل:\n```\n❌ فشل 1 فحص:\n - متجر base مش https: daraljadeed\n```"
- ],
- "generated": "2027-01-02T09:41:21Z"
+ "problems": [],
+ "generated": "2027-01-02T10:21:27Z"
 }
