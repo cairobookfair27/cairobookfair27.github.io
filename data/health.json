@@ -1,7 +1,7 @@
 {
- "books_generated": "2027-01-02T10:20:23+0000",
- "total": 148308,
- "priceless": 3423,
+ "books_generated": "2027-01-02T11:00:33+0000",
+ "total": 149333,
+ "priceless": 3768,
  "stores": {
   "abcacademic": {
    "count": 7416,
@@ -191,11 +191,11 @@
    "peak": 207
   },
   "angloegyptian": {
-   "count": 2278,
+   "count": 3019,
    "last_seen": "2027-01-02",
    "name": "مكتبة الأنجلو المصرية",
    "rk": "2027-01-01b",
-   "peak": 2278
+   "peak": 3019
   },
   "apragency": {
    "count": 0,
@@ -675,10 +675,10 @@
    "peak": 1391
   },
   "ibnhazm": {
-   "count": 839,
+   "count": 1120,
    "last_seen": "2027-01-02",
    "name": "دار ابن حزم (بيروت)",
-   "peak": 839
+   "peak": 1120
   },
   "ibnkatheer": {
    "count": 72,
@@ -802,7 +802,7 @@
    "peak": 106
   },
   "mahrousaeg": {
-   "count": 43,
+   "count": 45,
    "last_seen": "2027-01-02",
    "name": "المحروسة للنشر والمعلومات الصحفية والبحوث",
    "peak": 46
@@ -983,11 +983,11 @@
    "peak": 1970
   },
   "takweenkw": {
-   "count": 30,
-   "last_seen": "2027-01-01",
+   "count": 31,
+   "last_seen": "2027-01-02",
    "name": "منشورات تكوين للنشر والتوزيع (الكويت)",
    "rk": "2027-01-02: صفحات المدونة (/blog/) اتشالت لأنها مقالات مش كتب، فالعدد نزل من 336 عن قصد",
-   "peak": 30
+   "peak": 31
   },
   "tanmia": {
    "count": 0,
@@ -1052,5 +1052,5 @@
   }
  },
  "problems": [],
- "generated": "2027-01-02T10:21:27Z"
+ "generated": "2027-01-02T11:02:01Z"
 }
