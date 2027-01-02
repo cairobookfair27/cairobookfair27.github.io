@@ -1638,7 +1638,8 @@
     "publishers": [
       "ارتقاء للنشر والتوزيع"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "erteqaastore-eg\\.com/ProductDetails/[0-9a-f]+$"
   },
   {
     "id": "darwaad",
@@ -1647,7 +1648,13 @@
     "publishers": [
       "دار وعد للنشر والتوزيع"
     ],
-    "shop": true
+    "shop": true,
+    "start": [
+      "https://darwaad.com/books"
+    ],
+    "link_rx": "^/books/\\d+/?$",
+    "product_rx": "darwaad\\.com/books/\\d+/?$",
+    "follow_rx": "/books\\?page=\\d+"
   },
   {
     "id": "homysra",
@@ -1656,7 +1663,8 @@
     "publishers": [
       "دار حميثرا للنشر"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "homysrapublishing\\.com/ar/products/[^/?#]+$"
   },
   {
     "id": "dawayar",
@@ -1665,7 +1673,8 @@
     "publishers": [
       "دار دوائر للنشر والتوزيع"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "dawayar\\.com/product/[^/?#]+/?$"
   },
   {
     "id": "tadween",
@@ -1674,7 +1683,8 @@
     "publishers": [
       "تدوين بوك أند جو للنشر والتوزيع"
     ],
-    "shop": true
+    "shop": true,
+    "product_rx": "tadweenbookngo\\.com/product/[^/?#]+/?$"
   },
   {
     "id": "house101",
@@ -1684,7 +1694,8 @@
       "هاوس 101 للنشر والتوزيع (الإمارات)"
     ],
     "shop": true,
-    "currency": "AED"
+    "currency": "AED",
+    "product_rx": "house101\\.ae/product/[^/?#]+/?$"
   },
   {
     "id": "stmacarius",
