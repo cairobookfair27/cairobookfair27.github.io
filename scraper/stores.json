@@ -2020,11 +2020,10 @@
       "المركز العربي للأبحاث ودراسة السياسات (بيروت)"
     ],
     "shop": false,
-    "start": [
-      "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/default.aspx"
-    ],
-    "link_rx": "^/ar/BooksAndJournals/Pages/[^/?#]+\\.aspx$",
-    "product_rx": "dohainstitute\\.org/ar/BooksAndJournals/Pages/(?!default\\.aspx)[^/?#]+\\.aspx$",
-    "catalog": "موقع المركز بيعرض صفحة لكل كتاب من إصداراته من غير سعر"
+    "product_rx": "dohainstitute\\.org(?::443)?/ar/BooksAndJournals/Pages/(?!(?:default|index|[Bb]ooks|[Jj]ournals|periodicals)\\.aspx)[^/?#]+\\.aspx$",
+    "catalog": "موقع المركز بيعرض صفحة لكل كتاب من إصداراته من غير سعر (og:type «book detail»)",
+    "sitemaps": [
+      "https://www.dohainstitute.org/sitemap0.xml"
+    ]
   }
 ]

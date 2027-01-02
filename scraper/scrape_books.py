@@ -468,7 +468,7 @@ def parse_product(st, url, html):
         ogt = str(g("og:type") or "").lower()
         if ld and isinstance(ld[0], str) and ld[0].strip():
             x = rec(st["id"], ld[0], url, None, None, au or author_in_page(soup, st), br, cur=cur, catalog=True)
-        elif ogt in ("product", "book", "books.book", "product.item") and title:
+        elif (ogt in ("product", "book", "books.book", "product.item") or ogt == "book detail") and title:   # «book detail»: المركز العربي للأبحاث (SharePoint)
             x = rec(st["id"], title, url, None, None, au or author_in_page(soup, st), br, cur=cur, catalog=True)
         if x: CATALOG_PAGES.add(url)
     return x
