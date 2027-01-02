@@ -1,6 +1,6 @@
 {
- "books_generated": "2027-01-02T06:58:34+0000",
- "total": 146629,
+ "books_generated": "2027-01-02T07:38:51+0000",
+ "total": 146693,
  "priceless": 3421,
  "stores": {
   "abcacademic": {
@@ -29,10 +29,10 @@
    "peak": 1113
   },
   "adabsa": {
-   "count": 58,
+   "count": 62,
    "last_seen": "2027-01-02",
    "name": "متجر أدب (السعودية)",
-   "peak": 58
+   "peak": 62
   },
   "adambookshop": {
    "count": 2984,
@@ -681,10 +681,10 @@
    "peak": 839
   },
   "ibnkatheer": {
-   "count": 71,
+   "count": 130,
    "last_seen": "2027-01-02",
    "name": "دار ابن كثير",
-   "peak": 120
+   "peak": 130
   },
   "ibnragb": {
    "count": 200,
@@ -711,10 +711,10 @@
    "peak": 9
   },
   "islamibook": {
-   "count": 557,
+   "count": 558,
    "last_seen": "2027-01-02",
    "name": "المكتبة الإسلامية",
-   "peak": 557
+   "peak": 558
   },
   "ithraa": {
    "count": 0,
@@ -1054,5 +1054,5 @@
  "problems": [
   "اختبار سلامة البيانات فشل:\n```\n❌ فشل 1 فحص:\n - متجر base مش https: daraljadeed\n```"
  ],
- "generated": "2027-01-02T06:59:50Z"
+ "generated": "2027-01-02T07:40:21Z"
 }
