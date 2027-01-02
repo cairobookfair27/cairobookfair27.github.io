@@ -1796,7 +1796,7 @@
   {
     "id": "daraljadeed",
     "name": "دار الجديد للنشر والتوزيع",
-    "base": "http://www.dar-al-jadeed.com",
+    "base": "https://www.dar-al-jadeed.com",
     "publishers": [
       "دار الجديد للنشر والتوزيع"
     ],
@@ -1804,7 +1804,7 @@
     "product_rx": "dar-al-jadeed\\.com/store/p\\d+/",
     "currency": "USD",
     "start": [
-      "http://www.dar-al-jadeed.com/store/"
+      "https://www.dar-al-jadeed.com/store/"
     ],
     "link_rx": "^/store/p\\d+/",
     "skip": "متساب 2-1-2027: الموقع بيرجّع 404 في 5 تشغيلات ورا بعض، ومفيش ولا كتاب"
