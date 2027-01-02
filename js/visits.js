@@ -6,8 +6,9 @@
 (function(){
 'use strict';
 // لينك العدّاد بعد نشره (counter.yml). طول ما هو فاضي الميزة مقفولة. ولازم الدومين يتضاف لـconnect-src في CSP بتاع index.html
-const URL_='';
+const URL_='https://cibf27-counter.omarusama69.workers.dev';
 if(!URL_||!/^https:\/\//.test(URL_))return;
+if(navigator.webdriver)return;   // المتصفحات الآلية (زي اختبارات الموقع) مابتتعدّش
 const box=document.getElementById('visits');
 const noTrack=navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1';
 function vid(){

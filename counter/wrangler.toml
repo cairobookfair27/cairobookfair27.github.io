@@ -1,6 +1,7 @@
 # عدّاد زوار «بوصلة المعرض» — بيتنشر من .github/workflows/counter.yml
 name = "cibf27-counter"
 main = "worker.js"
+account_id = "649e86d774448f4b0f8525c2cd65c4ab"
 compatibility_date = "2026-01-01"
 workers_dev = true
 
