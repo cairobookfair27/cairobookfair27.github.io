@@ -32,13 +32,12 @@ const iaP=pj('data/intl_authors.json').then(j=>{IA=((j&&j.authors)||[]).map(a=>(
 /* أماكن العمل في المعرض: الدار الأصلية + الدور والمكتبات اللي بتبيعه */
 function standsOf(it,i){const m=new Map();(it.pid||[]).forEach(id=>{const p=BYID[id];if(p&&!p.zone)m.set(p.id,p)});X.sell(i).forEach(({p})=>m.set(p.id,p));return [...m.values()]}
 function addToTour(ps){let n=0;ps.forEach(p=>{if(!tour.includes(p.id)){tour.push(p.id);n++}});saveTour();toast(n?`اتضاف ${n.toLocaleString('ar-EG')} جناح لجولتك ✓`:'الأماكن دي في جولتك أصلاً')}
-const siteUrl=()=>location.origin+location.pathname;
 
 /* 1) في كارت كل كتاب */
 window.awCardExtra=function(it,i){
   X.ensure();
   const k=X.key(it.t),on=wish.some(w=>w.k===k),ps=standsOf(it,i),b=X.price(i);
-  const wa='https://wa.me/?text='+encodeURIComponent(`🏆 ${it.t}${it.a?' - '+it.a:''}\n${X.lbl(it)}${it.cat?' ('+it.cat+')':''}${it.pub?'\n🏢 الناشر الأصلي: '+it.pub:''}${ps.length?'\n📍 في معرض القاهرة 2027: '+ps.slice(0,3).map(p=>p.name+' (قاعة '+p.hall+' · جناح '+p.stand+')').join('، '):''}${b?'\n💸 أونلاين من '+fmt(b.p,b.c)+' (السعر ممكن يتغيّر)':''}\n${siteUrl()}#awards`);
+  const wa='https://wa.me/?text='+encodeURIComponent(`🏆 ${it.t}${it.a?' - '+it.a:''}\n${X.lbl(it)}${it.cat?' ('+it.cat+')':''}${it.pub?'\n🏢 الناشر الأصلي: '+it.pub:''}${ps.length?'\n📍 في معرض القاهرة 2027: '+ps.slice(0,3).map(p=>p.name+' (قاعة '+p.hall+' · جناح '+p.stand+')').join('، '):''}${b?'\n💸 أونلاين من '+fmt(b.p,b.c)+' (السعر ممكن يتغيّر)':''}`);
   let h=`<div class="row aw-x">${wishBtn(k,it.t,on)}<button class="act" data-leave="${esc(wa)}" aria-label="إرسال إلى واتساب: ${esc(it.t)}">💬 واتساب</button>`;
   if(ps.length)h+=`<button class="ic" data-awtour="${i}" aria-label="ضيف أماكن ${esc(it.t)} لجولتي">🧭 ضيف أماكنه لجولتي</button>`;
   if(it.a)h+=`<button class="ic" data-go="awards" data-awq="${esc(it.a)}" aria-label="كل جوايز ${esc(it.a)}">✍️ كل جوايز الكاتب</button><button class="ic" data-author="${esc(it.a)}" aria-label="كتب ${esc(it.a)} في الكتب وأسعارها">📚 كتبه في الأسعار</button>`;

@@ -227,19 +227,19 @@ function spotCanvas(h,code){
   x.fillStyle='#1f2a2e';x.font='800 50px Cairo,Tahoma,sans-serif';
   const line=(ps.join('، ')||'جناح '+code);let ln=line;while(x.measureText(ln).width>W-100&&ln.length>8)ln=ln.slice(0,-2);if(ln!==line)ln+='…';
   x.fillText(ln,W/2,1180);
-  x.fillStyle='#5d6a6f';x.font='600 34px Cairo,Tahoma,sans-serif';x.fillText('دليل معرض القاهرة الدولي للكتاب 2027 · cairobookfair27.github.io',W/2,1270);
+  x.fillStyle='#5d6a6f';x.font='600 34px Cairo,Tahoma,sans-serif';x.fillText('معرض القاهرة الدولي للكتاب 2027',W/2,1270);
   return c;
 }
 async function shareSpot(h,code){
-  const url=location.origin+location.pathname+`#hall-${h}-${code}`,text=`قابلني عند جناح ${code} في قاعة ${h} 📍`;
+  const text=`قابلني عند جناح ${code} في قاعة ${h} 📍`;   // من غير لينك الموقع
   toast('بجهّز صورة المكان…');let c;try{c=spotCanvas(h,code)}catch(_){toast('مقدرتش أعمل الصورة');return}
   const blob=await new Promise(r=>c.toBlob(r,'image/png'));
   if(blob){
     const file=new File([blob],`جناح-${code}.png`,{type:'image/png'});
-    try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:text+'\n'+url});toast('اتشارك المكان ✓');return}}catch(e){if(e&&e.name==='AbortError')return}
+    try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text});toast('اتشارك المكان ✓');return}}catch(e){if(e&&e.name==='AbortError')return}
     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`جناح-${code}.png`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
   }
-  try{await navigator.clipboard.writeText(text+'\n'+url);toast('اتحفظت الصورة واتنسخ الرابط ✓')}catch(_){toast('اتحفظت الصورة ✓')}
+  try{await navigator.clipboard.writeText(text);toast('اتحفظت الصورة واتنسخ الرسالة ✓')}catch(_){toast('اتحفظت الصورة ✓')}
 }
 // زرار «شارك المكان» في ورقة تفاصيل الجناح
 const sheetObs=new MutationObserver(()=>{
