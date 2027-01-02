@@ -1630,5 +1630,60 @@
     "shop": true,
     "currency": "EUR",
     "product_rx": "tuctuceditions\\.com/product/[^/?#]+/?$"
+  },
+  {
+    "id": "erteqaa",
+    "name": "ارتقاء للنشر والتوزيع",
+    "base": "https://erteqaastore-eg.com",
+    "publishers": [
+      "ارتقاء للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "darwaad",
+    "name": "دار وعد للنشر والتوزيع",
+    "base": "https://darwaad.com",
+    "publishers": [
+      "دار وعد للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "homysra",
+    "name": "دار حميثرا للنشر",
+    "base": "https://homysrapublishing.com",
+    "publishers": [
+      "دار حميثرا للنشر"
+    ],
+    "shop": true
+  },
+  {
+    "id": "dawayar",
+    "name": "دار دوائر للنشر والتوزيع",
+    "base": "https://dawayar.com",
+    "publishers": [
+      "دار دوائر للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "tadween",
+    "name": "تدوين بوك أند جو للنشر والتوزيع",
+    "base": "https://tadweenbookngo.com",
+    "publishers": [
+      "تدوين بوك أند جو للنشر والتوزيع"
+    ],
+    "shop": true
+  },
+  {
+    "id": "house101",
+    "name": "هاوس 101 للنشر والتوزيع (الإمارات)",
+    "base": "https://house101.ae",
+    "publishers": [
+      "هاوس 101 للنشر والتوزيع (الإمارات)"
+    ],
+    "shop": true,
+    "currency": "AED"
   }
 ]
