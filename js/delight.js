@@ -108,7 +108,7 @@ function hookResume(){
 /* ---------- (c) حالات الفراغ ---------- */
 const B=(txt,attr,cls)=>`<button class="btn ${cls||''}" ${attr}>${txt}</button>`;
 function emptyFor(id){
-  if(id==='tour-list')return{em:'🧭',p:'جولتك لسه فاضية، ولا يهمك. اختار مجال بيعجبك من فوق وهنقترح عليك دور، أو افتح القاعات وضيف اللي يعجبك.',b:B('🎯 اقترح لي دور','data-dl="sugg"')+B('🗺️ افتح القاعات','data-go="halls"','g')};
+  if(id==='tour-list')return{em:'🧭',p:'جولتك لسه فاضية، ولا يهمك. اختار القاعة واكتب اسم الدار من فوق، أو افتح القاعات وضيف اللي يعجبك.',b:B('🔎 دوّر على دار','data-dl="sugg"')+B('🗺️ افتح القاعات','data-go="halls"','g')};
   if(id==='mb-list')return{em:'📒',p:'قايمتك فاضية لحد دلوقتي. أي كتاب يعجبك هتحطه هنا وترجع له بعدين.',b:B('🔎 دوّر على كتاب','data-go="prices"')+B('🏷️ تصفّح الدور','data-go="list"','g')};
   return null;
 }
@@ -127,7 +127,7 @@ function fixEmpty(c){
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-dl]');if(!b)return;
   if(b.dataset.dl==='clearq'){const q=$('pq');if(q){q.value='';const o=$('pres');o&&(o.textContent='');q.focus()}}
-  if(b.dataset.dl==='sugg'){const s=$('sugg')||$('tour-tags');if(s){s.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}}
+  if(b.dataset.dl==='sugg'){const s=$('tour-find');if(s){const q=$('tour-q');q&&setTimeout(()=>q.focus({preventScroll:true}),400);s.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}}
 });
 ['tour-list','mb-list','pres'].forEach(id=>{
   const c=$(id);if(!c)return;

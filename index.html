@@ -369,17 +369,17 @@ h2.t{font-size:20px;margin:6px 0 10px}
 <main class="wrap">
 <section class="view" id="v-tour">
   <h2 class="t">🧭 جولتي في المعرض</h2>
-  <div class="steps"><button id="st0" data-jump="tour-halls">١ · اختار القاعة</button><button id="st1" data-jump="tour-tags">٢ · اختار مجالاتك</button><button id="st2" data-jump="sugg">٣ · اختار الدور</button><button id="st3" data-jump="tour-mine">٤ · امشي بالترتيب</button></div>
+  <div class="steps"><button id="st0" data-jump="tour-halls">١ · اختار القاعة</button><button id="st1" data-jump="tour-find">٢ · اختار الدار</button><button id="st2" data-jump="tour-mine">٣ · امشي بالترتيب</button></div>
   <div class="sec" style="margin-top:4px">القاعة اللي إنت فيها أو عايز تروحها</div><div class="itag" id="tour-halls"></div>
-  <div class="sec">مجالاتك</div>
-  <div class="itag" id="tour-tags"></div>
-  <div class="sec">اختار الدور</div>
-  <div class="sugg" id="sugg"></div>
+  <div class="sec" id="tour-find"><label for="tour-q">اختار الدار</label></div>
+  <input id="tour-q" type="search" autocomplete="off" aria-controls="tour-res" placeholder="اكتب اسم الدار أو رقم الجناح" style="width:100%;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--card);color:var(--ink);margin:4px 0 8px">
+  <div class="sugg" id="tour-res"></div>
   <div class="sec" id="tour-mine" style="display:flex;align-items:center;gap:8px">جولتي <span class="bd" id="tour-count">0</span><span style="flex:1"></span><button class="ic" id="tour-clear">مسح الكل</button></div>
   <div id="tour-list"></div>
   <div class="btns" style="margin-top:10px"><button class="btn ok" id="tour-go">🗺️ ابدأ الجولة على الخريطة</button><button class="btn g" id="tour-link">🔗 شارك الجولة كرابط</button><button class="btn g" id="tour-share">نسخ الجولة كرسالة</button></div>
   <p class="note" id="tour-msg"></p>
-  <p class="note">التصنيف تقريبي، معمول من اسم الدار والقاعة اللي هي فيها. الجولة متسجلة على جهازك بس.</p>
+  <div id="plan-card"></div>
+  <p class="note">الجولة متسجلة على جهازك بس.</p>
 </section>
 </main>
 

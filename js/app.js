@@ -416,28 +416,16 @@ function tourOrderedBasic(){
 }
 let tourHall=+(store.get('tourHall',0))||0;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-th]');if(!b)return;tourHall=+b.dataset.th;store.set('tourHall',tourHall);renderTour()});
-function suggestions(){
-  if(!interests.length) return [];
-  return interests.map(t=>({t,list:PUBS.filter(p=>p.tags.includes(t)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id)}));
-}
 // الخطوة اللي بتنوّر هي اللي إنت دوست عليها أو واقف عندها في الصفحة، مش حسب اللي مختاره
 let curStep='st0',stepLock=0;
 function setStep(id){curStep=id;document.querySelectorAll('.steps [data-jump]').forEach(b=>b.classList.toggle('on',b.id===id))}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(!b)return;setStep(b.id);stepLock=Date.now();const el=$(b.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 addEventListener('scroll',()=>{if(curView!=='tour'||Date.now()-stepLock<900)return;let best=null;
   document.querySelectorAll('.steps [data-jump]').forEach(b=>{const el=$(b.dataset.jump);if(el&&el.getBoundingClientRect().top<innerHeight*0.45)best=b.id});setStep(best||'st0')},{passive:true});
-let showAll={};
 function renderTour(){
   $('tour-halls').innerHTML=[0,1,2,3,4,5,6].map(h=>`<button data-th="${h}" aria-pressed="${tourHall===h}">${h?'قاعة '+h:'كل القاعات'}</button>`).join('');
-  $('tour-tags').innerHTML=TOUR_TAGS.filter(k=>TAGS[k]).map(k=>[k,TAGS[k]]).map(([k,v])=>`<button data-int="${k}" aria-pressed="${interests.includes(k)}"><span class="e">${TAGI[k]}</span>${v}</button>`).join('');
-  const sg=suggestions();
   setStep(curStep);
-  const card=p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`;
-  const topAll=PUBS.filter(p=>!p.zone&&!/^منطقة|Kids Area/i.test(p.name)&&(!tourHall||p.hall===tourHall)).sort((a,b)=>b.area-a.area||a.id-b.id).slice(0,6);
-  $('sugg').innerHTML=sg.length?sg.map(({t,list})=>{
-    const n=showAll[t]?list.length:6;
-    return `<h4>${TAGI[t]} مقترح لـ «${TAGS[t]}» <span class="sm">(من ${cn(list.length,'dar')}، الأكبر مساحة أولاً${tourHall?' في قاعة '+tourHall:''})</span></h4><div class="boxes" style="margin-top:4px">${list.slice(0,n).map(p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall} · ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">ℹ︎</button></span></div>`).join('')}</div>${list.length>6?`<button class="ic" style="margin-top:6px" data-more="${t}">${showAll[t]?'عرض أقل':'عرض كل الـ '+list.length}</button>`:''}`;
-  }).join(''):`<h4>⭐ أكبر 6 دور مساحة ${tourHall?'في قاعة '+tourHall:'في المعرض كله'}</h4><div class="boxes" style="margin-top:4px">${topAll.map(card).join('')}</div><p class="note">اختار مجال أو أكتر من فوق علشان تشوف أكبر الدور فيه.</p>`;
+  renderTourFind();
   const ord=tourOrdered(); $('tour-count').textContent=ord.length;
   if(!ord.length) $('tour-list').innerHTML='<div class="empty">جولتك لسه فاضية. ضيف دور من الاقتراحات أو من الخريطة.</div>';
   else{
@@ -450,8 +438,20 @@ function renderTour(){
   }
   if(typeof renderPlan==='function')renderPlan();
 }
-$('tour-tags').addEventListener('click',e=>{const b=e.target.closest('[data-int]');if(!b)return;const k=b.dataset.int;interests=interests.includes(k)?interests.filter(x=>x!==k):[...interests,k];store.set('interests',interests);renderTour()});
-$('sugg').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){showAll[b.dataset.more]=!showAll[b.dataset.more];renderTour()}});
+// «اختار الدار»: بعد ما تختار القاعة، تكتب اسم الدار أو رقم الجناح وتضيفها لجولتك (قرار عمر 2-1-2027: مفيش اقتراحات ولا مجالات هنا)
+function renderTourFind(){
+  const inp=$('tour-q'),out=$('tour-res');if(!inp||!out)return;
+  inp.placeholder=tourHall?`اكتب اسم الدار أو رقم الجناح في قاعة ${tourHall}`:'اكتب اسم الدار أو رقم الجناح';
+  const q=inp.value.trim();
+  if(!q){out.innerHTML=`<p class="sm">${tourHall?`اكتب اسم الدار اللي عايزها في قاعة ${tourHall}`:'اكتب اسم الدار اللي عايزها'}، وضيفها لجولتك.</p>`;return}
+  const ks=norm(q).split(' ').filter(Boolean),code=q.replace(/\s+/g,'').toUpperCase().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+  const L=PUBS.filter(p=>!p.zone&&(!tourHall||p.hall===tourHall)&&(p.stand.toUpperCase()===code||ks.every(k=>p._n.includes(k))))
+    .sort((a,b)=>(b.stand.toUpperCase()===code)-(a.stand.toUpperCase()===code)||a.hall-b.hall||a.name.localeCompare(b.name,'ar'));
+  const card=p=>`<div class="pbox${tour.includes(p.id)?' in':''}" style="cursor:default"><span class="s">ق${p.hall}، ${p.stand}</span><span class="nm">${esc(p.name)}</span><span style="display:flex;gap:6px;margin-top:4px"><button class="ic${tour.includes(p.id)?' on':''}" data-add="${p.id}">${tour.includes(p.id)?'✓ في جولتي':'+ جولتي'}</button><button class="ic" data-go="pub-${p.id}">تفاصيل</button></span></div>`;
+  out.innerHTML=L.length?`<p class="sm" role="status">${cn(L.length,'dar')}${tourHall?' في قاعة '+tourHall:''}</p><div class="boxes" style="margin-top:4px">${L.slice(0,30).map(card).join('')}</div>${L.length>30?'<p class="sm">اكتب حروف أكتر علشان تلاقي الدار أسرع.</p>':''}`
+    :`<p class="sm" role="status">مالقيتش دار بالاسم ده${tourHall?' في قاعة '+tourHall+'. جرّب «كل القاعات»':''}.</p>`;
+}
+{let t=0;$('tour-q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(renderTourFind,150)})}
 $('tour-clear').onclick=()=>{if(!tour.length)return;tour=[];saveTour();renderTour()};
 $('tour-go').onclick=()=>{const o=tourOrdered();if(!o.length){toast('ضيف دور الأول');return}stopIdx=0;goStop(0)};
 $('tour-share').onclick=async()=>{
