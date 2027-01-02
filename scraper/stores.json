@@ -1710,5 +1710,213 @@
     "currency": "USD",
     "product_rx": "shop\\.stmacariusmonastery\\.org/product/[^/?#]+/?$",
     "title_sel": "h1.product_title"
+  },
+  {
+    "id": "alamal",
+    "name": "دار الأمل للنشر والتوزيع",
+    "base": "https://alamalpub.net",
+    "publishers": [
+      "دار الأمل للنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "khalas",
+    "name": "لجنة خلاص النفوس",
+    "base": "https://khalaselnefoos.org",
+    "publishers": [
+      "لجنة خلاص النفوس"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "ajah",
+    "name": "الجدول الحي للترجمة والنشر والتوزيع",
+    "base": "https://ajah.org",
+    "publishers": [
+      "الجدول الحي للترجمة والنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "ncflp",
+    "name": "المركز القومي للإصدارات القانونية",
+    "base": "https://ncflp.com",
+    "publishers": [
+      "المركز القومي للإصدارات القانونية"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "pagesbook",
+    "name": "دار صفحات كتاب للنشر والتوزيع (السعودية)",
+    "base": "https://darpagasbook.com",
+    "publishers": [
+      "دار صفحات كتاب للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "darolfath",
+    "name": "دار الفتح للطبع والنشر",
+    "base": "https://darolfath.com",
+    "publishers": [
+      "دار الفتح للطبع والنشر"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "daralnahda",
+    "name": "دار النهضة العربية للطبع والنشر والتوزيع",
+    "base": "https://www.daralnahda.com",
+    "publishers": [
+      "دار النهضة العربية للطبع والنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "daraljadeed",
+    "name": "دار الجديد للنشر والتوزيع",
+    "base": "https://www.dar-al-jadeed.com",
+    "publishers": [
+      "دار الجديد للنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "alhisn",
+    "name": "دار الحصن للنشر والتوزيع (الإمارات)",
+    "base": "https://alhisn-uae.com",
+    "publishers": [
+      "دار الحصن للنشر والتوزيع (الإمارات)"
+    ],
+    "shop": true,
+    "currency": "AED",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "kingdomofbook",
+    "name": "كينغدوم للنشر والتوزيع",
+    "base": "https://kingdomofbook.com",
+    "publishers": [
+      "كينغدوم للنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "shoptakween",
+    "name": "شركة تكوين العالمية للنشر (السعودية)",
+    "base": "https://shoptakween.com",
+    "publishers": [
+      "شركة تكوين العالمية للنشر (السعودية)"
+    ],
+    "shop": true,
+    "currency": "SAR",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "darnebras",
+    "name": "دار نبراس للنشر والتوزيع (قطر)",
+    "base": "https://darnebras.net",
+    "publishers": [
+      "دار نبراس للنشر والتوزيع (قطر)"
+    ],
+    "shop": true,
+    "currency": "QAR",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "enwan",
+    "name": "دار عنوان للنشر والتوزيع (الإمارات)",
+    "base": "https://enwan-uae.com",
+    "publishers": [
+      "دار عنوان للنشر والتوزيع (الإمارات)"
+    ],
+    "shop": true,
+    "currency": "AED",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "wahatadab",
+    "name": "واحة الادب للنشر والتوزيع",
+    "base": "https://wahatal-adab.com",
+    "publishers": [
+      "واحة الادب للنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "kafqa",
+    "name": "دار كاف للثقافة والنشر (قطر)",
+    "base": "https://kaf.com.qa",
+    "publishers": [
+      "دار كاف للثقافة والنشر (قطر)"
+    ],
+    "shop": true,
+    "currency": "QAR",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "rasas",
+    "name": "منشورات رصاص للنشر والتوزيع (الكويت)",
+    "base": "https://www.rasas.pub",
+    "publishers": [
+      "منشورات رصاص للنشر والتوزيع (الكويت)"
+    ],
+    "shop": true,
+    "currency": "KWD",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "torous",
+    "name": "مركز طروس للنشر والتوزيع (الكويت)",
+    "base": "https://torousbookstore.com",
+    "publishers": [
+      "مركز طروس للنشر والتوزيع (الكويت)"
+    ],
+    "shop": true,
+    "currency": "KWD",
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "darkhota",
+    "name": "دار خطى للنشر والتوزيع",
+    "base": "https://darkhota.com",
+    "publishers": [
+      "دار خطى للنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "cdf",
+    "name": "صندوق التنمية الثقافية",
+    "base": "https://www.cdf.gov.eg",
+    "publishers": [
+      "صندوق التنمية الثقافية"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "apragency",
+    "name": "الوكالة العربية للعلاقات العامة",
+    "base": "https://www.apr.agency",
+    "publishers": [
+      "الوكالة العربية للعلاقات العامة"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
   }
 ]
