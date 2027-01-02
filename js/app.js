@@ -125,6 +125,7 @@ function route(){
   closeSheet(); try{$('leave').open&&$('leave').close()}catch(_){}
   if((m=h.match(/^hall-([1-6])(?:-([A-Z]\d{1,3}))?$/))) {show('hall');openHall(+m[1],m[2]||null);return}
   if((m=h.match(/^pub-(\d+)$/))&&BYID[m[1]]) {show('pub');renderPub(BYID[m[1]]);return}
+  if((m=h.match(/^go-([1-6])-([A-Z]\d{1,3})(?:-([A-Z]\d{1,3}|d\d{1,2}))?$/))&&typeof openWay==='function'){show('hall');openWay(+m[1],m[2],m[3]);return}   // 🧭 وصّلني (wayfind.js)
   if((m=h.match(/^tag-([a-z]+)$/))) {show('list');renderList(m[1]);return}
   if((m=h.match(/^t-([\d.]+)$/))){importTour(m[1]);return}
   if(h==='family'&&typeof renderFamily==='function'){show('family');renderFamily();return}

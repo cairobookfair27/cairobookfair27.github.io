@@ -148,6 +148,16 @@ try:
         for v in ["halls", "list", "tour", "mybooks", "prices"]:
             pg.evaluate("h=>location.hash=h", v); pg.wait_for_timeout(250)
             check(pg.locator(".view.on .wl-chip").count() == 1, f"أدب من حول العالم: اختصار في {v}")
+        # 🧭 وصّلني (js/wayfind.js): طريق في الممرات + خطوات + لينك يتشارك
+        pg.evaluate("location.hash='go-3-L36'"); pg.wait_for_timeout(700)
+        check(pg.evaluate("!document.getElementById('way').hidden&&document.querySelectorAll('#way ol li').length>=2&&!!document.querySelector('#msvg .wayl')"), "وصّلني: الطريق من أقرب باب مرسوم وفيه خطوات")
+        pg.evaluate("location.hash='go-3-L36-K22'"); pg.wait_for_timeout(500)
+        check(pg.evaluate("/K22/.test(document.querySelector('#way ol li').innerText)"), "وصّلني: من جناح معيّن")
+        pg.evaluate("location.hash='go-5-R32'"); pg.wait_for_timeout(500)
+        check(pg.evaluate("!document.querySelector('#way-st').hidden&&!document.querySelector('#msvg .wayl')"), "وصّلني: قاعة من غير أبواب بتطلب رقم الجناح")
+        check(pg.evaluate("(()=>{const t=performance.now();for(const h of [1,2,3,4]){const c=Object.keys(HALLS.stands[h]);wayPath(h,{code:c[0]},c[c.length-1])}return performance.now()-t<1500})()"), "وصّلني: حساب الطريق سريع")
+        pg.evaluate("location.hash='pub-'+PUBS.find(p=>p.hall===1).id"); pg.wait_for_timeout(500)
+        check(pg.locator('#v-pub [data-go^="go-"]').count() == 1, "وصّلني: زرار في صفحة الدار")
         pg.evaluate("location.hash='new'"); pg.wait_for_timeout(600)
         check(pg.evaluate("!/[٠-٩]\\s*·|·\\s*[٠-٩]/.test(document.querySelector('.view.on').innerText)"), "مفيش نقطة «·» جنب رقم عربي (بتتقري صفر)")
         check(pg.locator(".nr-d1 summary .nr-cnt").count() > 0, "إصدارات 2027: عدد الكتب في شارة لوحده")
