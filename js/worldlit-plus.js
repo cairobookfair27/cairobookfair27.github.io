@@ -50,6 +50,7 @@ function pubMap(){
 
 /* ---------- الشارة جنب الكتاب ---------- */
 const _tag=window.awardTag;
+window.awardOnlyTag=_tag;   // شارة الجوايز لوحدها (من غير شارة الأدب العالمي)، لـ«رشّح لي كتاب: كتب الجوائز»
 window.awardTag=function(t,a){const h=_tag?_tag(t,a):'';let w=null;try{w=workFor(t,a)}catch(_){}
   if(!w)return h;
   const lb=X.label(w.c);

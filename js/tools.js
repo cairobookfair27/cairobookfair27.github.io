@@ -347,8 +347,8 @@ function catKw(c,text){const t=' '+text+' ';return c._kw.some(w=>t.includes(' '+
 function pickMax(){const v=+store.get('pickmax',0);return v>0?v:0}
 const OTHER_TAGS=PICK_CATS.filter(c=>c.tag).map(c=>c.tag),KW_CATS=PICK_CATS.filter(c=>c._kw.length);
 let AW_KEYS=null;                                                // مفاتيح كتب الجوايز اللي ليها نسخة في المتاجر (بتتحسب مرة واحدة)
-function awKeys(){if(AW_KEYS)return AW_KEYS;if(!window.awardTag||!(window.AWX&&AWX.ready()))return null;
-  AW_KEYS=[];for(const [k,g] of GROUPS)if(g[0].t&&awardTag(g[0].t,g[0].a))AW_KEYS.push(k);return AW_KEYS}
+function awKeys(){if(AW_KEYS)return AW_KEYS;const T=window.awardOnlyTag||window.awardTag;if(!T||!(window.AWX&&AWX.ready()))return null;
+  AW_KEYS=[];for(const [k,g] of GROUPS)if(g[0].t&&T(g[0].t,g[0].a))AW_KEYS.push(k);return AW_KEYS}   // الجوايز بس، من غير شارة الأدب العالمي
 function pickBook(){
   const auth=new Set(wish.map(w=>{const g=GROUPS.get(w.k);return g&&g[0].a?norm(g[0].a):''}).filter(Boolean));
   const have=new Set(wish.map(w=>w.k)),pool=[];
