@@ -1,0 +1,109 @@
+{
+ "id": "takweenkw",
+ "base": "https://takweenkw.com",
+ "fetched": [
+  {
+   "url": "https://takweenkw.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://takweenkw.com/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://takweenkw.com/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://takweenkw.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://takweenkw.com/assets/img/newImgs/categories/book.svg",
+   "ok": true,
+   "status": 200,
+   "final": "https://takweenkw.com/assets/img/newImgs/categories/book.svg",
+   "ctype": "image/svg+xml",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://takweenkw.com/book/offers",
+   "ok": true,
+   "status": 200,
+   "final": "https://takweenkw.com/book/offers",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://takweenkw.com/book/favoriteBooks",
+   "ok": true,
+   "status": 200,
+   "final": "https://takweenkw.com/book/favoriteBooks",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://takweenkw.com/book/search",
+   "ok": true,
+   "status": 200,
+   "final": "https://takweenkw.com/book/search",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://takweenkw.com/assets/img/newImgs/categories/book.svg",
+  "https://takweenkw.com/book/offers",
+  "https://takweenkw.com/book/favoriteBooks",
+  "https://takweenkw.com/book/search",
+  "https://takweenkw.com/category/poetry",
+  "https://takweenkw.com/category/psychology",
+  "https://takweenkw.com/book/64836/single",
+  "https://takweenkw.com/book/99477/single",
+  "https://takweenkw.com/book/119659/single",
+  "https://takweenkw.com/book/160773/single",
+  "https://takweenkw.com/book/publisherBookList?publishersIdes=38",
+  "https://takweenkw.com/book/159757/single",
+  "https://takweenkw.com/book/159751/single",
+  "https://takweenkw.com/book/159749/single",
+  "https://takweenkw.com/book/160791/single",
+  "https://takweenkw.com/book/162859/single",
+  "https://takweenkw.com/book/162843/single",
+  "https://takweenkw.com/book/162864/single",
+  "https://takweenkw.com/book/106534/single",
+  "https://takweenkw.com/book/124668/single",
+  "https://takweenkw.com/book/97458/single",
+  "https://takweenkw.com/book/160897/single",
+  "https://takweenkw.com/book/160898/single",
+  "https://takweenkw.com/book/mostselledbooks",
+  "https://takweenkw.com/book/159744/single",
+  "https://takweenkw.com/book/159748/single",
+  "https://takweenkw.com/book/159766/single",
+  "https://takweenkw.com/book/119639/single",
+  "https://takweenkw.com/book/162882/single",
+  "https://takweenkw.com/book/162883/single",
+  "https://takweenkw.com/book/162874/single",
+  "https://takweenkw.com/book/70038/single",
+  "https://takweenkw.com/book/159747/single",
+  "https://takweenkw.com/book/121668/single",
+  "https://takweenkw.com/book/115677/single",
+  "https://takweenkw.com/book/84166/single",
+  "https://takweenkw.com/book/162912/single"
+ ]
+}
