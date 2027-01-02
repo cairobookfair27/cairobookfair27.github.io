@@ -85,29 +85,37 @@ function ringHTML(h,code){
 }
 // البحث بالاسم أو رقم الجناح، في قاعة معيّنة أو في كل القاعات
 function findPlaces(q,hall){
-  const code=normCode(q),res=[],seen=new Set();
-  if(/^[A-Z]\d{1,3}$/.test(code))for(const h of [1,2,3,4,5,6]){if(hall&&h!==hall)continue;if(HALLS.stands[h]&&HALLS.stands[h][code]){const ps=standPubs(h,code).filter(p=>!p.zone);res.push({h,code,label:ps.length?ps.map(p=>p.name).join('، '):'جناح '+code});seen.add(h+code)}}
-  const n=norm(q);if(n.length>=2)for(const p of PUBS){if(p.zone||!p.stand||!p.hall)continue;if(hall&&p.hall!==hall)continue;if(!norm(p.name).includes(n))continue;const key=p.hall+p.stand;if(seen.has(key))continue;seen.add(key);res.push({h:p.hall,code:p.stand,label:p.name})}
-  return res.slice(0,8);
+  // القاعة اختيارية وبتقدّم نتايجها الأول. لو مفيش حاجة فيها، بنرجّع اللي في القاعات التانية ومعاه other:true
+  // (رقم الجناح بيحدد القاعة لوحده: A–C قاعة ١، D–F قاعة ٢…)، عشان اختيار قاعة غلط مايوقفش البحث
+  const all=(h0)=>{const code=normCode(q),res=[],seen=new Set();
+    if(/^[A-Z]\d{1,3}$/.test(code))for(const h of [1,2,3,4,5,6]){if(h0&&h!==h0)continue;if(HALLS.stands[h]&&HALLS.stands[h][code]){const ps=standPubs(h,code).filter(p=>!p.zone);res.push({h,code,label:ps.length?ps.map(p=>p.name).join('، '):'جناح '+code});seen.add(h+code)}}
+    const n=norm(q);if(n.length>=2)for(const p of PUBS){if(p.zone||!p.stand||!p.hall)continue;if(h0&&p.hall!==h0)continue;if(!norm(p.name).includes(n))continue;const key=p.hall+p.stand;if(seen.has(key))continue;seen.add(key);res.push({h:p.hall,code:p.stand,label:p.name})}
+    return res.slice(0,8)};
+  const L=all(hall);if(L.length||!hall)return L;
+  return all(0).map(x=>Object.assign({other:true},x));
 }
+function hallLetters(h){const L=[...new Set(Object.keys((HALLS.stands||{})[h]||{}).map(c=>c[0]))].sort();return L.length?L.join(' أو '):''}
 function hallSel(id,lbl){const s=document.createElement('select');s.id=id;s.setAttribute('aria-label',lbl);s.className='tsel';
   s.innerHTML='<option value="">كل القاعات (مش لازم تختار)</option>'+[1,2,3,4,5,6].map(h=>`<option value="${h}">قاعة ${h}</option>`).join('');return s}
 function placePicker(d,{hallId,inpId,ph,onPick,errTxt}){
   const wrap=document.createElement('div'),hs=hallSel(hallId,'القاعة');
   const i=inp('text',ph);i.id=inpId;i.setAttribute('aria-label','اسم الدار أو رقم الجناح');
   const sug=document.createElement('div');sug.className='tsug';const err=live('alert');
+  const hint=document.createElement('p');hint.className='sm';hint.style.margin='2px 0 0';
+  const setHint=()=>{const h=+hs.value||0,l=h&&hallLetters(h);hint.textContent=l?`أجنحة قاعة ${h} بتبدأ بـ ${l}`:''};
   const show=()=>{const L=findPlaces(i.value,+hs.value||0);sug.textContent='';
-    L.forEach(x=>{const b=btn('','g',()=>{sug.textContent='';err.textContent='';onPick(x)});b.style.cssText='width:100%;text-align:right;margin:3px 0';b.innerHTML=`<b>${esc(x.label)}</b> <span class="sm">· قاعة ${x.h} · جناح <bdi dir="ltr">${esc(x.code)}</bdi></span>`;sug.append(b)});return L};
+    if(L.length&&L[0].other){const n=document.createElement('p');n.className='sm';n.textContent=`مش في قاعة ${hs.value}، بس لقيته هنا:`;sug.append(n)}
+    L.forEach(x=>{const b=btn('','g',()=>{sug.textContent='';err.textContent='';hs.value=String(x.h);setHint();onPick(x)});b.style.cssText='width:100%;text-align:right;margin:3px 0';b.innerHTML=`<b>${esc(x.label)}</b> <span class="sm">· قاعة ${x.h} · جناح <bdi dir="ltr">${esc(x.code)}</bdi></span>`;sug.append(b)});return L};
   const enter=()=>{const L=findPlaces(i.value,+hs.value||0);
     if(!L.length){sug.textContent='';err.textContent=errTxt;return}
-    err.textContent='';if(L.length===1||normCode(i.value)===L[0].code){sug.textContent='';onPick(L[0])}else show()};
+    err.textContent='';if(L.length===1||normCode(i.value)===L[0].code){sug.textContent='';hs.value=String(L[0].h);setHint();onPick(L[0])}else show()};
   i.addEventListener('input',()=>{err.textContent='';if(i.value.trim().length>=2)show();else sug.textContent=''});
-  i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();enter()}});hs.addEventListener('change',()=>{if(i.value.trim())show()});
+  i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();enter()}});hs.addEventListener('change',()=>{setHint();if(i.value.trim())show()});
   const l1=document.createElement('label');l1.className='tfield';const s1=document.createElement('span');s1.textContent='القاعة (اختياري)';l1.append(s1,hs);
   // resolve: بيرجّع المكان لو واضح (نتيجة واحدة أو رقم جناح مطابق)، وإلا بيعرض الاختيارات ويرجّع null
   const resolve=()=>{const L=findPlaces(i.value,+hs.value||0);if(!i.value.trim()||!L.length){sug.textContent='';err.textContent=i.value.trim()?errTxt:'اكتب اسم الدار أو رقم الجناح.';return null}
-    err.textContent='';if(L.length===1||normCode(i.value)===L[0].code){sug.textContent='';return L[0]}show();err.textContent='اختار من القايمة اللي تحت.';return null};
-  wrap.append(l1,field('اسم الدار أو رقم الجناح',i),sug,err);wrap.enter=enter;wrap.resolve=resolve;wrap.input=i;wrap.hall=hs;return wrap;
+    err.textContent='';if(L.length===1||normCode(i.value)===L[0].code){sug.textContent='';hs.value=String(L[0].h);setHint();return L[0]}show();err.textContent='اختار من القايمة اللي تحت.';return null};
+  l1.append(hint);wrap.append(l1,field('اسم الدار أو رقم الجناح',i),sug,err);wrap.enter=enter;wrap.resolve=resolve;wrap.input=i;wrap.hall=hs;return wrap;
 }
 function openHere(){
   const d=dlg('d-here','🧭 وصّلني'),b=tb(d);b.textContent='';

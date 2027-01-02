@@ -159,6 +159,10 @@ try:
         pg.fill("#here-q", "B20"); pg.select_option("#here-hall", "1"); pg.fill("#dest-q", "D14"); pg.select_option("#dest-hall", "2")
         pg.click("#d-here button.ok >> text=🧭 وصّلني"); pg.wait_for_timeout(900)
         check(pg.evaluate("location.hash==='#go-2-D14'&&curView==='hall'&&!document.getElementById('way').hidden&&/قاعة ١/.test(document.querySelector('#way ol li').innerText)"), "وصّلني: من قاعة ١ لقاعة ٢ بيفتح الطريق وأول خطوة اخرج من قاعتك")
+        pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300); pg.evaluate("openHere()"); pg.wait_for_timeout(300)
+        pg.select_option("#here-hall", "3"); pg.fill("#here-q", "A1"); pg.wait_for_timeout(300)
+        check("قاعة ١" in ad(pg.inner_text("#d-here .tsug")) or "قاعة 1" in ad(pg.inner_text("#d-here .tsug")), "وصّلني: قاعة غلط مع رقم جناح بيقترح الجناح في قاعته الصح")
+        pg.evaluate("document.getElementById('d-here').close()")
         # 🧭 وصّلني (js/wayfind.js): طريق في الممرات + خطوات + لينك يتشارك
         pg.evaluate("location.hash='go-3-L36'"); pg.wait_for_timeout(700)
         check(pg.evaluate("!document.getElementById('way').hidden&&document.querySelectorAll('#way ol li').length>=2&&!!document.querySelector('#msvg .wayl')"), "وصّلني: الطريق من أقرب باب مرسوم وفيه خطوات")
