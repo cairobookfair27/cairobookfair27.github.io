@@ -1977,5 +1977,15 @@
     ],
     "shop": true,
     "product_rx": "jaleis\\.com/products/[^/?#]+$"
+  },
+  {
+    "id": "amjadintl",
+    "name": "دار أمجاد الدولية للنشر والتوزيع",
+    "base": "https://www.facebook.com/share/1FPhDzVWXR/",
+    "publishers": [
+      "دار أمجاد الدولية للنشر والتوزيع"
+    ],
+    "shop": false,
+    "skip": "مالهاش متجر أونلاين؛ الكتب والأسعار من قائمة الدار لمعرض 2027 (data/manual/amjadintl.tsv)"
   }
 ]
