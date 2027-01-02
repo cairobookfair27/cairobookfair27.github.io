@@ -1,7 +1,7 @@
 {
- "books_generated": "2027-01-02T11:41:04+0000",
- "total": 149366,
- "priceless": 3766,
+ "books_generated": "2027-01-02T12:21:39+0000",
+ "total": 150424,
+ "priceless": 3781,
  "stores": {
   "abcacademic": {
    "count": 7416,
@@ -380,7 +380,7 @@
    "peak": 0
   },
   "daralsaqi": {
-   "count": 64,
+   "count": 41,
    "last_seen": "2027-01-02",
    "name": "دار الساقي (بيروت)",
    "peak": 64
@@ -669,10 +669,10 @@
    "peak": 91
   },
   "ibnaljawzi": {
-   "count": 1391,
+   "count": 1674,
    "last_seen": "2027-01-02",
    "name": "دار ابن الجوزي",
-   "peak": 1391
+   "peak": 1674
   },
   "ibnhazm": {
    "count": 1120,
@@ -729,10 +729,10 @@
    "peak": 751
   },
   "jarir": {
-   "count": 3535,
+   "count": 4267,
    "last_seen": "2027-01-02",
    "name": "مكتبة جرير (السعودية)",
-   "peak": 3535
+   "peak": 4267
   },
   "kafqa": {
    "count": 8,
@@ -1002,11 +1002,11 @@
    "peak": 372
   },
   "thebookhome": {
-   "count": 1861,
+   "count": 1928,
    "last_seen": "2027-01-02",
    "name": "بيت الكتب للنشر والتوزيع",
    "rk": "2027-01-01",
-   "peak": 1861
+   "peak": 1928
   },
   "torous": {
    "count": 2098,
@@ -1015,7 +1015,7 @@
    "peak": 2098
   },
   "tuctuc": {
-   "count": 28,
+   "count": 27,
    "last_seen": "2027-01-02",
    "name": "تك تك ناشرون (إسبانيا)",
    "peak": 28
@@ -1052,5 +1052,5 @@
   }
  },
  "problems": [],
- "generated": "2027-01-02T11:42:34Z"
+ "generated": "2027-01-02T12:22:54Z"
 }
