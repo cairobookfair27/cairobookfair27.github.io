@@ -1,8 +1,8 @@
 # إصدارات مثبّتة عشان أي تحديث خبيث لمكتبة مايدخلش السحب لوحده. Dependabot هيقترح التحديثات.
 requests==2.34.2
 beautifulsoup4==4.15.0
-soupsieve==4.1.3
+soupsieve==4.1.6
 urllib3==2.8.1
 idna==3.22
-charset-normalizer==3.4.0
+charset-normalizer==3.5.3
 certifi==2026.11.20
