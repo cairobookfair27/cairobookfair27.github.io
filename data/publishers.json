@@ -716,7 +716,7 @@
 {"id": 715, "name": "سي فاليوز للتحول الرقمي CVALUES (نبت NABTT)", "hall": 5, "stand": "Q29", "area": 9, "country": "", "tags": ["kids"]},
 {"id": 716, "name": "مؤسسة اليمامة للوسائل التعليمية (الإمارات)", "hall": 5, "stand": "Q30", "area": 18, "country": "الإمارات", "tags": ["kids", "acad", "arab"]},
 {"id": 717, "name": "دار بيت الحكمة للطباعة والتوزيع والنشر (سوريا)", "hall": 5, "stand": "Q31", "area": 27, "country": "سوريا", "tags": ["kids", "arab"]},
-{"id": 718, "name": "الكنز للنشر والتوزيع", "hall": 5, "stand": "Q32", "area": 9, "country": "", "tags": ["kids"]},
+{"id": 718, "name": "الكنز للنشر والتوزيع", "hall": 5, "stand": "Q32", "area": 9, "country": "", "tags": ["kids"], "links": {"fb": "https://www.facebook.com/share/1AUtnjkLjJ/"}},
 {"id": 719, "name": "مؤسسة الطفل القارئ للنشر والتوزيع (السعودية)", "hall": 5, "stand": "Q33", "area": 18, "country": "السعودية", "tags": ["kids", "arab"]},
 {"id": 720, "name": "دار جنة الأطفال للطباعة والنشر والتوزيع (سوريا)", "hall": 5, "stand": "Q34", "area": 18, "country": "سوريا", "tags": ["kids", "arab"], "links": {"fb": "https://www.facebook.com/jannetalatfal/"}},
 {"id": 721, "name": "دار المناهل للنشر والتوزيع (سوريا)", "hall": 5, "stand": "Q34", "area": 18, "country": "سوريا", "tags": ["kids", "arab"]},
