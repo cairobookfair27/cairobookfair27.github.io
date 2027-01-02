@@ -1987,5 +1987,15 @@
     ],
     "shop": false,
     "skip": "مالهاش متجر أونلاين؛ الكتب والأسعار من قائمة الدار لمعرض 2027 (data/manual/amjadintl.tsv)"
+  },
+  {
+    "id": "almahmoud",
+    "name": "مركز المحمود لتوزيع الكتب القانونية",
+    "base": "https://www.facebook.com/share/17n9wcFsBm/",
+    "publishers": [
+      "مركز المحمود لتوزيع الكتب القانونية"
+    ],
+    "shop": false,
+    "skip": "مالهاش متجر أونلاين؛ الكتب والأسعار من قائمة الدار (data/manual/almahmoud.tsv)"
   }
 ]
