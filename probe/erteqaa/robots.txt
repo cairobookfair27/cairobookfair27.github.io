@@ -1,0 +1,11 @@
+# HTTP 200
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /Cart
+Disallow: /Checkout
+Disallow: /customer/
+Disallow: /SetCurrency
+Disallow: /search
+
+Sitemap: https://erteqaastore-eg.com/sitemap.xml

@@ -1,0 +1,112 @@
+{
+ "id": "erteqaa",
+ "base": "https://erteqaastore-eg.com",
+ "fetched": [
+  {
+   "url": "https://erteqaastore-eg.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://erteqaastore-eg.com/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://erteqaastore-eg.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://erteqaastore-eg.com/sitemap.xml",
+   "ctype": "application/xml; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://erteqaastore-eg.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://erteqaastore-eg.com/ProductDetails/6a41296517413",
+   "ok": true,
+   "status": 200,
+   "final": "https://erteqaastore-eg.com/ProductDetails/6a41296517413",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://erteqaastore-eg.com/ProductDetails/6a4128cfe4eca",
+   "ok": true,
+   "status": 200,
+   "final": "https://erteqaastore-eg.com/ProductDetails/6a4128cfe4eca",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://erteqaastore-eg.com/ProductDetails/69c2807e891f3",
+   "ok": true,
+   "status": 200,
+   "final": "https://erteqaastore-eg.com/ProductDetails/69c2807e891f3",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://erteqaastore-eg.com/ProductDetails/69a730e4024de",
+   "ok": true,
+   "status": 200,
+   "final": "https://erteqaastore-eg.com/ProductDetails/69a730e4024de",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://erteqaastore-eg.com/ProductDetails/6a41296517413",
+  "https://erteqaastore-eg.com/ProductDetails/6a4128cfe4eca",
+  "https://erteqaastore-eg.com/ProductDetails/69c2807e891f3",
+  "https://erteqaastore-eg.com/ProductDetails/69a730e4024de",
+  "https://erteqaastore-eg.com/ProductDetails/699caecf7640a",
+  "https://erteqaastore-eg.com/ProductDetails/69709774cf24f",
+  "https://erteqaastore-eg.com/ProductDetails/697096cd8261c",
+  "https://erteqaastore-eg.com/ProductDetails/6970969788545",
+  "https://erteqaastore-eg.com/ProductDetails/69709668954d6",
+  "https://erteqaastore-eg.com/ProductDetails/69709625ce0d8",
+  "https://erteqaastore-eg.com/ProductDetails/6970959fc5afb",
+  "https://erteqaastore-eg.com/ProductDetails/697095784ee0e",
+  "https://erteqaastore-eg.com/ProductDetails/696eb2459fd7b",
+  "https://erteqaastore-eg.com/ProductDetails/696c989d03053",
+  "https://erteqaastore-eg.com/ProductDetails/696c9861a0fec",
+  "https://erteqaastore-eg.com/ProductDetails/696c982a79d2a",
+  "https://erteqaastore-eg.com/ProductDetails/696c97ff03a47",
+  "https://erteqaastore-eg.com/ProductDetails/696c97d52c7d7",
+  "https://erteqaastore-eg.com/ProductDetails/696c979a80ee7",
+  "https://erteqaastore-eg.com/ProductDetails/696c97605b806",
+  "https://erteqaastore-eg.com/ProductDetails/696c971b43744",
+  "https://erteqaastore-eg.com/ProductDetails/696c96d784344",
+  "https://erteqaastore-eg.com/ProductDetails/696c969d421a1",
+  "https://erteqaastore-eg.com/ProductDetails/696c966451d56",
+  "https://erteqaastore-eg.com/ProductDetails/696c95fd5de41",
+  "https://erteqaastore-eg.com/ProductDetails/696c95be7c72f",
+  "https://erteqaastore-eg.com/ProductDetails/696c958c574c2",
+  "https://erteqaastore-eg.com/ProductDetails/696c953463f53",
+  "https://erteqaastore-eg.com/ProductDetails/696c94e7da6cb",
+  "https://erteqaastore-eg.com/ProductDetails/696c4708836b5",
+  "https://erteqaastore-eg.com/ProductDetails/696c45916eb13",
+  "https://erteqaastore-eg.com/ProductDetails/696c4564404d7",
+  "https://erteqaastore-eg.com/ProductDetails/696c452f83f26",
+  "https://erteqaastore-eg.com/ProductDetails/696c45092be16",
+  "https://erteqaastore-eg.com/ProductDetails/696c44e62dd0e",
+  "https://erteqaastore-eg.com/ProductDetails/696c44be439f8",
+  "https://erteqaastore-eg.com/ProductDetails/696c4477d65da",
+  "https://erteqaastore-eg.com/ProductDetails/696c43fce0f16",
+  "https://erteqaastore-eg.com/ProductDetails/696c34ab30004",
+  "https://erteqaastore-eg.com/ProductDetails/696c348986a69"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "darwaad",
+ "base": "https://darwaad.com",
+ "fetched": [
+  {
+   "url": "https://darwaad.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darwaad.com/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://darwaad.com/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darwaad.com/sitemap_index.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darwaad.com",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darwaad.com/books",
+   "ok": true,
+   "status": 200,
+   "final": "https://darwaad.com/books",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darwaad.com/publishers",
+   "ok": true,
+   "status": 200,
+   "final": "https://darwaad.com/publishers",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darwaad.com/books-export",
+   "ok": true,
+   "status": 200,
+   "final": "https://darwaad.com/books-export",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darwaad.com/books/category/2",
+   "ok": true,
+   "status": 200,
+   "final": "https://darwaad.com/books/category/2",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 404,
+ "candidates": [
+  "https://darwaad.com/books",
+  "https://darwaad.com/publishers",
+  "https://darwaad.com/books-export",
+  "https://darwaad.com/books/category/2",
+  "https://darwaad.com/books/category/3",
+  "https://darwaad.com/books/category/6",
+  "https://darwaad.com/books/category/5",
+  "https://darwaad.com/books/category/4",
+  "https://darwaad.com/books/category/7",
+  "https://darwaad.com/books/category/1",
+  "https://darwaad.com/books/category/10",
+  "https://darwaad.com/books/category/11",
+  "https://darwaad.com/books/category/12",
+  "https://darwaad.com/portal",
+  "https://darwaad.com/publish-with-us",
+  "https://darwaad.com/books/35",
+  "https://darwaad.com/books/36",
+  "https://darwaad.com/books/38",
+  "https://darwaad.com/books/258",
+  "https://darwaad.com/books/257",
+  "https://darwaad.com/books/256",
+  "https://darwaad.com/books/41",
+  "https://darwaad.com/books/42",
+  "https://darwaad.com/books/43",
+  "https://darwaad.com/books/48",
+  "https://darwaad.com/books/54",
+  "https://darwaad.com/books/255",
+  "https://darwaad.com/books/254",
+  "https://darwaad.com/books/253",
+  "https://darwaad.com/books/252",
+  "https://darwaad.com/books/251",
+  "https://darwaad.com/books/250",
+  "https://darwaad.com/books/249"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "homysra",
+ "base": "https://homysrapublishing.com",
+ "fetched": [
+  {
+   "url": "https://homysrapublishing.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://homysrapublishing.com/ar",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://homysrapublishing.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://homysrapublishing.com/sitemap.xml",
+   "ctype": "application/xml",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://homysrapublishing.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://homysrapublishing.com/ar/products",
+   "ok": true,
+   "status": 200,
+   "final": "https://homysrapublishing.com/ar/products",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://homysrapublishing.com/en/products",
+   "ok": true,
+   "status": 200,
+   "final": "https://homysrapublishing.com/en/products",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://homysrapublishing.com/ar/policies/returns",
+   "ok": true,
+   "status": 200,
+   "final": "https://homysrapublishing.com/ar/policies/returns",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://homysrapublishing.com/en/policies/returns",
+   "ok": true,
+   "status": 200,
+   "final": "https://homysrapublishing.com/en/policies/returns",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://homysrapublishing.com/ar/products",
+  "https://homysrapublishing.com/en/products",
+  "https://homysrapublishing.com/ar/policies/returns",
+  "https://homysrapublishing.com/en/policies/returns",
+  "https://homysrapublishing.com/ar/products?category=waqf",
+  "https://homysrapublishing.com/en/products?category=waqf",
+  "https://homysrapublishing.com/ar/products?category=Philosophy",
+  "https://homysrapublishing.com/en/products?category=Philosophy",
+  "https://homysrapublishing.com/ar/products?category=arabic-literature",
+  "https://homysrapublishing.com/en/products?category=arabic-literature",
+  "https://homysrapublishing.com/ar/products?category=economy",
+  "https://homysrapublishing.com/en/products?category=economy",
+  "https://homysrapublishing.com/ar/products?category=education",
+  "https://homysrapublishing.com/en/products?category=education",
+  "https://homysrapublishing.com/ar/products?category=engineering",
+  "https://homysrapublishing.com/en/products?category=engineering",
+  "https://homysrapublishing.com/ar/products?category=geography",
+  "https://homysrapublishing.com/en/products?category=geography",
+  "https://homysrapublishing.com/ar/products?category=history",
+  "https://homysrapublishing.com/en/products?category=history",
+  "https://homysrapublishing.com/ar/products?category=industrial-engineering",
+  "https://homysrapublishing.com/en/products?category=industrial-engineering",
+  "https://homysrapublishing.com/ar/products?category=islamic-economics",
+  "https://homysrapublishing.com/en/products?category=islamic-economics",
+  "https://homysrapublishing.com/ar/products?category=islamic-history",
+  "https://homysrapublishing.com/en/products?category=islamic-history",
+  "https://homysrapublishing.com/ar/products?category=library-science",
+  "https://homysrapublishing.com/en/products?category=library-science",
+  "https://homysrapublishing.com/ar/products?category=management",
+  "https://homysrapublishing.com/en/products?category=management",
+  "https://homysrapublishing.com/ar/products?category=marketing",
+  "https://homysrapublishing.com/en/products?category=marketing",
+  "https://homysrapublishing.com/ar/products?category=mathematics",
+  "https://homysrapublishing.com/en/products?category=mathematics",
+  "https://homysrapublishing.com/ar/products?category=media",
+  "https://homysrapublishing.com/en/products?category=media",
+  "https://homysrapublishing.com/ar/products?category=medical",
+  "https://homysrapublishing.com/en/products?category=medical",
+  "https://homysrapublishing.com/ar/products?category=political-science",
+  "https://homysrapublishing.com/en/products?category=political-science"
+ ]
+}
