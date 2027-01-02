@@ -16,12 +16,18 @@ function vid(){
     const a=new Uint8Array(16);crypto.getRandomValues(a);v=[...a].map(x=>x.toString(16).padStart(2,'0')).join('');localStorage.setItem('cibf27_vid',v);return v}catch(_){return null}
 }
 const n=x=>Number(x||0).toLocaleString('ar-EG');
+// تمييز العدد بالعربي: ١ قارئ، ٢ قارئان، من ٣ لـ١٠ «N قراء»، ومن ١١ وطالع «N قارئ»
+function phrase(x){
+  const k=Math.max(0,Math.floor(Number(x)||0)),f=document.createDocumentFragment(),b=document.createElement('b');
+  if(k<=1){b.textContent='قارئ';f.append(b);return f}
+  if(k===2){b.textContent='قارئان';f.append(b);return f}
+  b.textContent=n(k);f.append(b,document.createTextNode(k<=10?' قراء':' قارئ'));return f;
+}
 function show(d){
   if(!box||!d||typeof d.total!=='number')return;
   box.textContent='';
-  const a=document.createElement('span');a.textContent='👥 زار الدليل ';const b=document.createElement('b');b.textContent=n(d.total);
-  const c=document.createElement('span');c.textContent=' جهاز، وفاتحينه دلوقتي ';const e=document.createElement('b');e.textContent=n(Math.max(1,d.live||0));
-  box.append(a,b,c,e);box.hidden=false;
+  box.append('👥 زار الدليل ',phrase(Math.max(1,d.total)),'، وفاتحينه دلوقتي ',phrase(Math.max(1,d.live||0)));
+  box.hidden=false;
 }
 let busy=false;
 async function ping(){
