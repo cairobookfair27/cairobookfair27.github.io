@@ -1935,5 +1935,36 @@
     ],
     "shop": true,
     "skip": "متساب 2-1-2027: وكالة علاقات عامة، الموقع مفيهوش كتب"
+  },
+  {
+    "id": "darbaseera",
+    "name": "دار بصيرة للنشر والتوزيع (السعودية)",
+    "base": "https://darbaseera.sa",
+    "publishers": [
+      "دار بصيرة للنشر والتوزيع (السعودية)"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)",
+    "currency": "SAR"
+  },
+  {
+    "id": "qayym",
+    "name": "منشورات قيم للنشر",
+    "base": "https://qayym.net",
+    "publishers": [
+      "منشورات قيم للنشر"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
+  },
+  {
+    "id": "jaleis",
+    "name": "جليس للنشر والتوزيع",
+    "base": "https://jaleis.com",
+    "publishers": [
+      "جليس للنشر والتوزيع"
+    ],
+    "shop": true,
+    "skip": "لسه بيتفحص (2-1-2027)"
   }
 ]
