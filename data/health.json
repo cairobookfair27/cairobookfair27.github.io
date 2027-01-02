@@ -1,6 +1,6 @@
 {
- "books_generated": "2027-01-02T06:18:25+0000",
- "total": 145682,
+ "books_generated": "2027-01-02T06:58:34+0000",
+ "total": 146629,
  "priceless": 3421,
  "stores": {
   "abcacademic": {
@@ -398,16 +398,16 @@
    "peak": 689
   },
   "darathar": {
-   "count": 287,
+   "count": 297,
    "last_seen": "2027-01-02",
    "name": "دار أثر للنشر والتوزيع (السعودية)",
-   "peak": 287
+   "peak": 297
   },
   "daratlas": {
-   "count": 2660,
+   "count": 3198,
    "last_seen": "2027-01-02",
    "name": "دار أطلس الخضراء",
-   "peak": 2660
+   "peak": 3198
   },
   "darbaseera": {
    "count": 70,
@@ -489,10 +489,10 @@
    "peak": 708
   },
   "dartaybaa": {
-   "count": 663,
+   "count": 715,
    "last_seen": "2027-01-02",
    "name": "دار طيبة",
-   "peak": 663
+   "peak": 715
   },
   "darwaad": {
    "count": 205,
@@ -808,11 +808,11 @@
    "peak": 46
   },
   "nahdetmisr": {
-   "count": 1356,
+   "count": 1703,
    "last_seen": "2027-01-02",
    "name": "دار نهضة مصر للنشر",
    "rk": "2027-01-01",
-   "peak": 1356
+   "peak": 1703
   },
   "ncflp": {
    "count": 0,
@@ -1054,5 +1054,5 @@
  "problems": [
   "اختبار سلامة البيانات فشل:\n```\n❌ فشل 1 فحص:\n - متجر base مش https: daraljadeed\n```"
  ],
- "generated": "2027-01-02T06:19:38Z"
+ "generated": "2027-01-02T06:59:50Z"
 }
