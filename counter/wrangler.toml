@@ -1,0 +1,17 @@
+# عدّاد زوار «بوصلة المعرض» — بيتنشر من .github/workflows/counter.yml
+name = "cibf27-counter"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+# مفيش logs ولا traces (الخصوصية)
+[observability]
+enabled = false
+
+[[durable_objects.bindings]]
+name = "COUNTER"
+class_name = "Counter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Counter"]

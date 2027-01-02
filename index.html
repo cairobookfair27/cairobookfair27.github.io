@@ -134,7 +134,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
 .lead{color:var(--mute);margin:-4px 0 14px;font-size:14px}
 .hero{background:linear-gradient(135deg,var(--accb),#0a5866);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
 .hero h1{margin:0;font-size:22px;line-height:1.35}
-.hero p{margin:4px 0 0;opacity:.9;font-size:14px}
+.hero p{margin:4px 0 0;opacity:.9;font-size:14px}.hero .visits{opacity:1;margin-top:8px;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chip{background:rgba(255,255,255,.18);border-radius:99px;padding:2px 11px;font-size:12.5px}
 .acts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:16px}
@@ -169,6 +169,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
     <h1>كل اللي محتاجه في المعرض، في كام ضغطة</h1>
     <p>اعرف مكان أي دار نشر، خطّط جولتك، وقارن أسعار الكتب أونلاين.</p>
     <div class="chips"><span class="chip">20 يناير – 2 فبراير 2027</span><span class="chip">مركز مصر للمعارض الدولية · التجمع الخامس</span><span class="chip">ضيف الشرف: قطر</span></div>
+    <p class="sm visits" id="visits" hidden></p>
   </div>
   <button class="infobar" id="installbar" hidden><span style="font-size:22px">📲</span><span style="flex:1"><b>نزّل التطبيق على موبايلك</b><br><span class="sm" id="installsub">أيقونة على الشاشة، الخرايط ودور النشر بتفتح من غير نت بعد أول فتحة</span></span><span>←</span></button>
   <div id="offcard-home"></div>
@@ -209,6 +210,7 @@ h2.t{font-size:20px;margin:6px 0 10px}
     <div class="ib"><span class="e">🏛️</span><b>القاعات</b><p>6 قاعات لدور النشر. اضغط على أي قاعة تشوف خريطتها.</p><div class="mini6" id="info-halls"></div></div>
   </div>
   <div class="ib" style="margin-top:10px"><span class="e">💡</span><b>نصايح</b><ul><li>افتح الموقع مرة قبل ما تروح، عشان الخرايط تتحفظ وتشتغل من غير نت جوه المعرض.</li><li>اعمل جولتك من صفحة «جولتي»، وامشي بزرار «المحطة الجاية» جوه كل قاعة.</li><li>قارن السعر على المواقع الرسمية قبل ما تروح، واتأكد من السعر الحالي من الجناح نفسه.</li></ul></div>
+  <div class="ib" style="margin-top:10px"><span class="e">🔒</span><b>الخصوصية وعدّاد الزوار</b><p>رقم «زار الدليل» و«فاتحينه دلوقتي» بيتحسب بالجهاز: الموبايل بيعمل كود عشوائي مالوش علاقة بيك، وبيبعته للعدّاد وإنت فاتح الدليل. العدّاد مابيحفظش عنوان الـIP ولا اسم الجهاز ولا أي حاجة عنك، وكل اللي بتكتبه وتختاره في الدليل بيفضل على موبايلك بس. ولو متصفحك مظبوط على «عدم التتبع»، موبايلك مابيتعدّش خالص.</p></div>
   <a class="btn g" href="qr.html" style="margin-top:10px">🔳 كود QR للدليل (للطباعة والمشاركة)</a>
   <p class="note">المصادر: إعلانات الهيئة المصرية العامة للكتاب كما نشرتها مصراوي (27-12-2026)، والأهرام أونلاين عن مواعيد دورة 2026. المعلومات دي منقولة من منشورات صحفية، مش من موقع الهيئة مباشرة، وممكن تتغير. فبرجاء التأكد من موقع الهيئة الرسمي وصفحاتها.</p>
 </section>
@@ -588,6 +590,6 @@ dialog::backdrop{background:rgba(0,0,0,.35)}.dlg-x{position:sticky;top:-10px;flo
 <script src="js/onboarding.js"></script>
 <script src="js/feedback.js"></script>
 <script src="js/delight.js"></script><script src="js/fun.js"></script><script src="js/assistant.js"></script><script src="js/hours.js"></script>
-<script src="js/wayfind.js"></script><script src="js/keep.js"></script><script src="js/ui.js"></script><!-- فرفشة: عجلة، بنجو، ملخص زيارتي، ألقاب، اختبار، مفاجآت مستخبية في البحث --><!-- لمسات ودّية: تقدّم الجولة، كمّل من حيث وقفت، حالات الفراغ -->
+<script src="js/wayfind.js"></script><script src="js/keep.js"></script><script src="js/visits.js"></script><script src="js/ui.js"></script><!-- فرفشة: عجلة، بنجو، ملخص زيارتي، ألقاب، اختبار، مفاجآت مستخبية في البحث --><!-- لمسات ودّية: تقدّم الجولة، كمّل من حيث وقفت، حالات الفراغ -->
 </body>
 </html>
