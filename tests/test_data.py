@@ -27,6 +27,19 @@ for p in pubs:
         check(str(u).startswith("https://") or str(u).startswith("http://"), f"لينك مش http(s): {p['id']} {k}")
         check(not str(u).lower().startswith("javascript:"), f"لينك javascript: {p['id']}")
 
+# أسعار القرّاء (data/reader-prices.json، «اشتريته بكام؟»): بتتضاف بعد المراجعة بس، والدار لازم تكون في المعرض بنفس الاسم
+import datetime as _dt
+_rp = load("reader-prices.json")
+check(isinstance(_rp.get("r"), list), "reader-prices.json: لازم فيه قايمة r")
+_fairn = {p["name"] for p in pubs if not p.get("zone")}
+for _i, _x in enumerate(_rp.get("r") or []):
+    check(bool(str(_x.get("k", "")).strip()) and bool(str(_x.get("t", "")).strip()), f"reader-prices: سطر {_i} من غير مفتاح أو عنوان")
+    check(_x.get("pub") in _fairn, f"reader-prices: الدار مش في المعرض بنفس الاسم: {_x.get('pub')}")
+    check(isinstance(_x.get("p"), (int, float)) and 1 <= _x["p"] <= 20000, f"reader-prices: سعر مش منطقي في سطر {_i}")
+    try: _dt.date.fromisoformat(str(_x.get("d")))
+    except ValueError: check(False, f"reader-prices: تاريخ غلط في سطر {_i}")
+    check(not re.search(r"[<>]", json.dumps(_x, ensure_ascii=False)), f"reader-prices: رموز HTML في سطر {_i}")
+
 # الخرايط: كل قاعة ليها أجنحة وحدود عرض
 for h in "123456":
     check(len(halls["stands"].get(h, {})) > 10, f"قاعة {h} أجنحتها قليلة")
