@@ -388,8 +388,13 @@ function openPick(){
   const chips=PICK_CATS.map(ct=>{const x=document.createElement('button');x.type='button';x.className='btn g';x.style.cssText='padding:4px 10px;min-height:44px';
     x.textContent=ct.l;x.dataset.cat=ct.k;x.onclick=()=>{store.set('pickcat',ct.k);sync();show()};cg.append(x);return x});
   const sync=()=>{const cur=pickCat();chips.forEach(x=>{const on=x.dataset.cat===cur;x.setAttribute('aria-pressed',on);x.classList.toggle('ok',on);x.classList.toggle('g',!on)})};
-  const show=()=>{
-    const b=rc;b.textContent='';const r=pickBook()||(pickCat()==='all'?pickBook()||pickBook():null);
+  const show=(again)=>{
+    const b=rc;b.textContent='';
+    // ملف كتب الجوايز بيتحمّل متأخر (awards.js)، فلو اتختار التصنيف قبل ما يخلص نبدأ التحميل ونرشّح بعده
+    const cc=PICK_CATS.find(c=>c.k===pickCat());
+    if(cc&&cc.award&&!again&&!awKeys()&&window.AWX&&AWX.load){b.setAttribute('aria-live','polite');b.textContent='⏳ ثانية، بنجهّز كتب الجوائز…';
+      Promise.resolve(AWX.load()).then(()=>{if(pickCat()===cc.k&&rc.isConnected)show(true)},()=>{b.textContent='مقدرتش أحمّل كتب الجوائز دلوقتي. جرّب تاني.'});return}
+    const r=pickBook()||(pickCat()==='all'?pickBook()||pickBook():null);
     if(!r){b.textContent=pickMax()?'مالقيتش كتاب بالسعر ده أو أقل في التصنيف ده. جرّب تزوّد أقصى سعر أو تختار تصنيف تاني.':pickCat()==='all'?'مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.':'مالقيتش كتب في التصنيف ده دلوقتي. جرّب «الكل» أو تصنيف تاني.';return}
     PICKED.add(r.g[0]._k);const g=r.g,bk=r.b;
     const c=document.createElement('div');
