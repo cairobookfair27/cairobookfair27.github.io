@@ -152,6 +152,13 @@ try:
         for v in ["world", "awards", "new"]:
             pg.evaluate("h=>location.hash=h", v); pg.wait_for_timeout(1200)
             check("المصدر" not in pg.inner_text(".view.on"), f"مفيش «المصدر» في {v}")
+        # «🧭 وصّلني» من الرئيسية: الخانتين فاضيين، وزرار واحد بيودّي لطريق قاعة تانية
+        pg.evaluate("localStorage.setItem('cibf27_here','\"B25\"');location.hash='home'"); pg.wait_for_timeout(400)
+        pg.evaluate("openHere()"); pg.wait_for_timeout(300)
+        check(pg.input_value("#here-q") == "" and pg.input_value("#dest-q") == "", "وصّلني: الخانتين فاضيين من غير دار متختارة")
+        pg.fill("#here-q", "B20"); pg.select_option("#here-hall", "1"); pg.fill("#dest-q", "D14"); pg.select_option("#dest-hall", "2")
+        pg.click("#d-here button.ok >> text=🧭 وصّلني"); pg.wait_for_timeout(900)
+        check(pg.evaluate("location.hash==='#go-2-D14'&&curView==='hall'&&!document.getElementById('way').hidden&&/قاعة ١/.test(document.querySelector('#way ol li').innerText)"), "وصّلني: من قاعة ١ لقاعة ٢ بيفتح الطريق وأول خطوة اخرج من قاعتك")
         # 🧭 وصّلني (js/wayfind.js): طريق في الممرات + خطوات + لينك يتشارك
         pg.evaluate("location.hash='go-3-L36'"); pg.wait_for_timeout(700)
         check(pg.evaluate("!document.getElementById('way').hidden&&document.querySelectorAll('#way ol li').length>=2&&!!document.querySelector('#msvg .wayl')"), "وصّلني: الطريق من أقرب باب مرسوم وفيه خطوات")

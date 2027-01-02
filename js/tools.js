@@ -104,7 +104,10 @@ function placePicker(d,{hallId,inpId,ph,onPick,errTxt}){
   i.addEventListener('input',()=>{err.textContent='';if(i.value.trim().length>=2)show();else sug.textContent=''});
   i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();enter()}});hs.addEventListener('change',()=>{if(i.value.trim())show()});
   const l1=document.createElement('label');l1.className='tfield';const s1=document.createElement('span');s1.textContent='القاعة (اختياري)';l1.append(s1,hs);
-  wrap.append(l1,field('اسم الدار أو رقم الجناح',i),sug,err);wrap.enter=enter;wrap.input=i;wrap.hall=hs;return wrap;
+  // resolve: بيرجّع المكان لو واضح (نتيجة واحدة أو رقم جناح مطابق)، وإلا بيعرض الاختيارات ويرجّع null
+  const resolve=()=>{const L=findPlaces(i.value,+hs.value||0);if(!i.value.trim()||!L.length){sug.textContent='';err.textContent=i.value.trim()?errTxt:'اكتب اسم الدار أو رقم الجناح.';return null}
+    err.textContent='';if(L.length===1||normCode(i.value)===L[0].code){sug.textContent='';return L[0]}show();err.textContent='اختار من القايمة اللي تحت.';return null};
+  wrap.append(l1,field('اسم الدار أو رقم الجناح',i),sug,err);wrap.enter=enter;wrap.resolve=resolve;wrap.input=i;wrap.hall=hs;return wrap;
 }
 function openHere(){
   const d=dlg('d-here','🧭 وصّلني'),b=tb(d);b.textContent='';
@@ -112,28 +115,37 @@ function openHere(){
   const out=document.createElement('div');out.setAttribute('role','status');
   const act=document.createElement('div');act.hidden=true;act.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:8px 0';
   const res=document.createElement('div');
-  let HERE=null;
-  const setHere=x=>{HERE=x;store.set('here',x.code);out.textContent='';res.textContent='';
+  let HERE=null,DEST=null;
+  // الخانتين بيبدأوا فاضيين دايمًا (مفيش دار مختارة مسبقًا، عشان مايبقاش فيه انحياز)
+  const setHere=x=>{HERE=x;store.set('here',x.code);out.textContent='';res.textContent='';here.input.value=x.label;
     const hd=document.createElement('div');hd.className='sec';emoText(hd,`📍 جناح ${x.code} · قاعة ${x.h}`);
     const nm=document.createElement('p');nm.className='sm';const ps=standPubs(x.h,x.code);nm.textContent=ps.length?ps.map(p=>p.name).join('، '):'مفيش دار مسجلة على الجناح ده';
-    out.append(hd,nm);act.hidden=false;focusEl(hd)};
+    out.append(hd,nm);act.hidden=false;if(DEST)goWay();else focusEl(hd)};   // الفوكس على المكان اللي اتعرف (قارئ الشاشة بيقراه)، والخانة التانية تحته على طول
   const here=placePicker(d,{hallId:'here-hall',inpId:'here-q',ph:'مثال: الشروق أو B12',errTxt:'مفيش جناح ولا دار بالاسم ده. الجناح بيبقى حرف ورقم زي A12، أو اكتب جزء من اسم الدار.',onPick:setHere});
+  here.input.addEventListener('input',()=>{HERE=null;act.hidden=true;out.textContent=''});
   const bA=btn('','ok',()=>{if(!HERE)return;res.textContent='';renderHere(HERE.code,HERE.h,res);const bx=res.firstElementChild;if(bx){const f=bx.querySelector('.sec'),n=f&&f.nextElementSibling;if(f)f.remove();if(n&&n.tagName==='P')n.remove()}const hd=res.querySelector('.sec');if(hd)focusEl(hd)});emoText(bA,'👀 إيه اللي حواليا');
-  const bW=btn('','',()=>{if(!HERE)return;res.textContent='';
-    const s2=document.createElement('div');s2.className='sec';emoText(s2,'٢ · عايز تروح فين؟');
-    const way=document.createElement('div');way.setAttribute('role','status');
-    const dest=placePicker(d,{hallId:'dest-hall',inpId:'dest-q',ph:'اسم الدار أو رقم الجناح اللي رايحه',errTxt:'مش لاقي الدار أو الجناح ده. جرّب جزء من الاسم.',onPick:x=>{
-      way.textContent='';
-      if(x.h===HERE.h&&x.code===HERE.code){way.textContent='إنت واقف عنده فعلاً 🎉';return}
-      if(x.h===HERE.h){d.close();openWay(x.h,x.code,HERE.code);return}
-      const c=standCenter(HERE.h,HERE.code),dr=c?nearestDoor(HERE.h,c):null;
-      const p=document.createElement('div');p.className='tn-dir';p.innerHTML=`<b>${esc(x.label)}</b> في <b>قاعة ${x.h}</b> (جناح <bdi dir="ltr">${esc(x.code)}</bdi>).<br>١) اخرج من قاعة ${HERE.h} من ${dr?esc(doorTxt(dr)):'أقرب باب'}.<br>٢) امشي لحد <b>قاعة ${x.h}</b> (اتبع اليافطات).<br>٣) جوه القاعة، دوس «كمّل الطريق» وهيوصّلك من أقرب باب.`;
-      const g=btn('','ok',()=>{d.close();openWay(x.h,x.code)});emoText(g,`🧭 كمّل الطريق جوه قاعة ${x.h}`);way.append(p,g);focusEl(p)}});
-    res.append(s2,dest,way);dest.input.focus()});emoText(bW,'🧭 وصّلني لمكان');
-  act.append(bA,bW);
-  b.append(s1,here,out,act,res);
+  act.append(bA);
+  const s2=document.createElement('div');s2.className='sec';emoText(s2,'٢ · عايز تروح فين؟');
+  const way=document.createElement('div');way.setAttribute('role','status');
+  const dest=placePicker(d,{hallId:'dest-hall',inpId:'dest-q',ph:'اسم الدار أو رقم الجناح اللي رايحه',errTxt:'مش لاقي الدار أو الجناح ده. جرّب جزء من الاسم.',onPick:x=>{DEST=x;dest.input.value=x.label;way.textContent='';if(HERE)goWay();else{way.textContent='تمام، فاضل تكتب إنت فين دلوقتي (الخانة اللي فوق).';here.input.focus()}}});
+  dest.input.addEventListener('input',()=>{DEST=null;way.textContent=''});
+  function goWay(){
+    if(!HERE||!DEST)return;
+    if(DEST.h===HERE.h&&DEST.code===HERE.code){way.textContent='إنت واقف عنده فعلاً 🎉';return}
+    // قاعة تانية: الخطوة الأولى (اخرج من قاعتك) بتظهر فوق الطريق جوه قاعة الدار (wayfind.js)
+    window.WAY_PRE=DEST.h===HERE.h?null:{h:HERE.h,code:HERE.code};
+    const tgt=DEST.h===HERE.h?`go-${DEST.h}-${DEST.code}-${HERE.code}`:`go-${DEST.h}-${DEST.code}`;
+    try{d.close()}catch(_){}
+    if(location.hash==='#'+tgt&&typeof route==='function')route();else go(tgt);
+  }
+  const goB=btn('','ok',()=>{const x=HERE||here.resolve(),y=DEST||dest.resolve();
+    if(y){DEST=y;dest.input.value=y.label}
+    if(!x){here.input.focus();return}
+    if(!HERE)setHere(x);else if(y)goWay();   // setHere بيكمّل لوحده لو المكان اللي رايحه اتحدد
+    if(!y)dest.input.focus()});
+  emoText(goB,'🧭 وصّلني');goB.style.cssText='width:100%;margin-top:10px;min-height:48px;font-size:17px';
+  b.append(s1,here,out,act,s2,dest,way,goB,res);
   open(d);
-  const last=store.get('here','');if(last){const h=findStand(last);if(h){here.input.value=last;here.hall.value=String(h);setHere({h,code:last})}}
 }
 
 /* ---------- ٢) مقارنة سعر الجناح بالأونلاين ---------- */

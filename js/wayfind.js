@@ -154,6 +154,9 @@ function render(){
   if(!r||r.need)body=`<p>${ds.length?'':'الخريطة الرسمية للقاعة دي مافيهاش أبواب، فاكتب رقم الجناح اللي إنت واقف عنده. '}مكتوب على يافطة كل جناح.</p>`;
   else if(!r.pts)body=`<p>مش لاقي طريق في الممرات للجناح ده على الخريطة. جرّب تبدأ من باب تاني، أو اسأل المنظمين.</p>`;
   else{const {S,total}=steps(h,r.pts,to,r.fromTxt,r.door),min=Math.max(1,Math.round(total/50));
+    const pre=window.WAY_PRE;   // جاي من قاعة تانية (من «🧭 وصّلني» في الرئيسية): الخطوة الأولى إنه يخرج من قاعته
+    if(pre&&pre.h!==h&&!fromStand){const pc=standCenter(pre.h,pre.code),pd=pc&&nearestDoor(pre.h,pc);
+      S.unshift(`من جناح <b dir="ltr">${E(pre.code)}</b> اخرج من <b>قاعة ${E(pre.h)}</b> من ${pd?E(doorTxt(pd)):'أقرب باب'}، وامشي لحد <b>قاعة ${E(h)}</b> (اتبع اليافطات بين القاعات).`)}
     body=`<p class="ws">حوالي ${rm(total)} متر، ${min===1?'دقيقة':min===2?'دقيقتين':min+' دقايق'} مشي</p><ol>${S.map(s=>`<li>${s}</li>`).join('')}</ol>
     <div class="wa">${window.a11yVoice&&(typeof a11yVoice.canSpeak==='function'?a11yVoice.canSpeak():a11yVoice.canSpeak!==false)?'<button class="btn" data-waysay>🔊 اسمع الطريق</button>':''}<button class="btn" data-wayfit>🔍 شوف الطريق كله</button><button class="btn" data-wayshare>💬 ابعت الطريق</button></div>`}
   p.innerHTML=`<div class="wh"><b id="way-t">🧭 الطريق لـ${E(nm)}</b><button class="ic" data-wayx aria-label="اقفل الطريق">✕</button></div>
@@ -196,7 +199,7 @@ window.openWay=function(h,to,from){
   openHall(h,null);selCode=to;drawMap();render();
   requestAnimationFrame(()=>{fitWay();const p=$('way');if(p&&!p.hidden&&innerWidth<900)setTimeout(()=>{try{$('mb').scrollIntoView({block:'start'})}catch(_){}},60)});
 };
-addEventListener('hashchange',()=>{if(!/^#go-/.test(location.hash)&&WAY){WAY=null;const p=$('way');if(p)p.hidden=true}});
+addEventListener('hashchange',()=>{if(!/^#go-/.test(location.hash)){window.WAY_PRE=null;if(WAY){WAY=null;const p=$('way');if(p)p.hidden=true}}});
 function re(){history.replaceState(null,'','#'+hashOf());drawMap();render();requestAnimationFrame(fitWay)}
 document.addEventListener('change',e=>{if(e.target.id!=='way-from'||!WAY)return;const v=e.target.value;
   if(v==='st'){const s=$('way-st');if(s){s.hidden=false;$('way-code').focus()}return}
