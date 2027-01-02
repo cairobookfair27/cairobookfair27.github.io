@@ -53,7 +53,7 @@ function layout(){
     [...home.querySelectorAll(':scope > '+CARDS.split(',').join(',:scope > '))].forEach(c=>grid.appendChild(c));
     [...grid.children].sort((a,b)=>order.findIndex(k=>a.classList.contains(k))-order.findIndex(k=>b.classList.contains(k))).forEach(c=>grid.appendChild(c));
     const pick=s=>home.querySelector(':scope > '+s);
-    const want=['#sh','#simple-on','#today','.hero','#cdown','#resume','#sec-halls','#home-halls','#quick','.acts',grid,'#installbar','.infobar[data-go="info"]','#sec-tags','#home-tags','#tags-note','.fun-sec','#fun'].map(s=>typeof s==='string'?pick(s):(s.children.length?s:null)).filter(Boolean);
+    const want=['#sh','#simple-on','#today','.hero','#cdown','#resume','#sec-halls','#home-halls','#quick','.acts',grid,'#installbar','#offcard-home','.infobar[data-go="info"]','#sec-tags','#home-tags','#tags-note','.fun-sec','#fun'].map(s=>typeof s==='string'?pick(s):(s.children.length?s:null)).filter(Boolean);
     const rest=[...home.children].filter(e=>!want.includes(e)&&e.id!=='feedback'&&e!==grid);
     const fb=$('feedback');
     const final=[...want,...rest,...(fb?[fb]:[])];
