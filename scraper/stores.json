@@ -1944,8 +1944,19 @@
       "دار بصيرة للنشر والتوزيع (السعودية)"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)",
-    "currency": "SAR"
+    "currency": "SAR",
+    "start": [
+      "https://darbaseera.sa/index.php?route=product/category&path=59&limit=100",
+      "https://darbaseera.sa/index.php?route=product/category&path=60&limit=100",
+      "https://darbaseera.sa/index.php?route=product/category&path=61&limit=100"
+    ],
+    "link_rx": "^/(?:index\\.php)?\\?(?=.*\\broute=product/product(?:&|$))(?=.*\\bproduct_id=\\d+)",
+    "link_full": true,
+    "keep_params": [
+      "route",
+      "product_id"
+    ],
+    "card": ".product-thumb"
   },
   {
     "id": "qayym",
@@ -1955,7 +1966,7 @@
       "منشورات قيم للنشر"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "qayym\\.net/product/[^/?#]+/?$"
   },
   {
     "id": "jaleis",
@@ -1965,6 +1976,6 @@
       "جليس للنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "jaleis\\.com/products/[^/?#]+$"
   }
 ]
