@@ -36,6 +36,7 @@ window.awCardExtra=function(it,i){
 
 /* 2) فوق النتايج: 🔥 الدورات الشغالة، وفلتر القاعة، وزرار الطباعة */
 let HALL=0;
+window.awHallOn=()=>!!HALL;
 window.awExtraFilter=(it,i)=>!HALL||standsOf(it,i).some(p=>p.hall===HALL);
 const _le=window.awListExtra;
 window.awListExtra=function(L){

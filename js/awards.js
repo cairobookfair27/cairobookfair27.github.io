@@ -104,19 +104,23 @@ function renderAwards(){
   h+=`<input class="aw-q" id="aw-q" type="search" placeholder="دوّر باسم الكتاب أو المؤلف أو الدار" autocomplete="off" aria-label="دوّر في كتب الجوايز" value="${esc(f.q)}">`;
   const tg=(attr,v,on,txt)=>`<button class="tag" data-${attr}="${esc(String(v))}" aria-pressed="${on}">${txt}</button>`;
   const gens=Object.keys(GEN).filter(g=>all.some(([x])=>x.g===g)),ctys=[...new Set(AW.prizes.map(p=>PC[p.id]))];
-  h+=`<div class="aw-f" role="group" aria-label="النوع">${tg('awg','',!f.g.length,'كل الأنواع')}${gens.map(g=>tg('awg',g,f.g.includes(g),GEN[g])).join('')}</div>`;
-  h+=`<details class="aw-d" id="aw-dc"${openC||f.c.length?' open':''}><summary>🌍 بلد الجايزة${f.c.length?': '+esc(f.c.join('، ')):' (كل البلاد)'}</summary><div class="aw-f" role="group" aria-label="بلد الجايزة">${tg('awc','',!f.c.length,'كل البلاد')}${ctys.map(c=>tg('awc',c,f.c.includes(c),esc(c))).join('')}</div></details>`;
+  h+=`<div class="aw-lb">🥇 المنافسة</div><div class="aw-f" role="group" aria-label="المنافسة"><button class="tag" data-aws="" aria-pressed="${!f.st.length}">كل المراحل</button>${Object.entries(STG).map(([k,t])=>`<button class="tag" data-aws="${k}" aria-pressed="${f.st.includes(k)}">${t}</button>`).join('')}</div>`;
   const shownP=AW.prizes.filter(p=>!f.c.length||f.c.includes(PC[p.id]));
-  h+=`<details class="aw-d" id="aw-dp"${openP||f.p.length?' open':''}><summary>🏆 جايزة معيّنة${f.p.length?' ('+f.p.length.toLocaleString('ar-EG')+' متختارة)':''} <span class="sm">· ${shownP.length.toLocaleString('ar-EG')} جايزة</span></summary><div class="aw-f" role="group" aria-label="الجايزة">${tg('awp','',!f.p.length,'كل الجوايز')}${shownP.map(p=>tg('awp',p.id,f.p.includes(p.id),esc(SHORT[p.id]||p.name))).join('')}</div></details>`;
-  h+=`<div class="aw-f" role="group" aria-label="المرحلة"><button class="tag" data-aws="" aria-pressed="${!f.st.length}">كل المراحل</button>${Object.entries(STG).map(([k,t])=>`<button class="tag" data-aws="${k}" aria-pressed="${f.st.includes(k)}">${t}</button>`).join('')}</div>`;
-  h+=`<details class="aw-d" id="aw-dy"${openY||f.y.length?' open':''}><summary>📅 السنة${f.y.length?': '+f.y.slice().sort().join('، '):' (كل السنين)'}</summary><div class="aw-f" role="group" aria-label="السنة">${tg('awy','',!f.y.length,'كل السنين')}${years.map(y=>tg('awy',y,f.y.includes(y),y)).join('')}</div></details>`;
+  h+=`<details class="aw-d" id="aw-dp"${openP?' open':''}><summary>🏆 جايزة معيّنة${f.p.length?' ('+f.p.length.toLocaleString('ar-EG')+' مختارة)':''} <span class="sm">· ${shownP.length.toLocaleString('ar-EG')} جايزة</span></summary><div class="aw-f" role="group" aria-label="الجايزة">${tg('awp','',!f.p.length,'كل الجوايز')}${shownP.map(p=>tg('awp',p.id,f.p.includes(p.id),esc(SHORT[p.id]||p.name))).join('')}</div></details>`;
+  h+=`<div class="aw-f" role="group" aria-label="النوع">${tg('awg','',!f.g.length,'كل الأنواع')}${gens.map(g=>tg('awg',g,f.g.includes(g),GEN[g])).join('')}</div>`;
+  h+=`<details class="aw-d" id="aw-dc"${openC?' open':''}><summary>🌍 بلد الجايزة${f.c.length?': '+esc(f.c.join('، ')):' (كل البلاد)'}</summary><div class="aw-f" role="group" aria-label="بلد الجايزة">${tg('awc','',!f.c.length,'كل البلاد')}${ctys.map(c=>tg('awc',c,f.c.includes(c),esc(c))).join('')}</div></details>`;
+  h+=`<details class="aw-d" id="aw-dy"${openY?' open':''}><summary>📅 السنة${f.y.length?': '+f.y.slice().sort().join('، '):' (كل السنين)'}</summary><div class="aw-f" role="group" aria-label="السنة">${tg('awy','',!f.y.length,'كل السنين')}${years.map(y=>tg('awy',y,f.y.includes(y),y)).join('')}</div></details>`;
   h+=`<p class="sm" style="margin:2px 0 6px">تقدر تختار أكتر من نوع أو بلد أو جايزة أو مرحلة أو سنة مع بعض.</p>`;
   h+=`<div class="aw-f"><button class="tag" data-awt="fair" aria-pressed="${f.fair}">📍 موجودة في المعرض</button><button class="tag" data-awt="price" aria-pressed="${f.price}"${booksReady?'':' disabled'}>💸 ليها سعر أونلاين${booksReady?'':' (بيحمّل…)'}</button></div>`;
+  const none=!f.q&&!f.p.length&&!f.st.length&&!f.y.length&&!f.g.length&&!f.c.length&&!f.fair&&!f.price&&!(window.awHallOn&&awHallOn());
+  if(none){LAST=[];h+=`<p class="sm" id="aw-hint" role="status" style="margin:10px 0">اختار من الفلاتر اللي فوق، أو دوّر باسم، وهتظهر الكتب هنا.</p>`}
+  else{
   h+=`<p class="sm" style="margin:4px 0 10px">${cn(L.length,'book')} بالاختيارات دي.</p>`;
   LAST=L;if(window.awListExtra)h+=awListExtra(L);
   h+=L.length?L.slice(0,lim).map(([x,i])=>card(x,i)).join(''):'<div class="empty">مفيش أعمال بالاختيارات دي. جرّب تشيل فلتر.</div>';
   if(L.length>lim)h+=`<button class="btn g" id="aw-more" style="width:100%">عرض ${Math.min(60,L.length-lim).toLocaleString('ar-EG')} كمان</button>`;
-  if(window.awPageExtra)h+=awPageExtra();
+  }
+  if(window.awPageExtra&&!none)h+=awPageExtra();
   h+=`<p class="note">الترتيب بالسنة والجايزة والمرحلة بس، مش ترشيح لدار معيّنة. القوايم من مواقع الجوايز الرسمية والصحافة. «متاح كمان في المعرض عند» معناها إن الدار أو المكتبة دي بتبيع نفس العنوان على موقعها الأونلاين، فغالبًا هتلاقيه في جناحها، بس اتأكد منهم. ده من متاجر الدور اللي الدليل بيسحب أسعارها بس، فممكن تلاقيه كمان عند دور تانية. نفس العنوان لازم يطابق، ولو المتجر كاتب المؤلف لازم يكون هو، وممكن تكون طبعة تانية. كل الجوايز موجودة في «🏆 جايزة معيّنة».</p>`;
   const had=document.activeElement&&document.activeElement.id==='aw-q';v.innerHTML=h;
   if(had){const q=$('aw-q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}

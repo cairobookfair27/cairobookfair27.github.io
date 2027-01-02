@@ -448,6 +448,16 @@ try:
             check(all(ps[i] <= ps[i+1] for i in range(len(ps)-1)), "كارت الكتاب: باقي المكتبات من الأرخص للأغلى")
             check("أرخص" in pg.inner_text("#t-gc .moreb"), "زرار الخيارات بيقول أرخص سعر عند مكتبة تانية")
             pg.evaluate("document.getElementById('t-gc').remove()")
+        # كتب الجوايز: أول الصفحة خيارات بس، الترتيب، وماتفتحش الفلاتر لوحدها
+        pg.evaluate("location.hash='awards'"); pg.wait_for_selector("#aw-hint", timeout=30000)
+        check(pg.locator("#v-awards .aw-it").count() == 0, "الجوايز: أول الصفحة من غير كتب، خيارات بس")
+        ordr = pg.evaluate("[...document.querySelectorAll('#v-awards [role=group]')].map(e=>e.getAttribute('aria-label')).slice(0,4)")
+        check(ordr == ["المنافسة", "الجايزة", "النوع", "بلد الجايزة"], "الجوايز: ترتيب الفلاتر (المنافسة، جايزة معيّنة، النوع، البلد)")
+        pg.evaluate("awSetFilter({p:[AWX.items()[0].p],y:[AWX.items()[0].y],c:[]})"); pg.wait_for_selector("#v-awards .aw-it", timeout=10000)
+        check(pg.evaluate("[...document.querySelectorAll('#v-awards details.aw-d')].every(d=>!d.open)"), "الجوايز: اختيار جايزة ما بيفتحش كل الفلاتر لوحده")
+        check("مختارة" in pg.inner_text("#v-awards") and "متختارة" not in pg.inner_text("#v-awards"), "الجوايز: إملاء «مختارة»")
+        pg.evaluate("location.hash='home'")
+
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")
