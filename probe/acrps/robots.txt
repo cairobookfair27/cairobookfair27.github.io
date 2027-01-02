@@ -1,0 +1,36 @@
+# HTTP 200
+Sitemap: https://www.dohainstitute.org/sitemap.xml
+
+# Facebook crawler explicit permission
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+Disallow: /*/Forms/DispForm.aspx?ID
+
+# Twitter crawler explicit permission  
+User-agent: Twitterbot
+Allow: /
+
+
+# General rules for all other crawlers
+User-agent: *
+Allow: /
+Disallow: /_layouts/
+Disallow: /_vti_bin/
+Disallow: /_catalogs/
+Disallow: /SearchPage/
+Disallow: /searchpage/
+Disallow: /*SearchPage
+Disallow: /*searchpage
+Disallow: /*/search?querystring=
+Disallow: /*/Search?queryString=
+
+# Allow specific image paths
+Allow: /_catalogs/masterpage/Assets/images/Defual-Event-Image.jpg
+Allow: /images
+Allow: /archives
+Allow: /_catalogs/masterpage/Assets/images/sharedefault.jpg
+
+Sitemap: https://www.dohainstitute.org:443/sitemap.xml

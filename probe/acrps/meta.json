@@ -1,0 +1,148 @@
+{
+ "id": "acrps",
+ "base": "https://www.dohainstitute.org",
+ "fetched": [
+  {
+   "url": "https://www.dohainstitute.org/",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/AR/Pages/index.aspx",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": ""
+  },
+  {
+   "url": "https://www.dohainstitute.org/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/sitemap.xml",
+   "ctype": "text/xml",
+   "server": null,
+   "why": ""
+  },
+  {
+   "url": "https://www.dohainstitute.org:443/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org:443/sitemap.xml",
+   "ctype": "text/xml",
+   "server": null,
+   "why": ""
+  },
+  {
+   "url": "https://www.dohainstitute.org/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/Books.aspx",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/Books.aspx",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/sitemap0.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/sitemap0.xml",
+   "ctype": "text/xml",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/index.aspx",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/index.aspx",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/_catalogs/masterpage/Assets/images/Portal-favorite.ICO",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/_catalogs/masterpage/Assets/images/Portal-favorite.ICO",
+   "ctype": "image/x-icon",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/Style%20Library/ar-SA/Themable/Core%20Styles/pagelayouts15.css",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/Style%20Library/ar-SA/Themable/Core%20Styles/pagelayouts15.css",
+   "ctype": "text/css",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/ar/Pages/index.aspx",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/ar/Pages/index.aspx",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/index.aspx",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/index.aspx",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://www.dohainstitute.org/_catalogs/masterpage/Assets/images/Portal-favorite.ICO",
+  "https://www.dohainstitute.org/Style%20Library/ar-SA/Themable/Core%20Styles/pagelayouts15.css",
+  "https://www.dohainstitute.org/ar/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/SituationAssessment.aspx",
+  "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/CaseAnalysis.aspx",
+  "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/Dossiers.aspx",
+  "https://www.dohainstitute.org/ar/PoliticalStudies/Pages/Reports.aspx",
+  "https://www.dohainstitute.org/ar/ResearchAndStudies/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/ResearchAndStudies/Pages/Studies.aspx",
+  "https://www.dohainstitute.org/ar/ResearchAndStudies/Pages/Reviews.aspx",
+  "https://www.dohainstitute.org/ar/ResearchAndStudies/Pages/Essays.aspx",
+  "https://www.dohainstitute.org/ar/economic-studies/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/economic-studies/Pages/economic-papers.aspx?section=أوراق اقتصادية",
+  "https://www.dohainstitute.org/ar/economic-studies/Pages/economic-analyses.aspx?section=تحليلات اقتصادية",
+  "https://www.dohainstitute.org/ar/economic-studies/Pages/economic-opinion.aspx?section=آراء%20اقتصادية",
+  "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/Books.aspx",
+  "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/Journals.aspx",
+  "https://www.dohainstitute.org/ar/Events/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/ProgramsAndProjects/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/ResearchParticipation/Pages/index.aspx",
+  "https://www.dohainstitute.org/ar/ResearchParticipation/Pages/SubmissionGuidelines.aspx",
+  "https://www.dohainstitute.org/ar/ResearchParticipation/Pages/EthicalGuidelines.aspx",
+  "https://www.dohainstitute.org/ar/ResearchParticipation/Pages/ai-use-guidelines.aspx",
+  "https://www.dohainstitute.org/ar/ResearchParticipation/Pages/SubmitResearchParticipation.aspx",
+  "https://www.dohainstitute.org/en/PoliticalStudies/Pages/index.aspx",
+  "https://www.dohainstitute.org/en/PoliticalStudies/Pages/SituationAssessment.aspx",
+  "https://www.dohainstitute.org/en/PoliticalStudies/Pages/CaseAnalysis.aspx",
+  "https://www.dohainstitute.org/en/PoliticalStudies/Pages/Dossiers.aspx",
+  "https://www.dohainstitute.org/en/PoliticalStudies/Pages/Reports.aspx",
+  "https://www.dohainstitute.org/en/ResearchAndStudies/Pages/index.aspx",
+  "https://www.dohainstitute.org/en/ResearchAndStudies/Pages/Studies.aspx",
+  "https://www.dohainstitute.org/en/ResearchAndStudies/Pages/Reviews.aspx",
+  "https://www.dohainstitute.org/en/ResearchAndStudies/Pages/Essays.aspx",
+  "https://www.dohainstitute.org/en/BooksAndJournals/Pages/index.aspx",
+  "https://www.dohainstitute.org/en/BooksAndJournals/Pages/Books.aspx",
+  "https://www.dohainstitute.org/en/BooksAndJournals/Pages/periodicals.aspx",
+  "https://www.dohainstitute.org/en/Events/Pages/index.aspx",
+  "https://www.dohainstitute.org/en/ProgramsAndProjects/Pages/index.aspx"
+ ]
+}

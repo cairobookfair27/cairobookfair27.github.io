@@ -1,0 +1,11 @@
+<!-- https://www.dohainstitute.org:443/sitemap.xml -->
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--Generated: 2027-01-01T12:54:37-->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://www.dohainstitute.org:443/sitemap0.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.dohainstitute.org:443/sitemap_mobile0.xml</loc>
+  </sitemap>
+</sitemapindex>
