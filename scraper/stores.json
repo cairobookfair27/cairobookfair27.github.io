@@ -1719,7 +1719,7 @@
       "دار الأمل للنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "alamalpub\\.net/product/[^/?#]+/?$"
   },
   {
     "id": "khalas",
@@ -1729,7 +1729,7 @@
       "لجنة خلاص النفوس"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "skip": "متساب بقرار عمر 2-1-2027: الموقع قفل الاتصال في الفحص، فمابنحاولش تاني"
   },
   {
     "id": "ajah",
@@ -1739,7 +1739,7 @@
       "الجدول الحي للترجمة والنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "ajah\\.org/product/[^/?#]+/?$"
   },
   {
     "id": "ncflp",
@@ -1749,7 +1749,7 @@
       "المركز القومي للإصدارات القانونية"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "skip": "متساب 2-1-2027: المنتجات على الموقع تجريبية («اسم الكتاب»، «كتاب اقتصاد»)، مش كتب حقيقية"
   },
   {
     "id": "pagesbook",
@@ -1760,7 +1760,7 @@
     ],
     "shop": true,
     "currency": "SAR",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "platform": "salla"
   },
   {
     "id": "darolfath",
@@ -1770,7 +1770,9 @@
       "دار الفتح للطبع والنشر"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "start": [
+      "https://darolfath.com/store/books"
+    ]
   },
   {
     "id": "daralnahda",
@@ -1780,7 +1782,9 @@
       "دار النهضة العربية للطبع والنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "start": [
+      "https://www.daralnahda.com/new-books"
+    ]
   },
   {
     "id": "daraljadeed",
@@ -1790,7 +1794,8 @@
       "دار الجديد للنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "dar-al-jadeed\\.com/store/p\\d+/",
+    "currency": "USD"
   },
   {
     "id": "alhisn",
@@ -1800,8 +1805,7 @@
       "دار الحصن للنشر والتوزيع (الإمارات)"
     ],
     "shop": true,
-    "currency": "AED",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "currency": "AED"
   },
   {
     "id": "kingdomofbook",
@@ -1811,7 +1815,9 @@
       "كينغدوم للنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "start": [
+      "https://kingdomofbook.com/books"
+    ]
   },
   {
     "id": "shoptakween",
@@ -1822,7 +1828,7 @@
     ],
     "shop": true,
     "currency": "SAR",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "platform": "salla"
   },
   {
     "id": "darnebras",
@@ -1833,7 +1839,7 @@
     ],
     "shop": true,
     "currency": "QAR",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "platform": "salla"
   },
   {
     "id": "enwan",
@@ -1844,7 +1850,7 @@
     ],
     "shop": true,
     "currency": "AED",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "enwan-uae\\.com/product/[^/?#]+/?$"
   },
   {
     "id": "wahatadab",
@@ -1854,7 +1860,9 @@
       "واحة الادب للنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "start": [
+      "https://wahatal-adab.com/products"
+    ]
   },
   {
     "id": "kafqa",
@@ -1865,7 +1873,7 @@
     ],
     "shop": true,
     "currency": "QAR",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "kaf\\.com\\.qa/books/[^/?#]+/?$"
   },
   {
     "id": "rasas",
@@ -1876,7 +1884,9 @@
     ],
     "shop": true,
     "currency": "KWD",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "start": [
+      "https://www.rasas.pub/ar/shop"
+    ]
   },
   {
     "id": "torous",
@@ -1887,7 +1897,7 @@
     ],
     "shop": true,
     "currency": "KWD",
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "product_rx": "torousbookstore\\.com/product/[^/?#]+/?$"
   },
   {
     "id": "darkhota",
@@ -1897,7 +1907,14 @@
       "دار خطى للنشر والتوزيع"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "link_rx": "^/product/$",
+    "keep_params": [
+      "id"
+    ],
+    "product_rx": "darkhota\\.com/product/\\?id=p-\\d+$",
+    "start": [
+      "https://darkhota.com/shop/"
+    ]
   },
   {
     "id": "cdf",
@@ -1907,7 +1924,7 @@
       "صندوق التنمية الثقافية"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "skip": "متساب 2-1-2027: موقع حكومي من غير صفحات كتب"
   },
   {
     "id": "apragency",
@@ -1917,6 +1934,6 @@
       "الوكالة العربية للعلاقات العامة"
     ],
     "shop": true,
-    "skip": "لسه بيتفحص (2-1-2027)"
+    "skip": "متساب 2-1-2027: وكالة علاقات عامة، الموقع مفيهوش كتب"
   }
 ]
