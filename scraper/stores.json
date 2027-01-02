@@ -1706,6 +1706,7 @@
     ],
     "shop": true,
     "currency": "USD",
-    "product_rx": "shop\\.stmacariusmonastery\\.org/product/[^/?#]+/?$"
+    "product_rx": "shop\\.stmacariusmonastery\\.org/product/[^/?#]+/?$",
+    "title_sel": "h1.product_title"
   }
 ]
