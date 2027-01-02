@@ -466,6 +466,13 @@ try:
         check("مختارة" in pg.inner_text("#v-awards") and "متختارة" not in pg.inner_text("#v-awards"), "الجوايز: إملاء «مختارة»")
         pg.evaluate("location.hash='home'")
 
+        # مشاركة الطريق: نص على واتساب من غير لينك الموقع
+        pg.evaluate("location.hash='go-1-B12'"); pg.wait_for_selector("[data-wayshare]", timeout=15000)
+        pg.click("[data-wayshare]"); pg.wait_for_selector("#leave[open]", timeout=5000)
+        wtxt = __import__("urllib.parse").parse.unquote(pg.get_attribute("#leave-go", "href").split("text=")[1])
+        check(pg.get_attribute("#leave-go", "href").startswith("https://wa.me/?text=") and "من:" in wtxt and "http" not in wtxt and "github.io" not in wtxt, "مشاركة الطريق: نص (من/إلى والخطوات) من غير لينك الموقع")
+        pg.evaluate("document.querySelectorAll('dialog[open]').forEach(d=>d.close())"); pg.evaluate("location.hash='home'")
+
         check(not errs, "مفيش أخطاء JavaScript" + (": " + "; ".join(errs[:3]) if errs else ""))
         # أهداف اللمس مش صغيرة أوي
         small = pg.evaluate("[...document.querySelectorAll('.nav button,.hbtn')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<40).length")

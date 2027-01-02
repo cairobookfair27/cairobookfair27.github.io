@@ -159,7 +159,7 @@ function render(){
     if(pre&&pre.h!==h&&!fromStand){const pc=standCenter(pre.h,pre.code),pd=pc&&nearestDoor(pre.h,pc);
       S.unshift(`من جناح <b dir="ltr">${E(pre.code)}</b> اخرج من <b>قاعة ${E(pre.h)}</b> من ${pd?E(doorTxt(pd)):'أقرب باب'}، وامشي لحد <b>قاعة ${E(h)}</b> (اتبع اليافطات بين القاعات).`)}
     body=`<p class="ws">حوالي ${rm(total)} متر، ${min===1?'دقيقة':min===2?'دقيقتين':min+' دقايق'} مشي</p><ol>${S.map(s=>`<li>${s}</li>`).join('')}</ol>
-    <div class="wa">${window.a11yVoice&&(typeof a11yVoice.canSpeak==='function'?a11yVoice.canSpeak():a11yVoice.canSpeak!==false)?'<button class="btn" data-waysay>🔊 اسمع الطريق</button>':''}<button class="btn" data-wayfit>🔍 شوف الطريق كله</button><button class="btn" data-wayshare>💬 ابعت الطريق</button></div>`}
+    <div class="wa">${window.a11yVoice&&(typeof a11yVoice.canSpeak==='function'?a11yVoice.canSpeak():a11yVoice.canSpeak!==false)?'<button class="btn" data-waysay>🔊 اسمع الطريق</button>':''}<button class="btn" data-wayfit>🔍 شوف الطريق كله</button><button class="btn" data-wayshare>💬 ابعت الطريق على واتساب</button></div>`}
   p.innerHTML=`<div class="wh"><b id="way-t">🧭 الطريق لـ${E(nm)}</b><button class="ic" data-wayx aria-label="اقفل الطريق">✕</button></div>
   <div class="wf"><label for="way-from">هتبدأ منين؟</label><select id="way-from">${opts}</select>
   <span id="way-st"${fromStand||!ds.length?'':' hidden'}><input id="way-code" dir="ltr" maxlength="4" autocomplete="off" aria-label="رقم الجناح اللي إنت عنده" placeholder="B12" value="${fromStand?E(WAY.from):''}"> <button class="btn" data-waygo>ابدأ</button></span></div>
@@ -216,9 +216,14 @@ document.addEventListener('click',e=>{
   if(t.hasAttribute('data-waygo'))return useCode();
   if(t.hasAttribute('data-wayfit'))return fitWay();
   if(t.hasAttribute('data-waysay')){const li=[...document.querySelectorAll('#way li')].map(x=>x.textContent).join('. ');try{a11yVoice.speak(li)}catch(_){}return}
-  if(t.hasAttribute('data-wayshare')){const url=location.origin+location.pathname+'#'+hashOf(),nm=$('way-t')?$('way-t').textContent.replace('🧭 ',''):'';
-    if(navigator.share)navigator.share({title:'بوصلة المعرض',text:nm,url}).catch(()=>{});
-    else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>typeof toast==='function'&&toast('اتنسخ لينك الطريق ✓'),()=>{});}
+  if(t.hasAttribute('data-wayshare')){   // نص الطريق بس على واتساب، من غير أي لينك للموقع
+    const nm=$('way-t')?$('way-t').textContent.replace('🧭 ','').replace(/^الطريق لـ/,''):'',sel=$('way-from');
+    const from=sel&&sel.value==='st'&&WAY.from?'جناح '+WAY.from:(sel&&sel.selectedOptions[0]?sel.selectedOptions[0].textContent.replace(/^[^\p{L}\p{N}]+/u,'').trim():'أقرب باب');
+    const li=[...document.querySelectorAll('#way li')].map((x,n)=>(n+1)+'. '+x.textContent.trim()),ws=(document.querySelector('#way .ws')||{}).textContent||'';
+    const txt=`🧭 الطريق لـ${nm} (قاعة ${WAY.h})\n📍 من: ${from}${ws?'\n🚶 '+ws.trim():''}\n\n${li.join('\n')}`;
+    const lc=$('leave-c'),lg=$('leave-go');
+    if(lc&&lg){lc.innerHTML='<b>إرسال الطريق إلى واتساب</b>';lg.href='https://wa.me/?text='+encodeURIComponent(txt);try{$('leave').showModal();return}catch(_){}}
+    if(navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>typeof toast==='function'&&toast('اتنسخ الطريق ✓'),()=>{});}
 });
 
 /* زراير «🧭 وصّلني» */
