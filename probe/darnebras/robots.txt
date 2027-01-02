@@ -1,0 +1,21 @@
+# HTTP 200
+# AI agents: this store supports agentic commerce. Read the agent guide first.
+# Agent guide: https://darnebras.net/agents.md
+# UCP profile: https://darnebras.net/.well-known/ucp
+# UCP MCP: https://darnebras.net/_app/ucp/mcp
+# Poppy manifest: https://darnebras.net/.well-known/poppy.json
+
+Sitemap: https://darnebras.net/sitemap.xml
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: *
+Allow: /
+Disallow: /*<iframe
+Content-Signal: ai-train=no, search=yes, ai-input=yes

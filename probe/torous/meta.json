@@ -1,0 +1,148 @@
+{
+ "id": "torous",
+ "base": "https://torousbookstore.com",
+ "fetched": [
+  {
+   "url": "https://torousbookstore.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/?v=0b3b97fa6688",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/sitemap_index.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/sitemap_index.xml",
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/post-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/post-sitemap.xml",
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/page-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/page-sitemap.xml",
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/sitemap_index.xml",
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/post-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/post-sitemap.xml",
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/page-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/page-sitemap.xml",
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/shop",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/shop?v=0b3b97fa6688",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/shop-2",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/shop-2?v=0b3b97fa6688",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/store-listing",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/store-listing?v=0b3b97fa6688",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://torousbookstore.com/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/smartslider.min.css?ver=1c12b24c",
+   "ok": true,
+   "status": 200,
+   "final": "https://torousbookstore.com/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/smartslider.min.css?ver=1c12b24c",
+   "ctype": "text/css",
+   "server": "hcdn",
+   "why": ""
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://torousbookstore.com/shop",
+  "https://torousbookstore.com/shop-2",
+  "https://torousbookstore.com/store-listing",
+  "https://torousbookstore.com/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/smartslider.min.css?ver=1c12b24c",
+  "https://torousbookstore.com/wp-json/wp/v2/pages/6814",
+  "https://torousbookstore.com/wp-content/themes/bookory/rtl.css",
+  "https://torousbookstore.com/product-category/%d8%a3%d8%af%d8%a8-%d8%b3%d8%ac%d9%88%d9%86",
+  "https://torousbookstore.com/product-category/%d8%a3%d8%af%d8%a8-%d9%85%d8%b1%d8%a7%d8%b3%d9%84%d8%a7%d8%aa",
+  "https://torousbookstore.com/product-category/%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%81%d9%82%d9%87",
+  "https://torousbookstore.com/product-category/%d8%a7%d8%b7%d9%81%d8%a7%d9%84",
+  "https://torousbookstore.com/product-category/%d8%a3%d9%84%d8%b9%d8%a7%d8%a8",
+  "https://torousbookstore.com/product-category/%d8%a3%d9%84%d8%b9%d8%a7%d8%a8/%d9%81%d9%8a%d8%ac%d8%a7",
+  "https://torousbookstore.com/product-category/%d8%a3%d9%86%d8%b3%d8%a7%d8%a8-%d9%88%d9%82%d8%a8%d8%a7%d8%a6%d9%84",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%82%d9%84%d8%a7%d9%85-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d9%84%d8%b9%d9%84%d9%88%d9%85",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d9%88%d8%b3%d9%88%d8%b9%d8%a7%d8%aa",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%af%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%af%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b1%d8%a7%d9%81%d8%af%d9%8a%d9%86",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b1%d8%a7%d9%8a%d8%a9-%d9%84%d9%84%d9%86%d8%b4%d8%b1-%d9%88%d8%a7%d9%84%d8%aa%d9%88%d8%b2%d9%8a%d8%b9",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d9%81%d8%af-%d9%88%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d9%86%d8%af%d9%8a%d9%85",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d9%88%d8%a7%d9%84%d9%86%d8%b4%d8%b1",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b5%d8%ad%d8%a7%d9%81%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d8%ba%d8%b0%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%84",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%84%d8%ba%d8%a7%d8%aa",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d9%85%d9%8a-%d9%84%d9%84%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%84%d9%84%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d9%88%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a7",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d9%82%d9%88%d9%85%d9%8a-%d9%84%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%84%d9%84%d9%81%d9%83%d8%b1-%d9%88%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b1",
+  "https://torousbookstore.com/product-category/%d8%a7%d9%84%d9%85%d8%b7%d8%a8%d9%88%d8%b9%d8%a7%d8%aa",
+  "https://torousbookstore.com/product-category/%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae",
+  "https://torousbookstore.com/product-category/%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%b0%d8%a7%d8%aa",
+  "https://torousbookstore.com/product-category/%d8%ab%d9%82%d8%a7%d9%81%d8%a9",
+  "https://torousbookstore.com/product-category/%d8%ac%d8%b3%d9%88%d8%b1-%d9%84%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d8%b4%d8%b1",
+  "https://torousbookstore.com/product-category/%d8%ad%d9%82%d9%88%d9%82-%d8%a5%d9%86%d8%b3%d8%a7%d9%86",
+  "https://torousbookstore.com/product-category/%d8%ad%d9%88%d8%a7%d9%85%d9%84-%d9%83%d8%aa%d8%a8"
+ ]
+}

@@ -1,0 +1,12 @@
+# HTTP 200
+
+
+User-agent: *
+Sitemap: https://www.rasas.pub/sitemap.xml
+
+
+##############
+#   custom   #
+##############
+
+

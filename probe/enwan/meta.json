@@ -1,0 +1,157 @@
+{
+ "id": "enwan",
+ "base": "https://enwan-uae.com",
+ "fetched": [
+  {
+   "url": "https://enwan-uae.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/wp-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://enwan-uae.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://enwan-uae.com/product/29114/",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/product/29114/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://enwan-uae.com/product/%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d9%82%d9%84%d8%a8/",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/product/%D9%87%D9%85%D8%B3%D8%A7%D8%AA-%D9%82%D9%84%D8%A8/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://enwan-uae.com/product/%d9%86%d8%ba%d9%85%d8%a9-%d8%b3%d9%83%d9%86%d8%aa-%d9%82%d9%84%d8%a8%d9%8a/",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/product/%D9%86%D8%BA%D9%85%D8%A9-%D8%B3%D9%83%D9%86%D8%AA-%D9%82%D9%84%D8%A8%D9%8A/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://enwan-uae.com/product/%d9%86%d8%ac%d9%85-%d8%b9%d9%84%d9%8a-%d8%b4%d9%81%d8%a7%d9%87-%d8%a7%d9%84%d8%ac%d8%b1%d8%a7%d8%ad/",
+   "ok": true,
+   "status": 200,
+   "final": "https://enwan-uae.com/product/%D9%86%D8%AC%D9%85-%D8%B9%D9%84%D9%8A-%D8%B4%D9%81%D8%A7%D9%87-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://enwan-uae.com/product/29114/",
+  "https://enwan-uae.com/product/%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d9%82%d9%84%d8%a8/",
+  "https://enwan-uae.com/product/%d9%86%d8%ba%d9%85%d8%a9-%d8%b3%d9%83%d9%86%d8%aa-%d9%82%d9%84%d8%a8%d9%8a/",
+  "https://enwan-uae.com/product/%d9%86%d8%ac%d9%85-%d8%b9%d9%84%d9%8a-%d8%b4%d9%81%d8%a7%d9%87-%d8%a7%d9%84%d8%ac%d8%b1%d8%a7%d8%ad/",
+  "https://enwan-uae.com/product/%d9%85%d9%84%d8%a7%d9%83%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d9%82%d8%b7-%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1/",
+  "https://enwan-uae.com/product/%d9%85%d8%a7%d8%aa%d8%b4%d9%88-%d8%a8%d9%8a%d8%aa%d8%b4%d9%88/",
+  "https://enwan-uae.com/product/%d9%85%d8%a7-%d9%84%d9%85-%d9%8a%d8%ae%d8%a8%d8%b1%d9%86%d8%a7-%d8%a8%d9%87-%d8%a3%d8%ad%d8%af/",
+  "https://enwan-uae.com/product/%d8%ab%d8%a7%d9%84%d9%88%d8%ab-%d8%a7%d9%84%d8%ae%d8%b1%d9%88%d8%ac/",
+  "https://enwan-uae.com/product/%d8%aa%d8%ae%d8%b1%d8%ac-%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%aa%d8%ae%d8%b1%d8%ac-ready-before-graduation/",
+  "https://enwan-uae.com/product/%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d9%84-%d9%88%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d9%86/",
+  "https://enwan-uae.com/product/%d8%a3%d9%86%d8%ab%d9%8a-%d8%a7%d9%84%d8%b3%d8%ad%d8%b1/",
+  "https://enwan-uae.com/product/%d8%a3%d8%ad%d9%82%d8%a7%d9%81-%d9%87%d8%a8%d8%a7%d8%a1/",
+  "https://enwan-uae.com/product/%d8%a3%d8%a8%d9%88-%d8%b8%d8%a8%d9%8a-%d8%a3%d9%81%d9%83%d8%a7%d8%b1-%d9%88%d9%85%d8%a8%d8%a7%d8%af%d8%a6-%d8%aa%d9%86%d9%85%d9%88%d9%8a%d8%a9/",
+  "https://enwan-uae.com/product/%d9%85%d8%a7-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%88%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86/",
+  "https://enwan-uae.com/product/%d9%88%d9%85%d8%b6%d8%a7%d8%aa-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%a7%d8%b1%d8%ad%d8%a9/",
+  "https://enwan-uae.com/product/%d9%88%d9%83%d8%b1-%d8%a7%d9%84%d8%ab%d8%b9%d8%a7%d9%84%d8%a8/",
+  "https://enwan-uae.com/product/%d9%88%d8%a3%d8%af-%d8%a7%d9%84%d9%81%d8%a4%d8%a7%d8%af/",
+  "https://enwan-uae.com/product/%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d8%b9%d9%84%d9%8a-%d8%a3%d9%88%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d9%82%d9%84%d8%a8/",
+  "https://enwan-uae.com/product/%d9%87%d9%84-%d8%a7%d9%84%d9%88%d8%b9%d9%8a-%d9%81%d9%84%d8%b3%d9%81%d8%a9/",
+  "https://enwan-uae.com/product/%d9%86%d9%88%d8%a7%d9%81%d8%b0-%d8%a7%d9%84%d9%86%d9%88%d8%b1/",
+  "https://enwan-uae.com/product/%d9%85%d9%86-%d8%a3%d8%ac%d9%84-%d8%b9%d8%b4%d9%82/",
+  "https://enwan-uae.com/product/%d9%85%d9%82%d8%a7%d8%b1%d8%a8%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%af%d9%87-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9/",
+  "https://enwan-uae.com/product/%d9%85%d8%b3%d8%ad-%d8%b2%d9%85%d9%86%d9%8a-%d9%84%d9%84%d8%b9%d9%82%d9%84-%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%81%d9%8a/",
+  "https://enwan-uae.com/product/%d9%85%d8%a7%d9%84-%d8%a8%d8%a7%d9%87%d9%88%d9%87/",
+  "https://enwan-uae.com/product/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%86%d8%a7/",
+  "https://enwan-uae.com/product/%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b9%d8%a8%d8%a7%d9%82%d8%b1%d8%a9/",
+  "https://enwan-uae.com/product/%d9%82%d9%84%d8%a8-%d8%ac%d8%a7%d8%a8%d8%b1/",
+  "https://enwan-uae.com/product/%d8%b4%d8%a8%d9%87%d9%8a-%d8%a8%d8%a7%d9%84%d8%b8%d8%a8%d8%b7/",
+  "https://enwan-uae.com/product/%d8%b3%d9%84%d9%85-%d8%a7%d9%84%d9%88%d8%b9%d9%8a/",
+  "https://enwan-uae.com/product/%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1%d9%88%d8%a7%d8%ad/",
+  "https://enwan-uae.com/product/%d8%b1%d8%ad%d9%84%d8%a9-stream/",
+  "https://enwan-uae.com/product/%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%b1%d9%85%d8%a7%d9%84/",
+  "https://enwan-uae.com/product/%d8%ae%d9%88%d8%a7%d8%b7%d8%b1-%d8%a7%d9%84%d9%87%d8%a7%d8%ac%d8%b3/",
+  "https://enwan-uae.com/product/%d8%aa%d8%b9%d8%a7%d9%82%d8%af-%d9%84%d8%a7-%d8%aa%d9%82%d8%a7%d8%b9%d8%af/",
+  "https://enwan-uae.com/product/%d8%a5%d9%86%d9%8a-%d8%b1%d8%a3%d9%8a%d8%aa-%d8%a3%d8%ad%d8%af-%d8%b9%d8%b4%d8%b1-%d9%83%d9%88%d9%83%d8%a8%d8%a7%d9%8b/",
+  "https://enwan-uae.com/product/%d8%a5%d9%86%d8%aa%d8%a7%d8%ac%d9%8a%d8%a9-x-10/",
+  "https://enwan-uae.com/product/%d8%a3%d9%86%d8%a7-%d9%84%d9%85-%d8%a3%d8%b9%d8%af-%d9%84%d9%8a/",
+  "https://enwan-uae.com/product/%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d8%a2%d8%ae%d8%b1-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a5%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+  "https://enwan-uae.com/product/%d8%a7%d9%84%d9%85%d9%86%d9%81%d8%b1%d8%af%d8%a7%d8%aa/",
+  "https://enwan-uae.com/product/%d8%a3%d9%84%d9%85-%d9%88%d8%a3%d9%85%d9%84/"
+ ]
+}

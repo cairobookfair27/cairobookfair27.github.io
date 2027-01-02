@@ -1,0 +1,35 @@
+<!-- https://shoptakween.com/agents.md -->
+# Agent guide: shoptakween.com
+
+This is a Salla store. AI agents may browse it, search its catalog and check out on a shopper's behalf, using the endpoints below.
+
+## Start here
+
+- [UCP profile](https://shoptakween.com/.well-known/ucp): Universal Commerce Protocol business profile: services, capabilities, payment handlers
+- [UCP MCP](https://shoptakween.com/_app/ucp/mcp): POST JSON-RPC (MCP streamable HTTP) endpoint for catalog search, cart and checkout
+- [Poppy manifest](https://shoptakween.com/.well-known/poppy.json): Poppy 1.0 manifest: how a personal agent signs a shopper in
+- [Agent sign-in](https://shoptakween.com/auth.md): How an agent registers and signs a shopper in
+- [Agent skills](https://shoptakween.com/.well-known/agent-skills/index.json): Agent Skills index for this store
+- [llms.txt](https://shoptakween.com/llms.txt): The store, its categories and products, in Markdown
+- [API catalog](https://shoptakween.com/.well-known/api-catalog): Every API this store exposes (RFC 9727)
+- [Salla shopping skill](https://shoptakween.com/agents/salla-shopping/SKILL.md): One Agent Skill for every Salla store: discover, shop, check out, sign in
+
+## Shop
+
+- Use the Universal Commerce Protocol. The profile at https://shoptakween.com/.well-known/ucp lists the services and their endpoints: MCP at https://shoptakween.com/_app/ucp/mcp and REST under https://shoptakween.com/_app/ucp.
+- Send a `UCP-Agent` header naming your agent profile on every UCP call.
+- Guest checkout needs no sign-in. Complete a checkout only after the shopper has confirmed the order and its total.
+- The legacy MCP endpoint at https://shoptakween.com/mcp is kept for existing clients; new agents should use https://shoptakween.com/_app/ucp/mcp.
+
+## Sign a shopper in
+
+- Personal agents follow Poppy 1.0: start from https://shoptakween.com/.well-known/poppy.json.
+- https://shoptakween.com/auth.md explains how an agent registers and signs a shopper in with OAuth.
+- Act only within the access the shopper granted, and stop when they disconnect your agent.
+- To cancel a signed-in shopper's order, use `cancel_order` (MCP) or `POST https://shoptakween.com/_app/ucp/orders/{id}/cancel` (REST). It needs the `dev.ucp.shopping.order:manage` scope and the shopper's approval of that cancel (Poppy extension `operations`), every time. A cancel can't be undone.
+
+## Be a good citizen
+
+- Follow https://shoptakween.com/robots.txt.
+- Identify your agent honestly in `User-Agent`, and sign requests with Web Bot Auth (`Signature-Agent`) if you can.
+- A busy catalog search answers `503` with `Retry-After`. On `503` or `429`, wait for `Retry-After` before retrying.

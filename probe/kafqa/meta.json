@@ -1,0 +1,133 @@
+{
+ "id": "kafqa",
+ "base": "https://kaf.com.qa",
+ "fetched": [
+  {
+   "url": "https://kaf.com.qa/",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/wp-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/wp-sitemap-posts-book-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/wp-sitemap-posts-book-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/wp-sitemap-taxonomies-book_category-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/wp-sitemap-taxonomies-book_category-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/wp-sitemap-posts-book-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/wp-sitemap-posts-book-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/wp-sitemap-taxonomies-book_category-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/wp-sitemap-taxonomies-book_category-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://kaf.com.qa/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kaf.com.qa/books/%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%b1%d8%a7%d8%a8/",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/books/%D9%87%D9%85%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D8%A8/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kaf.com.qa/books/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d9%88%d8%b1%d9%86%d9%8a%d8%b4/",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/books/%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kaf.com.qa/books/%d8%a8%d8%a6%d8%b1-%d8%a7%d9%84%d9%86%d9%88%d8%b1/",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/books/%D8%A8%D8%A6%D8%B1-%D8%A7%D9%84%D9%86%D9%88%D8%B1/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kaf.com.qa/books/%d8%b4%d8%ac%d8%a7%d8%b9%d8%a9-%d9%87%d8%a7%d8%af%d8%a6%d8%a9/",
+   "ok": true,
+   "status": 200,
+   "final": "https://kaf.com.qa/books/%D8%B4%D8%AC%D8%A7%D8%B9%D8%A9-%D9%87%D8%A7%D8%AF%D8%A6%D8%A9/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://kaf.com.qa/books/%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%b1%d8%a7%d8%a8/",
+  "https://kaf.com.qa/books/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d9%88%d8%b1%d9%86%d9%8a%d8%b4/",
+  "https://kaf.com.qa/books/%d8%a8%d8%a6%d8%b1-%d8%a7%d9%84%d9%86%d9%88%d8%b1/",
+  "https://kaf.com.qa/books/%d8%b4%d8%ac%d8%a7%d8%b9%d8%a9-%d9%87%d8%a7%d8%af%d8%a6%d8%a9/",
+  "https://kaf.com.qa/books/%d8%a3%d8%b5%d8%af%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d8%ac%d8%af%d8%a7%d8%af/",
+  "https://kaf.com.qa/books/%d9%85%d9%84%d8%ad-%d9%88%d8%ad%d8%b1-%d9%88%d8%ad%d8%a8%d8%b1/",
+  "https://kaf.com.qa/books/%d8%a8%d8%b1%d9%8a%d8%b4%d8%aa%d9%8a/",
+  "https://kaf.com.qa/books/%d8%b4%d8%b1%d8%ad-%d9%86%d9%87%d8%ac-%d8%a7%d9%84%d8%a8%d8%b1%d8%af%d9%89/",
+  "https://kaf.com.qa/book-category/islamic/",
+  "https://kaf.com.qa/book-category/novels/",
+  "https://kaf.com.qa/book-category/poetry/",
+  "https://kaf.com.qa/book-category/self-development/",
+  "https://kaf.com.qa/wp-json/wp/v2/pages/9",
+  "https://kaf.com.qa/books/",
+  "https://kaf.com.qa/book-category/heritage/",
+  "https://kaf.com.qa/book-category/stories/"
+ ]
+}

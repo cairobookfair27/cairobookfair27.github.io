@@ -1,0 +1,82 @@
+{
+ "id": "shoptakween",
+ "base": "https://shoptakween.com",
+ "fetched": [
+  {
+   "url": "https://shoptakween.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://shoptakween.com/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://shoptakween.com/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://shoptakween.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1، HTTP 410×1"
+  },
+  {
+   "url": "https://shoptakween.com/.well-known/ai-catalog.json",
+   "ok": true,
+   "status": 200,
+   "final": "https://shoptakween.com/.well-known/ai-catalog.json",
+   "ctype": "application/ai-catalog+json",
+   "server": "cloudflare",
+   "why": "HTTP 404×1، HTTP 410×1"
+  },
+  {
+   "url": "https://shoptakween.com/.well-known/ucp",
+   "ok": true,
+   "status": 200,
+   "final": "https://shoptakween.com/.well-known/ucp",
+   "ctype": "application/json",
+   "server": "cloudflare",
+   "why": "HTTP 404×1، HTTP 410×1"
+  },
+  {
+   "url": "https://shoptakween.com/llms.txt",
+   "ok": true,
+   "status": 200,
+   "final": "https://shoptakween.com/llms.txt",
+   "ctype": "text/plain; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1، HTTP 410×1"
+  },
+  {
+   "url": "https://shoptakween.com/agents.md",
+   "ok": true,
+   "status": 200,
+   "final": "https://shoptakween.com/agents.md",
+   "ctype": "text/markdown; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1، HTTP 410×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://shoptakween.com/.well-known/ai-catalog.json",
+  "https://shoptakween.com/.well-known/ucp",
+  "https://shoptakween.com/llms.txt",
+  "https://shoptakween.com/agents.md",
+  "https://shoptakween.com/",
+  "https://shoptakween.com/openapi.json",
+  "https://shoptakween.com",
+  "https://shoptakween.com/latest-products",
+  "https://shoptakween.com/most-Sales-products",
+  "https://shoptakween.com/-/c929197664"
+ ]
+}

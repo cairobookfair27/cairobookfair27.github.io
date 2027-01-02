@@ -1,0 +1,35 @@
+{
+ "id": "apragency",
+ "base": "https://www.apr.agency",
+ "fetched": [
+  {
+   "url": "https://www.apr.agency/",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.apr.agency/",
+   "ctype": "text/html",
+   "server": "Microsoft-IIS/10.0",
+   "why": ""
+  },
+  {
+   "url": "https://www.apr.agency/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.apr.agency/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×2"
+  }
+ ],
+ "robots_status": 404,
+ "candidates": []
+}

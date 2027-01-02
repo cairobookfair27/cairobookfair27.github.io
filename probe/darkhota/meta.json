@@ -1,0 +1,112 @@
+{
+ "id": "darkhota",
+ "base": "https://darkhota.com",
+ "fetched": [
+  {
+   "url": "https://darkhota.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darkhota.com/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darkhota.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darkhota.com/sitemap.xml",
+   "ctype": "application/xml; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darkhota.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darkhota.com/shop/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darkhota.com/shop/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darkhota.com/publish/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darkhota.com/publish/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darkhota.com/shop/?category=sufism",
+   "ok": true,
+   "status": 200,
+   "final": "https://darkhota.com/shop/?category=sufism",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darkhota.com/shop/?category=philosophy",
+   "ok": true,
+   "status": 200,
+   "final": "https://darkhota.com/shop/?category=philosophy",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://darkhota.com/shop/",
+  "https://darkhota.com/publish/",
+  "https://darkhota.com/shop/?category=sufism",
+  "https://darkhota.com/shop/?category=philosophy",
+  "https://darkhota.com/shop/?category=translated",
+  "https://darkhota.com/shop/?category=japanese",
+  "https://darkhota.com/shop/?category=crime",
+  "https://darkhota.com/shop/?category=young-adult",
+  "https://darkhota.com/shop/?category=literature",
+  "https://darkhota.com/shop/?category=ala-khota",
+  "https://darkhota.com/product/?id=p-90",
+  "https://darkhota.com/product/?id=p-89",
+  "https://darkhota.com/product/?id=p-88",
+  "https://darkhota.com/product/?id=p-87",
+  "https://darkhota.com/product/?id=p-86",
+  "https://darkhota.com/product/?id=p-85",
+  "https://darkhota.com/product/?id=p-84",
+  "https://darkhota.com/product/?id=p-82",
+  "https://darkhota.com/product/?id=p-81",
+  "https://darkhota.com/product/?id=p-80",
+  "https://darkhota.com/product/?id=p-79",
+  "https://darkhota.com/product/?id=p-78",
+  "https://darkhota.com/product/?id=p-77",
+  "https://darkhota.com/product/?id=p-76",
+  "https://darkhota.com/product/?id=p-75",
+  "https://darkhota.com/product/?id=p-74",
+  "https://darkhota.com/product/?id=p-73",
+  "https://darkhota.com/product/?id=p-72",
+  "https://darkhota.com/product/?id=p-71",
+  "https://darkhota.com/product/?id=p-70",
+  "https://darkhota.com/product/?id=p-69",
+  "https://darkhota.com/product/?id=p-68",
+  "https://darkhota.com/product/?id=p-67",
+  "https://darkhota.com/product/?id=p-66",
+  "https://darkhota.com/product/?id=p-65",
+  "https://darkhota.com/product/?id=p-64",
+  "https://darkhota.com/product/?id=p-63",
+  "https://darkhota.com/product/?id=p-62",
+  "https://darkhota.com/product/?id=p-61",
+  "https://darkhota.com/product/?id=p-60"
+ ]
+}

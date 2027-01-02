@@ -1,0 +1,112 @@
+{
+ "id": "wahatadab",
+ "base": "https://wahatal-adab.com",
+ "fetched": [
+  {
+   "url": "https://wahatal-adab.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://wahatal-adab.com/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://wahatal-adab.com/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://wahatal-adab.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://wahatal-adab.com/products",
+   "ok": true,
+   "status": 200,
+   "final": "https://wahatal-adab.com/products",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://wahatal-adab.com/products?category=atfal",
+   "ok": true,
+   "status": 200,
+   "final": "https://wahatal-adab.com/products?category=atfal",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://wahatal-adab.com/products?category=aamal",
+   "ok": true,
+   "status": 200,
+   "final": "https://wahatal-adab.com/products?category=aamal",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://wahatal-adab.com/products?category=akadymy",
+   "ok": true,
+   "status": 200,
+   "final": "https://wahatal-adab.com/products?category=akadymy",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://wahatal-adab.com/products",
+  "https://wahatal-adab.com/products?category=atfal",
+  "https://wahatal-adab.com/products?category=aamal",
+  "https://wahatal-adab.com/products?category=akadymy",
+  "https://wahatal-adab.com/products?category=ajtmaay",
+  "https://wahatal-adab.com/products?category=الأدب-البوليسي-والجريمة",
+  "https://wahatal-adab.com/products?category=الأدب-الفلسفي",
+  "https://wahatal-adab.com/products?category=التسويق",
+  "https://wahatal-adab.com/products?category=الفانتازيا",
+  "https://wahatal-adab.com/products?category=تاريخ",
+  "https://wahatal-adab.com/products?category=tarykh-arkywlwjy",
+  "https://wahatal-adab.com/products?category=tsmym",
+  "https://wahatal-adab.com/products?category=self-development",
+  "https://wahatal-adab.com/products?category=tnmya-dhatya",
+  "https://wahatal-adab.com/products?category=khwatr",
+  "https://wahatal-adab.com/products?category=drasat",
+  "https://wahatal-adab.com/products?category=dyny",
+  "https://wahatal-adab.com/products?category=رعب",
+  "https://wahatal-adab.com/products?category=novels",
+  "https://wahatal-adab.com/products?category=rwaya",
+  "https://wahatal-adab.com/products?category=poetry",
+  "https://wahatal-adab.com/products?category=tby",
+  "https://wahatal-adab.com/products?category=علم-النفس-والاجتماع",
+  "https://wahatal-adab.com/products?category=قصص-أطفال",
+  "https://wahatal-adab.com/products?category=translated-books",
+  "https://wahatal-adab.com/products?category=mjmwaa-qssya",
+  "https://wahatal-adab.com/products?category=مقالات",
+  "https://wahatal-adab.com/products?category=nthry-shary-qssy",
+  "https://wahatal-adab.com/products?category=nsws-nthrya",
+  "https://wahatal-adab.com/products?category=nfsy-alajy-tnmwy",
+  "https://wahatal-adab.com/products?category=nqd",
+  "https://wahatal-adab.com/products?category=nwfyla",
+  "https://wahatal-adab.com/products/alazyrya-lsan-alamalqa",
+  "https://wahatal-adab.com/products/alwaa-almkhttf-3",
+  "https://wahatal-adab.com/products/alsydlya-3",
+  "https://wahatal-adab.com/products/altaqa-almfqwda-2",
+  "https://wahatal-adab.com/products/alshryha-2",
+  "https://wahatal-adab.com/products/almdyna-ajml-mn-alryf-2",
+  "https://wahatal-adab.com/products/alfrn-alqdym-2",
+  "https://wahatal-adab.com/products/tsmymata-2"
+ ]
+}

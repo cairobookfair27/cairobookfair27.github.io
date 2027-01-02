@@ -1,0 +1,7 @@
+# HTTP 200
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/orders
+Disallow: /api/coupon
+Sitemap: https://darkhota.com/sitemap.xml

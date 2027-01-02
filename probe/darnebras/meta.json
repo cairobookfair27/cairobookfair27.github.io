@@ -1,0 +1,76 @@
+{
+ "id": "darnebras",
+ "base": "https://darnebras.net",
+ "fetched": [
+  {
+   "url": "https://darnebras.net/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darnebras.net/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darnebras.net/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://darnebras.net/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://darnebras.net/المدينة-العائمة/p1922275919",
+   "ok": true,
+   "status": 200,
+   "final": "https://darnebras.net/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%85%D8%A9/p1922275919",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://darnebras.net/كيف-نتواصل-كما-القادة/p2007783912",
+   "ok": true,
+   "status": 200,
+   "final": "https://darnebras.net/%D9%83%D9%8A%D9%81-%D9%86%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%83%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%A9/p2007783912",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://darnebras.net/المدن-الزرقاء-وقصص-أخرى/p451053108",
+   "ok": true,
+   "status": 200,
+   "final": "https://darnebras.net/%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D9%82%D8%A7%D8%A1-%D9%88%D9%82%D8%B5%D8%B5-%D8%A3%D8%AE%D8%B1%D9%89/p451053108",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://darnebras.net/الكتابة-طريقا-الى-الشفاء/p830392384",
+   "ok": true,
+   "status": 200,
+   "final": "https://darnebras.net/%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-%D8%B7%D8%B1%D9%8A%D9%82%D8%A7-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1/p830392384",
+   "ctype": "text/html; charset=utf-8",
+   "server": "cloudflare",
+   "why": "HTTP 404×2"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://darnebras.net/المدينة-العائمة/p1922275919",
+  "https://darnebras.net/كيف-نتواصل-كما-القادة/p2007783912",
+  "https://darnebras.net/المدن-الزرقاء-وقصص-أخرى/p451053108",
+  "https://darnebras.net/الكتابة-طريقا-الى-الشفاء/p830392384"
+ ]
+}

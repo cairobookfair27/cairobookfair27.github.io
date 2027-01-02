@@ -1,0 +1,6 @@
+# HTTP 200
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://kaf.com.qa/wp-sitemap.xml

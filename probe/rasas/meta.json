@@ -1,0 +1,112 @@
+{
+ "id": "rasas",
+ "base": "https://www.rasas.pub",
+ "fetched": [
+  {
+   "url": "https://www.rasas.pub/",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.rasas.pub/ar",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Odoo.sh",
+   "why": ""
+  },
+  {
+   "url": "https://www.rasas.pub/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.rasas.pub/sitemap.xml",
+   "ctype": "application/xml;charset=utf-8",
+   "server": "Odoo.sh",
+   "why": ""
+  },
+  {
+   "url": "https://www.rasas.pub/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.rasas.pub/point-of-sale-network",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.rasas.pub/ar/point-of-sale-network",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Odoo.sh",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.rasas.pub/poseg",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.rasas.pub/ar/poseg",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Odoo.sh",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.rasas.pub/poskw",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.rasas.pub/ar/poskw",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Odoo.sh",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.rasas.pub/publish-with-us",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.rasas.pub/ar/publish-with-us",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Odoo.sh",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://www.rasas.pub/point-of-sale-network",
+  "https://www.rasas.pub/poseg",
+  "https://www.rasas.pub/poskw",
+  "https://www.rasas.pub/publish-with-us",
+  "https://www.rasas.pub/shop/8389-اسرار-العمل-الفني-120",
+  "https://www.rasas.pub/shop/8334-اعداء-الكتب-127",
+  "https://www.rasas.pub/shop/8112-انت-منذ-اليوم-103",
+  "https://www.rasas.pub/shop/8310-ايام-ملعونة-119",
+  "https://www.rasas.pub/shop/8280-اسمه-الموت-124",
+  "https://www.rasas.pub/shop/8167-الابطال-104",
+  "https://www.rasas.pub/shop/8228-الاعصاب-والبداهة-128",
+  "https://www.rasas.pub/shop/8150-الاعمال-الشعرية-الكاملة-الدغيم-سوفت-كفر-107",
+  "https://www.rasas.pub/shop/8457-الاعمال-الشعرية-الكاملة-الدغيم-هاردكفر-150",
+  "https://www.rasas.pub/shop/8426-الاعمال-الشعرية-الكاملة-العتوم-سوفت-كفر-106",
+  "https://www.rasas.pub/shop/8464-الاعمال-الشعرية-الكاملة-العتوم-هاركفر-149",
+  "https://www.rasas.pub/shop/8235-الاعمال-الشعرية-الكاملة-برجس-سوفت-125",
+  "https://www.rasas.pub/shop/8143-الاعمال-القصصية-النسور-118",
+  "https://www.rasas.pub/shop/8365-الافعى-122",
+  "https://www.rasas.pub/shop/8372-البوس-المقدس-131",
+  "https://www.rasas.pub/shop/8044-الخمسون-الخميسية-من-كلام-خير-البرية-113",
+  "https://www.rasas.pub/shop/8471-الرحمة-المهداة-سيرة-الرسول-صلى-الله-عليه-وسلم-للاطفال-153",
+  "https://www.rasas.pub/shop/8297-السعادة-الزوجية-116",
+  "https://www.rasas.pub/shop/8037-العتبات-98",
+  "https://www.rasas.pub/shop/8303-العدسة-دفاتر-المصور-سيرافينو-117",
+  "https://www.rasas.pub/shop/8402-الفلسفة-بوصفها-جنسا-ادبيا-135",
+  "https://www.rasas.pub/shop/8020-القرطبي-يستيقظ-في-الاسكندرية-100",
+  "https://www.rasas.pub/shop/8327-القيادة-الرقمية-111",
+  "https://www.rasas.pub/shop/8358-القيادة-السامة-133",
+  "https://www.rasas.pub/shop/8136-اللغز-مقدمة-في-مدارس-علم-النفس-105",
+  "https://www.rasas.pub/shop/8488-بدايات-كاتبة-154",
+  "https://www.rasas.pub/shop/8013-بستان-رحيب-95",
+  "https://www.rasas.pub/shop/8099-بيت-بابا-شايع-96",
+  "https://www.rasas.pub/shop/8433-تمارين-على-السقوط-136",
+  "https://www.rasas.pub/shop/8259-ثلاثية-مدينة-التاج-126",
+  "https://www.rasas.pub/shop/8075-جامع-الكتب-غريب-الاطوار-99",
+  "https://www.rasas.pub/shop/8211-حكاية-ماريا-فوتس-ومكتبته-123",
+  "https://www.rasas.pub/shop/8204-سيرة-ذاتية-لجثة-112",
+  "https://www.rasas.pub/shop/8174-شجرة-التفاح-109",
+  "https://www.rasas.pub/shop/8051-غربا-برفقة-الليل-101",
+  "https://www.rasas.pub/shop/8396-فلاسفة-العصر-الحديث-نيتشه-شوبنهاور-فرويد-121"
+ ]
+}

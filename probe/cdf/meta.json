@@ -1,0 +1,76 @@
+{
+ "id": "cdf",
+ "base": "https://www.cdf.gov.eg",
+ "fetched": [
+  {
+   "url": "https://www.cdf.gov.eg/",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.cdf.gov.eg/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Apache/2.4.29 (Ubuntu)",
+   "why": ""
+  },
+  {
+   "url": "https://www.cdf.gov.eg/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.cdf.gov.eg/sitemap.xml",
+   "ctype": "application/xml",
+   "server": "Apache/2.4.29 (Ubuntu)",
+   "why": ""
+  },
+  {
+   "url": "https://www.cdf.gov.eg/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "http://www.cdf.gov.eg/prince_bashtak.htm",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1، ConnectionError×1"
+  },
+  {
+   "url": "https://www.cdf.gov.eg/modules/panels/css/panels.css?sc2ymx",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1، ConnectionError×1، ممنوع في robots.txt×1"
+  },
+  {
+   "url": "https://www.cdf.gov.eg/modules/panels/plugins/layouts/flexible/flexible.css?sc2ymx",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1، ConnectionError×1، ممنوع في robots.txt×2"
+  },
+  {
+   "url": "https://www.cdf.gov.eg/sites/all/themes/newtheme/css/presets/preset1.css?sc2ymx",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.cdf.gov.eg/sites/all/themes/newtheme/css/presets/preset1.css?sc2ymx",
+   "ctype": "text/css",
+   "server": "Apache/2.4.29 (Ubuntu)",
+   "why": "HTTP 404×1، ConnectionError×1، ممنوع في robots.txt×2"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "http://www.cdf.gov.eg/prince_bashtak.htm",
+  "https://www.cdf.gov.eg/modules/panels/css/panels.css?sc2ymx",
+  "https://www.cdf.gov.eg/modules/panels/plugins/layouts/flexible/flexible.css?sc2ymx",
+  "https://www.cdf.gov.eg/sites/all/themes/newtheme/css/presets/preset1.css?sc2ymx"
+ ]
+}
