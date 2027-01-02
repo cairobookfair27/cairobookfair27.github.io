@@ -1,0 +1,166 @@
+{
+ "id": "house101",
+ "base": "https://house101.ae",
+ "fetched": [
+  {
+   "url": "https://house101.ae/",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/wp-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/wp-sitemap-posts-book_author-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/wp-sitemap-posts-book_author-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/wp-sitemap-posts-book_author-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/wp-sitemap-posts-book_author-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://house101.ae/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://house101.ae/product/uae-101/",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/product/uae-101/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://house101.ae/book_author/%d8%b1%d9%88%d8%b6%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d9%8a/",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/book_author/%D8%B1%D9%88%D8%B6%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%8A/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://house101.ae/book_author/%d8%af-%d8%ae%d8%a7%d9%84%d8%af-%d8%a7%d9%84%d8%b2%d9%8a%d9%88%d8%af%d9%8a/",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/book_author/%D8%AF-%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AF%D9%8A/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://house101.ae/book_author/%d8%af-%d9%8a%d8%a7%d8%b3%d8%b1-%d8%a8%d9%87%d8%a7%d8%a1/",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/book_author/%D8%AF-%D9%8A%D8%A7%D8%B3%D8%B1-%D8%A8%D9%87%D8%A7%D8%A1/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://house101.ae/book_author/%d8%af-%d9%85%d8%b1%d9%88%d8%a7%d9%86-%d9%85%d8%af%d8%ad%d8%aa/",
+   "ok": true,
+   "status": 200,
+   "final": "https://house101.ae/book_author/%D8%AF-%D9%85%D8%B1%D9%88%D8%A7%D9%86-%D9%85%D8%AF%D8%AD%D8%AA/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://house101.ae/book_author/%d8%b1%d9%88%d8%b6%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d9%8a/",
+  "https://house101.ae/book_author/%d8%af-%d8%ae%d8%a7%d9%84%d8%af-%d8%a7%d9%84%d8%b2%d9%8a%d9%88%d8%af%d9%8a/",
+  "https://house101.ae/book_author/%d8%af-%d9%8a%d8%a7%d8%b3%d8%b1-%d8%a8%d9%87%d8%a7%d8%a1/",
+  "https://house101.ae/book_author/%d8%af-%d9%85%d8%b1%d9%88%d8%a7%d9%86-%d9%85%d8%af%d8%ad%d8%aa/",
+  "https://house101.ae/book_author/%d8%a3-%d8%af-%d8%ae%d8%a7%d9%84%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%81%d8%aa%d8%a7%d8%ad/",
+  "https://house101.ae/book_author/%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%b1%d9%8a/",
+  "https://house101.ae/book_author/%d8%af-%d8%b9%d8%b5%d8%a7%d9%85-%d9%85%d8%a7%d8%b1%d8%af%d9%8a%d9%86%d9%8a/",
+  "https://house101.ae/book_author/%d9%86%d8%b5%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%a8%d8%b3%d9%8a%d8%a9/",
+  "https://house101.ae/book_author/%d8%a3-%d8%af-%d8%b9%d9%84%d9%8a-%d8%a7%d9%84%d8%ae%d9%88%d8%b1%d9%8a/",
+  "https://house101.ae/book_author/%d8%af-%d8%ae%d8%a7%d9%84%d8%af-%d8%b1%d8%a7%d8%b4%d8%af-%d8%a7%d9%84%d8%b2%d9%8a%d9%88%d8%af%d9%8a/",
+  "https://house101.ae/book_author/%d8%af-%d9%87%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b3%d8%b9%d8%af%d9%8a/",
+  "https://house101.ae/book_author/fatima-a-alkaabi/",
+  "https://house101.ae/book_author/dr-naceur-jabnoun/",
+  "https://house101.ae/book_author/%d8%ad%d8%a7%d9%85%d8%af-%d8%a7%d9%84%d9%86%d9%8a%d8%a7%d8%af%d9%8a/",
+  "https://house101.ae/book_author/%d9%85%d9%88%d8%b2%d8%a9-%d9%85%d8%a8%d8%a7%d8%b1%d9%83-%d8%ad%d8%ac%d9%8a-%d8%a7%d9%84%d9%82%d8%a8%d9%8a%d8%b3%d9%8a/",
+  "https://house101.ae/book_author/%d8%ad%d9%85%d9%8a%d8%af-%d8%a7%d9%84%d8%b9%d9%85%d8%b1%d8%a7%d9%8a%d9%86/",
+  "https://house101.ae/book_author/%d8%b3%d8%b9%d8%a7%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%83%d8%a7%d9%84/",
+  "https://house101.ae/book_author/%d8%b9%d8%a8%d9%8a%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b4%d8%a7%d9%87%d9%8a%d9%86/",
+  "https://house101.ae/book_author/%d9%86%d8%a7%d8%af%d9%8a%d8%a9-%d8%a7%d9%84-%d8%b9%d9%84%d9%8a/",
+  "https://house101.ae/book_author/%d8%b1%d8%a7%d8%b4%d8%af-%d8%a7%d9%84%d8%a8%d9%84%d9%88%d8%b4%d9%8a/",
+  "https://house101.ae/book_author/%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%86%d8%aa%d8%b1-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a/",
+  "https://house101.ae/book_author/%d8%b4%d9%85%d8%a7%d9%8a%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%82%d9%84/",
+  "https://house101.ae/book_author/%d8%a7%d9%84%d8%af%d9%83%d8%aa%d9%88%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%ad%d8%b3%d9%86/",
+  "https://house101.ae/book_author/%d8%aa%d9%8e%d8%b3%d9%86%d9%8a%d9%85-%d8%b2%d9%8a%d9%8e%d8%a7%d8%af/",
+  "https://house101.ae/book_author/%d9%86%d9%87%d9%8a-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a7%d9%84%d8%b5%d9%81%d8%aa%d9%8a/",
+  "https://house101.ae/book_author/%d8%af-%d9%85%d8%b1%d9%8a%d9%85-%d8%b9%d9%84%d9%8a-%d8%a7%d9%84%d9%82%d8%a7%d9%8a%d8%af%d9%8a/",
+  "https://house101.ae/book_author/%d8%b4%d9%85%d8%a7-%d8%a7%d9%84%d8%b8%d8%a7%d9%87%d8%b1%d9%8a/",
+  "https://house101.ae/book_author/noura-al-mazrouei/",
+  "https://house101.ae/book_author/abdulla-lari/",
+  "https://house101.ae/book_author/%d8%ae%d9%85%d9%8a%d8%b3-%d8%a7%d9%84%d8%b4%d8%a7%d9%85%d8%b3%d9%8a/",
+  "https://house101.ae/book_author/%d9%81%d9%8a%d8%b5%d9%84-%d8%a7%d9%84%d8%ad%d8%b1%d8%a7%d8%b5%d9%8a/",
+  "https://house101.ae/book_author/%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%ad%d8%a7%d9%81%d8%b8/",
+  "https://house101.ae/book_author/%d9%86%d9%88%d8%b1-%d9%87%d8%a7%d9%86%d9%8a-%d8%b9%d9%84%d9%8a/",
+  "https://house101.ae/book_author/%d8%b9%d8%a7%d8%af%d9%84-%d8%b3%d9%84%d8%a7%d9%85%d8%a9/",
+  "https://house101.ae/book_author/%d8%b9%d9%85%d8%b1%d9%88-%d9%87%d8%b4%d8%a7%d9%85-%d8%a7%d9%84%d8%b7%d8%a7%d8%b1%d9%88%d8%b7%d9%8a/",
+  "https://house101.ae/book_author/%d8%b9%d8%a8%d9%8a%d8%af-%d8%b3%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%b1%d9%8a/",
+  "https://house101.ae/book_author/%d9%85%d9%8a%d8%ab%d8%a7-%d9%85%d8%ad%d9%85%d8%af/",
+  "https://house101.ae/book_author/%d9%84%d9%88%d9%84%d9%88%d9%87-%d8%a7%d9%84%d9%8a%d8%a7%d9%81%d8%b9%d9%8a-%d8%ac%d8%af%d8%a7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d9%85/",
+  "https://house101.ae/book_author/%d8%af-%d9%83%d8%b1%d9%8a%d9%85%d8%a7%d9%86-%d8%a8%d9%83%d9%86%d8%a7%d9%85-%d8%b5%d8%af%d9%82%d9%8a-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b9%d8%b2%d9%8a%d8%b2/",
+  "https://house101.ae/product/%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d9%83-%d8%b1%d8%a8%d8%b9-%d8%b3%d9%86%d9%88%d9%8a/"
+ ]
+}

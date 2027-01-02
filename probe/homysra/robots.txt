@@ -1,0 +1,15 @@
+# HTTP 200
+User-Agent: *
+Allow: /
+Disallow: /studio
+Disallow: /api
+Disallow: /ar/cart
+Disallow: /ar/checkout
+Disallow: /ar/track
+Disallow: /ar/search
+Disallow: /en/cart
+Disallow: /en/checkout
+Disallow: /en/track
+Disallow: /en/search
+
+Sitemap: https://homysrapublishing.com/sitemap.xml
