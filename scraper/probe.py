@@ -15,8 +15,14 @@ LINK_HINT = re.compile(r"/(product|products|p|book|books|kitab|kotob|item|shop|s
 BAD_HINT = re.compile(r"(login|signup|register|cart|account|policy|privacy|terms|about|contact|faq|blog|news|من-نحن|سياسة|الشروط|اتصل|\.pdf$|\.jpe?g$|\.png$|\.webp$)", re.I)
 
 
+# مفاتيح API بتاعة المواقع نفسها (زي Google Maps/Firebase في صفحاتهم): بتتشال قبل الحفظ،
+# عشان فرع الفحص Public وGitHub بيطلّع عليها تنبيه «Secret scanning»، ومش محتاجينها في التشخيص
+SECRET_RX = re.compile(r"AIza[0-9A-Za-z_\-]{35}|sk_live_[0-9A-Za-z]{16,}|ghp_[0-9A-Za-z]{36}|xox[abprs]-[0-9A-Za-z-]{10,}")
+
+
 def save(d, name, text):
     os.makedirs(d, exist_ok=True)
+    text = SECRET_RX.sub("[مفتاح-اتشال]", text)
     with open(os.path.join(d, name), "w", encoding="utf-8") as f: f.write(text)
 
 
