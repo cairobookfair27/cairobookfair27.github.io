@@ -392,7 +392,7 @@ function openPick(){
     const b=rc;b.textContent='';
     // ملف كتب الجوايز بيتحمّل متأخر (awards.js)، فلو اتختار التصنيف قبل ما يخلص نبدأ التحميل ونرشّح بعده
     const cc=PICK_CATS.find(c=>c.k===pickCat());
-    if(cc&&cc.award&&!again&&!awKeys()&&window.AWX&&AWX.load){b.setAttribute('aria-live','polite');b.textContent='⏳ ثانية، بنجهّز كتب الجوائز…';
+    if(cc&&cc.award&&again!==true&&!awKeys()&&window.AWX&&AWX.load){b.setAttribute('aria-live','polite');b.textContent='⏳ ثانية، بنجهّز كتب الجوائز…';
       Promise.resolve(AWX.load()).then(()=>{if(pickCat()===cc.k&&rc.isConnected)show(true)},()=>{b.textContent='مقدرتش أحمّل كتب الجوائز دلوقتي. جرّب تاني.'});return}
     const r=pickBook()||(pickCat()==='all'?pickBook()||pickBook():null);
     if(!r){b.textContent=pickMax()?'مالقيتش كتاب بالسعر ده أو أقل في التصنيف ده. جرّب تزوّد أقصى سعر أو تختار تصنيف تاني.':pickCat()==='all'?'مفيش كتب كفاية دلوقتي. جرّب بعد ما الأسعار تتحمّل.':'مالقيتش كتب في التصنيف ده دلوقتي. جرّب «الكل» أو تصنيف تاني.';return}
