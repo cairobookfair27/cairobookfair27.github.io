@@ -1,9 +1,7 @@
 name: مراقبة الموقع والسحب
 
 on:
-  workflow_run:
-    workflows: ["تحديث الأسعار"]
-    types: [completed]
+  # بيتشغّل من آخر «تحديث الأسعار» (job اسمه health)، مش بـworkflow_run اللي بيقف بعد 3 مستويات من السلسلة
   workflow_dispatch:
   schedule:
     - cron: "43 5 * * *"

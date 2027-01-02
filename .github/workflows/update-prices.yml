@@ -46,6 +46,18 @@ jobs:
             git push && break; sleep 5
           done
 
+  # المراقبة بتتشغّل من هنا، لأن workflow_run مابيشتغلش لما السلسلة (كل تشغيلة بتشغّل اللي بعدها) تعدّي 3 مستويات
+  health:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: شغّل «مراقبة الموقع والسحب»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run health.yml -R ${{ github.repository }} --ref main
+
   # GitHub ساعات مابيشغّلش الجدول (schedule) في معاده، فكل تشغيلة بتشغّل اللي بعدها بعد حوالي ساعة من بدايتها.
   # لإيقاف السحب خالص: Actions ← «تحديث الأسعار» ← ⋯ ← Disable workflow
   next:
