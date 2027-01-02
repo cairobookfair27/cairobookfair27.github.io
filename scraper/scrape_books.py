@@ -1137,7 +1137,11 @@ def manual_books(stores, folder=None):
             try: p = float(r[2])
             except ValueError: continue
             if not 0 < p <= 200000: continue
-            out.append({"t": r[0].strip(), "a": r[1].strip(), "pub": (st.get("publishers") or [st["name"]])[0], "s": st["id"], "p": p, "c": "EGP", "st": True, "m": 1, "d": date})
+            x = {"t": r[0].strip(), "a": r[1].strip(), "pub": (st.get("publishers") or [st["name"]])[0], "s": st["id"], "p": p, "c": "EGP", "st": True, "m": 1, "d": date}
+            for i, k in ((3, "cat"), (4, "y"), (5, "dep"), (6, "isbn")):   # أعمدة اختيارية من قائمة الدار: التصنيف، سنة الإصدار، رقم الإيداع، ISBN
+                v = SAFE_RX.sub(" ", r[i]).strip()[:80] if len(r) > i else ""
+                if v: x[k] = v
+            out.append(x)
     return out
 
 AR = re.compile(r"[\u0600-\u06FF]")
