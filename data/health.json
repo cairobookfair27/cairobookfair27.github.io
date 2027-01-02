@@ -1,7 +1,7 @@
 {
- "books_generated": "2027-01-02T07:38:51+0000",
- "total": 146693,
- "priceless": 3421,
+ "books_generated": "2027-01-02T08:19:17+0000",
+ "total": 147999,
+ "priceless": 3423,
  "stores": {
   "abcacademic": {
    "count": 7416,
@@ -544,7 +544,7 @@
   },
   "ebdaa": {
    "count": 668,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مؤسسة إبداع للترجمة والنشر",
    "peak": 668
   },
@@ -681,7 +681,7 @@
    "peak": 839
   },
   "ibnkatheer": {
-   "count": 130,
+   "count": 72,
    "last_seen": "2027-01-02",
    "name": "دار ابن كثير",
    "peak": 130
@@ -771,10 +771,10 @@
    "peak": 0
   },
   "kingdomofbook": {
-   "count": 831,
+   "count": 1664,
    "last_seen": "2027-01-02",
    "name": "كينغدوم للنشر والتوزيع",
-   "peak": 831
+   "peak": 1664
   },
   "kotobkhan": {
    "count": 301,
@@ -845,10 +845,10 @@
    "peak": 40
   },
   "pagesbook": {
-   "count": 292,
+   "count": 568,
    "last_seen": "2027-01-02",
    "name": "دار صفحات كتاب للنشر والتوزيع (السعودية)",
-   "peak": 292
+   "peak": 568
   },
   "qayym": {
    "count": 80,
@@ -887,10 +887,10 @@
    "peak": 270
   },
   "rushd": {
-   "count": 2767,
+   "count": 3022,
    "last_seen": "2027-01-02",
    "name": "مكتبة الرشد - ناشرون",
-   "peak": 2767
+   "peak": 3022
   },
   "rwaeaelkotb": {
    "count": 1060,
@@ -1054,5 +1054,5 @@
  "problems": [
   "اختبار سلامة البيانات فشل:\n```\n❌ فشل 1 فحص:\n - متجر base مش https: daraljadeed\n```"
  ],
- "generated": "2027-01-02T07:40:21Z"
+ "generated": "2027-01-02T08:20:32Z"
 }
