@@ -99,7 +99,7 @@ function render(){
     if(alt.length&&/[a-z]/i.test(q))h+='<div class="grp">بالعربي</div>'+alt.slice(0,3).map(v=>{const kd=(AL.lat.find(x=>x[1]===v)||[])[2];return `<button data-q="${esc(v)}">🔤 <b>${esc(v)}</b><div class="sub">${kd==='b'?'العنوان بالعربي':'الاسم بالعربي'}</div></button>`}).join('');
     const ps=pubIndex().map(x=>({x,s:bestScore(qts,x.T,true)})).filter(r=>r.s>0).sort((a,b)=>b.s-a.s||b.x.p.area-a.x.p.area).slice(0,6);hits+=ps.length;
     if(ps.length)h+='<div class="grp">دور نشر</div>'+ps.map(({x},i)=>{const st=i<2&&typeof pubStores==='function'?pubStores(x.p)[0]:null;
-      return `<button data-go="pub-${x.p.id}"><b>${esc(x.p.name)}</b><div class="sub">قاعة ${x.p.hall}، جناح <bdi dir="ltr">${esc(x.p.stand)}</bdi></div></button>`+(st?`<button data-pstore="${esc(st.id)}" class="sub">📚 كتب ${esc(x.p.name)} وأسعارها</button>`:'')}).join('');
+      return `<button data-go="pub-${x.p.id}"><b>${esc(x.p.name)}</b><div class="sub">قاعة ${x.p.hall}، جناح <bdi dir="ltr">${esc(x.p.stand)}</bdi></div></button>`+(st?`<button data-pstore="${esc(st.id)}" class="sub">📚 كتب ${esc(x.p.name)} وأسعارها أونلاين</button>`:'')}).join('');
     if(AL&&AL.tr.length){const ts=AL.tr.map(x=>({x,s:bestScore(qts,x.T,true)})).filter(r=>r.s>=2).sort((a,b)=>b.s-a.s||b.x.c-a.x.c).slice(0,3);hits+=ts.length;
       if(ts.length)h+='<div class="grp">مترجمين</div>'+ts.map(({x})=>`<button data-go="world" data-wlq="${esc(x.n)}">🌐 <b>${esc(x.n)}</b><div class="sub">${x.c===1?'ترجمة واحدة':x.c===2?'ترجمتين':x.c.toLocaleString('ar-EG')+(x.c<=10?' ترجمات':' ترجمة')} في أدب من حول العالم</div></button>`).join('')}
     if(BOOKS.length||TT){
