@@ -21,6 +21,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "tools", "worldlit_src", "abjjad_pubs.jsonl")
 STATE = os.path.join(ROOT, "tools", "worldlit_src", "abjjad_pubs_state.json")
 BASE = "https://www.abjjad.com"
+def is_abjjad(u):
+    """الرابط على أبجد نفسه بس (abjjad.com أو www.abjjad.com)، مش أي دومين آخره أو فيه abjjad.com"""
+    try: h = (urlparse(u).hostname or "").lower()
+    except ValueError: return False
+    return urlparse(u).scheme == "https" and h in ("abjjad.com", "www.abjjad.com")
 BOOK_RX = re.compile(r"/book/(\d+)/([^/?#]+)")
 AUTH_RX = re.compile(r"/author/(\d+)/([^/?#]+)")
 
@@ -126,11 +131,11 @@ def main():
     # 1) مصدر العمل نفسه صفحة كتاب على أبجد
     for w in list(todo):
         if left() < 20 or refused(): break
-        u = next((x for x in w["src"] if "abjjad.com" in x and BOOK_RX.search(x)), None)
+        u = next((x for x in w["src"] if is_abjjad(x) and BOOK_RX.search(x)), None)
         if u and try_book(u, w): todo.remove(w)
 
     # 2) الـsitemaps المعلنة في robots.txt: روابط كتّاب وكتب بأسامي مطابقة
-    maps = [m for m in http.sitemaps if urlparse(m).netloc.endswith("abjjad.com")][:5]
+    maps = [m for m in http.sitemaps if is_abjjad(m)][:5]
     queue = [m for m in maps if m not in st["done_maps"]]
     SB.log(f"أبجد: sitemaps في robots.txt: {len(maps)}، فاضل: {len(queue)}")
     while queue and left() > 60 and not refused():
@@ -143,7 +148,7 @@ def main():
             except Exception: pass
         locs = re.findall(rb"<loc>\s*([^<\s]+)\s*</loc>", body)
         locs = [l.decode("utf-8", "ignore") for l in locs]
-        kids = [l for l in locs if re.search(r"sitemap|\.xml", l, re.I) and urlparse(l).netloc.endswith("abjjad.com")]
+        kids = [l for l in locs if re.search(r"sitemap|\.xml", l, re.I) and is_abjjad(l)]
         if kids:
             queue = [k for k in kids if k not in st["done_maps"]] + queue
         for l in locs:

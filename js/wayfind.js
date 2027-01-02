@@ -218,11 +218,11 @@ document.addEventListener('click',e=>{
 });
 
 /* زراير «🧭 وصّلني» */
-const btn=(h,c,cls)=>`<button class="${cls||'btn'}" data-go="go-${h}-${c}">🧭 وصّلني</button>`;
+const btn=(h,c,cls)=>`<button class="${E(cls||'btn')}" data-go="go-${E(h)}-${E(c)}">🧭 وصّلني</button>`;   // الرمز متأكد منه بـCODE، والـesc زيادة أمان
 if(typeof renderPub==='function'){const R=renderPub;window.renderPub=function(p){const r=R.apply(this,arguments);try{
   const a=document.querySelector(`#v-pub [data-go="hall-${p.hall}-${p.stand}"]`);if(a&&!document.querySelector('#v-pub [data-go^="go-"]'))a.insertAdjacentHTML('afterend',' '+btn(p.hall,p.stand,a.className||'btn'))}catch(_){}return r}}
 if(typeof openStand==='function'){const O=openStand;window.openStand=function(code){const r=O.apply(this,arguments);try{
-  if(CODE.test(String(code))&&!(WAY&&WAY.to===code&&!WAY.from)){const h3=document.querySelector('#sheetc h3');if(h3)h3.insertAdjacentHTML('afterend',`<p>${btn(H,code)}${WAY&&WAY.h===H&&WAY.to!==code?` <button class="btn" data-go="go-${H}-${WAY.to}-${code}">🧭 من هنا لـ${E(WAY.to)}</button>`:''}</p>`)}}catch(_){}return r}}
+  if(CODE.test(String(code))&&!(WAY&&WAY.to===code&&!WAY.from)){const h3=document.querySelector('#sheetc h3');if(h3)h3.insertAdjacentHTML('afterend',`<p>${btn(H,code)}${WAY&&WAY.h===H&&WAY.to!==code?` <button class="btn" data-go="go-${E(H)}-${E(WAY.to)}-${E(code)}">🧭 من هنا لـ${E(WAY.to)}</button>`:''}</p>`)}}catch(_){}return r}}
 // خطوات الجولة: لينك للطريق خطوة بخطوة تحت اتجاهات المحطة الحالية
 if(typeof renderTourNav==='function'){const T=renderTourNav;window.renderTourNav=function(){const r=T.apply(this,arguments);try{
   const d=document.querySelector('#tournav .tn-dir'),o=tourOrdered(),t=o[stopIdx];if(d&&t&&TOUR_ON&&!d.querySelector('[data-go^="go-"]')){const pv=o[stopIdx-1],from=pv&&pv.p.hall===t.p.hall?'-'+pv.p.stand:'';

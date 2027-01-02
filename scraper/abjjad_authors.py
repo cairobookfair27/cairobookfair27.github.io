@@ -90,7 +90,10 @@ def main():
     pages = {}                                          # رابط صفحة الكاتب ← اسمه عندنا
     for r in rows:
         u = r.get("url", "")
-        if "abjjad.com/author/" in u or (a.base in u and "/author/" in u): pages.setdefault(u, r.get("a"))
+        try: pu = urlparse(u)
+        except ValueError: continue
+        if pu.scheme == "https" and (pu.hostname or "").lower() in ("abjjad.com", "www.abjjad.com", (urlparse(a.base).hostname or "").lower()) and pu.path.startswith("/author/"):   # صفحات كتّاب على أبجد بس
+            pages.setdefault(u, r.get("a"))
     new_rows = []; stop = False
 
     def fetch_author(url, name):
