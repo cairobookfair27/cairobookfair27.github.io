@@ -459,6 +459,7 @@ def parse_product(st, url, html):
             return None
     title = (ld[0] if ld and isinstance(ld[0], str) and ld[0].strip() else None) or g("og:title") or (h1.get_text(" ", strip=True) if h1 else "") or (soup.title.string if soup.title else "")
     if st.get("title_h1") and h1 and h1.get_text(strip=True): title = h1.get_text(" ", strip=True)   # og:title فيه اسم الموقع في الآخر (زي «… — وعد»)، فالعنوان من الـh1 (أو title_sel)
+    if st.get("title_strip") and title: title = re.sub(st["title_strip"], "", str(title)).strip()   # اسم الموقع في آخر العنوان (زي «… | دار خطى»)
     cur = g("product:price:currency") or g("og:price:currency") or (cur_of(box.get_text(" ")) if box else None)
     au, br = (ld[1], ld[2]) if ld else ("", "")
     x = rec(st["id"], title, url, price, old, au or author_in_page(soup, st), br, False if box_out else None, cur=cur) if price else None

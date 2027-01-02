@@ -1720,7 +1720,12 @@
       "دار الأمل للنشر والتوزيع"
     ],
     "shop": true,
-    "product_rx": "alamalpub\\.net/product/[^/?#]+/?$"
+    "product_rx": "alamalpub\\.net/product/[^/?#]+/?$",
+    "start": [
+      "https://alamalpub.net/",
+      "https://alamalpub.net/shop/"
+    ],
+    "follow_rx": "/shop/page/\\d+/?$"
   },
   {
     "id": "khalas",
@@ -1785,18 +1790,23 @@
     "shop": true,
     "start": [
       "https://www.daralnahda.com/new-books"
-    ]
+    ],
+    "skip": "متساب بقرار عمر 2-1-2027: صفحات الكتب بترجع 404 للسحب في كل مرة"
   },
   {
     "id": "daraljadeed",
     "name": "دار الجديد للنشر والتوزيع",
-    "base": "https://www.dar-al-jadeed.com",
+    "base": "http://www.dar-al-jadeed.com",
     "publishers": [
       "دار الجديد للنشر والتوزيع"
     ],
     "shop": true,
     "product_rx": "dar-al-jadeed\\.com/store/p\\d+/",
-    "currency": "USD"
+    "currency": "USD",
+    "start": [
+      "http://www.dar-al-jadeed.com/store/"
+    ],
+    "link_rx": "^/store/p\\d+/"
   },
   {
     "id": "alhisn",
@@ -1806,7 +1816,8 @@
       "دار الحصن للنشر والتوزيع (الإمارات)"
     ],
     "shop": true,
-    "currency": "AED"
+    "currency": "AED",
+    "skip": "متساب 2-1-2027: الموقع بيحمّل الكتب بجافاسكريبت ومفيش روابط ولا بيانات كتب تتقري"
   },
   {
     "id": "kingdomofbook",
@@ -1829,7 +1840,8 @@
     ],
     "shop": true,
     "currency": "SAR",
-    "platform": "salla"
+    "platform": "salla",
+    "skip": "متساب بقرار عمر 2-1-2027: الموقع بيرفض البوت (403)"
   },
   {
     "id": "darnebras",
@@ -1915,7 +1927,8 @@
     "product_rx": "darkhota\\.com/product/\\?id=p-\\d+$",
     "start": [
       "https://darkhota.com/shop/"
-    ]
+    ],
+    "title_strip": "\\s*\\|\\s*دار خطى\\s*$"
   },
   {
     "id": "cdf",
