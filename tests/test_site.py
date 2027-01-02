@@ -155,8 +155,12 @@ try:
         # «🧭 وصّلني» من الرئيسية: الخانتين فاضيين، وزرار واحد بيودّي لطريق قاعة تانية
         pg.evaluate("localStorage.setItem('cibf27_here','\"B25\"');location.hash='home'"); pg.wait_for_timeout(400)
         pg.evaluate("openHere()"); pg.wait_for_timeout(300)
-        check(pg.input_value("#here-q") == "" and pg.input_value("#dest-q") == "", "وصّلني: الخانتين فاضيين من غير دار متختارة")
+        check(pg.input_value("#here-q") != "", "وصّلني: اللي اتكتب قبل كده بيفضل لما الشباك يتفتح تاني")
+        pg.click("#d-here button >> text=↺ ابدأ من جديد"); pg.wait_for_timeout(300)
+        check(pg.input_value("#here-q") == "" and pg.input_value("#dest-q") == "", "وصّلني: «ابدأ من جديد» بيفضّي الخانتين، ومفيش دار متختارة من الأول")
         pg.fill("#here-q", "B20"); pg.select_option("#here-hall", "1"); pg.fill("#dest-q", "D14"); pg.select_option("#dest-hall", "2")
+        pg.wait_for_timeout(300); pg.click("#d-here .tsug button >> nth=-1"); pg.wait_for_timeout(500)
+        check(pg.evaluate("location.hash==='#home'&&document.getElementById('d-here').open"), "وصّلني: اختيار المكان من القايمة مابيودّيش لوحده، لازم زرار «وصّلني»")
         pg.click("#d-here button.ok >> text=🧭 وصّلني"); pg.wait_for_timeout(900)
         check(pg.evaluate("location.hash==='#go-2-D14'&&curView==='hall'&&!document.getElementById('way').hidden&&/قاعة ١/.test(document.querySelector('#way ol li').innerText)"), "وصّلني: من قاعة ١ لقاعة ٢ بيفتح الطريق وأول خطوة اخرج من قاعتك")
         pg.evaluate("location.hash='home'"); pg.wait_for_timeout(300); pg.evaluate("openHere()"); pg.wait_for_timeout(300)

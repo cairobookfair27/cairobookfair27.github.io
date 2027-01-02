@@ -118,7 +118,9 @@ function placePicker(d,{hallId,inpId,ph,onPick,errTxt}){
   l1.append(hint);wrap.append(l1,field('اسم الدار أو رقم الجناح',i),sug,err);wrap.enter=enter;wrap.resolve=resolve;wrap.input=i;wrap.hall=hs;return wrap;
 }
 function openHere(){
-  const d=dlg('d-here','🧭 وصّلني'),b=tb(d);b.textContent='';
+  const d=dlg('d-here','🧭 وصّلني'),b=tb(d);
+  if(d.dataset.built){open(d);return}   // نفس الشباك باللي كان مكتوب فيه، لحد ما الزائر يدوس «ابدأ من جديد»
+  b.textContent='';d.dataset.built='1';
   const s1=document.createElement('div');s1.className='sec';emoText(s1,'١ · إنت فين دلوقتي؟');
   const out=document.createElement('div');out.setAttribute('role','status');
   const act=document.createElement('div');act.hidden=true;act.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:8px 0';
@@ -128,20 +130,21 @@ function openHere(){
   const setHere=x=>{HERE=x;store.set('here',x.code);out.textContent='';res.textContent='';here.input.value=x.label;
     const hd=document.createElement('div');hd.className='sec';emoText(hd,`📍 جناح ${x.code} · قاعة ${x.h}`);
     const nm=document.createElement('p');nm.className='sm';const ps=standPubs(x.h,x.code);nm.textContent=ps.length?ps.map(p=>p.name).join('، '):'مفيش دار مسجلة على الجناح ده';
-    out.append(hd,nm);act.hidden=false;if(DEST)goWay();else focusEl(hd)};   // الفوكس على المكان اللي اتعرف (قارئ الشاشة بيقراه)، والخانة التانية تحته على طول
+    out.append(hd,nm);act.hidden=false;focusEl(hd)};   // مفيش انتقال لوحده: «وصّلني» بس هو اللي بيودّي   // الفوكس على المكان اللي اتعرف (قارئ الشاشة بيقراه)، والخانة التانية تحته على طول
   const here=placePicker(d,{hallId:'here-hall',inpId:'here-q',ph:'مثال: الشروق أو B12',errTxt:'مفيش جناح ولا دار بالاسم ده. الجناح بيبقى حرف ورقم زي A12، أو اكتب جزء من اسم الدار.',onPick:setHere});
   here.input.addEventListener('input',()=>{HERE=null;act.hidden=true;out.textContent=''});
   const bA=btn('','ok',()=>{if(!HERE)return;res.textContent='';renderHere(HERE.code,HERE.h,res);const bx=res.firstElementChild;if(bx){const f=bx.querySelector('.sec'),n=f&&f.nextElementSibling;if(f)f.remove();if(n&&n.tagName==='P')n.remove()}const hd=res.querySelector('.sec');if(hd)focusEl(hd)});emoText(bA,'👀 إيه اللي حواليا');
   act.append(bA);
   const s2=document.createElement('div');s2.className='sec';emoText(s2,'٢ · عايز تروح فين؟');
   const way=document.createElement('div');way.setAttribute('role','status');
-  const dest=placePicker(d,{hallId:'dest-hall',inpId:'dest-q',ph:'اسم الدار أو رقم الجناح اللي رايحه',errTxt:'مش لاقي الدار أو الجناح ده. جرّب جزء من الاسم.',onPick:x=>{DEST=x;dest.input.value=x.label;way.textContent='';if(HERE)goWay();else{way.textContent='تمام، فاضل تكتب إنت فين دلوقتي (الخانة اللي فوق).';here.input.focus()}}});
+  const dest=placePicker(d,{hallId:'dest-hall',inpId:'dest-q',ph:'اسم الدار أو رقم الجناح اللي رايحه',errTxt:'مش لاقي الدار أو الجناح ده. جرّب جزء من الاسم.',onPick:x=>{DEST=x;dest.input.value=x.label;way.textContent=`✓ رايح: ${x.label} (قاعة ${x.h}، جناح ${x.code})`+(HERE?'. دوس «🧭 وصّلني».':'. فاضل تكتب إنت فين دلوقتي (الخانة اللي فوق).');(HERE?goB:here.input).focus()}});
   dest.input.addEventListener('input',()=>{DEST=null;way.textContent=''});
   function goWay(){
     if(!HERE||!DEST)return;
     if(DEST.h===HERE.h&&DEST.code===HERE.code){way.textContent='إنت واقف عنده فعلاً 🎉';return}
     // قاعة تانية: الخطوة الأولى (اخرج من قاعتك) بتظهر فوق الطريق جوه قاعة الدار (wayfind.js)
-    window.WAY_PRE=DEST.h===HERE.h?null:{h:HERE.h,code:HERE.code};
+    window.WAY_PRE=DEST.h===HERE.h?null:{h:HERE.h,code:HERE.code,to:DEST.h+'-'+DEST.code};
+    try{sessionStorage.setItem('cibf27_waypre',JSON.stringify(window.WAY_PRE))}catch(_){}
     const tgt=DEST.h===HERE.h?`go-${DEST.h}-${DEST.code}-${HERE.code}`:`go-${DEST.h}-${DEST.code}`;
     try{d.close()}catch(_){}
     if(location.hash==='#'+tgt&&typeof route==='function')route();else go(tgt);
@@ -149,16 +152,19 @@ function openHere(){
   const goB=btn('','ok',()=>{const x=HERE||here.resolve(),y=DEST||dest.resolve();
     if(y){DEST=y;dest.input.value=y.label}
     if(!x){here.input.focus();return}
-    if(!HERE)setHere(x);else if(y)goWay();   // setHere بيكمّل لوحده لو المكان اللي رايحه اتحدد
-    if(!y)dest.input.focus()});
+    if(!HERE)setHere(x);
+    if(!y){dest.input.focus();return}goWay()});
   emoText(goB,'🧭 وصّلني');goB.style.cssText='width:100%;margin-top:10px;min-height:48px;font-size:17px';
-  b.append(s1,here,out,act,s2,dest,way,goB,res);
+  const rst=btn('','g',()=>{delete d.dataset.built;window.keepForget&&keepForget('d:d-here');try{sessionStorage.removeItem('cibf27_waypre')}catch(_){}openHere();const q=$('here-q');if(q)q.focus()});emoText(rst,'↺ ابدأ من جديد');rst.style.cssText='width:100%;margin-top:8px';
+  b.append(s1,here,out,act,s2,dest,way,goB,rst,res);
   open(d);
 }
 
 /* ---------- ٢) مقارنة سعر الجناح بالأونلاين ---------- */
 function openPriceCheck(){
-  const d=dlg('d-pc','💸 قارن سعر الجناح بالأونلاين'),b=tb(d);b.textContent='';
+  const d=dlg('d-pc','💸 قارن سعر الجناح بالأونلاين'),b=tb(d);
+  if(d.dataset.built){open(d);return}   // نفس الكتاب والسعر والنتيجة لحد «ابدأ من جديد»
+  b.textContent='';d.dataset.built='1';
   const t=inp('search','اسم الكتاب (أو جزء منه)'),p=inp('number','السعر على الجناح بالجنيه',{inputMode:'decimal',min:'0'});
   t.setAttribute('aria-label','اسم الكتاب');p.setAttribute('aria-label','السعر اللي على الجناح');
   const out=document.createElement('div'),msg=live('status');out.setAttribute('role','status');let tm=0;
@@ -192,7 +198,8 @@ function openPriceCheck(){
   };
   p.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{if(pick)show(pick)},700)});   // تأخير بسيط عشان القارئ مايعلّقش على كل رقم
   t.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();run()}});
-  b.append(field('الكتاب',t),field('سعره على الجناح (ج.م)',p),btn('قارن','ok',run),msg,out);
+  const rst=btn('','g',()=>{delete d.dataset.built;window.keepForget&&keepForget('d:d-pc');openPriceCheck()});emoText(rst,'↺ ابدأ من جديد');
+  b.append(field('الكتاب',t),field('سعره على الجناح (ج.م)',p),btn('قارن','ok',run),msg,out,rst);
   open(d);
 }
 
