@@ -1,0 +1,33 @@
+# HTTP 200
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /ordering/
+Disallow: /profile/
+Allow: /profile/author/
+
+Disallow: /blog?searchName=*
+Disallow: /takweenshop/all?searchName=*
+Disallow: /takweenshop/all?pageSize=*
+Disallow: /book/search?searchName=*
+Disallow: /book/search?pageSize=*
+Disallow: /category/*?pageSize=*
+Disallow: /blog?tageName=*
+Disallow: /blog?genre=*
+Disallow: /blog?type=*
+Disallow: /?s=*
+Disallow: /?p=*
+Disallow: /?m=*
+Disallow: /?cat=*
+Disallow: /?authors=*
+Disallow: /?page_id=*
+Disallow: /?paged=*
+Disallow: /?editor=*
+Disallow: /?books=*
+Disallow: /?tag=*
+Disallow: /?translator=*
+
+Sitemap: https://takweenkw.com/sitemap.xml
