@@ -1,0 +1,35 @@
+{
+ "id": "alhisn",
+ "base": "https://alhisn-uae.com",
+ "fetched": [
+  {
+   "url": "https://alhisn-uae.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://alhisn-uae.com/",
+   "ctype": "text/html",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://alhisn-uae.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alhisn-uae.com/sitemap.xml",
+   "ctype": "text/html",
+   "server": "hcdn",
+   "why": ""
+  },
+  {
+   "url": "https://alhisn-uae.com/sitemap_index.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alhisn-uae.com/sitemap_index.xml",
+   "ctype": "text/html",
+   "server": "hcdn",
+   "why": ""
+  }
+ ],
+ "robots_status": 200,
+ "candidates": []
+}

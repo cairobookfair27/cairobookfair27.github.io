@@ -1,0 +1,126 @@
+{
+ "id": "alamal",
+ "base": "https://alamalpub.net",
+ "fetched": [
+  {
+   "url": "https://alamalpub.net/",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/wp-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": ""
+  },
+  {
+   "url": "https://alamalpub.net/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba-1-copy/",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/product/%D9%85%D9%86-%D8%A7%D8%AC%D9%85%D9%84-%D9%85%D8%A7-%D9%82%D8%B1%D8%A3%D8%AA-%D9%81%D9%89-%D9%85%D8%AF%D8%AD-%D8%A7%D9%84%D9%86%D8%A8%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%EF%B7%BA-1-copy/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba/",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/product/%D9%85%D9%86-%D8%A7%D8%AC%D9%85%D9%84-%D9%85%D8%A7-%D9%82%D8%B1%D8%A3%D8%AA-%D9%81%D9%89-%D9%85%D8%AF%D8%AD-%D8%A7%D9%84%D9%86%D8%A8%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%EF%B7%BA/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba-3/",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/product/%D9%85%D9%86-%D8%A7%D8%AC%D9%85%D9%84-%D9%85%D8%A7-%D9%82%D8%B1%D8%A3%D8%AA-%D9%81%D9%89-%D9%85%D8%AF%D8%AD-%D8%A7%D9%84%D9%86%D8%A8%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%EF%B7%BA-3/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba-3-copy/",
+   "ok": true,
+   "status": 200,
+   "final": "https://alamalpub.net/product/%D9%85%D9%86-%D8%A7%D8%AC%D9%85%D9%84-%D9%85%D8%A7-%D9%82%D8%B1%D8%A3%D8%AA-%D9%81%D9%89-%D9%85%D8%AF%D8%AD-%D8%A7%D9%84%D9%86%D8%A8%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%EF%B7%BA-3-copy/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba-1-copy/",
+  "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba/",
+  "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba-3/",
+  "https://alamalpub.net/product/%d9%85%d9%86-%d8%a7%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-%d9%81%d9%89-%d9%85%d8%af%d8%ad-%d8%a7%d9%84%d9%86%d8%a8%d9%89-%d9%85%d8%ad%d9%85%d8%af-%ef%b7%ba-3-copy/",
+  "https://alamalpub.net/product-category/author-name/",
+  "https://alamalpub.net/product-category/%d8%aa%d8%b1%d8%a7%d8%ab-%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%89/",
+  "https://alamalpub.net/product-category/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%ac%d8%a7%d9%85%d8%b9%d9%8a%d8%a9/",
+  "https://alamalpub.net/product-category/author-name/%d9%8a%d9%88%d8%b3%d9%81-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d8%b1%d8%ad%d9%8a%d9%85/",
+  "https://alamalpub.net/wp-json/wp/v2/pages/74"
+ ]
+}

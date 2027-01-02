@@ -1,0 +1,56 @@
+{
+ "id": "daralnahda",
+ "base": "https://www.daralnahda.com",
+ "fetched": [
+  {
+   "url": "https://www.daralnahda.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.daralnahda.com/",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Microsoft-IIS/10.0",
+   "why": ""
+  },
+  {
+   "url": "https://www.daralnahda.com/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://www.daralnahda.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://www.daralnahda.com/page/2/عن-الدار",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.daralnahda.com/page/2/%D8%B9%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1",
+   "ctype": "text/html; charset=utf-8",
+   "server": "Microsoft-IIS/10.0",
+   "why": "HTTP 404×2"
+  },
+  {
+   "url": "https://www.daralnahda.com/popup/css/colorbox.css",
+   "ok": true,
+   "status": 200,
+   "final": "https://www.daralnahda.com/popup/css/colorbox.css",
+   "ctype": "text/css",
+   "server": "Microsoft-IIS/10.0",
+   "why": "HTTP 404×2"
+  }
+ ],
+ "robots_status": 404,
+ "candidates": [
+  "https://www.daralnahda.com/page/2/عن-الدار",
+  "https://www.daralnahda.com/popup/css/colorbox.css"
+ ]
+}

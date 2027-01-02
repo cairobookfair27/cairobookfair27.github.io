@@ -1,0 +1,21 @@
+# HTTP 200
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /checkout
+Disallow: /profile
+Disallow: /orders
+Disallow: /my-books
+Disallow: /favorites
+Disallow: /cart
+Disallow: /search
+Disallow: /login
+Disallow: /signup
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /verify-otp
+Content-Signal: ai-train=no, search=yes, ai-input=no
+
+Sitemap: https://kingdomofbook.com/sitemap.xml
+Host: https://kingdomofbook.com

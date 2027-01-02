@@ -1,0 +1,130 @@
+{
+ "id": "pagesbook",
+ "base": "https://darpagasbook.com",
+ "fetched": [
+  {
+   "url": "https://darpagasbook.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darpagasbook.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/sitemap.xml",
+   "ctype": "application/xml",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darpagasbook.com/sitemap-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/sitemap-1.xml",
+   "ctype": "application/xml",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darpagasbook.com/sitemap-2.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/sitemap-2.xml",
+   "ctype": "application/xml",
+   "server": "cloudflare",
+   "why": ""
+  },
+  {
+   "url": "https://darpagasbook.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 410×1"
+  },
+  {
+   "url": "https://darpagasbook.com/p/%D9%85%D9%86-%D9%86%D8%AD%D9%86",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/%D9%85%D9%86-%D9%86%D8%AD%D9%86/page-1697466081",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 410×1"
+  },
+  {
+   "url": "https://darpagasbook.com/p/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9/page-2130250644",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 410×1"
+  },
+  {
+   "url": "https://darpagasbook.com/p/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84/page-87542446",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 410×1"
+  },
+  {
+   "url": "https://darpagasbook.com/p/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9",
+   "ok": true,
+   "status": 200,
+   "final": "https://darpagasbook.com/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9/page-337162934",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "cloudflare",
+   "why": "HTTP 410×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://darpagasbook.com/p/%D9%85%D9%86-%D9%86%D8%AD%D9%86",
+  "https://darpagasbook.com/p/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9",
+  "https://darpagasbook.com/p/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84",
+  "https://darpagasbook.com/p/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9",
+  "https://darpagasbook.com/خوف-الجزء-الثاني/p924346509",
+  "https://darpagasbook.com/جلسات-نفسية/p549100943",
+  "https://darpagasbook.com/معجزة-الصباح/p587540298",
+  "https://darpagasbook.com/ابابيل/p600058376",
+  "https://darpagasbook.com/الجساسة/p468848259",
+  "https://darpagasbook.com/ارض-زيكولا/p1805519084",
+  "https://darpagasbook.com/ارض-اماريتا/p1604067450",
+  "https://darpagasbook.com/حياة-في-الادارة/p1168380227",
+  "https://darpagasbook.com/الاسوا-لم-يات-بعد/p248829381",
+  "https://darpagasbook.com/المقامر-مركز-الثقافي-العربي/p2024802492",
+  "https://darpagasbook.com/هل-ستكون-هنا/p1083328878",
+  "https://darpagasbook.com/الدوائر-الخمس/p892590288",
+  "https://darpagasbook.com/وهج-البنفسج-2/p1806456885",
+  "https://darpagasbook.com/في-قلبي-انثى-عبرية/p2111366582",
+  "https://darpagasbook.com/ملكة-الغرانيق-الجزء-الثاني-من-سلسلة-مملكة-البحور-السبعة/p15691485",
+  "https://darpagasbook.com/ثورة-الحور/p1054972207",
+  "https://darpagasbook.com/صراع-الملكات-الجزء-الرابع-من-سلسلة-مملكة-البحور-السبعة/p1213208751",
+  "https://darpagasbook.com/فجر-السايرينات-الجزء-الخامس-من-سلسلة-مملكة-البحور-السبعة/p791958053",
+  "https://darpagasbook.com/المشعوذ/p635765308",
+  "https://darpagasbook.com/صاحب-الظل-الطويل/p1056751436",
+  "https://darpagasbook.com/عدوي-اللدود/p214446497",
+  "https://darpagasbook.com/كافكا-على-الشاطئ/p1319375908",
+  "https://darpagasbook.com/حالات-نادرة-1/p1698400019",
+  "https://darpagasbook.com/حالات-نادرة-2/p1147640304",
+  "https://darpagasbook.com/حالات-نادره-الجزء-الثالث/p1490413043",
+  "https://darpagasbook.com/حالات-نادرة-الجزء-الرابع/p1731591380",
+  "https://darpagasbook.com/حالات-نادره-الجزء-الخامس/p1064440366",
+  "https://darpagasbook.com/حالات-نادرة-6/p256369469",
+  "https://darpagasbook.com/مكتبة-ساحة-الاعشاب/p751712308",
+  "https://darpagasbook.com/صخب-الخسيف-الجزء-الثالث/p1232600973",
+  "https://darpagasbook.com/شبكة-العنكبوت/p86485147",
+  "https://darpagasbook.com/سعد-الدباس/p1290416418",
+  "https://darpagasbook.com/ارض-القرابين/p279864853",
+  "https://darpagasbook.com/اجيج/p1157633445",
+  "https://darpagasbook.com/جحيم-العابرين/p1728652016",
+  "https://darpagasbook.com/انتيخريستوس/p932159848"
+ ]
+}

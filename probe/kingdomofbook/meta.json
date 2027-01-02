@@ -1,0 +1,112 @@
+{
+ "id": "kingdomofbook",
+ "base": "https://kingdomofbook.com",
+ "fetched": [
+  {
+   "url": "https://kingdomofbook.com/",
+   "ok": true,
+   "status": 200,
+   "final": "https://kingdomofbook.com/",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": ""
+  },
+  {
+   "url": "https://kingdomofbook.com/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://kingdomofbook.com/sitemap.xml",
+   "ctype": "application/xml",
+   "server": null,
+   "why": ""
+  },
+  {
+   "url": "https://kingdomofbook.com/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kingdomofbook.com/books",
+   "ok": true,
+   "status": 200,
+   "final": "https://kingdomofbook.com/books",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kingdomofbook.com/en/books",
+   "ok": true,
+   "status": 200,
+   "final": "https://kingdomofbook.com/en/books",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kingdomofbook.com/publish",
+   "ok": true,
+   "status": 200,
+   "final": "https://kingdomofbook.com/publish",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://kingdomofbook.com/en/publish",
+   "ok": true,
+   "status": 200,
+   "final": "https://kingdomofbook.com/en/publish",
+   "ctype": "text/html; charset=utf-8",
+   "server": null,
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://kingdomofbook.com/books",
+  "https://kingdomofbook.com/en/books",
+  "https://kingdomofbook.com/publish",
+  "https://kingdomofbook.com/en/publish",
+  "https://kingdomofbook.com/book/2280",
+  "https://kingdomofbook.com/en/book/2280",
+  "https://kingdomofbook.com/book/2279",
+  "https://kingdomofbook.com/en/book/2279",
+  "https://kingdomofbook.com/book/2278",
+  "https://kingdomofbook.com/en/book/2278",
+  "https://kingdomofbook.com/book/2277",
+  "https://kingdomofbook.com/en/book/2277",
+  "https://kingdomofbook.com/book/2276",
+  "https://kingdomofbook.com/en/book/2276",
+  "https://kingdomofbook.com/book/2275",
+  "https://kingdomofbook.com/en/book/2275",
+  "https://kingdomofbook.com/book/2274",
+  "https://kingdomofbook.com/en/book/2274",
+  "https://kingdomofbook.com/book/2273",
+  "https://kingdomofbook.com/en/book/2273",
+  "https://kingdomofbook.com/book/2272",
+  "https://kingdomofbook.com/en/book/2272",
+  "https://kingdomofbook.com/book/2271",
+  "https://kingdomofbook.com/en/book/2271",
+  "https://kingdomofbook.com/book/2270",
+  "https://kingdomofbook.com/en/book/2270",
+  "https://kingdomofbook.com/book/2269",
+  "https://kingdomofbook.com/en/book/2269",
+  "https://kingdomofbook.com/book/2268",
+  "https://kingdomofbook.com/en/book/2268",
+  "https://kingdomofbook.com/book/2267",
+  "https://kingdomofbook.com/en/book/2267",
+  "https://kingdomofbook.com/book/2266",
+  "https://kingdomofbook.com/en/book/2266",
+  "https://kingdomofbook.com/book/2265",
+  "https://kingdomofbook.com/en/book/2265",
+  "https://kingdomofbook.com/book/2264",
+  "https://kingdomofbook.com/en/book/2264",
+  "https://kingdomofbook.com/book/2263",
+  "https://kingdomofbook.com/en/book/2263"
+ ]
+}

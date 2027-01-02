@@ -1,0 +1,93 @@
+# HTTP 200
+User-agent: *
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: GPTBot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Claude-User
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Bingbot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+User-agent: Googlebot
+Allow: /
+Disallow: /store/cart
+Disallow: /store/checkout
+Disallow: /store/account
+Disallow: /store/payment
+
+Sitemap: https://darolfath.com/sitemap.xml

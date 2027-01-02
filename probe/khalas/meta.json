@@ -1,0 +1,35 @@
+{
+ "id": "khalas",
+ "base": "https://khalaselnefoos.org",
+ "fetched": [
+  {
+   "url": "https://khalaselnefoos.org/",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "ConnectionError×1"
+  },
+  {
+   "url": "https://khalaselnefoos.org/sitemap.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "ConnectionError×2"
+  },
+  {
+   "url": "https://khalaselnefoos.org/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "ConnectionError×3"
+  }
+ ],
+ "robots_error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "candidates": []
+}
