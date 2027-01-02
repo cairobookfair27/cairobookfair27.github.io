@@ -1685,5 +1685,16 @@
     ],
     "shop": true,
     "currency": "AED"
+  },
+  {
+    "id": "stmacarius",
+    "name": "دار مجلة مرقس (دير القديس أنبا مقار)",
+    "base": "https://shop.stmacariusmonastery.org",
+    "publishers": [
+      "دار مجلة مرقس"
+    ],
+    "shop": true,
+    "currency": "USD",
+    "product_rx": "shop\\.stmacariusmonastery\\.org/product/[^/?#]+/?$"
   }
 ]
