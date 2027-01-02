@@ -2011,5 +2011,20 @@
     ],
     "shop": false,
     "skip": "مالهاش متجر أونلاين؛ الكتب والأسعار من قائمة الدار (data/manual/almahmoud.tsv)"
+  },
+  {
+    "id": "acrps",
+    "name": "المركز العربي للأبحاث ودراسة السياسات",
+    "base": "https://www.dohainstitute.org",
+    "publishers": [
+      "المركز العربي للأبحاث ودراسة السياسات (بيروت)"
+    ],
+    "shop": false,
+    "start": [
+      "https://www.dohainstitute.org/ar/BooksAndJournals/Pages/default.aspx"
+    ],
+    "link_rx": "^/ar/BooksAndJournals/Pages/[^/?#]+\\.aspx$",
+    "product_rx": "dohainstitute\\.org/ar/BooksAndJournals/Pages/(?!default\\.aspx)[^/?#]+\\.aspx$",
+    "catalog": "موقع المركز بيعرض صفحة لكل كتاب من إصداراته من غير سعر"
   }
 ]
