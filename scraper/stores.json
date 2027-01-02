@@ -1654,7 +1654,9 @@
     ],
     "link_rx": "^/books/\\d+/?$",
     "product_rx": "darwaad\\.com/books/\\d+/?$",
-    "follow_rx": "/books\\?page=\\d+"
+    "follow_rx": "/books(\\?page=\\d+|/category/\\d+(\\?page=\\d+)?)$",
+    "title_sel": "h1",
+    "title_h1": true
   },
   {
     "id": "homysra",
