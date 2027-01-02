@@ -388,7 +388,8 @@
       "منشورات تكوين للنشر والتوزيع (الكويت)"
     ],
     "currency": "KWD",
-    "product_rx": "/book/\\d+/single"
+    "product_rx": "/book/\\d+/single",
+    "peak_reset": "2027-01-02: صفحات المدونة (/blog/) اتشالت لأنها مقالات مش كتب، فالعدد نزل من 336 عن قصد"
   },
   {
     "id": "bibliomaniapublishin",

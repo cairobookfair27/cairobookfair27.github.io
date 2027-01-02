@@ -31,7 +31,11 @@ for sid, cfg in stores_cfg.items():
     stores.setdefault(sid, {"count": 0, "last_seen": ""})
 for sid, s in stores.items():
     s["name"] = stores_cfg.get(sid, {}).get("name", sid)
-    s["peak"] = max(s["count"], (prev.get("stores", {}).get(sid) or {}).get("peak", 0))
+    ps = prev.get("stores", {}).get(sid) or {}
+    cfg = stores_cfg.get(sid, {})
+    rk = cfg.get("peak_reset") or cfg.get("reset")   # «reset» أو «peak_reset» جديد = الكتب القديمة اتشالت عن قصد، فنبدأ العدّ من جديد
+    if rk: s["rk"] = rk
+    s["peak"] = s["count"] if rk and ps.get("rk") != rk else max(s["count"], ps.get("peak", 0))
 
 total = sum(s["count"] for s in stores.values())
 problems = []
