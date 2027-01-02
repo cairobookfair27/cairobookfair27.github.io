@@ -1806,7 +1806,8 @@
     "start": [
       "http://www.dar-al-jadeed.com/store/"
     ],
-    "link_rx": "^/store/p\\d+/"
+    "link_rx": "^/store/p\\d+/",
+    "skip": "متساب 2-1-2027: الموقع بيرجّع 404 في 5 تشغيلات ورا بعض، ومفيش ولا كتاب"
   },
   {
     "id": "alhisn",
