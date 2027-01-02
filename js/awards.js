@@ -20,7 +20,7 @@ css.textContent=`.aw-card{display:flex;align-items:center;gap:10px;width:100%;bo
 .aw-it .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
 .aw-st{border-radius:99px;padding:1px 10px;font-size:12.5px;font-weight:700;background:var(--acc2);color:var(--acc)}
 .aw-st.w{background:#f6d365;color:#5a3d00}
-.aw-pr{font-weight:800;color:var(--acc)}
+.aw-pr{font-weight:800;color:var(--acc)}.aw-it .sl-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
 .awb{display:inline-flex;align-items:center;gap:4px;margin:3px 0 0;border:1px solid #c99a2e;background:#fff4d6;color:#5a3d00;border-radius:99px;padding:2px 10px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;min-height:32px}
 html[data-theme=dark] .awb{background:#3a3020;color:#f6d77a}@media (prefers-color-scheme:dark){:root:not([data-theme]) .awb{background:#3a3020;color:#f6d77a}}
 .aw-chip{display:flex;align-items:center;gap:8px;width:100%;box-sizing:border-box;min-height:48px;margin:0 0 12px;padding:8px 12px;border:1.5px solid #c99a2e;background:var(--card);color:var(--ink);border-radius:14px;font:inherit;font-weight:700;text-align:right;cursor:pointer}
@@ -65,8 +65,9 @@ function sellersOf(it){
   return g.filter(b=>b.p>0&&(own.has(b.s)||(b.a?at.some(w=>toks(b.a).includes(w)):distinct(k))));
 }
 let BYSELL=new Map();
-function computePrices(){PRICE=new Map();SELL=new Map();BYSELL=new Map();(AW.items||[]).forEach((it,i)=>{
-  const bs=sellersOf(it);if(!bs.length)return;
+let ALLP=new Map();
+function computePrices(){PRICE=new Map();SELL=new Map();BYSELL=new Map();ALLP=new Map();(AW.items||[]).forEach((it,i)=>{
+  const bs=sellersOf(it);if(!bs.length)return;ALLP.set(i,bs);
   const ok=bs.filter(b=>b.st!==false),best=(ok.length?ok:bs).reduce((m,b)=>b.p<m.p?b:m);PRICE.set(i,best);
   const orig=new Set(it.pid||[]),stands=new Map();
   bs.forEach(b=>storeStands(b.s).forEach(p=>{if(!orig.has(p.id)&&!stands.has(p.id))stands.set(p.id,{p,b})}));
@@ -84,7 +85,7 @@ function card(it,i){
   h+=`<div class="row"><span class="aw-st${it.st==='winner'?' w':''}">${STG[it.st]||''}</span><span class="sm">${esc(SHORT[it.p]||it.p)} ${it.y}${it.cat?' · '+esc(it.cat):''}</span></div>`;
   h+=`<div class="row"><span class="sm">🏢 الناشر الأصلي: <b>${it.pub?esc(it.pub):'مش مكتوب في قايمة الجايزة'}</b>${it.pub&&!pubs.length?' (مش في المعرض أو مالقيناهاش)':''}</span>${pubs.map(st).join('')}</div>`;
   if(sel.length)h+=`<div class="row"><span class="sm">🛍️ متاح كمان في المعرض عند:</span>${sel.slice(0,6).map(({p})=>`<button class="ic" data-go="hall-${p.hall}-${esc(p.stand)}" aria-label="${esc(p.name)}، قاعة ${p.hall} جناح ${esc(p.stand)}">${esc(shortName(p.name))} · ق${p.hall} <bdi dir="ltr">${esc(p.stand)}</bdi></button>`).join('')}${sel.length>6?`<span class="sm">و${(sel.length-6).toLocaleString('ar-EG')} كمان</span>`:''}</div>`;
-  if(b)h+=`<div class="row"><span class="sm">💸 أرخص سعر أونلاين:</span><span class="aw-pr">${fmt(b.p,b.c)}</span><button class="ic" data-utm data-leave="${esc(b.u)}" aria-label="تصفّح ${esc(it.t)} على موقع ${esc(s?s.name:'')}">🌐 ${esc(s?s.name:'الموقع')}</button></div>`;
+  if(b&&window.sellerLinks)h+=sellerLinks(ALLP.get(i)||[b],it.t);   // كل متجر أونلاين عنده الكتاب بسعره
   if(window.awCardExtra)h+=awCardExtra(it,i);
   return h+`</div>`;
 }

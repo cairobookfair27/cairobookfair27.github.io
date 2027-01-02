@@ -629,6 +629,12 @@ function offerRow(b,showTitle,heart){
 const FX0={USD:54.2,SAR:14.45,AED:14.76,QAR:14.89,KWD:176.5,JOD:76.4,OMR:140.8,BHD:143.8,TRY:1.2,LYD:9.8,GBP:68.5,EUR:58.5,INR:0.63};   // جنيه لكل وحدة، تقريبي (ديسمبر 2026)
 const CURL={EGP:'ج.م',SAR:'ريال سعودي',AED:'درهم',KWD:'دينار كويتي',QAR:'ريال قطري',JOD:'دينار أردني',OMR:'ريال عماني',USD:'دولار',GBP:'جنيه إسترليني',EUR:'يورو',INR:'روبية'};
 const fmt=(n,c)=>(c==='EGP~'?'≈ ':'')+Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2})+' ج.م';
+// لينك كل متجر أونلاين عنده نسخة ليها سعر (الأرخص لكل متجر، من الأرخص للأغلى). من غير سعر أو من غير لينك = مابيظهرش
+window.sellerLinks=function(bs,title,max){
+  const by=new Map();for(const b of bs||[]){if(!(b.p>0)||b.st===false||!b.u||!/^https:\/\//.test(b.u))continue;const o=by.get(b.s);if(!o||b.p<o.p)by.set(b.s,b)}
+  const L=[...by.values()].sort((a,b)=>a.p-b.p),m=max||6;if(!L.length)return '';
+  return `<div class="sl-row"><span class="sm">🌐 على مواقع الدور والمكتبات:</span>${L.slice(0,m).map(b=>{const s=STORES.find(x=>x.id===b.s),n=s?s.name:'الموقع';
+    return `<button class="ic sl" data-utm data-leave="${esc(b.u)}" aria-label="${esc(title)} على موقع ${esc(n)}، ${esc(fmt(b.p,b.c))}">${esc(shortName(n))}: <b>${esc(fmt(b.p,b.c))}</b></button>`}).join('')}${L.length>m?`<span class="sm">و${(L.length-m).toLocaleString('ar-EG')} كمان</span>`:''}</div>`};
 const egp=b=>true;   // كله بقى بالجنيه
 const priced=x=>x.p!=null&&x.p>0&&x.st!==false;              // ليه سعر ومتوفر (الكتب اللي من CATALOG لأ)
 const pv=x=>priced(x)?x.p:1e12;                                // للترتيب: اللي من غير سعر أو نافد في الآخر

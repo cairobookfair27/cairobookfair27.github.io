@@ -148,6 +148,10 @@ try:
         for v in ["halls", "list", "tour", "mybooks", "prices"]:
             pg.evaluate("h=>location.hash=h", v); pg.wait_for_timeout(250)
             check(pg.locator(".view.on .wl-chip").count() == 1, f"أدب من حول العالم: اختصار في {v}")
+        # مفيش «المصدر» (لينك مصدر المعلومة) قدام الزائر في الأدب العالمي وكتب الجوايز وإصدارات الدور (قرار عمر 2-1-2027)
+        for v in ["world", "awards", "new"]:
+            pg.evaluate("h=>location.hash=h", v); pg.wait_for_timeout(1200)
+            check("المصدر" not in pg.inner_text(".view.on"), f"مفيش «المصدر» في {v}")
         # 🧭 وصّلني (js/wayfind.js): طريق في الممرات + خطوات + لينك يتشارك
         pg.evaluate("location.hash='go-3-L36'"); pg.wait_for_timeout(700)
         check(pg.evaluate("!document.getElementById('way').hidden&&document.querySelectorAll('#way ol li').length>=2&&!!document.querySelector('#msvg .wayl')"), "وصّلني: الطريق من أقرب باب مرسوم وفيه خطوات")

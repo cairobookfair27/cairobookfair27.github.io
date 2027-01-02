@@ -29,7 +29,7 @@ for p in P:
     links = "".join(f'<a class="b" href="{e(safe(u))}" rel="noopener" target="_blank">{t}</a>' for u, t in ((L.get("web"), "🌐 الموقع"), (L.get("fb"), "📘 فيسبوك"), (L.get("fb2"), "📘 فيسبوك ٢"), (L.get("ig"), "📸 إنستجرام")) if safe(u))
     app = f"../#pub-{pid}"
     nr = (NR.get(name) or {}).get("items", [])
-    nrh = (f'<h2 style="font-size:18px;margin:18px 0 6px">🆕 إصدارات 2027 ({len(nr)})</h2><p class="sm">حسب {e((NR.get(name) or {}).get("src") or "إعلان الدار")}.</p>' + "".join(
+    nrh = (f'<h2 style="font-size:18px;margin:18px 0 6px">🆕 إصدارات 2027 ({len(nr)})</h2>' + "".join(
         f'<div class="nr"><b>{e(it["t"])}</b>' + (f'<div class="sm">{e(it["sub"])}</div>' if it.get("sub") else "") + (f'<div class="sm">{e(it["cr"])}</div>' if it.get("cr") else "") + (f'<div class="sm">{e(it["ed"])}</div>' if it.get("ed") else "") + '</div>' for it in nr)) if nr else ""
     pbk = (PBK.get(name) or {}).get("items", [])
     nrh += (f'<h2 style="font-size:18px;margin:18px 0 6px">📚 كتب الدار ({len(pbk)})</h2><p class="sm">الأسعار مش منشورة، فاتأكد من سعر أي كتاب مع الدار في الجناح.</p><ul class="pbk">' + "".join(

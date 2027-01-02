@@ -18,7 +18,7 @@ const where=ps=>ps.map(p=>`<a href="#hall-${p.hall}-${p.stand}">قاعة ${p.hal
 function card(p,name,it){
   const b=online(p,it),k=b?b._k:keyOf(name,it.t),on=wish.some(w=>w.k===k);
   return `<div class="book nr-it"><div class="bh"><div><h4>${esc(it.t)} ${grBook(it.t,it.a)}</h4>${it.sub?`<div class="sm nr-sub">${esc(it.sub)}</div>`:''}
-    ${it.cr?`<div class="sm">✍️ ${esc(it.cr)}</div>`:''}${it.ed?`<span class="bd nr-ed">📘 ${esc(it.ed)}</span>`:''}${it.d?`<p class="nr-d">${esc(it.d)}</p>`:''}${it.src?`<div class="sm">📰 المصدر: ${esc(it.src)}</div>`:''}</div></div>
+    ${it.cr?`<div class="sm">✍️ ${esc(it.cr)}</div>`:''}${it.ed?`<span class="bd nr-ed">📘 ${esc(it.ed)}</span>`:''}${it.d?`<p class="nr-d">${esc(it.d)}</p>`:''}</div></div>
     ${b?offerRow(b,false,false):`<p class="sm">💬 السعر لسه مش منشور على الموقع الرسمي للدار. اسأل عليه في الجناح.</p>`}
     <div class="bact">${wishBtn(k,it.t,on)}</div></div>`;
 }
@@ -42,7 +42,7 @@ const _pub=window.renderPub;
 if(typeof _pub==='function')window.renderPub=function(p){const r=_pub.apply(this,arguments);try{
   const v=NR&&NR[p.name];if(!v||!v.items.length)return r;
   const box=document.createElement('div');box.className='nr-box';
-  box.innerHTML=`<div class="sec">🆕 إصدارات 2027 (${v.items.length.toLocaleString('ar-EG')})</div><p class="sm">حسب ${esc(v.src||'إعلان الدار')}. الأسعار من الموقع الرسمي للدار لو منشورة، وممكن تختلف في الجناح.</p>`+v.items.map(it=>card(p,p.name,it)).join('');
+  box.innerHTML=`<div class="sec">🆕 إصدارات 2027 (${v.items.length.toLocaleString('ar-EG')})</div><p class="sm">الأسعار من الموقع الرسمي للدار لو منشورة، وممكن تختلف في الجناح.</p>`+v.items.map(it=>card(p,p.name,it)).join('');
   const c=$('pub-card'),at=c&&(c.querySelector('.aw-pub')||c.querySelector('.shop'));if(at)at.parentNode.insertBefore(box,at);else if(c)c.appendChild(box);
 }catch(e){console.warn(e)}return r};
 

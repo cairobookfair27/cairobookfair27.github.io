@@ -52,7 +52,7 @@ details.wl-c>summary::after{content:'▾';font-size:18px}details.wl-c[open]>summ
 .wl-w{border-top:1px solid var(--line);padding:10px 0}.wl-w b.wt{font-size:16px}
 .wl-b{display:inline-block;margin:3px 0 0 4px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;border:1.5px solid var(--line);background:var(--bg)}
 .wl-b.aw{border-color:#c99a2e}
-.wl-where{margin-top:4px}.wl-pub{margin-top:4px}.linkish{border:0;background:none;color:var(--acc);text-decoration:underline;font:inherit;cursor:pointer;padding:0;min-height:0}.wl-w .act{margin-top:6px}`;
+.wl-where{margin-top:4px}.wl-pub{margin-top:4px}.linkish{border:0;background:none;color:var(--acc);text-decoration:underline;font:inherit;cursor:pointer;padding:0;min-height:0}.wl-w .act{margin-top:6px}.sl-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}`;
 document.head.appendChild(CSS);
 
 const sec=document.createElement('section');sec.className='view';sec.id='v-world';(document.querySelector('main')||$('v-home').parentNode).appendChild(sec);
@@ -65,13 +65,13 @@ function workRow(w,showC){
     (meta?`<div class="sm">${meta}</div>`:'')+
     `<div>${(w.why||[]).filter(x=>x!=='award').map(x=>`<span class="wl-b">${WHY[x]}</span>`).join('')}${w.aw?`<span class="wl-b aw">🏆 ${esc(w.aw)}</span>`:''}</div>`;
   const st=(p)=>`<a href="#pub-${p.id}">${esc(p.name)}</a> (<a href="#hall-${p.hall}-${p.stand}">قاعة ${p.hall}، جناح <bdi dir="ltr">${esc(p.stand)}</bdi></a>)`;
-  if(w.pub&&w.pub.length){h+=`<div class="sm wl-pub">🏢 ${w.ot?'الترجمة العربية صادرة عن':'الناشر'}: ${w.pub.map(p=>{const ss=(p.id||[]).map(id=>BYID[id]).filter(Boolean);return esc(p.n)+(p.c?` (${esc(p.c)})`:'')+(ss.length?`، 📍 في المعرض: ${ss.map(st).join('، ')}`:'')}).join(' / ')}${w.psrc?` <button class="linkish" type="button" data-leave="${esc(w.psrc)}" aria-label="مصدر دار النشر">(المصدر)</button>`:''}</div>`}
+  if(w.pub&&w.pub.length){h+=`<div class="sm wl-pub">🏢 ${w.ot?'الترجمة العربية صادرة عن':'الناشر'}: ${w.pub.map(p=>{const ss=(p.id||[]).map(id=>BYID[id]).filter(Boolean);return esc(p.n)+(p.c?` (${esc(p.c)})`:'')+(ss.length?`، 📍 في المعرض: ${ss.map(st).join('، ')}`:'')}).join(' / ')}</div>`}
   const pset=new Set(pubStands(w).map(p=>p.id)),others=ps.filter(p=>!pset.has(p.id));
   if(!booksReady)h+='<div class="sm wl-where">⏳ بندوّر عليه في متاجر دور المعرض…</div>';
   else if(others.length||(ps.length&&!pset.size))h+=`<div class="sm wl-where">📍 ${pset.size?'ومتاح كمان عند':'موجود في المعرض عند'}: ${(pset.size?others:ps).slice(0,4).map(st).join('، ')}${(pset.size?others:ps).length>4?` و${num((pset.size?others:ps).length-4)} كمان`:''}</div>`+
-    (b?`<div class="sm">💸 أرخص سعر أونلاين: <b>${fmt(b.p,b.c)}</b></div>`:'<div class="sm">السعر غير متاح أونلاين، اتأكد من الجناح</div>');
-  else if(b)h+=`<div class="sm">💸 أرخص سعر أونلاين: <b>${fmt(b.p,b.c)}</b></div>`;
-  h+=`<div>${wishBtn(k,w.t,on)} <button class="act" data-leave="${esc(w.src)}" aria-label="مصدر المعلومة عن ${esc(w.t)}">📰 المصدر</button></div></div>`;
+    '';
+  if(booksReady&&window.sellerLinks)h+=sellerLinks(L,w.t);   // لينك كل متجر أونلاين بسعره، ولو مفيش سعر مابيظهرش لا لينك ولا سعر
+  h+=`<div>${wishBtn(k,w.t,on)}</div></div>`;
   return h;
 }
 function match(w){

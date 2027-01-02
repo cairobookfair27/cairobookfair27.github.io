@@ -30,7 +30,7 @@ if(typeof _pub==='function')window.renderPub=function(p){const r=_pub.apply(this
   const v=PB&&PB[p.name];if(!v||!v.items.length)return r;
   const all=v.items.slice().sort((a,b)=>String(a.t).localeCompare(String(b.t),'ar'));
   const box=document.createElement('div');box.className='pbk-box';
-  box.innerHTML=`<div class="sec">📚 كتب الدار (${all.length.toLocaleString('ar-EG')})</div><p class="sm">حسب ${esc(v.src||'قائمة كتب الدار')}. الأسعار مش منشورة، فاتأكد من سعر أي كتاب مع الدار في الجناح.</p>
+  box.innerHTML=`<div class="sec">📚 كتب الدار (${all.length.toLocaleString('ar-EG')})</div><p class="sm">الأسعار مش منشورة، فاتأكد من سعر أي كتاب مع الدار في الجناح.</p>
     <input type="search" class="pbk-q" placeholder="دوّر في كتب الدار…" aria-label="دوّر في كتب الدار"><div class="pbk-list"></div>
     <p class="sm pbk-cnt" role="status" aria-live="polite"></p><button class="btn g pbk-more" type="button"></button>`;
   const c=$('pub-card'),at=c&&(c.querySelector('.aw-pub')||c.querySelector('.shop'));
