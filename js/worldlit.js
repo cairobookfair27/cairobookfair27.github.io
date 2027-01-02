@@ -19,7 +19,7 @@ const toks=s=>norm(s).split(' ').filter(w=>w.length>=3);
 const distinct=k=>{const w=k.split(' ');return (w.length>=2&&k.length>=7)||(w.length===1&&k.length>=8)};
 const label=c=>'أدب '+(c.adj||c.name);
 function load(){return wlP||(wlP=fetch('data/world-lit.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{WL=j;
-  (WL.regions||[]).forEach(r=>r.countries.forEach(c=>{c.r=r;c.works.forEach(w=>{w.c=c;w._k=bkey(w.t);w._n=norm(w.t+' '+w.a+' '+(w.ot||'')+' '+c.name+' '+label(c)+' '+(w.pub||[]).map(p=>p.n).join(' '))})}))}).catch(()=>{WL={regions:[]}}))}
+  (WL.regions||[]).forEach(r=>r.countries.forEach(c=>{c.r=r;c.works.forEach(w=>{w.c=c;w._k=bkey(w.t);w._n=norm(w.t+' '+w.a+' '+(w.ot||'')+' '+c.name+' '+label(c)+' '+(w.pub||[]).map(p=>p.n).join(' ')+' '+(w.tr||''))})}))}).catch(()=>{WL={regions:[]}}))}
 const countries=()=>(WL?WL.regions:[]).flatMap(r=>r.countries);
 const works=()=>countries().flatMap(c=>c.works);
 /* نسخ العمل في متاجر الدور (ليها سعر، أو من غير سعر) */
