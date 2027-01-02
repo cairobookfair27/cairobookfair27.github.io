@@ -1,11 +1,11 @@
 {
- "books_generated": "2027-01-01T20:58:40+0000",
- "total": 129439,
- "priceless": 3007,
+ "books_generated": "2027-01-02T02:21:53+0000",
+ "total": 142905,
+ "priceless": 3096,
  "stores": {
   "abcacademic": {
    "count": 7416,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "المكتبة الأكاديمية",
    "peak": 7416
   },
@@ -16,16 +16,16 @@
    "peak": 0
   },
   "adabbook": {
-   "count": 1068,
+   "count": 1113,
    "last_seen": "2027-01-01",
    "name": "مركز الأدب العربي للنشر والتوزيع",
    "peak": 2222
   },
   "adabsa": {
-   "count": 53,
-   "last_seen": "2027-01-01",
+   "count": 58,
+   "last_seen": "2027-01-02",
    "name": "متجر أدب (السعودية)",
-   "peak": 53
+   "peak": 58
   },
   "adambookshop": {
    "count": 2984,
@@ -35,7 +35,7 @@
   },
   "afaq": {
    "count": 439,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "آفاق للنشر والتوزيع",
    "peak": 439
   },
@@ -51,9 +51,21 @@
    "name": "مؤسسة الأهرام",
    "peak": 0
   },
+  "ajah": {
+   "count": 16,
+   "last_seen": "2027-01-02",
+   "name": "الجدول الحي للترجمة والنشر والتوزيع",
+   "peak": 16
+  },
+  "alamal": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار الأمل للنشر والتوزيع",
+   "peak": 0
+  },
   "alamalkotob": {
    "count": 12,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "عالم الكتب",
    "peak": 12
   },
@@ -77,7 +89,7 @@
   },
   "albayanph": {
    "count": 36,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار البيان العربي",
    "peak": 36
   },
@@ -87,9 +99,15 @@
    "name": "مؤسسة الفرقان للتراث الإسلامي",
    "peak": 251
   },
+  "alhisn": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار الحصن للنشر والتوزيع (الإمارات)",
+   "peak": 0
+  },
   "alkanzy": {
    "count": 193,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الكنزي للنشر والتوزيع",
    "peak": 193
   },
@@ -105,9 +123,15 @@
    "name": "شركة المطبوعات للتوزيع والنشر",
    "peak": 243
   },
+  "almahmoud": {
+   "count": 0,
+   "last_seen": "",
+   "name": "مركز المحمود لتوزيع الكتب القانونية",
+   "peak": 0
+  },
   "almarefa-eg": {
    "count": 471,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار المعرفة",
    "peak": 471
   },
@@ -119,45 +143,57 @@
   },
   "almasryalloloum": {
    "count": 1,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "الدار المصرية للعلوم",
    "peak": 1
   },
   "alminhaj": {
-   "count": 762,
-   "last_seen": "2027-01-01",
+   "count": 923,
+   "last_seen": "2027-01-02",
    "name": "دار المنهاج للنشر والتوزيع - جدة (السعودية)",
-   "peak": 762
+   "peak": 923
   },
   "alrabie": {
    "count": 156,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "منشورات الربيع",
    "peak": 156
   },
   "alrewaq": {
    "count": 430,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "الرواق للنشر والتوزيع",
    "peak": 430
   },
   "alshamiya": {
    "count": 9,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "الدار الشامية",
    "peak": 9
   },
   "altadwen": {
    "count": 376,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار التدوين العربي للنشر والتوزيع",
    "peak": 376
   },
+  "amjadintl": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار أمجاد الدولية للنشر والتوزيع",
+   "peak": 0
+  },
   "angloegyptian": {
-   "count": 783,
+   "count": 1548,
    "last_seen": "2027-01-01",
    "name": "مكتبة الأنجلو المصرية",
    "peak": 2133
+  },
+  "apragency": {
+   "count": 0,
+   "last_seen": "",
+   "name": "الوكالة العربية للعلاقات العامة",
+   "peak": 0
   },
   "arabgroup": {
    "count": 218,
@@ -166,10 +202,10 @@
    "peak": 218
   },
   "asala": {
-   "count": 1687,
-   "last_seen": "2027-01-01",
+   "count": 1737,
+   "last_seen": "2027-01-02",
    "name": "دار أصالة (بيروت)",
-   "peak": 1687
+   "peak": 1737
   },
   "aseer": {
    "count": 0,
@@ -196,10 +232,10 @@
    "peak": 0
   },
   "austinmacauley": {
-   "count": 1647,
+   "count": 2193,
    "last_seen": "2027-01-01",
    "name": "أوستن ماكولي للنشر (الإمارات)",
-   "peak": 1647
+   "peak": 2193
   },
   "battana": {
    "count": 0,
@@ -209,7 +245,7 @@
   },
   "baytelhekma": {
    "count": 443,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مجموعة بيت الحكمة للصناعات الثقافية",
    "peak": 443
   },
@@ -225,15 +261,21 @@
    "name": "مركز دراسات الوحدة العربية (بيروت)",
    "peak": 1195
   },
+  "cdf": {
+   "count": 0,
+   "last_seen": "",
+   "name": "صندوق التنمية الثقافية",
+   "peak": 0
+  },
   "darak": {
    "count": 151,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دارك للنشر والتوزيع",
    "peak": 151
   },
   "daraladab": {
    "count": 958,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الآداب للطباعة والنشر والتوزيع (بيروت)",
    "peak": 958
   },
@@ -245,7 +287,7 @@
   },
   "daralbayan": {
    "count": 6,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار البيان",
    "peak": 6
   },
@@ -257,13 +299,13 @@
   },
   "daralfarouk": {
    "count": 3174,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الفاروق للاستثمارات الثقافية",
    "peak": 3174
   },
   "daralhadarah": {
    "count": 24,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الحضارة للنشر والتوزيع (السعودية)",
    "peak": 24
   },
@@ -271,6 +313,12 @@
    "count": 0,
    "last_seen": "",
    "name": "مؤسسة دار الهلال",
+   "peak": 0
+  },
+  "daraljadeed": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار الجديد للنشر والتوزيع",
    "peak": 0
   },
   "daraljundi": {
@@ -293,7 +341,7 @@
   },
   "daralmaaly": {
    "count": 2222,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مكتبة المعالي",
    "peak": 2222
   },
@@ -301,6 +349,12 @@
    "count": 0,
    "last_seen": "",
    "name": "مؤسسة المدى للإعلام والثقافة والفنون (العراق)",
+   "peak": 0
+  },
+  "daralnahda": {
+   "count": 0,
+   "last_seen": "",
+   "name": "دار النهضة العربية للطبع والنشر والتوزيع",
    "peak": 0
   },
   "daralrafidain": {
@@ -323,27 +377,33 @@
   },
   "daralwalid": {
    "count": 7,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الوليد للنشر والتوزيع",
    "peak": 7
   },
   "darannor": {
    "count": 689,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار النور المبين للدراسات والنشر (الأردن)",
    "peak": 689
   },
   "darathar": {
-   "count": 262,
-   "last_seen": "2027-01-01",
+   "count": 287,
+   "last_seen": "2027-01-02",
    "name": "دار أثر للنشر والتوزيع (السعودية)",
-   "peak": 262
+   "peak": 287
   },
   "daratlas": {
-   "count": 2291,
-   "last_seen": "2027-01-01",
+   "count": 2660,
+   "last_seen": "2027-01-02",
    "name": "دار أطلس الخضراء",
-   "peak": 2291
+   "peak": 2660
+  },
+  "darbaseera": {
+   "count": 70,
+   "last_seen": "2027-01-02",
+   "name": "دار بصيرة للنشر والتوزيع (السعودية)",
+   "peak": 70
   },
   "dardawen": {
    "count": 0,
@@ -359,15 +419,21 @@
   },
   "darelollaa": {
    "count": 1417,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار العلا",
    "peak": 1417
   },
   "darelrawy": {
    "count": 535,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الراوي للنشر والتوزيع",
    "peak": 535
+  },
+  "darkhota": {
+   "count": 67,
+   "last_seen": "2027-01-02",
+   "name": "دار خطى للنشر والتوزيع",
+   "peak": 67
   },
   "darkhotot": {
    "count": 0,
@@ -377,13 +443,13 @@
   },
   "darlayan": {
    "count": 115,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "ليان للنشر والتوزيع",
    "peak": 115
   },
   "darmasar": {
    "count": 36,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار مسار للنشر والتوزيع (الكويت)",
    "peak": 36
   },
@@ -393,6 +459,18 @@
    "name": "دار ملهمون للنشر والتوزيع",
    "peak": 0
   },
+  "darnebras": {
+   "count": 16,
+   "last_seen": "2027-01-02",
+   "name": "دار نبراس للنشر والتوزيع (قطر)",
+   "peak": 16
+  },
+  "darolfath": {
+   "count": 125,
+   "last_seen": "2027-01-02",
+   "name": "دار الفتح للطبع والنشر",
+   "peak": 125
+  },
   "darrawafed": {
    "count": 708,
    "last_seen": "2027-01-01",
@@ -400,34 +478,46 @@
    "peak": 708
   },
   "dartaybaa": {
-   "count": 572,
-   "last_seen": "2027-01-01",
+   "count": 663,
+   "last_seen": "2027-01-02",
    "name": "دار طيبة",
-   "peak": 572
+   "peak": 663
+  },
+  "darwaad": {
+   "count": 205,
+   "last_seen": "2027-01-02",
+   "name": "دار وعد للنشر والتوزيع",
+   "peak": 205
+  },
+  "dawayar": {
+   "count": 103,
+   "last_seen": "2027-01-02",
+   "name": "دار دوائر للنشر والتوزيع",
+   "peak": 103
   },
   "deerbooks": {
    "count": 246,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "ديير للطباعة والنشر والتوزيع",
    "peak": 246
   },
   "diamondpub": {
    "count": 4574,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دايموند للنشر والتوزيع",
    "peak": 4574
   },
   "diwan": {
    "count": 1998,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "ديوان",
    "peak": 2122
   },
   "dreambook": {
-   "count": 2997,
-   "last_seen": "2027-01-01",
+   "count": 3003,
+   "last_seen": "2027-01-02",
    "name": "دريم بوك للنشر والتوزيع (الكويت)",
-   "peak": 2997
+   "peak": 3003
   },
   "eabcbooks": {
    "count": 8597,
@@ -461,7 +551,7 @@
   },
   "elrasm": {
    "count": 403,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار الرسم بالكلمات",
    "peak": 403
   },
@@ -477,15 +567,27 @@
    "name": "مكتبة الإمام الذهبي",
    "peak": 545
   },
+  "enwan": {
+   "count": 177,
+   "last_seen": "2027-01-02",
+   "name": "دار عنوان للنشر والتوزيع (الإمارات)",
+   "peak": 177
+  },
+  "erteqaa": {
+   "count": 398,
+   "last_seen": "2027-01-02",
+   "name": "ارتقاء للنشر والتوزيع",
+   "peak": 398
+  },
   "farouk-haditha": {
    "count": 11,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "الفاروق الحديثة للطباعة والنشر",
    "peak": 11
   },
   "faslapub": {
    "count": 490,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار فاصلة للنشر والتوزيع",
    "peak": 490
   },
@@ -497,19 +599,19 @@
   },
   "fluffybear": {
    "count": 662,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "شركة فلافي بيير للتوزيع",
    "peak": 662
   },
   "ghaf": {
    "count": 4838,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "منشورات غاف (الإمارات)",
    "peak": 4838
   },
   "gharhira": {
    "count": 33,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار غار حراء",
    "peak": 33
   },
@@ -521,9 +623,15 @@
   },
   "hasimiya": {
    "count": 6,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "المكتبة الهاشمية (تركيا)",
    "peak": 6
+  },
+  "hayat": {
+   "count": 94,
+   "last_seen": "2027-01-02",
+   "name": "منشورات حياة للنشر والتوزيع (السعودية)",
+   "peak": 94
   },
   "hbkupress": {
    "count": 689,
@@ -531,33 +639,45 @@
    "name": "دار جامعة حمد بن خليفة للنشر (قطر)",
    "peak": 689
   },
+  "homysra": {
+   "count": 334,
+   "last_seen": "2027-01-02",
+   "name": "دار حميثرا للنشر",
+   "peak": 334
+  },
+  "house101": {
+   "count": 159,
+   "last_seen": "2027-01-02",
+   "name": "هاوس 101 للنشر والتوزيع (الإمارات)",
+   "peak": 159
+  },
   "ibiidipublishing": {
    "count": 91,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "منشورات إبييدي",
    "peak": 91
   },
   "ibnaljawzi": {
-   "count": 837,
+   "count": 1114,
    "last_seen": "2027-01-01",
    "name": "دار ابن الجوزي",
-   "peak": 837
+   "peak": 1114
   },
   "ibnhazm": {
-   "count": 413,
+   "count": 692,
    "last_seen": "2027-01-01",
    "name": "دار ابن حزم (بيروت)",
-   "peak": 413
+   "peak": 692
   },
   "ibnkatheer": {
-   "count": 68,
-   "last_seen": "2027-01-01",
+   "count": 71,
+   "last_seen": "2027-01-02",
    "name": "دار ابن كثير",
    "peak": 120
   },
   "ibnragb": {
    "count": 200,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار ابن رجب",
    "peak": 200
   },
@@ -569,19 +689,19 @@
   },
   "imamupress": {
    "count": 936,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "جامعة الإمام محمد بن سعود",
    "peak": 936
   },
   "infinityknowledge": {
    "count": 9,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "المعرفة اللا محدودة للنشر والتوزيع",
    "peak": 9
   },
   "islamibook": {
    "count": 557,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "المكتبة الإسلامية",
    "peak": 557
   },
@@ -591,11 +711,23 @@
    "name": "إثراء المتون",
    "peak": 0
   },
+  "jaleis": {
+   "count": 642,
+   "last_seen": "2027-01-02",
+   "name": "جليس للنشر والتوزيع",
+   "peak": 642
+  },
   "jarir": {
-   "count": 2063,
+   "count": 2772,
    "last_seen": "2027-01-01",
    "name": "مكتبة جرير (السعودية)",
-   "peak": 2063
+   "peak": 2772
+  },
+  "kafqa": {
+   "count": 8,
+   "last_seen": "2027-01-02",
+   "name": "دار كاف للثقافة والنشر (قطر)",
+   "peak": 8
   },
   "kalimatgroup": {
    "count": 1112,
@@ -611,7 +743,7 @@
   },
   "keshbelia": {
    "count": 4,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار كنوز إشبيليا",
    "peak": 4
   },
@@ -620,6 +752,18 @@
    "last_seen": "2027-01-01",
    "name": "دار كتاب للنشر والتوزيع",
    "peak": 336
+  },
+  "khalas": {
+   "count": 0,
+   "last_seen": "",
+   "name": "لجنة خلاص النفوس",
+   "peak": 0
+  },
+  "kingdomofbook": {
+   "count": 831,
+   "last_seen": "2027-01-02",
+   "name": "كينغدوم للنشر والتوزيع",
+   "peak": 831
   },
   "kotobkhan": {
    "count": 301,
@@ -635,7 +779,7 @@
   },
   "maarefpublisher": {
    "count": 1088,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار المعارف (بيروت)",
    "peak": 1088
   },
@@ -652,22 +796,28 @@
    "peak": 46
   },
   "nahdetmisr": {
-   "count": 1040,
-   "last_seen": "2027-01-01",
+   "count": 1356,
+   "last_seen": "2027-01-02",
    "name": "دار نهضة مصر للنشر",
-   "peak": 1040
+   "peak": 1356
+  },
+  "ncflp": {
+   "count": 0,
+   "last_seen": "",
+   "name": "المركز القومي للإصدارات القانونية",
+   "peak": 0
   },
   "new": {
    "count": 7945,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مكتبة البحر الأحمر",
    "peak": 7945
   },
   "nilepublishing": {
-   "count": 5817,
+   "count": 6026,
    "last_seen": "2027-01-01",
    "name": "شركة النيل للنشر",
-   "peak": 5817
+   "peak": 6026
   },
   "noonpublishing": {
    "count": 453,
@@ -681,6 +831,18 @@
    "name": "مكتبة نور العلم",
    "peak": 40
   },
+  "pagesbook": {
+   "count": 292,
+   "last_seen": "2027-01-02",
+   "name": "دار صفحات كتاب للنشر والتوزيع (السعودية)",
+   "peak": 292
+  },
+  "qayym": {
+   "count": 80,
+   "last_seen": "2027-01-02",
+   "name": "منشورات قيم للنشر",
+   "peak": 80
+  },
   "qindeel": {
    "count": 349,
    "last_seen": "2027-01-01",
@@ -693,9 +855,15 @@
    "name": "شركة القدس",
    "peak": 0
   },
+  "rasas": {
+   "count": 45,
+   "last_seen": "2027-01-02",
+   "name": "منشورات رصاص للنشر والتوزيع (الكويت)",
+   "peak": 45
+  },
   "rewayatmasreya": {
    "count": 1273,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "الشركة العربية الحديثة للطبع والنشر والتوزيع",
    "peak": 1273
   },
@@ -706,14 +874,14 @@
    "peak": 270
   },
   "rushd": {
-   "count": 2248,
-   "last_seen": "2027-01-01",
+   "count": 2767,
+   "last_seen": "2027-01-02",
    "name": "مكتبة الرشد - ناشرون",
-   "peak": 2248
+   "peak": 2767
   },
   "rwaeaelkotb": {
    "count": 1060,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "دار روائع الكتب",
    "peak": 1060
   },
@@ -735,6 +903,12 @@
    "name": "السراج للنشر والتوزيع",
    "peak": 0
   },
+  "shoptakween": {
+   "count": 0,
+   "last_seen": "",
+   "name": "شركة تكوين العالمية للنشر (السعودية)",
+   "peak": 0
+  },
   "shorok": {
    "count": 12,
    "last_seen": "2027-01-01",
@@ -743,7 +917,7 @@
   },
   "shorouk": {
    "count": 5374,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مكتبات الشروق",
    "peak": 5374
   },
@@ -765,6 +939,12 @@
    "name": "مكتبة اسطفان (بيروت)",
    "peak": 0
   },
+  "stmacarius": {
+   "count": 503,
+   "last_seen": "2027-01-02",
+   "name": "دار مجلة مرقس (دير القديس أنبا مقار)",
+   "peak": 503
+  },
   "sufaraalhedaya": {
    "count": 13,
    "last_seen": "2027-01-01",
@@ -773,7 +953,7 @@
   },
   "suotuor": {
    "count": 22,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مكتبة سطور البحث العلمي",
    "peak": 22
   },
@@ -782,6 +962,12 @@
    "last_seen": "2027-01-01",
    "name": "مركز تبصير للنشر والتوزيع",
    "peak": 325
+  },
+  "tadween": {
+   "count": 1970,
+   "last_seen": "2027-01-02",
+   "name": "تدوين بوك أند جو للنشر والتوزيع",
+   "peak": 1970
   },
   "takweenkw": {
    "count": 30,
@@ -797,15 +983,33 @@
   },
   "tashkeel": {
    "count": 372,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "تشكيل للنشر والتوزيع",
    "peak": 372
   },
   "thebookhome": {
-   "count": 1142,
+   "count": 1714,
    "last_seen": "2027-01-01",
    "name": "بيت الكتب للنشر والتوزيع",
    "peak": 2035
+  },
+  "torous": {
+   "count": 2098,
+   "last_seen": "2027-01-02",
+   "name": "مركز طروس للنشر والتوزيع (الكويت)",
+   "peak": 2098
+  },
+  "tuctuc": {
+   "count": 27,
+   "last_seen": "2027-01-01",
+   "name": "تك تك ناشرون (إسبانيا)",
+   "peak": 27
+  },
+  "wahatadab": {
+   "count": 259,
+   "last_seen": "2027-01-02",
+   "name": "واحة الادب للنشر والتوزيع",
+   "peak": 259
   },
   "wahetalkotob": {
    "count": 268,
@@ -827,15 +1031,13 @@
   },
   "zadbooks": {
    "count": 61,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "name": "مجموعة زاد للنشر",
    "peak": 61
   }
  },
  "problems": [
-  "متجر «مركز الأدب العربي للنشر والتوزيع» (adabbook) نزل من 2222 لـ1068 كتاب",
-  "متجر «مكتبة الأنجلو المصرية» (angloegyptian) نزل من 2133 لـ783 كتاب",
   "متجر «منشورات تكوين للنشر والتوزيع (الكويت)» (takweenkw) نزل من 336 لـ30 كتاب"
  ],
- "generated": "2027-01-01T21:25:20Z"
+ "generated": "2027-01-02T02:40:55Z"
 }
