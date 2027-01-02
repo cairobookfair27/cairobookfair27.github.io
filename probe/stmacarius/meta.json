@@ -1,0 +1,157 @@
+{
+ "id": "stmacarius",
+ "base": "https://shop.stmacariusmonastery.org",
+ "fetched": [
+  {
+   "url": "https://shop.stmacariusmonastery.org/",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/wp-sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/sitemap.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/wp-sitemap.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/wp-sitemap-posts-product-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/wp-sitemap-posts-product-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/wp-sitemap-taxonomies-product_cat-1.xml",
+   "ctype": "application/xml; charset=UTF-8",
+   "server": "Apache",
+   "why": ""
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/sitemap_index.xml",
+   "ok": false,
+   "status": null,
+   "final": null,
+   "ctype": null,
+   "server": null,
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d8%a8%d9%88%d9%84%d8%b3-%d8%a7%d9%84%d8%b1%d8%b3%d9%88%d9%84/",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/product/%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%A8%D9%88%D9%84%D8%B3-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/product/%d8%b4%d8%b1%d8%ad-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%b1%d9%88%d9%85%d9%8a%d8%a9/",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/product/%D8%B4%D8%B1%D8%AD-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%B1%D9%88%D9%85%D9%8A%D8%A9/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%85%d8%af%d8%ae%d9%84-%d9%84%d8%b4%d8%b1%d8%ad-%d8%a5%d9%86%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d9%8a%d9%88%d8%ad%d9%86%d8%a7/",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/product/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84-%D9%84%D8%B4%D8%B1%D8%AD-%D8%A5%D9%86%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%8A%D9%88%D8%AD%D9%86%D8%A7/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "why": "HTTP 404×1"
+  },
+  {
+   "url": "https://shop.stmacariusmonastery.org/product/%d8%b4%d8%b1%d8%ad-%d8%a5%d9%86%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d9%8a%d9%88%d8%ad%d9%86%d8%a7-%d8%ac%d8%b2%d8%a1-%d8%a3%d9%88%d9%84/",
+   "ok": true,
+   "status": 200,
+   "final": "https://shop.stmacariusmonastery.org/product/%D8%B4%D8%B1%D8%AD-%D8%A5%D9%86%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%8A%D9%88%D8%AD%D9%86%D8%A7-%D8%AC%D8%B2%D8%A1-%D8%A3%D9%88%D9%84/",
+   "ctype": "text/html; charset=UTF-8",
+   "server": "Apache",
+   "why": "HTTP 404×1"
+  }
+ ],
+ "robots_status": 200,
+ "candidates": [
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d8%a8%d9%88%d9%84%d8%b3-%d8%a7%d9%84%d8%b1%d8%b3%d9%88%d9%84/",
+  "https://shop.stmacariusmonastery.org/product/%d8%b4%d8%b1%d8%ad-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%b1%d9%88%d9%85%d9%8a%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%85%d8%af%d8%ae%d9%84-%d9%84%d8%b4%d8%b1%d8%ad-%d8%a5%d9%86%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d9%8a%d9%88%d8%ad%d9%86%d8%a7/",
+  "https://shop.stmacariusmonastery.org/product/%d8%b4%d8%b1%d8%ad-%d8%a5%d9%86%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d9%8a%d9%88%d8%ad%d9%86%d8%a7-%d8%ac%d8%b2%d8%a1-%d8%a3%d9%88%d9%84/",
+  "https://shop.stmacariusmonastery.org/product/%d8%b4%d8%b1%d8%ad-%d8%a5%d9%86%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d9%8a%d9%88%d8%ad%d9%86%d8%a7-%d8%ac%d8%b2%d8%a1-%d8%ab%d8%a7%d9%86%d9%8a/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d8%a3%d8%ab%d9%86%d8%a7%d8%b3%d9%8a%d9%88%d8%b3-%d8%a7%d9%84%d8%b1%d8%b3%d9%88%d9%84%d9%8a/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%80%d9%80%d8%b1%d9%87%d8%a8%d9%80%d9%86%d9%80%d9%80%d9%80%d8%a9-%d8%a7%d9%84%d9%82%d8%a8%d8%b7%d9%8a%d9%80%d9%80%d9%80%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a7%d9%84%d8%b5%d9%84%d8%a7%d8%a9-%d8%a7%d9%84%d8%a7%d8%b1%d8%ab%d9%88%d8%b0%d9%83%d8%b3%d9%8a%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%a5%d9%81%d8%ae%d8%a7%d8%b1%d8%b3%d8%aa%d9%8a%d8%a7-%d8%b9%d8%b4%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d8%a8/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%82%d8%af%d8%b3/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%b9%d8%b0%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3%d8%a9-%d9%85%d8%b1%d9%8a%d9%85-%d8%ab%d9%8a%d8%a6%d9%88%d8%aa%d9%88%d9%83%d8%b3/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%b5%d9%84%d9%8a%d8%a8-%d8%a7%d9%84%d9%85%d9%82%d8%af%d8%b3/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%aa%d8%b3%d8%a8%d8%ad%d8%a9-%d8%a7%d9%84%d9%8a%d9%88%d9%85%d9%8a%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a3%d8%b9%d9%8a%d8%a7%d8%af-%d8%a7%d9%84%d8%b8%d9%87%d9%88%d8%b1-%d8%a7%d9%84%d8%a5%d9%84%d9%87%d9%8a/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%b5%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%b1%d8%a8%d8%b9%d9%8a%d9%86%d9%8a-%d8%a7%d9%84%d9%85%d9%82%d8%af%d8%b3/",
+  "https://shop.stmacariusmonastery.org/product/%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%ad-%d9%81%d9%8a-%d8%a2%d9%84%d8%a7%d9%85%d9%87-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%b5%d9%84%d9%8a%d8%a8-%d8%b7%d8%a8%d8%b9%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%b5%d8%b9%d9%88%d8%af/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%a7%d9%84%d8%b1%d8%a8-%d8%a7%d9%84%d9%85%d8%ad%d9%8a%d9%8a/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%ae%d9%80%d9%80%d8%af%d9%85%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%ad%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ac%d8%aa%d9%85%d8%b9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%ad%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%a7%d8%b3%d8%b1%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d9%83%d9%8a%d9%81-%d8%aa%d9%82%d8%b1%d8%a3-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d9%82%d8%af%d8%b3/",
+  "https://shop.stmacariusmonastery.org/product/%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d8%af%d8%a8%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%88%d8%ad%d9%89/",
+  "https://shop.stmacariusmonastery.org/product/%d8%aa%d9%88%d8%ac%d9%8a%d9%87%d8%a7%d8%aa-%d9%81%d9%89-%d8%a7%d9%84%d8%b5%d9%84%d8%a7%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a7%d9%84%d8%ad%d9%89/",
+  "https://shop.stmacariusmonastery.org/product/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d9%81%d9%8a-%d8%b9%d9%8a%d8%af%d9%8a-%d8%a7%d9%84%d8%b5%d8%b9%d9%88%d8%af-%d9%88%d8%a7%d9%84%d8%b9%d9%86%d8%b5%d8%b1%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%ae%d9%85%d8%b3%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af-%d8%a7%d9%84%d8%a2%d8%a8%d8%a7%d8%a6%d9%8a/",
+  "https://shop.stmacariusmonastery.org/product/%d8%b5%d9%88%d9%85-%d8%a7%d9%84%d8%b1%d8%b3%d9%84-%d9%88%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%b1%d8%b3%d9%84/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d9%88%d8%a7%d9%84%d8%b4%d9%87%d8%af%d8%a7%d8%a1/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%aa%d9%88%d8%a8%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%aa%d9%88%d8%a8%d8%a9-%d9%88%d8%a7%d9%84%d9%86%d8%b3%d9%83-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%8a%d9%84/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%b1%d9%88%d8%ad%d9%89/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%ad%d9%8a%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d8%b3-%d8%a7%d9%86%d8%b7%d9%88%d9%86%d9%8a%d9%88%d8%b3/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%a7%d9%8a%d9%85%d8%a7%d9%86-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%ad/",
+  "https://shop.stmacariusmonastery.org/product/%d8%ad%d8%a8%d8%a9-%d8%a7%d9%84%d8%ad%d9%86%d8%b7%d8%a9/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a3%d9%8a%d9%86-%d8%b4%d9%88%d9%83%d8%aa%d9%83-%d9%8a%d8%a7-%d9%85%d9%88%d8%aa/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d8%aa%d8%a8%d8%b1%d9%8a%d8%b1-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%ad%d8%a7%d8%b6%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d8%a7%d8%b6%d9%89/",
+  "https://shop.stmacariusmonastery.org/product/%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%ad%d9%8a%d8%a9/"
+ ]
+}
